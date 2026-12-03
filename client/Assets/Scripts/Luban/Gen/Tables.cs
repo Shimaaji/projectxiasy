@@ -14,17 +14,20 @@ namespace cfg
 {
 public partial class Tables
 {
-    public demo.Tbitem Tbitem {get; }
+    public TbItem TbItem {get; }
+    public TbItemDesc TbItemDesc {get; }
 
     public Tables(System.Func<string, JSONNode> loader)
     {
-        Tbitem = new demo.Tbitem(loader("demo_tbitem"));
+        TbItem = new TbItem(loader("tbitem"));
+        TbItemDesc = new TbItemDesc(loader("tbitemdesc"));
         ResolveRef();
     }
     
     private void ResolveRef()
     {
-        Tbitem.ResolveRef(this);
+        TbItem.ResolveRef(this);
+        TbItemDesc.ResolveRef(this);
     }
 }
 

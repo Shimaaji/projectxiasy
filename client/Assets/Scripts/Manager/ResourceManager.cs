@@ -1,3 +1,5 @@
+using Luban.SimpleJSON;
+using System.IO;
 using UnityEngine;
 
 public class ResourceManager : Singleton<ResourceManager>
