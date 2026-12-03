@@ -13,19 +13,19 @@ using Luban.SimpleJSON;
 
 namespace cfg
 {
-public sealed partial class Reward : Luban.BeanBase
+public sealed partial class Item : Luban.BeanBase
 {
-    public Reward(JSONNode _buf) 
+    public Item(JSONNode _buf) 
     {
         { if(!_buf["id"].IsNumber) { throw new SerializationException(); }  Id = _buf["id"]; }
         { if(!_buf["name"].IsString) { throw new SerializationException(); }  Name = _buf["name"]; }
-        { if(!_buf["desc"].IsString) { throw new SerializationException(); }  Desc = _buf["desc"]; }
+        { if(!_buf["desc"].IsNumber) { throw new SerializationException(); }  Desc = _buf["desc"]; }
         { if(!_buf["count"].IsNumber) { throw new SerializationException(); }  Count = _buf["count"]; }
     }
 
-    public static Reward DeserializeReward(JSONNode _buf)
+    public static Item DeserializeItem(JSONNode _buf)
     {
-        return new Reward(_buf);
+        return new Item(_buf);
     }
 
     /// <summary>
@@ -39,13 +39,13 @@ public sealed partial class Reward : Luban.BeanBase
     /// <summary>
     /// 描述
     /// </summary>
-    public readonly string Desc;
+    public readonly int Desc;
     /// <summary>
     /// 个数
     /// </summary>
     public readonly int Count;
    
-    public const int __ID__ = -1850459313;
+    public const int __ID__ = 2289459;
     public override int GetTypeId() => __ID__;
 
     public  void ResolveRef(Tables tables)
