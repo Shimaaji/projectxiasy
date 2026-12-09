@@ -1,0 +1,17 @@
+[
+  {
+    "id": 1,
+    "name": "战士",
+    "model": "zhanshi"
+  },
+  {
+    "id": 2,
+    "name": "猎手",
+    "model": "lieshou"
+  },
+  {
+    "id": 3,
+    "name": "巫师",
+    "model": "wushi"
+  }
+]

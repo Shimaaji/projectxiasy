@@ -16,11 +16,13 @@ public partial class Tables
 {
     public TbItem TbItem {get; }
     public TbItemDesc TbItemDesc {get; }
+    public TbUnit TbUnit {get; }
 
     public Tables(System.Func<string, JSONNode> loader)
     {
         TbItem = new TbItem(loader("tbitem"));
         TbItemDesc = new TbItemDesc(loader("tbitemdesc"));
+        TbUnit = new TbUnit(loader("tbunit"));
         ResolveRef();
     }
     
@@ -28,6 +30,7 @@ public partial class Tables
     {
         TbItem.ResolveRef(this);
         TbItemDesc.ResolveRef(this);
+        TbUnit.ResolveRef(this);
     }
 }
 

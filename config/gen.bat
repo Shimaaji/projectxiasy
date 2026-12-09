@@ -7,6 +7,6 @@ dotnet %LUBAN_DLL% ^
     -d json ^
     -c cs-simple-json ^
     --conf %CONF_ROOT%\luban.conf ^
-    -x outputDataDir=output ^
+    -x outputDataDir=output/json ^
     -x outputCodeDir=%WORKSPACE%\client\Assets\Scripts\Luban\Gen
 pause
