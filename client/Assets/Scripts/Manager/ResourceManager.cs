@@ -4,7 +4,6 @@ using System;
 using System.IO;
 using System.Threading.Tasks;
 using UnityEngine;
-using static UnityEngine.AdaptivePerformance.Provider.AdaptivePerformanceSubsystemDescriptor;
 
 public class ResourceManager : Singleton<ResourceManager>
 {
@@ -13,7 +12,7 @@ public class ResourceManager : Singleton<ResourceManager>
         Debug.Log("资源加载初始化");
     }
 
-    public GameObject LoadResource(string path)
+    public GameObject LoadPreab(string path)
     {
         GameObject go = null;
         UnityEngine.Object prefab = Resources.Load(path);
@@ -25,7 +24,7 @@ public class ResourceManager : Singleton<ResourceManager>
         return go;
     }
 
-    public void LoadResourceAsync(string path, Action<GameObject> callback = null)
+    public void LoadPrefabAsync(string path, Action<GameObject> callback = null)
     {
         ResourceRequest request = Resources.LoadAsync<GameObject>(path);
         request.completed += _ =>

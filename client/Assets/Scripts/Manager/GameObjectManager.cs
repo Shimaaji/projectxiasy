@@ -5,19 +5,38 @@ using UnityEngine;
 
 public class GameObjectManager : Singleton<GameObjectManager>
 {
-    
-    public void CreatePlayer(int unitId, Action<GameObject> callback = null, bool is_async = true)
+    private PlayerObj mainPlayer;
+    public PlayerObj MainPlayer => mainPlayer;
+    private bool isCreatedPlayer = false;
+    public void CreatePlayer(int unitId, bool is_async = true)
     {
+        //如果已经创建，则不用重复创建
+        if (isCreatedPlayer)
+        {
+            return;
+        }            
+        isCreatedPlayer = true;
+
         Unit unit = ConfigManager.Instance.Tables.TbUnit.Get(unitId);
         string path = ResUtil.PlayerModelPath + unit.Model;
-        if (is_async)
+        ResourceManager.Instance.LoadPrefabAsync(path, OnPrefabLoaded);
+    }
+
+    private void OnPrefabLoaded(GameObject go)
+    {
+        go.transform.position = Vector3.zero;
+        go.transform.rotation = Quaternion.identity;
+        mainPlayer = go.AddComponent<PlayerObj>();
+    }
+
+    public void RemovePlayer()
+    {
+        if (!isCreatedPlayer || mainPlayer == null)
         {
-            ResourceManager.Instance.LoadResourceAsync(path, callback);
+            return;
         }
-        else
-        {
-            GameObject go = ResourceManager.Instance.LoadResource(path);
-            callback?.Invoke(go);
-        }
+        isCreatedPlayer = false;
+        GameObject.Destroy(mainPlayer.gameObject);
+        mainPlayer = null;
     }
 }

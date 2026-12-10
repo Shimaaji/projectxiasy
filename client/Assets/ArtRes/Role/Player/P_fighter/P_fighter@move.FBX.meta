@@ -1,75 +1,184 @@
 fileFormatVersion: 2
 guid: 16cd70af58382e447b0a578ef6ceede0
 ModelImporter:
-  serializedVersion: 16
-  fileIDToRecycleName:
-    100000: Armor_00
-    100002: Bip01_Head
-    100004: Bip01_L_Foot
-    100006: Bip01_L_Hand
-    100008: Bip01_Neck
-    100010: Bip01_R_Foot
-    100012: Bip01_R_Hand
-    100014: Bip01_Spine
-    100016: BodyRig
-    100018: Bone01
-    100020: Bone02
-    100022: Bone03
-    100024: Bone04
-    100026: Bone05
-    100028: Bone06
-    100030: Bone07
-    100032: Bone08
-    100034: Bone09
-    100036: Bone10
-    100038: Bone11
-    100040: Bone12
-    100042: Bone13
-    100044: //RootNode
-    400000: Armor_00
-    400002: Bip01_Head
-    400004: Bip01_L_Foot
-    400006: Bip01_L_Hand
-    400008: Bip01_Neck
-    400010: Bip01_R_Foot
-    400012: Bip01_R_Hand
-    400014: Bip01_Spine
-    400016: BodyRig
-    400018: Bone01
-    400020: Bone02
-    400022: Bone03
-    400024: Bone04
-    400026: Bone05
-    400028: Bone06
-    400030: Bone07
-    400032: Bone08
-    400034: Bone09
-    400036: Bone10
-    400038: Bone11
-    400040: Bone12
-    400042: Bone13
-    400044: //RootNode
-    7400000: move
-    9500000: //RootNode
+  serializedVersion: 24300
+  internalIDToNameTable:
+  - first:
+      1: 100000
+    second: Armor_00
+  - first:
+      1: 100002
+    second: Bip01_Head
+  - first:
+      1: 100004
+    second: Bip01_L_Foot
+  - first:
+      1: 100006
+    second: Bip01_L_Hand
+  - first:
+      1: 100008
+    second: Bip01_Neck
+  - first:
+      1: 100010
+    second: Bip01_R_Foot
+  - first:
+      1: 100012
+    second: Bip01_R_Hand
+  - first:
+      1: 100014
+    second: Bip01_Spine
+  - first:
+      1: 100016
+    second: BodyRig
+  - first:
+      1: 100018
+    second: Bone01
+  - first:
+      1: 100020
+    second: Bone02
+  - first:
+      1: 100022
+    second: Bone03
+  - first:
+      1: 100024
+    second: Bone04
+  - first:
+      1: 100026
+    second: Bone05
+  - first:
+      1: 100028
+    second: Bone06
+  - first:
+      1: 100030
+    second: Bone07
+  - first:
+      1: 100032
+    second: Bone08
+  - first:
+      1: 100034
+    second: Bone09
+  - first:
+      1: 100036
+    second: Bone10
+  - first:
+      1: 100038
+    second: Bone11
+  - first:
+      1: 100040
+    second: Bone12
+  - first:
+      1: 100042
+    second: Bone13
+  - first:
+      1: 100044
+    second: //RootNode
+  - first:
+      4: 400000
+    second: Armor_00
+  - first:
+      4: 400002
+    second: Bip01_Head
+  - first:
+      4: 400004
+    second: Bip01_L_Foot
+  - first:
+      4: 400006
+    second: Bip01_L_Hand
+  - first:
+      4: 400008
+    second: Bip01_Neck
+  - first:
+      4: 400010
+    second: Bip01_R_Foot
+  - first:
+      4: 400012
+    second: Bip01_R_Hand
+  - first:
+      4: 400014
+    second: Bip01_Spine
+  - first:
+      4: 400016
+    second: BodyRig
+  - first:
+      4: 400018
+    second: Bone01
+  - first:
+      4: 400020
+    second: Bone02
+  - first:
+      4: 400022
+    second: Bone03
+  - first:
+      4: 400024
+    second: Bone04
+  - first:
+      4: 400026
+    second: Bone05
+  - first:
+      4: 400028
+    second: Bone06
+  - first:
+      4: 400030
+    second: Bone07
+  - first:
+      4: 400032
+    second: Bone08
+  - first:
+      4: 400034
+    second: Bone09
+  - first:
+      4: 400036
+    second: Bone10
+  - first:
+      4: 400038
+    second: Bone11
+  - first:
+      4: 400040
+    second: Bone12
+  - first:
+      4: 400042
+    second: Bone13
+  - first:
+      4: 400044
+    second: //RootNode
+  - first:
+      74: 7400000
+    second: move
+  - first:
+      95: 9500000
+    second: //RootNode
+  externalObjects: {}
   materials:
-    importMaterials: 1
+    materialImportMode: 1
     materialName: 0
     materialSearch: 1
+    materialLocation: 0
+    searchTexturesGlobally: 1
   animations:
     legacyGenerateAnimations: 4
     bakeSimulation: 0
+    resampleCurves: 1
     optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
     motionNodeName: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
     animationCompression: 1
-    animationRotationError: .5
-    animationPositionError: .5
-    animationScaleError: .5
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
     animationWrapMode: 0
     extraExposedTransformPaths: []
+    extraUserProperties: []
     clipAnimations:
     - serializedVersion: 16
       name: move
       takeName: Take 001
+      internalID: 0
       firstFrame: 0
       lastFrame: 16
       wrapMode: 0
@@ -77,6 +186,7 @@ ModelImporter:
       level: 0
       cycleOffset: 0
       loop: 0
+      hasAdditiveReferencePose: 0
       loopTime: 1
       loopBlend: 0
       loopBlendOrientation: 0
@@ -89,14 +199,7 @@ ModelImporter:
       mirror: 0
       bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
       curves: []
-      events:
-      - time: 0
-        functionName: playActionSound
-        data: move
-        objectReferenceParameter: {instanceID: 0}
-        floatParameter: 0
-        intParameter: 0
-        messageOptions: 0
+      events: []
       transformMask:
       - path: 
         weight: 1
@@ -146,41 +249,82 @@ ModelImporter:
         weight: 1
       maskType: 0
       maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
     isReadable: 1
   meshes:
     lODScreenPercentages: []
-    globalScale: .00999999978
+    globalScale: 0.01
     meshCompression: 0
     addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 0
+    importVisibility: 0
     importBlendShapes: 1
+    importCameras: 0
+    importLights: 0
+    nodeNameCollisionStrategy: 0
+    fileIdsGeneration: 1
     swapUVChannels: 0
     generateSecondaryUV: 0
     useFileUnits: 1
-    optimizeMeshForGPU: 1
+    keepQuads: 0
     weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    generateMeshLods: 0
+    meshLodGenerationFlags: 0
+    maximumMeshLod: -1
+    meshOptimizationFlags: -1
+    indexFormat: 1
     secondaryUVAngleDistortion: 8
     secondaryUVAreaDistortion: 15.000001
     secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 0
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
     secondaryUVPackMargin: 4
+    useFileScale: 0
+    strictVertexDataChecks: 0
   tangentSpace:
     normalSmoothAngle: 60
-    splitTangentsAcrossUV: 1
     normalImportMode: 0
-    tangentImportMode: 1
+    tangentImportMode: 4
+    normalCalculationMode: 0
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 1
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
   importAnimation: 1
-  copyAvatar: 0
   humanDescription:
+    serializedVersion: 3
     human: []
     skeleton: []
-    armTwist: .5
-    foreArmTwist: .5
-    upperLegTwist: .5
-    legTwist: .5
-    armStretch: .0500000007
-    legStretch: .0500000007
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
     feetSpacing: 0
+    globalScale: 0.01
     rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 0
   lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
   animationType: 2
+  humanoidOversampling: 1
+  avatarSetup: 1
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 0
+  importBlendShapeDeformPercent: 0
+  remapMaterialsIfMaterialImportModeIsNone: 1
   additionalBone: 0
   userData: 
+  assetBundleName: 
+  assetBundleVariant: 
