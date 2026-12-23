@@ -1,0 +1,9 @@
+{
+ "sha256": "95ee8243865a5d6a80a08d55cf45b8a3196c0ff5efc4967a899931da4c85a48f",
+ "width": 2048,
+ "recomposed_pixels": 4194304,
+ "truncated_difference": 1255714,
+ "truncated_peak": 1,
+ "rounded_difference": 0,
+ "float_peak": 6.866455078125e-05
+}

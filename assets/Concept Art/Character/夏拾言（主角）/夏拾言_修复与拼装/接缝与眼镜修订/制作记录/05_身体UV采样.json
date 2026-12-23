@@ -1,0 +1,20 @@
+{
+  "upper": {
+    "texture": "XSY_NeckSkin",
+    "resolution": 2048,
+    "uv_vertices": 48062,
+    "identical_UV_between_poses": true,
+    "pixels_covered": 2095164,
+    "overlap_pixel_centres": 0,
+    "degenerate_uv_triangles": 0
+  },
+  "lower": {
+    "texture": "XSY_LowerSkin",
+    "resolution": 2048,
+    "uv_vertices": 22246,
+    "identical_UV_between_poses": true,
+    "pixels_covered": 1721976,
+    "overlap_pixel_centres": 0,
+    "degenerate_uv_triangles": 0
+  }
+}

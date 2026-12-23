@@ -1,0 +1,272 @@
+{
+ "file": "顾安涯_校服_A-Pose.blend",
+ "sha256": "f049170c8d3c9a046e1f406182b2fe1d89475fe0f31ba7c2516e1498845f1d5e",
+ "method": "Numerical cross-sections for checking overlap in depth. Only in the static pose.\nThe percentage is the length of x covered in front view by at least two distinct\nclosed locks, divided by the union of all covered x intervals. Projection along\nY on the same family of hair only. A physical intersection is tested separately.",
+ "fringe": {
+  "objects": [
+   "22 贴脸弧.R",
+   "22 刘海 01 · 分梢A",
+   "22 刘海 01",
+   "22 刘海 02 · 分梢A",
+   "22 刘海 02",
+   "22 刘海 03",
+   "22 刘海 04 · 分梢A",
+   "22 刘海 04 · 分梢B",
+   "22 刘海 04",
+   "22 刘海 05",
+   "22 刘海 06 · 分梢A",
+   "22 刘海 06",
+   "22 刘海 07",
+   "22 贴脸弧.L"
+  ],
+  "sections": [
+   {
+    "z": 847,
+    "height_cm": 154.56,
+    "locks": 14,
+    "doubleOrMore_pct": 31.11,
+    "multiGroup_pct": 29.77,
+    "tripleOrMore_pct": 4.3,
+    "closest_mm": 0.28989,
+    "medianNearest_mm": 0.5723,
+    "pairsWithin1mm": 5
+   },
+   {
+    "z": 827,
+    "height_cm": 153.2,
+    "locks": 14,
+    "doubleOrMore_pct": 30.85,
+    "multiGroup_pct": 27.76,
+    "tripleOrMore_pct": 3.23,
+    "closest_mm": 0.27099,
+    "medianNearest_mm": 0.6103,
+    "pairsWithin1mm": 5
+   },
+   {
+    "z": 795,
+    "height_cm": 151.01,
+    "locks": 14,
+    "doubleOrMore_pct": 22.06,
+    "multiGroup_pct": 18.39,
+    "tripleOrMore_pct": 0.6,
+    "closest_mm": 0.28654,
+    "medianNearest_mm": 0.5407,
+    "pairsWithin1mm": 5
+   },
+   {
+    "z": 771,
+    "height_cm": 149.38,
+    "locks": 14,
+    "doubleOrMore_pct": 0.64,
+    "multiGroup_pct": 0.64,
+    "tripleOrMore_pct": 0.0,
+    "closest_mm": 0.98875,
+    "medianNearest_mm": 2.1348,
+    "pairsWithin1mm": 1
+   }
+  ]
+ },
+ "rear": {
+  "objects": [
+   "28 枕下内层.R",
+   "28 枕下内层.L",
+   "28 耳后内层.L",
+   "28 耳后内层.R",
+   "27 中束偏右",
+   "21 后发 00",
+   "21 后发 01.L",
+   "21 后发 02.L",
+   "27 左侧内梢",
+   "21 后发 03.L",
+   "21 后发 04.L",
+   "27 左侧外梢",
+   "21 后发 05.L",
+   "25 外弧细束.L",
+   "21 后发 06.L",
+   "21 后发 01.R",
+   "27 右侧小束",
+   "21 后发 02.R",
+   "21 后发 03.R",
+   "27 右侧分梢",
+   "21 后发 04.R",
+   "21 后发 05.R",
+   "25 外弧细束.R",
+   "21 后发 06.R"
+  ],
+  "sections": [
+   {
+    "z": 684,
+    "height_cm": 143.44,
+    "locks": 24,
+    "doubleOrMore_pct": 88.32,
+    "multiGroup_pct": 74.36,
+    "tripleOrMore_pct": 42.03,
+    "closest_mm": 0.2896,
+    "medianNearest_mm": 0.4847,
+    "pairsWithin1mm": 12
+   },
+   {
+    "z": 575,
+    "height_cm": 136.0,
+    "locks": 24,
+    "doubleOrMore_pct": 96.47,
+    "multiGroup_pct": 89.39,
+    "tripleOrMore_pct": 57.11,
+    "closest_mm": 0.21562,
+    "medianNearest_mm": 0.4218,
+    "pairsWithin1mm": 11
+   },
+   {
+    "z": 429,
+    "height_cm": 126.04,
+    "locks": 24,
+    "doubleOrMore_pct": 63.65,
+    "multiGroup_pct": 45.92,
+    "tripleOrMore_pct": 29.29,
+    "closest_mm": 0.16985,
+    "medianNearest_mm": 0.4541,
+    "pairsWithin1mm": 12
+   },
+   {
+    "z": 330,
+    "height_cm": 119.29,
+    "locks": 24,
+    "doubleOrMore_pct": 63.35,
+    "multiGroup_pct": 37.85,
+    "tripleOrMore_pct": 19.45,
+    "closest_mm": 0.20839,
+    "medianNearest_mm": 0.6237,
+    "pairsWithin1mm": 9
+   },
+   {
+    "z": 211,
+    "height_cm": 111.17,
+    "locks": 24,
+    "doubleOrMore_pct": 60.49,
+    "multiGroup_pct": 32.88,
+    "tripleOrMore_pct": 15.12,
+    "closest_mm": 0.30135,
+    "medianNearest_mm": 1.0455,
+    "pairsWithin1mm": 6
+   },
+   {
+    "z": 118,
+    "height_cm": 104.82,
+    "locks": 24,
+    "doubleOrMore_pct": 47.57,
+    "multiGroup_pct": 30.76,
+    "tripleOrMore_pct": 9.22,
+    "closest_mm": 0.45314,
+    "medianNearest_mm": 4.0933,
+    "pairsWithin1mm": 3
+   },
+   {
+    "z": 59,
+    "height_cm": 100.8,
+    "locks": 20,
+    "doubleOrMore_pct": 22.14,
+    "multiGroup_pct": 13.38,
+    "tripleOrMore_pct": 3.59,
+    "closest_mm": 0.93962,
+    "medianNearest_mm": 4.1897,
+    "pairsWithin1mm": 1
+   }
+  ]
+ },
+ "main": {
+  "objects": [
+   "21 后发 00",
+   "21 后发 01.L",
+   "21 后发 02.L",
+   "21 后发 03.L",
+   "21 后发 04.L",
+   "21 后发 05.L",
+   "21 后发 06.L",
+   "21 后发 01.R",
+   "21 后发 02.R",
+   "21 后发 03.R",
+   "21 后发 04.R",
+   "21 后发 05.R",
+   "21 后发 06.R"
+  ],
+  "sections": [
+   {
+    "z": 684,
+    "height_cm": 143.44,
+    "locks": 13,
+    "doubleOrMore_pct": 37.53,
+    "multiGroup_pct": 37.53,
+    "tripleOrMore_pct": 14.58,
+    "closest_mm": 0.43974,
+    "medianNearest_mm": 0.5583,
+    "pairsWithin1mm": 5
+   },
+   {
+    "z": 575,
+    "height_cm": 136.0,
+    "locks": 13,
+    "doubleOrMore_pct": 38.79,
+    "multiGroup_pct": 38.79,
+    "tripleOrMore_pct": 5.14,
+    "closest_mm": 0.21562,
+    "medianNearest_mm": 0.8755,
+    "pairsWithin1mm": 4
+   },
+   {
+    "z": 429,
+    "height_cm": 126.04,
+    "locks": 13,
+    "doubleOrMore_pct": 31.12,
+    "multiGroup_pct": 31.12,
+    "tripleOrMore_pct": 0.0,
+    "closest_mm": 0.26381,
+    "medianNearest_mm": 0.62,
+    "pairsWithin1mm": 5
+   },
+   {
+    "z": 330,
+    "height_cm": 119.29,
+    "locks": 13,
+    "doubleOrMore_pct": 30.34,
+    "multiGroup_pct": 30.34,
+    "tripleOrMore_pct": 0.0,
+    "closest_mm": 0.23434,
+    "medianNearest_mm": 1.2303,
+    "pairsWithin1mm": 3
+   },
+   {
+    "z": 211,
+    "height_cm": 111.17,
+    "locks": 13,
+    "doubleOrMore_pct": 24.0,
+    "multiGroup_pct": 24.0,
+    "tripleOrMore_pct": 0.0,
+    "closest_mm": 0.6004,
+    "medianNearest_mm": 1.0236,
+    "pairsWithin1mm": 3
+   },
+   {
+    "z": 118,
+    "height_cm": 104.82,
+    "locks": 13,
+    "doubleOrMore_pct": 18.12,
+    "multiGroup_pct": 18.12,
+    "tripleOrMore_pct": 0.0,
+    "closest_mm": 0.45314,
+    "medianNearest_mm": 3.6235,
+    "pairsWithin1mm": 3
+   },
+   {
+    "z": 59,
+    "height_cm": 100.8,
+    "locks": 11,
+    "doubleOrMore_pct": 5.52,
+    "multiGroup_pct": 5.52,
+    "tripleOrMore_pct": 0.0,
+    "closest_mm": 0.93962,
+    "medianNearest_mm": 2.7737,
+    "pairsWithin1mm": 1
+   }
+  ]
+ }
+}

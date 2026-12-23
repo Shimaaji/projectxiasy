@@ -1,0 +1,168 @@
+{
+ "method": "psd-tools reads individual 8-bit layer channels and masks. Independent integer sRGB source-over and linear burn/dodge compositing, merged preview checked separately. Native Photoshop not tested.",
+ "files": [
+  {
+   "file": "01_脸与颈_BaseColor.psd",
+   "bytes": 5057112,
+   "sha256": "a26bc9a203663a837fec74bfdb5598adfcb08a49768a38ac2dd94a5b828c76d0",
+   "size": 2048,
+   "groupCount": 2,
+   "stages": 10,
+   "pixelLayersVisible": 21,
+   "hiddenReferences": 2,
+   "previewDifferentPixels": 0,
+   "channelCompositeDifferentPixels": 0,
+   "editTest": [
+    "双颊红晕",
+    "腮红排线"
+   ],
+   "probeChangedPixels": 373899
+  },
+  {
+   "file": "02_眼睛与兔夹_BaseColor.psd",
+   "bytes": 8447987,
+   "sha256": "c26addbc821ad90cab9d0de546159d206340eeb8be84a1ca9c07fc388e6a9966",
+   "size": 2048,
+   "groupCount": 11,
+   "stages": 16,
+   "pixelLayersVisible": 41,
+   "hiddenReferences": 2,
+   "previewDifferentPixels": 0,
+   "channelCompositeDifferentPixels": 0,
+   "editTest": {
+    "双眼虹膜": [
+     36,
+     9,
+     80
+    ]
+   },
+   "probeChangedPixels": 691197
+  },
+  {
+   "file": "03_奶茶金头发_BaseColor.psd",
+   "bytes": 60198558,
+   "sha256": "bafc2b2b6ee5e2d84d4c5581354301f8dd32100eff5fdf40727095ceed709095",
+   "size": 4096,
+   "groupCount": 11,
+   "stages": 47,
+   "pixelLayersVisible": 93,
+   "hiddenReferences": 2,
+   "previewDifferentPixels": 0,
+   "channelCompositeDifferentPixels": 0,
+   "editTest": {
+    "*发色": [
+     -65,
+     -18,
+     12
+    ]
+   },
+   "probeChangedPixels": 11324705
+  },
+  {
+   "file": "04_校服与针织开衫_BaseColor.psd",
+   "bytes": 66052190,
+   "sha256": "e28cee6f70db754a90a68b5fe568233064a827a0f190d599e34944d02dea7db8",
+   "size": 4096,
+   "groupCount": 14,
+   "stages": 22,
+   "pixelLayersVisible": 57,
+   "hiddenReferences": 2,
+   "previewDifferentPixels": 0,
+   "channelCompositeDifferentPixels": 0,
+   "editTest": [
+    "颜料笔触与干笔边缘"
+   ],
+   "probeChangedPixels": 1916326
+  },
+  {
+   "file": "05_手腿与鞋袜_BaseColor.psd",
+   "bytes": 10329847,
+   "sha256": "499afa12f4c224ef9c7334e218e1443318dd30b097c44c9aeee3a6940b46c337",
+   "size": 2048,
+   "groupCount": 4,
+   "stages": 9,
+   "pixelLayersVisible": 23,
+   "hiddenReferences": 2,
+   "previewDifferentPixels": 0,
+   "channelCompositeDifferentPixels": 0,
+   "editTest": {
+    "短袜": [
+     -112,
+     -104,
+     -94
+    ]
+   },
+   "probeChangedPixels": 341128
+  },
+  {
+   "file": "06_书包与兔子_BaseColor.psd",
+   "bytes": 75974239,
+   "sha256": "581e465fcbad30004cd2fd515ea65516ef7c7877fd1adfa8d59504f00dddfce1",
+   "size": 4096,
+   "groupCount": 19,
+   "stages": 31,
+   "pixelLayersVisible": 81,
+   "hiddenReferences": 2,
+   "previewDifferentPixels": 0,
+   "channelCompositeDifferentPixels": 0,
+   "editTest": {
+    "主仓与背垫": [
+     104,
+     13,
+     9
+    ],
+    "前袋": [
+     104,
+     13,
+     9
+    ],
+    "两侧插袋": [
+     104,
+     13,
+     9
+    ]
+   },
+   "probeChangedPixels": 7654750
+  },
+  {
+   "file": "07_画夹_BaseColor.psd",
+   "bytes": 13529939,
+   "sha256": "6e4d87466e5ac7a8fa95eeb8a591fa75f67acbb92b3f9d54bdaa8a6ec6bab534",
+   "size": 2048,
+   "groupCount": 13,
+   "stages": 14,
+   "pixelLayersVisible": 40,
+   "hiddenReferences": 2,
+   "previewDifferentPixels": 0,
+   "channelCompositeDifferentPixels": 0,
+   "editTest": {
+    "松紧带": [
+     130,
+     57,
+     38
+    ]
+   },
+   "probeChangedPixels": 150946
+  },
+  {
+   "file": "08_水彩盒_BaseColor.psd",
+   "bytes": 17725274,
+   "sha256": "657e008e3e77bcbd0aaa3948c71d9a52511e0075a2c13c71ef9fd8c67ca9dddc",
+   "size": 2048,
+   "groupCount": 28,
+   "stages": 49,
+   "pixelLayersVisible": 126,
+   "hiddenReferences": 2,
+   "previewDifferentPixels": 0,
+   "channelCompositeDifferentPixels": 0,
+   "editTest": {
+    "02 蔷薇": [
+     -164,
+     64,
+     82
+    ]
+   },
+   "probeChangedPixels": 66801
+  }
+ ]
+}

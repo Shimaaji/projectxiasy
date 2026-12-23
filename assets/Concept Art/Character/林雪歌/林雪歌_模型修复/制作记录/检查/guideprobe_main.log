@@ -1,0 +1,7 @@
+00:01.188  blend            | Read blend: "D:\Gemini WorkSpace\project\New GAME\assets\Concept Art\Character\林雪歌\林雪歌_模型修复\林雪歌_四边面精修.blend"
+CONTACTS 120 {'vertices': 90779, 'quads': 89475, 'self_intersections': 0, 'degenerate': 0, 'boundary': 2356, 'nonmanifold_gt2': 0, 'inconsistent': 0, 'duplicate_vertex': 0, 'duplicate_triangles': 0, 'concave': 0, 'duplicate_quads_all_objects': 0}
+No cuts ['02 | 双眼皮.L', '02 | 平眉.L', '02 | 双眼皮.R', '02 | 平眉.R', '01 | 唇内侧', '09 | 百褶裙 · 内外层']
+Probe {'mesh': '05 | 前卷 · 向外', 'guide': '引导 | 前卷 · 向外', 'delta_tip_mm': [3, -4, 12], 'changed_points': 80, 'moved_vertices': 401, 'moved_mm_max': 12.999968528747559, 'unchanged_other_meshes': 84, 'off_error_mm': 0.0, 'rest_error_mm': 0.0, 'half_linear_max_error_mm': 0.00011920928955078125, 'same_uv': True, 'same_quads': True, 'new_contacts': [], 'self_pairs': 0, 'concave': 0}
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

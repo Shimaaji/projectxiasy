@@ -1,0 +1,43 @@
+{
+ "sha256": "9b00ee3acae194e404f131463533cf2a712d36d0c99c6db5b39aeda91fcda0e7",
+ "page": "顾安涯_发束对照.html",
+ "model": "f049170c8d3c9a046e1f406182b2fe1d89475fe0f31ba7c2516e1498845f1d5e",
+ "sizes": [
+  [
+   1440,
+   900
+  ],
+  [
+   1080,
+   768
+  ],
+  [
+   884,
+   765
+  ],
+  [
+   390,
+   844
+  ],
+  [
+   360,
+   720
+  ]
+ ],
+ "checks": [
+  "two mesh panels",
+  "44 selectors",
+  "3D picking on both sides",
+  "cross-section picking",
+  "azimuth drag",
+  "zoom",
+  "isolation by region and object",
+  "body, wire and layer toggles",
+  "shortcuts",
+  "4 deep links",
+  "no overflow",
+  "no WebGL errors"
+ ],
+ "browser": "Edge 159.0.4402.55",
+ "highPreviewTriangles": 485440
+}

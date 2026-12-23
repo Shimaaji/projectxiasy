@@ -1,0 +1,3609 @@
+{
+  "totals": {
+    "vertices": 70228,
+    "quads": 70048,
+    "self_intersections": 0,
+    "degenerate": 0,
+    "boundary": 0,
+    "nonmanifold_gt2": 0,
+    "inconsistent": 0,
+    "duplicate_vertex": 0,
+    "duplicate_triangles": 0,
+    "concave": 0,
+    "duplicate_quads_all_objects": 0
+  },
+  "objects": {
+    "10 | 主仓 · 弧顶与背垫": {
+      "vertices": 2530,
+      "quads": 2528,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 0.1289122998714447,
+      "minimum_edge": 0.3999096343040868,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "10 | 前袋 · 独立布层": {
+      "vertices": 1002,
+      "quads": 1000,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 1.7487884759902954,
+      "minimum_edge": 3.621636716350837,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "10 | 前袋滚边": {
+      "vertices": 672,
+      "quads": 672,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 2.98866868019104,
+      "minimum_edge": 1.9791268431806845,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "10 | 前袋拉链": {
+      "vertices": 342,
+      "quads": 340,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 0.9626330733299255,
+      "minimum_edge": 1.392596094305115,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "10 | 前袋链牙": {
+      "vertices": 274,
+      "quads": 272,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 0.3522108197212219,
+      "minimum_edge": 0.8712958313433822,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "10 | 拉头底座 1": {
+      "vertices": 114,
+      "quads": 112,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 0.17281107604503632,
+      "minimum_edge": 0.699130064818416,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "10 | 银色拉片 1": {
+      "vertices": 238,
+      "quads": 236,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 0.31333544850349426,
+      "minimum_edge": 0.673724573754861,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "10 | 拉片环 1": {
+      "vertices": 120,
+      "quads": 120,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 0.334789514541626,
+      "minimum_edge": 0.5842349009836427,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "10 | 侧插袋.R": {
+      "vertices": 930,
+      "quads": 928,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 4.2668585777282715,
+      "minimum_edge": 2.200296067228519,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "10 | 插袋包边.R": {
+      "vertices": 264,
+      "quads": 264,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 3.4193873405456543,
+      "minimum_edge": 1.1820906939037736,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "10 | 侧插袋.L": {
+      "vertices": 930,
+      "quads": 928,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 4.266842365264893,
+      "minimum_edge": 2.2003072284987972,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "10 | 插袋包边.L": {
+      "vertices": 264,
+      "quads": 264,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 3.419401168823242,
+      "minimum_edge": 1.1821263844858252,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "10 | 侧袋 · 木尺": {
+      "vertices": 312,
+      "quads": 310,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 0.012111608870327473,
+      "minimum_edge": 0.25155754397421065,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "10 | 主仓齿带": {
+      "vertices": 1550,
+      "quads": 1548,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 2.645897626876831,
+      "minimum_edge": 2.4183025184752602,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "10 | 织带滚边.R": {
+      "vertices": 1034,
+      "quads": 1032,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 3.6381351947784424,
+      "minimum_edge": 3.207783855108282,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "10 | 织带滚边.L": {
+      "vertices": 1034,
+      "quads": 1032,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 3.638148546218872,
+      "minimum_edge": 3.2077947504091484,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "10 | 主仓链牙": {
+      "vertices": 1034,
+      "quads": 1032,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 1.002813458442688,
+      "minimum_edge": 1.6289990521858912,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "10 | 拉头底座 2": {
+      "vertices": 114,
+      "quads": 112,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 0.17280754446983337,
+      "minimum_edge": 0.6991278007581649,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "10 | 银色拉片 2": {
+      "vertices": 238,
+      "quads": 236,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 0.31946349143981934,
+      "minimum_edge": 0.6552759654071671,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "10 | 拉片环 2": {
+      "vertices": 120,
+      "quads": 120,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 0.33479273319244385,
+      "minimum_edge": 0.584238386698464,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "11 | 原肩带.R": {
+      "vertices": 2174,
+      "quads": 2174,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 0.009499386884272099,
+      "minimum_edge": 0.04375274175435783,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "11 | 原肩带.L": {
+      "vertices": 2262,
+      "quads": 2262,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 0.012920484878122807,
+      "minimum_edge": 0.07577592050062569,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "11 | 原调节带.L": {
+      "vertices": 434,
+      "quads": 432,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 0.900034487247467,
+      "minimum_edge": 1.4921532357517293,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "11 | 原调节扣.L": {
+      "vertices": 156,
+      "quads": 156,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 1.215238332748413,
+      "minimum_edge": 1.205531243372377,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "11 | 原调节扣.L · 横档": {
+      "vertices": 50,
+      "quads": 48,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 0.6732131838798523,
+      "minimum_edge": 1.37989961333569,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "11 | 原调节带.R": {
+      "vertices": 434,
+      "quads": 432,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 0.9000141024589539,
+      "minimum_edge": 1.4921456496189371,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "11 | 原调节扣.R": {
+      "vertices": 156,
+      "quads": 156,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 1.2152373790740967,
+      "minimum_edge": 1.205527865449277,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "11 | 原调节扣.R · 横档": {
+      "vertices": 50,
+      "quads": 48,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 0.6732059717178345,
+      "minimum_edge": 1.3798962868013132,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "11 | 提手": {
+      "vertices": 442,
+      "quads": 440,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 2.0365076065063477,
+      "minimum_edge": 2.3315121700160333,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "12 | 趴趴兔 · 躯干与前爪": {
+      "vertices": 6884,
+      "quads": 6882,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 0.0013650287874042988,
+      "minimum_edge": 0.03355508068157447,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "12 | 趴趴兔 · 垂耳与脸": {
+      "vertices": 6221,
+      "quads": 6219,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 0.004054343793541193,
+      "minimum_edge": 0.02362118487423709,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "12 | 趴趴兔 · 后爪": {
+      "vertices": 342,
+      "quads": 340,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 0.03545399755239487,
+      "minimum_edge": 0.30583473400392425,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "12 | 咖啡眼珠.R": {
+      "vertices": 98,
+      "quads": 96,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 0.0026430715806782246,
+      "minimum_edge": 0.0879621006488891,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "12 | 咖啡眼珠.L": {
+      "vertices": 98,
+      "quads": 96,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 0.002642408711835742,
+      "minimum_edge": 0.0879562199381481,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "12 | 橙色小鼻子": {
+      "vertices": 98,
+      "quads": 96,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 0.004111992195248604,
+      "minimum_edge": 0.1064842671238471,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "13 | 白绒团子与兔耳": {
+      "vertices": 10673,
+      "quads": 10671,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 0.02648582123219967,
+      "minimum_edge": 0.06184955103071551,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "13 | 链节 01": {
+      "vertices": 160,
+      "quads": 160,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 0.6360142827033997,
+      "minimum_edge": 1.0368039463577596,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "13 | 链节 02": {
+      "vertices": 160,
+      "quads": 160,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 0.6360177993774414,
+      "minimum_edge": 1.0368211517962398,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "13 | 链节 03": {
+      "vertices": 160,
+      "quads": 160,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 0.6360105276107788,
+      "minimum_edge": 1.0367977735886535,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "13 | 链节 04": {
+      "vertices": 160,
+      "quads": 160,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 0.6360096335411072,
+      "minimum_edge": 1.0368173447613953,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "13 | 链节 05": {
+      "vertices": 160,
+      "quads": 160,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 0.636020839214325,
+      "minimum_edge": 1.0368123281277775,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "13 | 链节 06": {
+      "vertices": 160,
+      "quads": 160,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 0.6360269784927368,
+      "minimum_edge": 1.0368241029579277,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "13 | 链节 07": {
+      "vertices": 160,
+      "quads": 160,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 0.6360166072845459,
+      "minimum_edge": 1.036819107802724,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "13 | 穿绳环": {
+      "vertices": 96,
+      "quads": 96,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 2.233289957046509,
+      "minimum_edge": 1.988110509730983,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "14 | 蓝绿封绘": {
+      "vertices": 592,
+      "quads": 590,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 0.38621655106544495,
+      "minimum_edge": 0.47284586611382934,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "14 | 象牙衬边": {
+      "vertices": 592,
+      "quads": 590,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 0.09027767926454544,
+      "minimum_edge": 0.24358880749325038,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "14 | 素描纸 01": {
+      "vertices": 456,
+      "quads": 454,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 0.04276208579540253,
+      "minimum_edge": 0.17821441349483075,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "14 | 素描纸 02": {
+      "vertices": 456,
+      "quads": 454,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 0.04269995540380478,
+      "minimum_edge": 0.17917741783964244,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "14 | 素描纸 03": {
+      "vertices": 456,
+      "quads": 454,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 0.042683470994234085,
+      "minimum_edge": 0.1789985955299814,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "14 | 素描纸 04": {
+      "vertices": 456,
+      "quads": 454,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 0.04272747039794922,
+      "minimum_edge": 0.17954749174666895,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "14 | 素描纸 05": {
+      "vertices": 456,
+      "quads": 454,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 0.0427389070391655,
+      "minimum_edge": 0.17972744419919293,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "14 | 素描纸 06": {
+      "vertices": 456,
+      "quads": 454,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 0.042743656784296036,
+      "minimum_edge": 0.1783410132075085,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "14 | 素描纸 07": {
+      "vertices": 456,
+      "quads": 454,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 0.042708467692136765,
+      "minimum_edge": 0.1779429262771158,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "14 | 后衬": {
+      "vertices": 592,
+      "quads": 590,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 0.05777366831898689,
+      "minimum_edge": 0.19485297012760877,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "14 | 墨绿背板": {
+      "vertices": 592,
+      "quads": 590,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 0.16778796911239624,
+      "minimum_edge": 0.4585125444827961,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "15 | 弹力带 1": {
+      "vertices": 1024,
+      "quads": 1024,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 0.22273802757263184,
+      "minimum_edge": 0.49988902894760456,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "15 | 黄铜鸡眼扣 正1": {
+      "vertices": 256,
+      "quads": 256,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 0.35842424631118774,
+      "minimum_edge": 0.7351152883221878,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "15 | 鸡眼底 正1": {
+      "vertices": 130,
+      "quads": 128,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 0.00031433580443263054,
+      "minimum_edge": 0.025855361334124926,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "15 | 黄铜鸡眼扣 反1": {
+      "vertices": 256,
+      "quads": 256,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 0.35842418670654297,
+      "minimum_edge": 0.7351152496988497,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "15 | 鸡眼底 反1": {
+      "vertices": 130,
+      "quads": 128,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 0.00031427748035639524,
+      "minimum_edge": 0.025855962788271465,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "15 | 弹力带 2": {
+      "vertices": 1024,
+      "quads": 1024,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 0.22274495661258698,
+      "minimum_edge": 0.49988898679590105,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "15 | 黄铜鸡眼扣 正2": {
+      "vertices": 256,
+      "quads": 256,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 0.35842087864875793,
+      "minimum_edge": 0.7351062733934568,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "15 | 鸡眼底 正2": {
+      "vertices": 130,
+      "quads": 128,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 0.00031433580443263054,
+      "minimum_edge": 0.025855361334124926,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "15 | 黄铜鸡眼扣 反2": {
+      "vertices": 256,
+      "quads": 256,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 0.3584212064743042,
+      "minimum_edge": 0.7351062799142715,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "15 | 鸡眼底 反2": {
+      "vertices": 130,
+      "quads": 128,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 0.00031427748035639524,
+      "minimum_edge": 0.025855962788271465,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "16 | 胡桃木槽框": {
+      "vertices": 1650,
+      "quads": 1648,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 0.027144454419612885,
+      "minimum_edge": 0.527509012696233,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "16 | 瓷白底盘": {
+      "vertices": 582,
+      "quads": 580,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 0.11461706459522247,
+      "minimum_edge": 0.2530995354677061,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "16 | 木框止口": {
+      "vertices": 1104,
+      "quads": 1104,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 0.1105051040649414,
+      "minimum_edge": 0.3053170450370645,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "17 | 01 瓷白": {
+      "vertices": 416,
+      "quads": 414,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 0.018020734190940857,
+      "minimum_edge": 0.25032308221107924,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "17 | 02 蔷薇": {
+      "vertices": 416,
+      "quads": 414,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 0.018024280667304993,
+      "minimum_edge": 0.2503297699478376,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "17 | 03 丁香": {
+      "vertices": 416,
+      "quads": 414,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 0.018026582896709442,
+      "minimum_edge": 0.250322715171063,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "17 | 04 金橙": {
+      "vertices": 416,
+      "quads": 414,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 0.018024280667304993,
+      "minimum_edge": 0.2503297699478376,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "17 | 05 嫩绿": {
+      "vertices": 416,
+      "quads": 414,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 0.018020961433649063,
+      "minimum_edge": 0.25032304142882505,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "17 | 06 朱红": {
+      "vertices": 416,
+      "quads": 414,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 0.0180245079100132,
+      "minimum_edge": 0.2503297699478376,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "17 | 07 天蓝": {
+      "vertices": 416,
+      "quads": 414,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 0.01802118867635727,
+      "minimum_edge": 0.25031698701827787,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "17 | 08 湖蓝": {
+      "vertices": 416,
+      "quads": 414,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 0.018020283430814743,
+      "minimum_edge": 0.2503297699478376,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "17 | 09 绯红": {
+      "vertices": 416,
+      "quads": 414,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 0.01802118867635727,
+      "minimum_edge": 0.25031698701827787,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "17 | 10 肤橙": {
+      "vertices": 416,
+      "quads": 414,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 0.018020283430814743,
+      "minimum_edge": 0.2503186180481346,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "17 | 11 墨黑": {
+      "vertices": 416,
+      "quads": 414,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 0.01802428439259529,
+      "minimum_edge": 0.2503287503792102,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "17 | 12 雾蓝灰": {
+      "vertices": 416,
+      "quads": 414,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 0.018020473420619965,
+      "minimum_edge": 0.2503186180481346,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "17 | 13 藤黄": {
+      "vertices": 416,
+      "quads": 414,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 0.01802118495106697,
+      "minimum_edge": 0.250317802527268,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "17 | 14 珊瑚": {
+      "vertices": 416,
+      "quads": 414,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 0.018020283430814743,
+      "minimum_edge": 0.2503186180481346,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "17 | 15 草绿": {
+      "vertices": 416,
+      "quads": 414,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 0.018022090196609497,
+      "minimum_edge": 0.25031698701827787,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "17 | 16 孔雀绿": {
+      "vertices": 416,
+      "quads": 414,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 0.01802118867635727,
+      "minimum_edge": 0.2503287503792102,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "17 | 17 群青": {
+      "vertices": 416,
+      "quads": 414,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 0.01802118495106697,
+      "minimum_edge": 0.2503243464647039,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "17 | 18 紫藤": {
+      "vertices": 416,
+      "quads": 414,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 0.01802421361207962,
+      "minimum_edge": 0.2503287503792102,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "17 | 19 橄榄": {
+      "vertices": 416,
+      "quads": 414,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 0.018022090196609497,
+      "minimum_edge": 0.2503243464647039,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "17 | 20 深松绿": {
+      "vertices": 416,
+      "quads": 414,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 0.018024593591690063,
+      "minimum_edge": 0.2503091643917227,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "18 | 上盖木框": {
+      "vertices": 1650,
+      "quads": 1648,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 0.013012365438044071,
+      "minimum_edge": 0.36519489963093926,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "18 | 调色区 · 暖橙混色": {
+      "vertices": 582,
+      "quads": 580,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 0.15081104636192322,
+      "minimum_edge": 0.3163781839415849,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "19 | 下合页座.R": {
+      "vertices": 150,
+      "quads": 148,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 0.040447693318128586,
+      "minimum_edge": 0.23727947081144762,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "19 | 下页舌1.R": {
+      "vertices": 132,
+      "quads": 130,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 0.00804627500474453,
+      "minimum_edge": 0.1043909984050838,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "19 | 下页舌2.R": {
+      "vertices": 132,
+      "quads": 130,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 0.008046274073421955,
+      "minimum_edge": 0.1043909984050838,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "19 | 下铜钉 1.R": {
+      "vertices": 62,
+      "quads": 60,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 0.0002839087974280119,
+      "minimum_edge": 0.03108090982023725,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "19 | 下铜钉 2.R": {
+      "vertices": 62,
+      "quads": 60,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 0.0002835614432115108,
+      "minimum_edge": 0.031072294316714377,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "19 | 上合页座.R": {
+      "vertices": 150,
+      "quads": 148,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 0.04044685512781143,
+      "minimum_edge": 0.2372812485961402,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "19 | 上页舌1.R": {
+      "vertices": 132,
+      "quads": 130,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 0.00804622657597065,
+      "minimum_edge": 0.10439272250674732,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "19 | 上铜钉 1.R": {
+      "vertices": 62,
+      "quads": 60,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 0.0002836222411133349,
+      "minimum_edge": 0.031078227944186954,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "19 | 上铜钉 2.R": {
+      "vertices": 62,
+      "quads": 60,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 0.0002839841472450644,
+      "minimum_edge": 0.031078587502718805,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "19 | 合页轴套 1.R": {
+      "vertices": 66,
+      "quads": 64,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 0.0908680111169815,
+      "minimum_edge": 0.22832659676864234,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "19 | 合页轴套 2.R": {
+      "vertices": 66,
+      "quads": 64,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 0.09086784720420837,
+      "minimum_edge": 0.22832587112714237,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "19 | 合页轴套 3.R": {
+      "vertices": 66,
+      "quads": 64,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 0.09086790680885315,
+      "minimum_edge": 0.22832624647096736,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "19 | 下合页座.L": {
+      "vertices": 150,
+      "quads": 148,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 0.040447838604450226,
+      "minimum_edge": 0.23729216777213386,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "19 | 下页舌1.L": {
+      "vertices": 132,
+      "quads": 130,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 0.00804638396948576,
+      "minimum_edge": 0.1043909984050838,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "19 | 下页舌2.L": {
+      "vertices": 132,
+      "quads": 130,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 0.00804627500474453,
+      "minimum_edge": 0.1043909984050838,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "19 | 下铜钉 1.L": {
+      "vertices": 62,
+      "quads": 60,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 0.00028390518855303526,
+      "minimum_edge": 0.03108131294783472,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "19 | 下铜钉 2.L": {
+      "vertices": 62,
+      "quads": 60,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 0.0002838917716871947,
+      "minimum_edge": 0.03108131294783472,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "19 | 上合页座.L": {
+      "vertices": 150,
+      "quads": 148,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 0.04044818878173828,
+      "minimum_edge": 0.2372812485961402,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "19 | 上页舌1.L": {
+      "vertices": 132,
+      "quads": 130,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 0.008046122267842293,
+      "minimum_edge": 0.1043952240632253,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "19 | 上铜钉 1.L": {
+      "vertices": 62,
+      "quads": 60,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 0.00028381525771692395,
+      "minimum_edge": 0.031082001294446392,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "19 | 上铜钉 2.L": {
+      "vertices": 62,
+      "quads": 60,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 0.0002836190687958151,
+      "minimum_edge": 0.0310784077203148,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "19 | 合页轴套 1.L": {
+      "vertices": 66,
+      "quads": 64,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 0.09086791425943375,
+      "minimum_edge": 0.22832624647096736,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "19 | 合页轴套 2.L": {
+      "vertices": 66,
+      "quads": 64,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 0.09086454659700394,
+      "minimum_edge": 0.2283195347199632,
+      "q_bad": [],
+      "self_quads": []
+    },
+    "19 | 合页轴套 3.L": {
+      "vertices": 66,
+      "quads": 64,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold_gt2": 0,
+      "inconsistent": 0,
+      "duplicate_vertex": 0,
+      "duplicate_triangles": 0,
+      "concave": 0,
+      "min_area": 0.09086747467517853,
+      "minimum_edge": 0.22832659676864234,
+      "q_bad": [],
+      "self_quads": []
+    }
+  },
+  "cross": {
+    "10 | 主仓 · 弧顶与背垫 / 10 | 前袋 · 独立布层": 242,
+    "10 | 主仓 · 弧顶与背垫 / 10 | 侧插袋.R": 278,
+    "10 | 主仓 · 弧顶与背垫 / 10 | 插袋包边.R": 32,
+    "10 | 主仓 · 弧顶与背垫 / 10 | 侧插袋.L": 272,
+    "10 | 主仓 · 弧顶与背垫 / 10 | 插袋包边.L": 30,
+    "10 | 主仓 · 弧顶与背垫 / 10 | 侧袋 · 木尺": 98,
+    "10 | 主仓 · 弧顶与背垫 / 10 | 主仓齿带": 771,
+    "10 | 主仓 · 弧顶与背垫 / 10 | 织带滚边.R": 750,
+    "10 | 主仓 · 弧顶与背垫 / 10 | 织带滚边.L": 789,
+    "10 | 主仓 · 弧顶与背垫 / 10 | 拉头底座 2": 6,
+    "10 | 主仓 · 弧顶与背垫 / 11 | 原肩带.R": 61,
+    "10 | 主仓 · 弧顶与背垫 / 11 | 原肩带.L": 65,
+    "10 | 主仓 · 弧顶与背垫 / 11 | 原调节带.L": 38,
+    "10 | 主仓 · 弧顶与背垫 / 11 | 原调节带.R": 34,
+    "10 | 主仓 · 弧顶与背垫 / 11 | 提手": 66,
+    "10 | 主仓 · 弧顶与背垫 / 12 | 趴趴兔 · 躯干与前爪": 540,
+    "10 | 主仓 · 弧顶与背垫 / 12 | 趴趴兔 · 垂耳与脸": 232,
+    "10 | 主仓 · 弧顶与背垫 / 12 | 趴趴兔 · 后爪": 84,
+    "10 | 主仓 · 弧顶与背垫 / 13 | 白绒团子与兔耳": 101,
+    "10 | 前袋 · 独立布层 / 10 | 前袋滚边": 640,
+    "10 | 前袋 · 独立布层 / 10 | 前袋拉链": 227,
+    "10 | 前袋 · 独立布层 / 10 | 拉头底座 1": 25,
+    "10 | 前袋 · 独立布层 / 10 | 侧插袋.L": 36,
+    "10 | 前袋 · 独立布层 / 10 | 插袋包边.L": 34,
+    "10 | 前袋拉链 / 10 | 前袋链牙": 270,
+    "10 | 前袋拉链 / 10 | 拉头底座 1": 59,
+    "10 | 前袋链牙 / 10 | 拉头底座 1": 58,
+    "10 | 拉头底座 1 / 10 | 银色拉片 1": 19,
+    "10 | 拉头底座 1 / 10 | 拉片环 1": 36,
+    "10 | 银色拉片 1 / 10 | 拉片环 1": 43,
+    "10 | 侧插袋.R / 10 | 插袋包边.R": 382,
+    "10 | 侧插袋.R / 10 | 侧袋 · 木尺": 104,
+    "10 | 侧插袋.R / 10 | 主仓齿带": 84,
+    "10 | 侧插袋.R / 10 | 织带滚边.R": 12,
+    "10 | 侧插袋.R / 10 | 织带滚边.L": 78,
+    "10 | 侧插袋.R / 10 | 主仓链牙": 28,
+    "10 | 侧插袋.R / 11 | 原调节带.R": 80,
+    "10 | 侧插袋.R / 13 | 白绒团子与兔耳": 17,
+    "10 | 插袋包边.R / 10 | 主仓齿带": 30,
+    "10 | 插袋包边.R / 10 | 织带滚边.L": 34,
+    "10 | 侧插袋.L / 10 | 插袋包边.L": 382,
+    "10 | 侧插袋.L / 10 | 主仓齿带": 24,
+    "10 | 侧插袋.L / 10 | 织带滚边.L": 30,
+    "10 | 侧插袋.L / 11 | 原调节带.L": 84,
+    "10 | 插袋包边.L / 10 | 织带滚边.L": 24,
+    "10 | 主仓齿带 / 10 | 织带滚边.R": 1056,
+    "10 | 主仓齿带 / 10 | 织带滚边.L": 1040,
+    "10 | 主仓齿带 / 10 | 主仓链牙": 1047,
+    "10 | 主仓齿带 / 10 | 拉头底座 2": 45,
+    "10 | 主仓齿带 / 10 | 拉片环 2": 16,
+    "10 | 主仓齿带 / 12 | 趴趴兔 · 躯干与前爪": 221,
+    "10 | 主仓齿带 / 12 | 趴趴兔 · 垂耳与脸": 112,
+    "10 | 主仓齿带 / 13 | 白绒团子与兔耳": 181,
+    "10 | 织带滚边.R / 10 | 拉头底座 2": 51,
+    "10 | 织带滚边.R / 10 | 拉片环 2": 38,
+    "10 | 织带滚边.R / 12 | 趴趴兔 · 躯干与前爪": 100,
+    "10 | 织带滚边.R / 13 | 白绒团子与兔耳": 79,
+    "10 | 织带滚边.L / 12 | 趴趴兔 · 躯干与前爪": 226,
+    "10 | 织带滚边.L / 12 | 趴趴兔 · 垂耳与脸": 178,
+    "10 | 织带滚边.L / 13 | 白绒团子与兔耳": 229,
+    "10 | 主仓链牙 / 10 | 拉头底座 2": 48,
+    "10 | 主仓链牙 / 12 | 趴趴兔 · 躯干与前爪": 173,
+    "10 | 主仓链牙 / 13 | 白绒团子与兔耳": 65,
+    "10 | 拉头底座 2 / 10 | 银色拉片 2": 34,
+    "10 | 拉头底座 2 / 10 | 拉片环 2": 36,
+    "10 | 银色拉片 2 / 10 | 拉片环 2": 41,
+    "10 | 银色拉片 2 / 13 | 链节 01": 86,
+    "11 | 原肩带.R / 11 | 原调节带.R": 270,
+    "11 | 原肩带.R / 11 | 提手": 162,
+    "11 | 原肩带.L / 11 | 原调节带.L": 269,
+    "11 | 原肩带.L / 11 | 提手": 167,
+    "11 | 原调节带.L / 11 | 原调节扣.L": 100,
+    "11 | 原调节带.L / 11 | 原调节扣.L · 横档": 62,
+    "11 | 原调节扣.L / 11 | 原调节扣.L · 横档": 69,
+    "11 | 原调节带.R / 11 | 原调节扣.R": 106,
+    "11 | 原调节带.R / 11 | 原调节扣.R · 横档": 62,
+    "11 | 原调节扣.R / 11 | 原调节扣.R · 横档": 71,
+    "11 | 提手 / 12 | 趴趴兔 · 躯干与前爪": 66,
+    "12 | 趴趴兔 · 躯干与前爪 / 12 | 趴趴兔 · 垂耳与脸": 359,
+    "12 | 趴趴兔 · 躯干与前爪 / 12 | 趴趴兔 · 后爪": 168,
+    "12 | 趴趴兔 · 垂耳与脸 / 12 | 咖啡眼珠.R": 46,
+    "12 | 趴趴兔 · 垂耳与脸 / 12 | 咖啡眼珠.L": 48,
+    "12 | 趴趴兔 · 垂耳与脸 / 12 | 橙色小鼻子": 46,
+    "13 | 白绒团子与兔耳 / 13 | 链节 06": 19,
+    "13 | 白绒团子与兔耳 / 13 | 链节 07": 84,
+    "13 | 白绒团子与兔耳 / 13 | 穿绳环": 44,
+    "13 | 链节 07 / 13 | 穿绳环": 36,
+    "15 | 弹力带 1 / 15 | 黄铜鸡眼扣 正1": 160,
+    "15 | 弹力带 1 / 15 | 鸡眼底 正1": 52,
+    "15 | 弹力带 1 / 15 | 黄铜鸡眼扣 反1": 156,
+    "15 | 弹力带 1 / 15 | 鸡眼底 反1": 52,
+    "15 | 黄铜鸡眼扣 正1 / 15 | 鸡眼底 正1": 199,
+    "15 | 黄铜鸡眼扣 反1 / 15 | 鸡眼底 反1": 198,
+    "15 | 弹力带 2 / 15 | 黄铜鸡眼扣 正2": 159,
+    "15 | 弹力带 2 / 15 | 鸡眼底 正2": 52,
+    "15 | 弹力带 2 / 15 | 黄铜鸡眼扣 反2": 156,
+    "15 | 弹力带 2 / 15 | 鸡眼底 反2": 52,
+    "15 | 黄铜鸡眼扣 正2 / 15 | 鸡眼底 正2": 199,
+    "15 | 黄铜鸡眼扣 反2 / 15 | 鸡眼底 反2": 199,
+    "16 | 胡桃木槽框 / 16 | 瓷白底盘": 263,
+    "16 | 胡桃木槽框 / 16 | 木框止口": 634,
+    "16 | 胡桃木槽框 / 19 | 下合页座.R": 48,
+    "16 | 胡桃木槽框 / 19 | 下合页座.L": 48,
+    "18 | 上盖木框 / 18 | 调色区 · 暖橙混色": 367,
+    "18 | 上盖木框 / 19 | 上合页座.R": 48,
+    "18 | 上盖木框 / 19 | 上合页座.L": 48,
+    "19 | 下合页座.R / 19 | 下页舌1.R": 62,
+    "19 | 下合页座.R / 19 | 下页舌2.R": 68,
+    "19 | 下合页座.R / 19 | 下铜钉 1.R": 34,
+    "19 | 下合页座.R / 19 | 下铜钉 2.R": 34,
+    "19 | 下页舌1.R / 19 | 合页轴套 1.R": 48,
+    "19 | 下页舌2.R / 19 | 合页轴套 3.R": 48,
+    "19 | 上合页座.R / 19 | 上页舌1.R": 62,
+    "19 | 上合页座.R / 19 | 上铜钉 1.R": 34,
+    "19 | 上合页座.R / 19 | 上铜钉 2.R": 34,
+    "19 | 上页舌1.R / 19 | 合页轴套 2.R": 48,
+    "19 | 下合页座.L / 19 | 下页舌1.L": 62,
+    "19 | 下合页座.L / 19 | 下页舌2.L": 68,
+    "19 | 下合页座.L / 19 | 下铜钉 1.L": 34,
+    "19 | 下合页座.L / 19 | 下铜钉 2.L": 34,
+    "19 | 下页舌1.L / 19 | 合页轴套 1.L": 48,
+    "19 | 下页舌2.L / 19 | 合页轴套 3.L": 48,
+    "19 | 上合页座.L / 19 | 上页舌1.L": 62,
+    "19 | 上合页座.L / 19 | 上铜钉 1.L": 34,
+    "19 | 上合页座.L / 19 | 上铜钉 2.L": 34,
+    "19 | 上页舌1.L / 19 | 合页轴套 2.L": 48
+  },
+  "cross_extents": {
+    "10 | 主仓 · 弧顶与背垫 / 10 | 前袋 · 独立布层": [
+      242,
+      [
+        -506.89569091796875,
+        -162.8776397705078,
+        10.746807098388672
+      ],
+      [
+        -209.81639099121094,
+        -119.91976928710938,
+        216.5480194091797
+      ]
+    ],
+    "10 | 主仓 · 弧顶与背垫 / 10 | 侧插袋.R": [
+      278,
+      [
+        -543.7125244140625,
+        -105.372314453125,
+        10.746807098388672
+      ],
+      [
+        -499.2364196777344,
+        61.14209747314453,
+        254.16183471679688
+      ]
+    ],
+    "10 | 主仓 · 弧顶与背垫 / 10 | 插袋包边.R": [
+      32,
+      [
+        -531.2935180664062,
+        -102.82254791259766,
+        216.5480194091797
+      ],
+      [
+        -502.8384094238281,
+        61.14209747314453,
+        254.16183471679688
+      ]
+    ],
+    "10 | 主仓 · 弧顶与背垫 / 10 | 侧插袋.L": [
+      272,
+      [
+        -189.90701293945312,
+        -147.9694061279297,
+        10.746807098388672
+      ],
+      [
+        -161.645751953125,
+        22.441843032836914,
+        216.5480194091797
+      ]
+    ],
+    "10 | 主仓 · 弧顶与背垫 / 10 | 插袋包边.L": [
+      30,
+      [
+        -189.6787109375,
+        -145.72091674804688,
+        178.93421936035156
+      ],
+      [
+        -164.3411865234375,
+        22.082721710205078,
+        216.5480194091797
+      ]
+    ],
+    "10 | 主仓 · 弧顶与背垫 / 10 | 侧袋 · 木尺": [
+      98,
+      [
+        -541.7181396484375,
+        -75.005126953125,
+        178.93421936035156
+      ],
+      [
+        -530.7283325195312,
+        12.846784591674805,
+        254.16183471679688
+      ]
+    ],
+    "10 | 主仓 · 弧顶与背垫 / 10 | 主仓齿带": [
+      771,
+      [
+        -540.44970703125,
+        -162.30087280273438,
+        20.418912887573242
+      ],
+      [
+        -181.85879516601562,
+        -58.23699188232422,
+        417.51318359375
+      ]
+    ],
+    "10 | 主仓 · 弧顶与背垫 / 10 | 织带滚边.R": [
+      750,
+      [
+        -534.8257446289062,
+        -162.30087280273438,
+        20.418912887573242
+      ],
+      [
+        -189.5725860595703,
+        -73.8495864868164,
+        411.0650939941406
+      ]
+    ],
+    "10 | 主仓 · 弧顶与背垫 / 10 | 织带滚边.L": [
+      789,
+      [
+        -540.44970703125,
+        -159.10458374023438,
+        20.418912887573242
+      ],
+      [
+        -181.85879516601562,
+        -58.23699188232422,
+        417.51318359375
+      ]
+    ],
+    "10 | 主仓 · 弧顶与背垫 / 10 | 拉头底座 2": [
+      6,
+      [
+        -518.013671875,
+        -90.60002136230469,
+        291.7756042480469
+      ],
+      [
+        -501.1112060546875,
+        -82.897705078125,
+        327.7773742675781
+      ]
+    ],
+    "10 | 主仓 · 弧顶与背垫 / 11 | 原肩带.R": [
+      61,
+      [
+        -451.9153137207031,
+        18.41794776916504,
+        411.0650939941406
+      ],
+      [
+        -387.0622253417969,
+        36.63138198852539,
+        429.87200927734375
+      ]
+    ],
+    "10 | 主仓 · 弧顶与背垫 / 11 | 原肩带.L": [
+      65,
+      [
+        -312.6607971191406,
+        -13.219463348388672,
+        411.0650939941406
+      ],
+      [
+        -238.55712890625,
+        23.684701919555664,
+        429.87200927734375
+      ]
+    ],
+    "10 | 主仓 · 弧顶与背垫 / 11 | 原调节带.L": [
+      38,
+      [
+        -187.2893829345703,
+        3.506077289581299,
+        84.89972686767578
+      ],
+      [
+        -164.32022094726562,
+        28.934236526489258,
+        122.51351928710938
+      ]
+    ],
+    "10 | 主仓 · 弧顶与背垫 / 11 | 原调节带.R": [
+      34,
+      [
+        -522.000732421875,
+        49.22285461425781,
+        84.89972686767578
+      ],
+      [
+        -504.7471923828125,
+        62.247013092041016,
+        122.51351928710938
+      ]
+    ],
+    "10 | 主仓 · 弧顶与背垫 / 11 | 提手": [
+      66,
+      [
+        -446.21868896484375,
+        -9.145416259765625,
+        411.0650939941406
+      ],
+      [
+        -241.6085205078125,
+        37.582603454589844,
+        426.64794921875
+      ]
+    ],
+    "10 | 主仓 · 弧顶与背垫 / 12 | 趴趴兔 · 躯干与前爪": [
+      540,
+      [
+        -467.9506530761719,
+        -83.98609924316406,
+        403.0050048828125
+      ],
+      [
+        -240.71121215820312,
+        22.260339736938477,
+        432.7736511230469
+      ]
+    ],
+    "10 | 主仓 · 弧顶与背垫 / 12 | 趴趴兔 · 垂耳与脸": [
+      232,
+      [
+        -360.64996337890625,
+        -87.6458969116211,
+        411.0650939941406
+      ],
+      [
+        -269.6480712890625,
+        1.2970640659332275,
+        432.0213623046875
+      ]
+    ],
+    "10 | 主仓 · 弧顶与背垫 / 12 | 趴趴兔 · 后爪": [
+      84,
+      [
+        -469.4465637207031,
+        -15.862869262695312,
+        411.0650939941406
+      ],
+      [
+        -399.4402160644531,
+        23.737382888793945,
+        429.87200927734375
+      ]
+    ],
+    "10 | 主仓 · 弧顶与背垫 / 13 | 白绒团子与兔耳": [
+      101,
+      [
+        -540.1122436523438,
+        -116.22003936767578,
+        122.51351928710938
+      ],
+      [
+        -524.9959716796875,
+        -95.81205749511719,
+        178.93421936035156
+      ]
+    ],
+    "10 | 前袋 · 独立布层 / 10 | 前袋滚边": [
+      640,
+      [
+        -495.0379943847656,
+        -191.97036743164062,
+        18.806903839111328
+      ],
+      [
+        -214.39808654785156,
+        -144.863037109375,
+        210.0999298095703
+      ]
+    ],
+    "10 | 前袋 · 独立布层 / 10 | 前袋拉链": [
+      227,
+      [
+        -487.5457458496094,
+        -190.65904235839844,
+        149.8851776123047
+      ],
+      [
+        -225.45217895507812,
+        -158.06031799316406,
+        187.5316619873047
+      ]
+    ],
+    "10 | 前袋 · 独立布层 / 10 | 拉头底座 1": [
+      25,
+      [
+        -248.96365356445312,
+        -189.8387908935547,
+        152.9109649658203
+      ],
+      [
+        -236.3302001953125,
+        -185.97933959960938,
+        179.6498565673828
+      ]
+    ],
+    "10 | 前袋 · 独立布层 / 10 | 侧插袋.L": [
+      36,
+      [
+        -220.91539001464844,
+        -139.37644958496094,
+        143.68470764160156
+      ],
+      [
+        -210.81846618652344,
+        -127.26040649414062,
+        203.48983764648438
+      ]
+    ],
+    "10 | 前袋 · 独立布层 / 10 | 插袋包边.L": [
+      34,
+      [
+        -223.18113708496094,
+        -174.3468017578125,
+        191.1475830078125
+      ],
+      [
+        -212.09829711914062,
+        -127.13599395751953,
+        201.69644165039062
+      ]
+    ],
+    "10 | 前袋拉链 / 10 | 前袋链牙": [
+      270,
+      [
+        -484.63372802734375,
+        -190.83218383789062,
+        162.98983764648438
+      ],
+      [
+        -227.526611328125,
+        -161.99075317382812,
+        168.0464324951172
+      ]
+    ],
+    "10 | 前袋拉链 / 10 | 拉头底座 1": [
+      59,
+      [
+        -243.57421875,
+        -190.05641174316406,
+        162.51361083984375
+      ],
+      [
+        -227.526611328125,
+        -187.3251953125,
+        171.32298278808594
+      ]
+    ],
+    "10 | 前袋链牙 / 10 | 拉头底座 1": [
+      58,
+      [
+        -243.7124481201172,
+        -190.77682495117188,
+        164.75885009765625
+      ],
+      [
+        -227.74876403808594,
+        -187.86328125,
+        168.21530151367188
+      ]
+    ],
+    "10 | 拉头底座 1 / 10 | 银色拉片 1": [
+      19,
+      [
+        -241.2949981689453,
+        -196.87643432617188,
+        163.26303100585938
+      ],
+      [
+        -231.8016357421875,
+        -194.43080139160156,
+        164.5526580810547
+      ]
+    ],
+    "10 | 拉头底座 1 / 10 | 拉片环 1": [
+      36,
+      [
+        -241.3413543701172,
+        -196.87643432617188,
+        163.26303100585938
+      ],
+      [
+        -231.69082641601562,
+        -188.8841094970703,
+        171.48004150390625
+      ]
+    ],
+    "10 | 银色拉片 1 / 10 | 拉片环 1": [
+      43,
+      [
+        -239.25570678710938,
+        -200.60226440429688,
+        155.0360107421875
+      ],
+      [
+        -234.38816833496094,
+        -195.35105895996094,
+        163.8648681640625
+      ]
+    ],
+    "10 | 侧插袋.R / 10 | 插袋包边.R": [
+      382,
+      [
+        -567.1808471679688,
+        -98.36181640625,
+        227.0788116455078
+      ],
+      [
+        -489.0358581542969,
+        58.38188552856445,
+        246.35104370117188
+      ]
+    ],
+    "10 | 侧插袋.R / 10 | 侧袋 · 木尺": [
+      104,
+      [
+        -565.766357421875,
+        -72.38842010498047,
+        216.7635955810547
+      ],
+      [
+        -550.63427734375,
+        6.9792094230651855,
+        253.15753173828125
+      ]
+    ],
+    "10 | 侧插袋.R / 10 | 主仓齿带": [
+      84,
+      [
+        -537.5382080078125,
+        -98.36181640625,
+        167.88275146484375
+      ],
+      [
+        -517.211181640625,
+        -90.53264617919922,
+        253.7572021484375
+      ]
+    ],
+    "10 | 侧插袋.R / 10 | 织带滚边.R": [
+      12,
+      [
+        -527.2084350585938,
+        -98.36181640625,
+        246.30538940429688
+      ],
+      [
+        -517.211181640625,
+        -95.87503814697266,
+        253.28648376464844
+      ]
+    ],
+    "10 | 侧插袋.R / 10 | 织带滚边.L": [
+      78,
+      [
+        -543.8727416992188,
+        -98.36181640625,
+        167.88275146484375
+      ],
+      [
+        -522.9563598632812,
+        -90.53264617919922,
+        253.7572021484375
+      ]
+    ],
+    "10 | 侧插袋.R / 10 | 主仓链牙": [
+      28,
+      [
+        -532.2750854492188,
+        -98.36181640625,
+        231.80955505371094
+      ],
+      [
+        -524.7382202148438,
+        -94.03910827636719,
+        253.7572021484375
+      ]
+    ],
+    "10 | 侧插袋.R / 11 | 原调节带.R": [
+      80,
+      [
+        -518.7439575195312,
+        35.16139602661133,
+        37.93513107299805
+      ],
+      [
+        -497.80072021484375,
+        56.27690124511719,
+        215.25079345703125
+      ]
+    ],
+    "10 | 侧插袋.R / 13 | 白绒团子与兔耳": [
+      17,
+      [
+        -563.692138671875,
+        -94.68518829345703,
+        42.490230560302734
+      ],
+      [
+        -550.2727661132812,
+        -86.92679595947266,
+        167.88275146484375
+      ]
+    ],
+    "10 | 插袋包边.R / 10 | 主仓齿带": [
+      30,
+      [
+        -537.6823120117188,
+        -99.54270935058594,
+        233.87423706054688
+      ],
+      [
+        -518.464111328125,
+        -95.61683654785156,
+        236.23028564453125
+      ]
+    ],
+    "10 | 插袋包边.R / 10 | 织带滚边.L": [
+      34,
+      [
+        -537.6823120117188,
+        -98.95238494873047,
+        233.90353393554688
+      ],
+      [
+        -524.6837158203125,
+        -95.61683654785156,
+        236.23028564453125
+      ]
+    ],
+    "10 | 侧插袋.L / 10 | 插袋包边.L": [
+      382,
+      [
+        -222.1132354736328,
+        -140.7307891845703,
+        188.9276580810547
+      ],
+      [
+        -143.96824645996094,
+        16.012914657592773,
+        208.1999053955078
+      ]
+    ],
+    "10 | 侧插袋.L / 10 | 主仓齿带": [
+      24,
+      [
+        -192.47061157226562,
+        -140.66529846191406,
+        193.65841674804688
+      ],
+      [
+        -180.20391845703125,
+        -137.55914306640625,
+        215.13534545898438
+      ]
+    ],
+    "10 | 侧插袋.L / 10 | 织带滚边.L": [
+      30,
+      [
+        -192.47061157226562,
+        -140.7307891845703,
+        193.65841674804688
+      ],
+      [
+        -179.67059326171875,
+        -135.91693115234375,
+        215.60606384277344
+      ]
+    ],
+    "10 | 侧插袋.L / 11 | 原调节带.L": [
+      84,
+      [
+        -192.8890838623047,
+        0.8528270721435547,
+        37.93513107299805
+      ],
+      [
+        -167.00967407226562,
+        15.545060157775879,
+        176.7354278564453
+      ]
+    ],
+    "10 | 插袋包边.L / 10 | 织带滚边.L": [
+      24,
+      [
+        -192.61468505859375,
+        -141.91168212890625,
+        195.7523956298828
+      ],
+      [
+        -179.6460723876953,
+        -138.57247924804688,
+        198.07913208007812
+      ]
+    ],
+    "10 | 主仓齿带 / 10 | 织带滚边.R": [
+      1056,
+      [
+        -534.650634765625,
+        -162.56861877441406,
+        28.378814697265625
+      ],
+      [
+        -191.6861572265625,
+        -75.95698547363281,
+        412.2834167480469
+      ]
+    ],
+    "10 | 主仓齿带 / 10 | 织带滚边.L": [
+      1040,
+      [
+        -538.4140014648438,
+        -162.0794677734375,
+        28.06180763244629
+      ],
+      [
+        -186.7755584716797,
+        -67.56732177734375,
+        415.5194091796875
+      ]
+    ],
+    "10 | 主仓齿带 / 10 | 主仓链牙": [
+      1047,
+      [
+        -537.5616455078125,
+        -162.0794677734375,
+        28.20889663696289
+      ],
+      [
+        -187.7674102783203,
+        -73.96906280517578,
+        415.5194091796875
+      ]
+    ],
+    "10 | 主仓齿带 / 10 | 拉头底座 2": [
+      45,
+      [
+        -521.2438354492188,
+        -89.36563110351562,
+        314.39141845703125
+      ],
+      [
+        -508.31304931640625,
+        -83.21984100341797,
+        330.1889343261719
+      ]
+    ],
+    "10 | 主仓齿带 / 10 | 拉片环 2": [
+      16,
+      [
+        -522.8169555664062,
+        -89.37150573730469,
+        307.87689208984375
+      ],
+      [
+        -512.3829956054688,
+        -84.68207550048828,
+        322.86846923828125
+      ]
+    ],
+    "10 | 主仓齿带 / 12 | 趴趴兔 · 躯干与前爪": [
+      221,
+      [
+        -437.05828857421875,
+        -93.93437957763672,
+        402.3368225097656
+      ],
+      [
+        -336.3160705566406,
+        -69.86054229736328,
+        417.157958984375
+      ]
+    ],
+    "10 | 主仓齿带 / 12 | 趴趴兔 · 垂耳与脸": [
+      112,
+      [
+        -343.43963623046875,
+        -88.47590637207031,
+        410.6136169433594
+      ],
+      [
+        -303.9410095214844,
+        -79.11976623535156,
+        417.1269836425781
+      ]
+    ],
+    "10 | 主仓齿带 / 13 | 白绒团子与兔耳": [
+      181,
+      [
+        -538.6859741210938,
+        -120.0034408569336,
+        113.3327407836914
+      ],
+      [
+        -524.11181640625,
+        -102.12722778320312,
+        176.12451171875
+      ]
+    ],
+    "10 | 织带滚边.R / 10 | 拉头底座 2": [
+      51,
+      [
+        -518.3311767578125,
+        -91.73534393310547,
+        314.5690612792969
+      ],
+      [
+        -507.8268737792969,
+        -83.1208267211914,
+        330.8859558105469
+      ]
+    ],
+    "10 | 织带滚边.R / 10 | 拉片环 2": [
+      38,
+      [
+        -519.8787841796875,
+        -91.96339416503906,
+        307.929931640625
+      ],
+      [
+        -514.2262573242188,
+        -85.98375701904297,
+        323.3482666015625
+      ]
+    ],
+    "10 | 织带滚边.R / 12 | 趴趴兔 · 躯干与前爪": [
+      100,
+      [
+        -367.82427978515625,
+        -96.34487915039062,
+        401.7879943847656
+      ],
+      [
+        -336.5248718261719,
+        -86.7768325805664,
+        409.15069580078125
+      ]
+    ],
+    "10 | 织带滚边.R / 13 | 白绒团子与兔耳": [
+      79,
+      [
+        -531.5480346679688,
+        -122.4039306640625,
+        113.64997100830078
+      ],
+      [
+        -523.74560546875,
+        -111.42378997802734,
+        176.41226196289062
+      ]
+    ],
+    "10 | 织带滚边.L / 12 | 趴趴兔 · 躯干与前爪": [
+      226,
+      [
+        -437.46844482421875,
+        -86.4069595336914,
+        407.87506103515625
+      ],
+      [
+        -343.7216796875,
+        -68.76411437988281,
+        419.5540771484375
+      ]
+    ],
+    "10 | 织带滚边.L / 12 | 趴趴兔 · 垂耳与脸": [
+      178,
+      [
+        -351.21234130859375,
+        -89.26050567626953,
+        411.91595458984375
+      ],
+      [
+        -303.839111328125,
+        -77.4400863647461,
+        419.54620361328125
+      ]
+    ],
+    "10 | 织带滚边.L / 13 | 白绒团子与兔耳": [
+      229,
+      [
+        -541.1886596679688,
+        -113.03591918945312,
+        90.1854019165039
+      ],
+      [
+        -531.6688232421875,
+        -101.26465606689453,
+        175.71856689453125
+      ]
+    ],
+    "10 | 主仓链牙 / 10 | 拉头底座 2": [
+      48,
+      [
+        -522.880126953125,
+        -86.34658813476562,
+        314.9429626464844
+      ],
+      [
+        -515.5885620117188,
+        -82.51932525634766,
+        331.0932312011719
+      ]
+    ],
+    "10 | 主仓链牙 / 12 | 趴趴兔 · 躯干与前爪": [
+      173,
+      [
+        -429.2185974121094,
+        -91.49790954589844,
+        408.3065185546875
+      ],
+      [
+        -336.2548828125,
+        -77.88200378417969,
+        413.98492431640625
+      ]
+    ],
+    "10 | 主仓链牙 / 13 | 白绒团子与兔耳": [
+      65,
+      [
+        -536.0980834960938,
+        -117.29695892333984,
+        113.57904052734375
+      ],
+      [
+        -530.234619140625,
+        -108.39414978027344,
+        176.10313415527344
+      ]
+    ],
+    "10 | 拉头底座 2 / 10 | 银色拉片 2": [
+      34,
+      [
+        -522.953125,
+        -93.13882446289062,
+        317.71636962890625
+      ],
+      [
+        -513.4133911132812,
+        -90.69318389892578,
+        320.42608642578125
+      ]
+    ],
+    "10 | 拉头底座 2 / 10 | 拉片环 2": [
+      36,
+      [
+        -522.953125,
+        -93.13882446289062,
+        317.71636962890625
+      ],
+      [
+        -513.3026123046875,
+        -85.14649963378906,
+        325.9333801269531
+      ]
+    ],
+    "10 | 银色拉片 2 / 10 | 拉片环 2": [
+      41,
+      [
+        -520.8966674804688,
+        -97.08770751953125,
+        312.00018310546875
+      ],
+      [
+        -516.02734375,
+        -92.57266235351562,
+        319.14996337890625
+      ]
+    ],
+    "10 | 银色拉片 2 / 13 | 链节 01": [
+      86,
+      [
+        -525.2172241210938,
+        -107.25772857666016,
+        290.8988037109375
+      ],
+      [
+        -514.997314453125,
+        -101.47135162353516,
+        294.94488525390625
+      ]
+    ],
+    "11 | 原肩带.R / 11 | 原调节带.R": [
+      270,
+      [
+        -498.0706481933594,
+        109.20056915283203,
+        45.41626739501953
+      ],
+      [
+        -443.33880615234375,
+        155.06069946289062,
+        107.10050201416016
+      ]
+    ],
+    "11 | 原肩带.R / 11 | 提手": [
+      162,
+      [
+        -448.886962890625,
+        21.53985595703125,
+        412.1269226074219
+      ],
+      [
+        -397.696044921875,
+        45.46151351928711,
+        455.1770935058594
+      ]
+    ],
+    "11 | 原肩带.L / 11 | 原调节带.L": [
+      269,
+      [
+        -215.09249877929688,
+        74.36945343017578,
+        45.414730072021484
+      ],
+      [
+        -169.16738891601562,
+        121.72622680664062,
+        112.61300659179688
+      ]
+    ],
+    "11 | 原肩带.L / 11 | 提手": [
+      167,
+      [
+        -295.7491149902344,
+        -0.8217509388923645,
+        411.6018981933594
+      ],
+      [
+        -238.84518432617188,
+        31.384517669677734,
+        455.1770935058594
+      ]
+    ],
+    "11 | 原调节带.L / 11 | 原调节扣.L": [
+      100,
+      [
+        -205.3803253173828,
+        92.18106842041016,
+        45.16584396362305
+      ],
+      [
+        -180.87591552734375,
+        110.8154067993164,
+        69.33943176269531
+      ]
+    ],
+    "11 | 原调节带.L / 11 | 原调节扣.L · 横档": [
+      62,
+      [
+        -204.63143920898438,
+        98.79739379882812,
+        50.94939422607422
+      ],
+      [
+        -180.2736053466797,
+        105.93892669677734,
+        64.29121398925781
+      ]
+    ],
+    "11 | 原调节扣.L / 11 | 原调节扣.L · 横档": [
+      69,
+      [
+        -210.3377227783203,
+        97.08442687988281,
+        50.38919448852539
+      ],
+      [
+        -175.8003692626953,
+        107.40503692626953,
+        62.1452522277832
+      ]
+    ],
+    "11 | 原调节带.R / 11 | 原调节扣.R": [
+      106,
+      [
+        -482.4357604980469,
+        121.73062133789062,
+        45.16584396362305
+      ],
+      [
+        -458.0103454589844,
+        146.4332275390625,
+        69.33943176269531
+      ]
+    ],
+    "11 | 原调节带.R / 11 | 原调节扣.R · 横档": [
+      62,
+      [
+        -484.29595947265625,
+        130.93609619140625,
+        48.475196838378906
+      ],
+      [
+        -458.7628479003906,
+        141.80044555664062,
+        63.58534240722656
+      ]
+    ],
+    "11 | 原调节扣.R / 11 | 原调节扣.R · 横档": [
+      71,
+      [
+        -488.6056823730469,
+        128.08287048339844,
+        50.696144104003906
+      ],
+      [
+        -454.8707580566406,
+        145.7733917236328,
+        62.45220947265625
+      ]
+    ],
+    "11 | 提手 / 12 | 趴趴兔 · 躯干与前爪": [
+      66,
+      [
+        -352.26568603515625,
+        13.387914657592773,
+        443.7685546875
+      ],
+      [
+        -299.9395446777344,
+        26.315670013427734,
+        454.4239807128906
+      ]
+    ],
+    "12 | 趴趴兔 · 躯干与前爪 / 12 | 趴趴兔 · 垂耳与脸": [
+      359,
+      [
+        -373.0509948730469,
+        -88.02835083007812,
+        414.2572326660156
+      ],
+      [
+        -256.9595947265625,
+        -2.427241086959839,
+        469.08966064453125
+      ]
+    ],
+    "12 | 趴趴兔 · 躯干与前爪 / 12 | 趴趴兔 · 后爪": [
+      168,
+      [
+        -442.3476257324219,
+        -19.717538833618164,
+        418.1644287109375
+      ],
+      [
+        -410.8590087890625,
+        15.154873847961426,
+        449.79583740234375
+      ]
+    ],
+    "12 | 趴趴兔 · 垂耳与脸 / 12 | 咖啡眼珠.R": [
+      46,
+      [
+        -348.0802001953125,
+        -95.61763763427734,
+        438.4610595703125
+      ],
+      [
+        -326.1701354980469,
+        -92.4940414428711,
+        455.3113098144531
+      ]
+    ],
+    "12 | 趴趴兔 · 垂耳与脸 / 12 | 咖啡眼珠.L": [
+      48,
+      [
+        -294.15155029296875,
+        -85.2296142578125,
+        435.7520446777344
+      ],
+      [
+        -277.8613586425781,
+        -73.29588317871094,
+        459.9021301269531
+      ]
+    ],
+    "12 | 趴趴兔 · 垂耳与脸 / 12 | 橙色小鼻子": [
+      46,
+      [
+        -328.7716369628906,
+        -95.4647445678711,
+        428.9269714355469
+      ],
+      [
+        -299.0926513671875,
+        -87.97687530517578,
+        443.6270446777344
+      ]
+    ],
+    "13 | 白绒团子与兔耳 / 13 | 链节 06": [
+      19,
+      [
+        -531.8338623046875,
+        -146.7303466796875,
+        200.81346130371094
+      ],
+      [
+        -522.1023559570312,
+        -144.0104522705078,
+        208.16348266601562
+      ]
+    ],
+    "13 | 白绒团子与兔耳 / 13 | 链节 07": [
+      84,
+      [
+        -536.2265014648438,
+        -148.1062774658203,
+        192.93841552734375
+      ],
+      [
+        -519.5288696289062,
+        -143.6930389404297,
+        206.3259735107422
+      ]
+    ],
+    "13 | 白绒团子与兔耳 / 13 | 穿绳环": [
+      44,
+      [
+        -532.2589721679688,
+        -147.56210327148438,
+        177.14146423339844
+      ],
+      [
+        -520.89111328125,
+        -129.3378448486328,
+        198.71343994140625
+      ]
+    ],
+    "13 | 链节 07 / 13 | 穿绳环": [
+      36,
+      [
+        -528.990234375,
+        -153.55044555664062,
+        187.61849975585938
+      ],
+      [
+        -523.0752563476562,
+        -150.47828674316406,
+        193.43289184570312
+      ]
+    ],
+    "15 | 弹力带 1 / 15 | 黄铜鸡眼扣 正1": [
+      160,
+      [
+        145.29153442382812,
+        -25.545499801635742,
+        140.0469207763672
+      ],
+      [
+        189.03457641601562,
+        -21.842147827148438,
+        153.35592651367188
+      ]
+    ],
+    "15 | 弹力带 1 / 15 | 鸡眼底 正1": [
+      52,
+      [
+        145.29153442382812,
+        -25.545499801635742,
+        141.415283203125
+      ],
+      [
+        189.0213623046875,
+        -22.424301147460938,
+        151.27511596679688
+      ]
+    ],
+    "15 | 弹力带 1 / 15 | 黄铜鸡眼扣 反1": [
+      156,
+      [
+        147.5630340576172,
+        7.138401985168457,
+        140.1894989013672
+      ],
+      [
+        191.3070831298828,
+        10.259613037109375,
+        153.1992950439453
+      ]
+    ],
+    "15 | 弹力带 1 / 15 | 鸡眼底 反1": [
+      52,
+      [
+        147.57701110839844,
+        8.667452812194824,
+        141.55784606933594
+      ],
+      [
+        169.44058227539062,
+        10.259613037109375,
+        151.27511596679688
+      ]
+    ],
+    "15 | 黄铜鸡眼扣 正1 / 15 | 鸡眼底 正1": [
+      199,
+      [
+        160.66749572753906,
+        -25.04214859008789,
+        142.37657165527344
+      ],
+      [
+        169.0200653076172,
+        -22.66814613342285,
+        150.62344360351562
+      ]
+    ],
+    "15 | 黄铜鸡眼扣 反1 / 15 | 鸡眼底 反1": [
+      198,
+      [
+        160.3388214111328,
+        7.888494968414307,
+        142.37657165527344
+      ],
+      [
+        168.69139099121094,
+        10.262497901916504,
+        150.62344360351562
+      ]
+    ],
+    "15 | 弹力带 2 / 15 | 黄铜鸡眼扣 正2": [
+      159,
+      [
+        145.29153442382812,
+        -25.545499801635742,
+        382.29693603515625
+      ],
+      [
+        189.03457641601562,
+        -21.842147827148438,
+        395.60595703125
+      ]
+    ],
+    "15 | 弹力带 2 / 15 | 鸡眼底 正2": [
+      52,
+      [
+        145.29153442382812,
+        -25.545499801635742,
+        383.665283203125
+      ],
+      [
+        189.0213623046875,
+        -22.424301147460938,
+        393.5251159667969
+      ]
+    ],
+    "15 | 弹力带 2 / 15 | 黄铜鸡眼扣 反2": [
+      156,
+      [
+        147.5630340576172,
+        7.138401985168457,
+        382.43951416015625
+      ],
+      [
+        191.3070831298828,
+        10.259613037109375,
+        395.4493103027344
+      ]
+    ],
+    "15 | 弹力带 2 / 15 | 鸡眼底 反2": [
+      52,
+      [
+        147.57701110839844,
+        8.667452812194824,
+        383.807861328125
+      ],
+      [
+        169.44058227539062,
+        10.259613037109375,
+        393.5251159667969
+      ]
+    ],
+    "15 | 黄铜鸡眼扣 正2 / 15 | 鸡眼底 正2": [
+      199,
+      [
+        160.66749572753906,
+        -25.04214859008789,
+        384.6265563964844
+      ],
+      [
+        169.0200653076172,
+        -22.66814613342285,
+        392.87347412109375
+      ]
+    ],
+    "15 | 黄铜鸡眼扣 反2 / 15 | 鸡眼底 反2": [
+      199,
+      [
+        160.3388214111328,
+        7.888494968414307,
+        384.6265563964844
+      ],
+      [
+        168.69139099121094,
+        10.262497901916504,
+        392.87347412109375
+      ]
+    ],
+    "16 | 胡桃木槽框 / 16 | 瓷白底盘": [
+      263,
+      [
+        281.54193115234375,
+        -73.85942077636719,
+        200.28001403808594
+      ],
+      [
+        449.57818603515625,
+        1.5385435819625854,
+        201.10800170898438
+      ]
+    ],
+    "16 | 胡桃木槽框 / 16 | 木框止口": [
+      634,
+      [
+        275.9682922363281,
+        -79.43305206298828,
+        207.7320098876953
+      ],
+      [
+        455.15179443359375,
+        7.112175464630127,
+        208.35301208496094
+      ]
+    ],
+    "16 | 胡桃木槽框 / 19 | 下合页座.R": [
+      48,
+      [
+        301.21258544921875,
+        -0.820214569568634,
+        208.35301208496094
+      ],
+      [
+        330.86590576171875,
+        5.878329277038574,
+        208.35301208496094
+      ]
+    ],
+    "16 | 胡桃木槽框 / 19 | 下合页座.L": [
+      48,
+      [
+        407.9989013671875,
+        -13.931924819946289,
+        208.35301208496094
+      ],
+      [
+        437.6521911621094,
+        -7.233380317687988,
+        208.35301208496094
+      ]
+    ],
+    "18 | 上盖木框 / 18 | 调色区 · 暖橙混色": [
+      367,
+      [
+        291.25738525390625,
+        1.895349144935608,
+        212.08935546875
+      ],
+      [
+        455.3350830078125,
+        51.8375129699707,
+        258.1026916503906
+      ]
+    ],
+    "18 | 上盖木框 / 19 | 上合页座.R": [
+      48,
+      [
+        302.3188171386719,
+        6.997206687927246,
+        210.87013244628906
+      ],
+      [
+        331.7805480957031,
+        12.135664939880371,
+        214.99072265625
+      ]
+    ],
+    "18 | 上盖木框 / 19 | 上合页座.L": [
+      48,
+      [
+        409.1051025390625,
+        -6.114502429962158,
+        210.87013244628906
+      ],
+      [
+        438.5668640136719,
+        -0.9760453701019287,
+        214.99072265625
+      ]
+    ],
+    "19 | 下合页座.R / 19 | 下页舌1.R": [
+      62,
+      [
+        307.7601013183594,
+        4.319524765014648,
+        208.2805633544922
+      ],
+      [
+        311.944580078125,
+        5.042239665985107,
+        209.14996337890625
+      ]
+    ],
+    "19 | 下合页座.R / 19 | 下页舌2.R": [
+      68,
+      [
+        318.5224304199219,
+        2.5410244464874268,
+        208.2805633544922
+      ],
+      [
+        322.5530090332031,
+        3.823777675628662,
+        209.14996337890625
+      ]
+    ],
+    "19 | 下合页座.R / 19 | 下铜钉 1.R": [
+      34,
+      [
+        307.92449951171875,
+        2.617846727371216,
+        209.14996337890625
+      ],
+      [
+        312.35797119140625,
+        4.734054088592529,
+        209.14996337890625
+      ]
+    ],
+    "19 | 下合页座.R / 19 | 下铜钉 2.R": [
+      34,
+      [
+        317.8113708496094,
+        0.9932305812835693,
+        209.14996337890625
+      ],
+      [
+        322.2448425292969,
+        3.109437942504883,
+        209.14996337890625
+      ]
+    ],
+    "19 | 下页舌1.R / 19 | 合页轴套 1.R": [
+      48,
+      [
+        307.8756103515625,
+        4.4639692306518555,
+        208.35507202148438
+      ],
+      [
+        312.0387878417969,
+        6.067885875701904,
+        209.075439453125
+      ]
+    ],
+    "19 | 下页舌2.R / 19 | 合页轴套 3.R": [
+      48,
+      [
+        318.55938720703125,
+        3.152168035507202,
+        208.35507202148438
+      ],
+      [
+        322.7225646972656,
+        4.756083965301514,
+        209.075439453125
+      ]
+    ],
+    "19 | 上合页座.R / 19 | 上页舌1.R": [
+      62,
+      [
+        312.4539794921875,
+        7.9726715087890625,
+        210.94822692871094
+      ],
+      [
+        319.1390686035156,
+        9.546672821044922,
+        211.5642852783203
+      ]
+    ],
+    "19 | 上合页座.R / 19 | 上铜钉 1.R": [
+      34,
+      [
+        308.71160888671875,
+        9.069993019104004,
+        211.5642852783203
+      ],
+      [
+        313.11334228515625,
+        10.41923999786377,
+        213.33270263671875
+      ]
+    ],
+    "19 | 上合页座.R / 19 | 上铜钉 2.R": [
+      34,
+      [
+        318.5667724609375,
+        7.612481117248535,
+        211.5642852783203
+      ],
+      [
+        322.9684753417969,
+        8.9617280960083,
+        213.33270263671875
+      ]
+    ],
+    "19 | 上页舌1.R / 19 | 合页轴套 2.R": [
+      48,
+      [
+        312.9299011230469,
+        7.777740001678467,
+        210.08151245117188
+      ],
+      [
+        318.56048583984375,
+        9.232661247253418,
+        211.4110565185547
+      ]
+    ],
+    "19 | 下合页座.L / 19 | 下页舌1.L": [
+      62,
+      [
+        416.65234375,
+        -9.050762176513672,
+        208.2805633544922
+      ],
+      [
+        420.8367919921875,
+        -8.328047752380371,
+        209.14996337890625
+      ]
+    ],
+    "19 | 下合页座.L / 19 | 下页舌2.L": [
+      68,
+      [
+        427.4146728515625,
+        -10.829262733459473,
+        208.2805633544922
+      ],
+      [
+        431.44525146484375,
+        -9.546509742736816,
+        209.14996337890625
+      ]
+    ],
+    "19 | 下合页座.L / 19 | 下铜钉 1.L": [
+      34,
+      [
+        416.8167419433594,
+        -10.752440452575684,
+        209.14996337890625
+      ],
+      [
+        421.25018310546875,
+        -8.63623332977295,
+        209.14996337890625
+      ]
+    ],
+    "19 | 下合页座.L / 19 | 下铜钉 2.L": [
+      34,
+      [
+        426.70361328125,
+        -12.377056121826172,
+        209.14996337890625
+      ],
+      [
+        431.1370544433594,
+        -10.260848999023438,
+        209.14996337890625
+      ]
+    ],
+    "19 | 下页舌1.L / 19 | 合页轴套 1.L": [
+      48,
+      [
+        416.7678527832031,
+        -8.906315803527832,
+        208.35507202148438
+      ],
+      [
+        420.9310302734375,
+        -7.302399635314941,
+        209.075439453125
+      ]
+    ],
+    "19 | 下页舌2.L / 19 | 合页轴套 3.L": [
+      48,
+      [
+        427.4516296386719,
+        -10.218117713928223,
+        208.35507202148438
+      ],
+      [
+        431.61480712890625,
+        -8.614201545715332,
+        209.075439453125
+      ]
+    ],
+    "19 | 上合页座.L / 19 | 上页舌1.L": [
+      62,
+      [
+        421.34625244140625,
+        -5.3976149559021,
+        210.94822692871094
+      ],
+      [
+        428.03131103515625,
+        -3.8236141204833984,
+        211.5642852783203
+      ]
+    ],
+    "19 | 上合页座.L / 19 | 上铜钉 1.L": [
+      34,
+      [
+        417.6038818359375,
+        -4.300293445587158,
+        211.5642852783203
+      ],
+      [
+        422.005615234375,
+        -2.9510462284088135,
+        213.33270263671875
+      ]
+    ],
+    "19 | 上合页座.L / 19 | 上铜钉 2.L": [
+      34,
+      [
+        427.4590148925781,
+        -5.757805824279785,
+        211.5642852783203
+      ],
+      [
+        431.8607482910156,
+        -4.408558368682861,
+        213.33270263671875
+      ]
+    ],
+    "19 | 上页舌1.L / 19 | 合页轴套 2.L": [
+      48,
+      [
+        421.8221435546875,
+        -5.592546463012695,
+        210.08151245117188
+      ],
+      [
+        427.4527282714844,
+        -4.137625217437744,
+        211.4110565185547
+      ]
+    ]
+  }
+}

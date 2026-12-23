@@ -1,0 +1,74 @@
+{
+ "正面": {
+  "iou": 0.9367223985626435,
+  "iou_outer": 0.9449942728376451,
+  "ref_pixels": 933105,
+  "model_pixels": 928490,
+  "added": 28104,
+  "removed": 32719,
+  "art_box": [
+   42,
+   22,
+   1197,
+   1216
+  ],
+  "axis_original": 550.0,
+  "canvas_orig": [
+   1254,
+   1254
+  ],
+  "pixel_margin": 143,
+  "upscale": 1,
+  "clipped": false,
+  "best_x_move_px": -8.0,
+  "best_x_iou": 0.9613653578629984
+ },
+ "侧面": {
+  "iou": 0.8544746387863033,
+  "iou_outer": 0.854477297221311,
+  "ref_pixels": 944073,
+  "model_pixels": 1031879,
+  "added": 121432,
+  "removed": 33626,
+  "art_box": [
+   105,
+   64,
+   333,
+   483
+  ],
+  "axis_original": 271.0,
+  "canvas_orig": [
+   608,
+   608
+  ],
+  "pixel_margin": 60,
+  "upscale": 3,
+  "clipped": false,
+  "best_x_move_px": 2.3333333333333335,
+  "best_x_iou": 0.8565843434139678
+ },
+ "背面": {
+  "iou": 0.8779476048096846,
+  "iou_outer": 0.8859647617658583,
+  "ref_pixels": 1313748,
+  "model_pixels": 1312896,
+  "added": 84930,
+  "removed": 85782,
+  "art_box": [
+   12,
+   65,
+   458,
+   482
+  ],
+  "axis_original": 277.0,
+  "canvas_orig": [
+   608,
+   608
+  ],
+  "pixel_margin": 60,
+  "upscale": 3,
+  "clipped": false,
+  "best_x_move_px": 10.333333333333334,
+  "best_x_iou": 0.9202900766248382
+ }
+}

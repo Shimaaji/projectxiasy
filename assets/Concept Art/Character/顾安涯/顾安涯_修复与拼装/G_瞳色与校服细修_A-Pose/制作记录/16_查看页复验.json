@@ -1,0 +1,69 @@
+{
+ "viewer": "顾安涯_G_转面与对照.html",
+ "source": "148f3f12b4fa26d2551e8d058ba48c419894016d511751c5b1f3fc496c8adc03",
+ "browser": "159.0.4402.72",
+ "sections": [
+  "上色转面",
+  "版本对照",
+  "原画对照",
+  "三维拆看",
+  "图册"
+ ],
+ "turn": [
+  "全身",
+  "面容",
+  "头发",
+  "校服",
+  "鞋袜",
+  "白袜"
+ ],
+ "geometry": [
+  115,
+  306675,
+  "3baf4337278ce446b2375fa4e986f186a99d7c13c6c0fe178b24ba65afebba67"
+ ],
+ "click": "22 刘海 04",
+ "pairs": 49,
+ "ref": 19,
+ "photos": 97,
+ "uniqueImages": 600,
+ "widths": {
+  "1440": {
+   "turn": 0,
+   "reference": 0,
+   "split": 0,
+   "photo": 0,
+   "mesh": 0
+  },
+  "1024": {
+   "turn": 0,
+   "reference": 0,
+   "split": 0,
+   "photo": 0,
+   "mesh": 0
+  },
+  "768": {
+   "turn": 0,
+   "reference": 0,
+   "split": 0,
+   "photo": 0,
+   "mesh": 0
+  },
+  "390": {
+   "turn": 0,
+   "reference": 0,
+   "split": 0,
+   "photo": 0,
+   "mesh": 0
+  },
+  "360": {
+   "turn": 0,
+   "reference": 0,
+   "split": 0,
+   "photo": 0,
+   "mesh": 0
+  }
+ },
+ "externalRequests": [],
+ "errors": []
+}

@@ -1,0 +1,178 @@
+{
+ "excludingCompositorRGBMAE": 0.001082377857528627,
+ "source": "057235d4c7f97ee525c3792b33c44e21a6ee4e7becd3ca3439e6379905b345cd",
+ "magentaPixels": 0,
+ "unit": "Absolute deltas over linear RGB floats from the saved renders with identical framing. EEVEE excludes the compositor.",
+ "cases": {
+  "基准": {
+   "direction": [
+    0.72,
+    -0.65,
+    0.69
+   ],
+   "value": 1.0,
+   "shaderFloat": 1.0,
+   "engine": "CYCLES",
+   "hash": "6d559e84e09d33390915b1aac80b380ec35266d6b9a353135643897ee1325a3d",
+   "mean": [
+    0.6477797627449036,
+    0.6426689624786377,
+    0.5698820352554321
+   ],
+   "diffFromBaseline": 0.0
+  },
+  "左窗": {
+   "direction": [
+    -0.81,
+    -0.42,
+    0.31
+   ],
+   "value": 1.0,
+   "shaderFloat": 1.0,
+   "engine": "CYCLES",
+   "hash": "e4a5c2d152896c2dd6c027a7e04b9d2239b4dcaa8ddb01fbd8fd2fc603c2a481",
+   "mean": [
+    0.6527377367019653,
+    0.6512455344200134,
+    0.5683936476707458
+   ],
+   "diffFromBaseline": 0.031719278544187546
+  },
+  "反打": {
+   "direction": [
+    -0.15,
+    0.96,
+    0.39
+   ],
+   "value": 1.0,
+   "shaderFloat": 1.0,
+   "engine": "CYCLES",
+   "hash": "5cf901c5f52da40da72046550db4b237ae9b26a32489471c0f8b781338939602",
+   "mean": [
+    0.6139712929725647,
+    0.6127397418022156,
+    0.5457044243812561
+   ],
+   "diffFromBaseline": 0.03418957069516182
+  },
+  "斜顶": {
+   "direction": [
+    0.36,
+    -0.11,
+    0.97
+   ],
+   "value": 1.0,
+   "shaderFloat": 1.0,
+   "engine": "CYCLES",
+   "hash": "95a285a684116442358c29e6ca533359912e069967ec95355c02ecc81709d7fb",
+   "mean": [
+    0.6397055983543396,
+    0.6350914239883423,
+    0.5648025870323181
+   ],
+   "diffFromBaseline": 0.008418089710175991
+  },
+  "基础光色": {
+   "direction": [
+    0.72,
+    -0.65,
+    0.69
+   ],
+   "value": 0.0,
+   "shaderFloat": 0.0,
+   "engine": "CYCLES",
+   "hash": "41ee35f8e8fd044bd16ce6aff96b4ba2b2e967d90fe3100632edbacbd92d12be",
+   "mean": [
+    0.6365699768066406,
+    0.6331741213798523,
+    0.5597046613693237
+   ],
+   "diffFromBaseline": 0.012222247198224068
+  },
+  "过渡": {
+   "direction": [
+    0.72,
+    -0.65,
+    0.69
+   ],
+   "value": 0.5,
+   "shaderFloat": 0.4999999403953552,
+   "engine": "CYCLES",
+   "hash": "bf3cfb37edba12259e9f8b8f9e2f29c0c222d662488ecb8c0c84d84d9a1af2d6",
+   "mean": [
+    0.6425336599349976,
+    0.6381753087043762,
+    0.5652210116386414
+   ],
+   "diffFromBaseline": 0.005790344905108213
+  },
+  "Cycles无合成": {
+   "direction": [
+    0.72,
+    -0.65,
+    0.69
+   ],
+   "value": 1.0,
+   "shaderFloat": 1.0,
+   "engine": "CYCLES",
+   "hash": "348b0cd2ea3a7f799bd3833e4c0197eac965b5f5cdf2e8b448cd1cbc29845a24",
+   "mean": [
+    0.6490740180015564,
+    0.6442521810531616,
+    0.5713925957679749
+   ],
+   "diffFromBaseline": 0.0014756566379219294
+  },
+  "EEVEE": {
+   "direction": [
+    0.72,
+    -0.65,
+    0.69
+   ],
+   "value": 1.0,
+   "shaderFloat": 1.0,
+   "engine": "BLENDER_EEVEE",
+   "hash": "a546c035b45298b4c2e2a1f8a72c81e5f158114933aeb6150e4785d2663fbb6b",
+   "mean": [
+    0.6490338444709778,
+    0.6442084312438965,
+    0.5713953971862793
+   ],
+   "diffFromBaseline": 0.002336863661184907
+  },
+  "EEVEE基础光色": {
+   "direction": [
+    0.72,
+    -0.65,
+    0.69
+   ],
+   "value": 0.0,
+   "shaderFloat": 0.0,
+   "engine": "BLENDER_EEVEE",
+   "hash": "c175aa1fca8ccb98e083b91b51750b159abfdcc2f1270f25c2333bd43e31fb12",
+   "mean": [
+    0.6376965045928955,
+    0.634595513343811,
+    0.5610166788101196
+   ],
+   "diffFromBaseline": 0.012662723660469055
+  },
+  "EEVEE左窗": {
+   "direction": [
+    -0.81,
+    -0.42,
+    0.31
+   ],
+   "value": 1.0,
+   "shaderFloat": 1.0,
+   "engine": "BLENDER_EEVEE",
+   "hash": "b1523690d34e783604e548b9b9cbfaff178abd42f008437ddfcda61286e65cc8",
+   "mean": [
+    0.654016375541687,
+    0.6528193354606628,
+    0.569853663444519
+   ],
+   "diffFromBaseline": 0.03240492567420006
+  }
+ }
+}

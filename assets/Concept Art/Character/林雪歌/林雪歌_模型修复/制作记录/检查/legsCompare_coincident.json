@@ -1,0 +1,22 @@
+{
+ "triangles": 13766,
+ "candidates": 35918,
+ "exact": {
+  "total": 0,
+  "pairs": 0,
+  "area_sum_mm2": 0.0,
+  "reports": []
+ },
+ "near": {
+  "total": 0,
+  "pairs": 0,
+  "area_sum_mm2": 0.0,
+  "reports": []
+ },
+ "broader": {
+  "total": 0,
+  "pairs": 0,
+  "area_sum_mm2": 0.0,
+  "reports": []
+ }
+}

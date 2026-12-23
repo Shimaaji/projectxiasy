@@ -1,0 +1,121 @@
+{
+ "J00": {
+  "原工程": [
+   "Error: EEVEE: Material 08_w_w_w_w_w_deferred_mesh uses too many attributes.",
+   "Error: EEVEE: Material 06_w_w_w_w_w_w_w_w_w_w_w_w__deferred_mesh uses too many attributes."
+  ],
+  "修复后": []
+ },
+ "J01": {
+  "原工程": [
+   "Error: EEVEE: Material 08_w_w_w_w_w_deferred_mesh uses too many attributes.",
+   "Error: EEVEE: Material 06_w_w_w_w_w_w_w_w_w_w_w_w__deferred_mesh uses too many attributes."
+  ],
+  "修复后": []
+ },
+ "J02": {
+  "原工程": [
+   "Error: EEVEE: Material 08_w_w_w_w_w_deferred_mesh uses too many attributes.",
+   "Error: EEVEE: Material 06_w_w_w_w_w_w_w_w_w_w_w_w__deferred_mesh uses too many attributes."
+  ],
+  "修复后": []
+ },
+ "J03": {
+  "原工程": [
+   "Error: EEVEE: Material 08_w_w_w_w_w_deferred_mesh uses too many attributes.",
+   "Error: EEVEE: Material 06_w_w_w_w_w_w_w_w_w_w_w_w__deferred_mesh uses too many attributes."
+  ],
+  "修复后": []
+ },
+ "J04": {
+  "原工程": [
+   "Error: EEVEE: Material 08_w_w_w_w_w_deferred_mesh uses too many attributes.",
+   "Error: EEVEE: Material 06_w_w_w_w_w_w_w_w_w_w_w_w__deferred_mesh uses too many attributes."
+  ],
+  "修复后": []
+ },
+ "J05": {
+  "原工程": [
+   "Error: EEVEE: Material 08_w_w_w_w_w_deferred_mesh uses too many attributes.",
+   "Error: EEVEE: Material 06_w_w_w_w_w_w_w_w_w_w_w_w__deferred_mesh uses too many attributes."
+  ],
+  "修复后": []
+ },
+ "J06": {
+  "原工程": [
+   "Error: EEVEE: Material 08_w_w_w_w_w_deferred_mesh uses too many attributes.",
+   "Error: EEVEE: Material 06_w_w_w_w_w_w_w_w_w_w_w_w__deferred_mesh uses too many attributes."
+  ],
+  "修复后": []
+ },
+ "I00": {
+  "原工程": [
+   "Error: EEVEE: Material 08_w_w_w_w_w_deferred_mesh uses too many attributes.",
+   "Error: EEVEE: Material 06_w_w_w_w_w_w_w_w_w_w_w_w__deferred_mesh uses too many attributes."
+  ],
+  "修复后": []
+ },
+ "I01": {
+  "原工程": [
+   "Error: EEVEE: Material 08_w_w_w_w_w_deferred_mesh uses too many attributes.",
+   "Error: EEVEE: Material 06_w_w_w_w_w_w_w_w_w_w_w_w__deferred_mesh uses too many attributes."
+  ],
+  "修复后": []
+ },
+ "I02": {
+  "原工程": [
+   "Error: EEVEE: Material 08_w_w_w_w_w_deferred_mesh uses too many attributes.",
+   "Error: EEVEE: Material 06_w_w_w_w_w_w_w_w_w_w_w_w__deferred_mesh uses too many attributes."
+  ],
+  "修复后": []
+ },
+ "I03": {
+  "原工程": [
+   "Error: EEVEE: Material 08_w_w_w_w_w_deferred_mesh uses too many attributes.",
+   "Error: EEVEE: Material 06_w_w_w_w_w_w_w_w_w_w_w_w__deferred_mesh uses too many attributes."
+  ],
+  "修复后": []
+ },
+ "I04": {
+  "原工程": [
+   "Error: EEVEE: Material 08_w_w_w_w_w_deferred_mesh uses too many attributes.",
+   "Error: EEVEE: Material 06_w_w_w_w_w_w_w_w_w_w_w_w__deferred_mesh uses too many attributes."
+  ],
+  "修复后": []
+ },
+ "I05": {
+  "原工程": [
+   "Error: EEVEE: Material 08_w_w_w_w_w_deferred_mesh uses too many attributes.",
+   "Error: EEVEE: Material 06_w_w_w_w_w_w_w_w_w_w_w_w__deferred_mesh uses too many attributes."
+  ],
+  "修复后": []
+ },
+ "H00": {
+  "原工程": [
+   "Error: EEVEE: Material 08_w_w_w_w_w_deferred_mesh uses too many attributes.",
+   "Error: EEVEE: Material 06_w_w_w_w_w_w_w_w_w_w_w_w__deferred_mesh uses too many attributes."
+  ],
+  "修复后": []
+ },
+ "H01": {
+  "原工程": [
+   "Error: EEVEE: Material 08_w_w_w_w_w_deferred_mesh uses too many attributes.",
+   "Error: EEVEE: Material 06_w_w_w_w_w_w_w_w_w_w_w_w__deferred_mesh uses too many attributes."
+  ],
+  "修复后": []
+ },
+ "H02": {
+  "原工程": [
+   "Error: EEVEE: Material 08_w_w_w_w_w_deferred_mesh uses too many attributes.",
+   "Error: EEVEE: Material 06_w_w_w_w_w_w_w_w_w_w_w_w__deferred_mesh uses too many attributes."
+  ],
+  "修复后": []
+ },
+ "H03": {
+  "原工程": [
+   "Error: EEVEE: Material 08_w_w_w_w_w_deferred_mesh uses too many attributes.",
+   "Error: EEVEE: Material 06_w_w_w_w_w_w_w_w_w_w_w_w__deferred_mesh uses too many attributes."
+  ],
+  "修复后": []
+ }
+}

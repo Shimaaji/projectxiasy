@@ -1,0 +1,1991 @@
+{
+ "viewer": "苏月秋_离线审模.html",
+ "sha256": "fda6f5694b14d090d2ed06bb6a460dce6c6da0f2ef5986dbb9a03bf939f452de",
+ "network": "offline, isolated Playwright context, local file",
+ "views": [
+  {
+   "view": {
+    "view": "all",
+    "compare": "one",
+    "visible": 84,
+    "q": 98882,
+    "picked": 0,
+    "name": "",
+    "actualWidth": 1130,
+    "actualHeight": 675,
+    "light": 29,
+    "angle": [
+     -18,
+     2
+    ],
+    "span": 1.7726259258729842,
+    "mode": 0,
+    "wire": false,
+    "error": 0
+   },
+   "pixels": [
+    {
+     "padding": [
+      402,
+      32,
+      402,
+      32
+     ],
+     "covered": 75047,
+     "colored": 73253,
+     "hash": 454284997
+    }
+   ]
+  },
+  {
+   "view": {
+    "view": "all",
+    "compare": "raw",
+    "visible": 84,
+    "q": 98882,
+    "picked": 0,
+    "name": "",
+    "actualWidth": 1130,
+    "actualHeight": 640,
+    "light": 29,
+    "angle": [
+     -18,
+     2
+    ],
+    "span": 1.820751516620667,
+    "mode": 0,
+    "wire": false,
+    "error": 0
+   },
+   "pixels": [
+    {
+     "padding": [
+      132,
+      38,
+      132,
+      38
+     ],
+     "covered": 64036,
+     "colored": 60988,
+     "hash": 1411275033
+    },
+    {
+     "padding": [
+      132,
+      38,
+      132,
+      38
+     ],
+     "covered": 64055,
+     "colored": 62489,
+     "hash": 495452113
+    }
+   ]
+  },
+  {
+   "view": {
+    "view": "all",
+    "compare": "paper",
+    "visible": 84,
+    "q": 98882,
+    "picked": 0,
+    "name": "",
+    "actualWidth": 1130,
+    "actualHeight": 640,
+    "light": 29,
+    "angle": [
+     0,
+     0
+    ],
+    "span": 1.7919551658630373,
+    "mode": 0,
+    "wire": false,
+    "error": 0
+   },
+   "pixels": [
+    {
+     "padding": [
+      565,
+      640,
+      564,
+      639
+     ],
+     "covered": 0,
+     "colored": 0,
+     "hash": 0
+    },
+    {
+     "padding": [
+      122,
+      34,
+      122,
+      34
+     ],
+     "covered": 66568,
+     "colored": 65538,
+     "hash": 1410617063
+    }
+   ]
+  },
+  {
+   "view": {
+    "view": "all",
+    "compare": "paper",
+    "visible": 84,
+    "q": 98882,
+    "picked": 0,
+    "name": "",
+    "actualWidth": 1130,
+    "actualHeight": 640,
+    "light": 29,
+    "angle": [
+     90,
+     0
+    ],
+    "span": 1.7919551658630373,
+    "mode": 0,
+    "wire": false,
+    "error": 0
+   },
+   "pixels": [
+    {
+     "padding": [
+      565,
+      640,
+      564,
+      639
+     ],
+     "covered": 0,
+     "colored": 0,
+     "hash": 0
+    },
+    {
+     "padding": [
+      224,
+      34,
+      224,
+      34
+     ],
+     "covered": 41932,
+     "colored": 40833,
+     "hash": 2670384967
+    }
+   ]
+  },
+  {
+   "view": {
+    "view": "all",
+    "compare": "paper",
+    "visible": 84,
+    "q": 98882,
+    "picked": 0,
+    "name": "",
+    "actualWidth": 1130,
+    "actualHeight": 640,
+    "light": 29,
+    "angle": [
+     180,
+     0
+    ],
+    "span": 1.7919551658630373,
+    "mode": 0,
+    "wire": false,
+    "error": 0
+   },
+   "pixels": [
+    {
+     "padding": [
+      565,
+      640,
+      564,
+      639
+     ],
+     "covered": 0,
+     "colored": 0,
+     "hash": 0
+    },
+    {
+     "padding": [
+      122,
+      34,
+      122,
+      34
+     ],
+     "covered": 66580,
+     "colored": 63687,
+     "hash": 910969377
+    }
+   ]
+  },
+  {
+   "view": {
+    "view": "head",
+    "compare": "one",
+    "visible": 50,
+    "q": 48669,
+    "picked": 0,
+    "name": "",
+    "actualWidth": 1130,
+    "actualHeight": 637,
+    "light": 29,
+    "angle": [
+     18,
+     2
+    ],
+    "span": 0.5157626416194732,
+    "mode": 0,
+    "wire": false,
+    "error": 0
+   },
+   "pixels": [
+    {
+     "padding": [
+      331,
+      30,
+      330,
+      30
+     ],
+     "covered": 131546,
+     "colored": 131260,
+     "hash": 2761666802
+    }
+   ]
+  },
+  {
+   "view": {
+    "view": "head",
+    "compare": "raw",
+    "visible": 50,
+    "q": 48669,
+    "picked": 0,
+    "name": "",
+    "actualWidth": 1130,
+    "actualHeight": 602,
+    "light": 29,
+    "angle": [
+     18,
+     2
+    ],
+    "span": 0.5297652472743005,
+    "mode": 0,
+    "wire": false,
+    "error": 0
+   },
+   "pixels": [
+    {
+     "padding": [
+      64,
+      34,
+      65,
+      35
+     ],
+     "covered": 113444,
+     "colored": 91025,
+     "hash": 2984106315
+    },
+    {
+     "padding": [
+      67,
+      35,
+      66,
+      35
+     ],
+     "covered": 111456,
+     "colored": 111201,
+     "hash": 2580893185
+    }
+   ]
+  },
+  {
+   "view": {
+    "view": "head",
+    "compare": "high",
+    "visible": 50,
+    "q": 48669,
+    "picked": 0,
+    "name": "",
+    "actualWidth": 1130,
+    "actualHeight": 602,
+    "light": 29,
+    "angle": [
+     18,
+     2
+    ],
+    "span": 0.5297652472743005,
+    "mode": 0,
+    "wire": false,
+    "error": 0
+   },
+   "pixels": [
+    {
+     "padding": [
+      88,
+      35,
+      75,
+      36
+     ],
+     "covered": 107581,
+     "colored": 107157,
+     "hash": 3391597048
+    },
+    {
+     "padding": [
+      67,
+      35,
+      66,
+      35
+     ],
+     "covered": 111456,
+     "colored": 111201,
+     "hash": 2580893185
+    }
+   ]
+  },
+  {
+   "view": {
+    "view": "head",
+    "compare": "paper",
+    "visible": 50,
+    "q": 48669,
+    "picked": 0,
+    "name": "",
+    "actualWidth": 1130,
+    "actualHeight": 602,
+    "light": 29,
+    "angle": [
+     0,
+     0
+    ],
+    "span": 0.5378154563903809,
+    "mode": 0,
+    "wire": false,
+    "error": 0
+   },
+   "pixels": [
+    {
+     "padding": [
+      565,
+      602,
+      564,
+      601
+     ],
+     "covered": 0,
+     "colored": 0,
+     "hash": 0
+    },
+    {
+     "padding": [
+      75,
+      41,
+      74,
+      41
+     ],
+     "covered": 105106,
+     "colored": 104721,
+     "hash": 2030793188
+    }
+   ]
+  },
+  {
+   "view": {
+    "view": "head",
+    "compare": "paper",
+    "visible": 50,
+    "q": 48669,
+    "picked": 0,
+    "name": "",
+    "actualWidth": 1130,
+    "actualHeight": 602,
+    "light": 29,
+    "angle": [
+     90,
+     0
+    ],
+    "span": 0.5378154563903809,
+    "mode": 0,
+    "wire": false,
+    "error": 0
+   },
+   "pixels": [
+    {
+     "padding": [
+      565,
+      602,
+      564,
+      601
+     ],
+     "covered": 0,
+     "colored": 0,
+     "hash": 0
+    },
+    {
+     "padding": [
+      123,
+      41,
+      123,
+      41
+     ],
+     "covered": 89786,
+     "colored": 89669,
+     "hash": 3691161371
+    }
+   ]
+  },
+  {
+   "view": {
+    "view": "head",
+    "compare": "paper",
+    "visible": 50,
+    "q": 48669,
+    "picked": 0,
+    "name": "",
+    "actualWidth": 1130,
+    "actualHeight": 602,
+    "light": 29,
+    "angle": [
+     180,
+     0
+    ],
+    "span": 0.5378154563903809,
+    "mode": 0,
+    "wire": false,
+    "error": 0
+   },
+   "pixels": [
+    {
+     "padding": [
+      565,
+      602,
+      564,
+      601
+     ],
+     "covered": 0,
+     "colored": 0,
+     "hash": 0
+    },
+    {
+     "padding": [
+      74,
+      41,
+      75,
+      41
+     ],
+     "covered": 105111,
+     "colored": 104655,
+     "hash": 2970739031
+    }
+   ]
+  },
+  {
+   "view": {
+    "view": "body",
+    "compare": "one",
+    "visible": 34,
+    "q": 50213,
+    "picked": 0,
+    "name": "",
+    "actualWidth": 1130,
+    "actualHeight": 675,
+    "light": 29,
+    "angle": [
+     -12,
+     1
+    ],
+    "span": 1.5810642404562527,
+    "mode": 0,
+    "wire": false,
+    "error": 0
+   },
+   "pixels": [
+    {
+     "padding": [
+      377,
+      32,
+      377,
+      32
+     ],
+     "covered": 83134,
+     "colored": 81322,
+     "hash": 700028983
+    }
+   ]
+  },
+  {
+   "view": {
+    "view": "body",
+    "compare": "raw",
+    "visible": 34,
+    "q": 50213,
+    "picked": 0,
+    "name": "",
+    "actualWidth": 1130,
+    "actualHeight": 640,
+    "light": 29,
+    "angle": [
+     -12,
+     1
+    ],
+    "span": 1.6239890614641148,
+    "mode": 0,
+    "wire": false,
+    "error": 0
+   },
+   "pixels": [
+    {
+     "padding": [
+      109,
+      38,
+      109,
+      72
+     ],
+     "covered": 69891,
+     "colored": 68903,
+     "hash": 2092356719
+    },
+    {
+     "padding": [
+      109,
+      38,
+      109,
+      38
+     ],
+     "covered": 70880,
+     "colored": 69346,
+     "hash": 4250921914
+    }
+   ]
+  },
+  {
+   "view": {
+    "view": "body",
+    "compare": "paper",
+    "visible": 34,
+    "q": 50213,
+    "picked": 0,
+    "name": "",
+    "actualWidth": 1130,
+    "actualHeight": 640,
+    "light": 29,
+    "angle": [
+     0,
+     0
+    ],
+    "span": 1.5998527717590334,
+    "mode": 0,
+    "wire": false,
+    "error": 0
+   },
+   "pixels": [
+    {
+     "padding": [
+      565,
+      640,
+      564,
+      639
+     ],
+     "covered": 0,
+     "colored": 0,
+     "hash": 0
+    },
+    {
+     "padding": [
+      103,
+      34,
+      103,
+      34
+     ],
+     "covered": 73139,
+     "colored": 71958,
+     "hash": 658909202
+    }
+   ]
+  },
+  {
+   "view": {
+    "view": "body",
+    "compare": "paper",
+    "visible": 34,
+    "q": 50213,
+    "picked": 0,
+    "name": "",
+    "actualWidth": 1130,
+    "actualHeight": 640,
+    "light": 29,
+    "angle": [
+     90,
+     0
+    ],
+    "span": 1.5998527717590334,
+    "mode": 0,
+    "wire": false,
+    "error": 0
+   },
+   "pixels": [
+    {
+     "padding": [
+      565,
+      640,
+      564,
+      639
+     ],
+     "covered": 0,
+     "colored": 0,
+     "hash": 0
+    },
+    {
+     "padding": [
+      221,
+      34,
+      220,
+      34
+     ],
+     "covered": 41650,
+     "colored": 40372,
+     "hash": 361258094
+    }
+   ]
+  },
+  {
+   "view": {
+    "view": "body",
+    "compare": "paper",
+    "visible": 34,
+    "q": 50213,
+    "picked": 0,
+    "name": "",
+    "actualWidth": 1130,
+    "actualHeight": 640,
+    "light": 29,
+    "angle": [
+     180,
+     0
+    ],
+    "span": 1.5998527717590334,
+    "mode": 0,
+    "wire": false,
+    "error": 0
+   },
+   "pixels": [
+    {
+     "padding": [
+      565,
+      640,
+      564,
+      639
+     ],
+     "covered": 0,
+     "colored": 0,
+     "hash": 0
+    },
+    {
+     "padding": [
+      103,
+      34,
+      103,
+      34
+     ],
+     "covered": 73132,
+     "colored": 69637,
+     "hash": 4188194985
+    }
+   ]
+  },
+  {
+   "view": {
+    "view": "wear",
+    "compare": "one",
+    "visible": 128,
+    "q": 141920,
+    "picked": 0,
+    "name": "",
+    "actualWidth": 1130,
+    "actualHeight": 678,
+    "light": 29,
+    "angle": [
+     148,
+     6
+    ],
+    "span": 1.783652353036383,
+    "mode": 0,
+    "wire": false,
+    "error": 0
+   },
+   "pixels": [
+    {
+     "padding": [
+      419,
+      32,
+      419,
+      32
+     ],
+     "covered": 77011,
+     "colored": 52679,
+     "hash": 1401047798
+    }
+   ]
+  },
+  {
+   "view": {
+    "view": "wear",
+    "compare": "one",
+    "visible": 128,
+    "q": 141920,
+    "picked": 0,
+    "name": "",
+    "actualWidth": 1130,
+    "actualHeight": 678,
+    "light": 29,
+    "angle": [
+     0,
+     0
+    ],
+    "span": 1.7679557663202286,
+    "mode": 0,
+    "wire": false,
+    "error": 0
+   },
+   "pixels": [
+    {
+     "padding": [
+      393,
+      32,
+      393,
+      32
+     ],
+     "covered": 77623,
+     "colored": 73532,
+     "hash": 3337502352
+    }
+   ]
+  },
+  {
+   "view": {
+    "view": "bag",
+    "compare": "one",
+    "visible": 44,
+    "q": 44850,
+    "picked": 0,
+    "name": "",
+    "actualWidth": 1130,
+    "actualHeight": 675,
+    "light": 29,
+    "angle": [
+     -27,
+     7
+    ],
+    "span": 0.608059869041062,
+    "mode": 0,
+    "wire": false,
+    "error": 0
+   },
+   "pixels": [
+    {
+     "padding": [
+      305,
+      32,
+      305,
+      32
+     ],
+     "covered": 245239,
+     "colored": 44482,
+     "hash": 3692524500
+    }
+   ]
+  },
+  {
+   "view": {
+    "view": "bag",
+    "compare": "raw",
+    "visible": 44,
+    "q": 44850,
+    "picked": 0,
+    "name": "",
+    "actualWidth": 1130,
+    "actualHeight": 640,
+    "light": 29,
+    "angle": [
+     -27,
+     7
+    ],
+    "span": 0.6245682817752085,
+    "mode": 0,
+    "wire": false,
+    "error": 0
+   },
+   "pixels": [
+    {
+     "padding": [
+      42,
+      37,
+      54,
+      38
+     ],
+     "covered": 203042,
+     "colored": 36716,
+     "hash": 3653645256
+    },
+    {
+     "padding": [
+      42,
+      38,
+      42,
+      38
+     ],
+     "covered": 209026,
+     "colored": 37930,
+     "hash": 336002821
+    }
+   ]
+  },
+  {
+   "view": {
+    "view": "bag",
+    "compare": "high",
+    "visible": 44,
+    "q": 44850,
+    "picked": 0,
+    "name": "",
+    "actualWidth": 1130,
+    "actualHeight": 640,
+    "light": 29,
+    "angle": [
+     -27,
+     7
+    ],
+    "span": 0.6245682817752085,
+    "mode": 0,
+    "wire": false,
+    "error": 0
+   },
+   "pixels": [
+    {
+     "padding": [
+      59,
+      48,
+      90,
+      39
+     ],
+     "covered": 186755,
+     "colored": 36848,
+     "hash": 3741937120
+    },
+    {
+     "padding": [
+      42,
+      38,
+      42,
+      38
+     ],
+     "covered": 209026,
+     "colored": 37930,
+     "hash": 336002821
+    }
+   ]
+  },
+  {
+   "view": {
+    "view": "bag",
+    "compare": "paper",
+    "visible": 44,
+    "q": 44850,
+    "picked": 0,
+    "name": "",
+    "actualWidth": 1130,
+    "actualHeight": 640,
+    "light": 29,
+    "angle": [
+     0,
+     0
+    ],
+    "span": 0.6018207836151124,
+    "mode": 0,
+    "wire": false,
+    "error": 0
+   },
+   "pixels": [
+    {
+     "padding": [
+      565,
+      640,
+      564,
+      639
+     ],
+     "covered": 0,
+     "colored": 0,
+     "hash": 0
+    },
+    {
+     "padding": [
+      41,
+      34,
+      41,
+      34
+     ],
+     "covered": 221118,
+     "colored": 36792,
+     "hash": 2599102834
+    }
+   ]
+  },
+  {
+   "view": {
+    "view": "bag",
+    "compare": "paper",
+    "visible": 44,
+    "q": 44850,
+    "picked": 0,
+    "name": "",
+    "actualWidth": 1130,
+    "actualHeight": 640,
+    "light": 29,
+    "angle": [
+     -90,
+     0
+    ],
+    "span": 0.6018207836151124,
+    "mode": 0,
+    "wire": false,
+    "error": 0
+   },
+   "pixels": [
+    {
+     "padding": [
+      565,
+      640,
+      564,
+      639
+     ],
+     "covered": 0,
+     "colored": 0,
+     "hash": 0
+    },
+    {
+     "padding": [
+      66,
+      34,
+      66,
+      34
+     ],
+     "covered": 125258,
+     "colored": 30774,
+     "hash": 2936686455
+    }
+   ]
+  },
+  {
+   "view": {
+    "view": "bag",
+    "compare": "paper",
+    "visible": 44,
+    "q": 44850,
+    "picked": 0,
+    "name": "",
+    "actualWidth": 1130,
+    "actualHeight": 640,
+    "light": 29,
+    "angle": [
+     180,
+     0
+    ],
+    "span": 0.6018207836151124,
+    "mode": 0,
+    "wire": false,
+    "error": 0
+   },
+   "pixels": [
+    {
+     "padding": [
+      565,
+      640,
+      564,
+      639
+     ],
+     "covered": 0,
+     "colored": 0,
+     "hash": 0
+    },
+    {
+     "padding": [
+      41,
+      34,
+      41,
+      34
+     ],
+     "covered": 221139,
+     "colored": 15381,
+     "hash": 3444915768
+    }
+   ]
+  },
+  {
+   "view": {
+    "view": "folio",
+    "compare": "one",
+    "visible": 21,
+    "q": 9122,
+    "picked": 0,
+    "name": "",
+    "actualWidth": 1130,
+    "actualHeight": 675,
+    "light": 29,
+    "angle": [
+     27,
+     8
+    ],
+    "span": 0.42109745061165005,
+    "mode": 0,
+    "wire": false,
+    "error": 0
+   },
+   "pixels": [
+    {
+     "padding": [
+      359,
+      32,
+      359,
+      32
+     ],
+     "covered": 221240,
+     "colored": 184546,
+     "hash": 3160253875
+    }
+   ]
+  },
+  {
+   "view": {
+    "view": "folio",
+    "compare": "raw",
+    "visible": 21,
+    "q": 9122,
+    "picked": 0,
+    "name": "",
+    "actualWidth": 1130,
+    "actualHeight": 640,
+    "light": 29,
+    "angle": [
+     27,
+     8
+    ],
+    "span": 0.4325299605830071,
+    "mode": 0,
+    "wire": false,
+    "error": 0
+   },
+   "pixels": [
+    {
+     "padding": [
+      91,
+      35,
+      93,
+      37
+     ],
+     "covered": 195233,
+     "colored": 160427,
+     "hash": 2512350517
+    },
+    {
+     "padding": [
+      93,
+      38,
+      93,
+      38
+     ],
+     "covered": 188529,
+     "colored": 157855,
+     "hash": 2743534515
+    }
+   ]
+  },
+  {
+   "view": {
+    "view": "folio",
+    "compare": "paper",
+    "visible": 21,
+    "q": 9122,
+    "picked": 0,
+    "name": "",
+    "actualWidth": 1130,
+    "actualHeight": 640,
+    "light": 29,
+    "angle": [
+     0,
+     0
+    ],
+    "span": 0.413511016368866,
+    "mode": 0,
+    "wire": false,
+    "error": 0
+   },
+   "pixels": [
+    {
+     "padding": [
+      565,
+      640,
+      564,
+      639
+     ],
+     "covered": 0,
+     "colored": 0,
+     "hash": 0
+    },
+    {
+     "padding": [
+      69,
+      34,
+      69,
+      34
+     ],
+     "covered": 231333,
+     "colored": 194979,
+     "hash": 2976020337
+    }
+   ]
+  },
+  {
+   "view": {
+    "view": "folio",
+    "compare": "paper",
+    "visible": 21,
+    "q": 9122,
+    "picked": 0,
+    "name": "",
+    "actualWidth": 1130,
+    "actualHeight": 640,
+    "light": 29,
+    "angle": [
+     90,
+     0
+    ],
+    "span": 0.413511016368866,
+    "mode": 0,
+    "wire": false,
+    "error": 0
+   },
+   "pixels": [
+    {
+     "padding": [
+      565,
+      640,
+      564,
+      639
+     ],
+     "covered": 0,
+     "colored": 0,
+     "hash": 0
+    },
+    {
+     "padding": [
+      255,
+      34,
+      255,
+      34
+     ],
+     "covered": 22275,
+     "colored": 18138,
+     "hash": 854864163
+    }
+   ]
+  },
+  {
+   "view": {
+    "view": "folio",
+    "compare": "paper",
+    "visible": 21,
+    "q": 9122,
+    "picked": 0,
+    "name": "",
+    "actualWidth": 1130,
+    "actualHeight": 640,
+    "light": 29,
+    "angle": [
+     180,
+     0
+    ],
+    "span": 0.413511016368866,
+    "mode": 0,
+    "wire": false,
+    "error": 0
+   },
+   "pixels": [
+    {
+     "padding": [
+      565,
+      640,
+      564,
+      639
+     ],
+     "covered": 0,
+     "colored": 0,
+     "hash": 0
+    },
+    {
+     "padding": [
+      69,
+      34,
+      69,
+      34
+     ],
+     "covered": 231333,
+     "colored": 59029,
+     "hash": 3628072215
+    }
+   ]
+  },
+  {
+   "view": {
+    "view": "case",
+    "compare": "one",
+    "visible": 49,
+    "q": 16076,
+    "picked": 0,
+    "name": "",
+    "actualWidth": 1130,
+    "actualHeight": 639,
+    "light": 29,
+    "angle": [
+     -16,
+     42
+    ],
+    "span": 0.19919887377326986,
+    "mode": 0,
+    "wire": false,
+    "error": 0
+   },
+   "pixels": [
+    {
+     "padding": [
+      245,
+      66,
+      245,
+      66
+     ],
+     "covered": 231540,
+     "colored": 225192,
+     "hash": 3052237731
+    }
+   ]
+  },
+  {
+   "view": {
+    "view": "case",
+    "compare": "raw",
+    "visible": 49,
+    "q": 16076,
+    "picked": 0,
+    "name": "",
+    "actualWidth": 1130,
+    "actualHeight": 604,
+    "light": 29,
+    "angle": [
+     -16,
+     42
+    ],
+    "span": 0.268192265963307,
+    "mode": 0,
+    "wire": false,
+    "error": 0
+   },
+   "pixels": [
+    {
+     "padding": [
+      55,
+      121,
+      51,
+      116
+     ],
+     "covered": 120489,
+     "colored": 118962,
+     "hash": 1566137410
+    },
+    {
+     "padding": [
+      58,
+      124,
+      58,
+      124
+     ],
+     "covered": 114337,
+     "colored": 111185,
+     "hash": 1053242350
+    }
+   ]
+  },
+  {
+   "view": {
+    "view": "case",
+    "compare": "paper",
+    "visible": 49,
+    "q": 16076,
+    "picked": 0,
+    "name": "",
+    "actualWidth": 1130,
+    "actualHeight": 604,
+    "light": 29,
+    "angle": [
+     0,
+     42
+    ],
+    "span": 0.23755763198211133,
+    "mode": 0,
+    "wire": false,
+    "error": 0
+   },
+   "pixels": [
+    {
+     "padding": [
+      565,
+      604,
+      564,
+      603
+     ],
+     "covered": 0,
+     "colored": 0,
+     "hash": 0
+    },
+    {
+     "padding": [
+      58,
+      134,
+      58,
+      134
+     ],
+     "covered": 146208,
+     "colored": 142310,
+     "hash": 2756454765
+    }
+   ]
+  },
+  {
+   "view": {
+    "view": "case",
+    "compare": "paper",
+    "visible": 49,
+    "q": 16076,
+    "picked": 0,
+    "name": "",
+    "actualWidth": 1130,
+    "actualHeight": 604,
+    "light": 29,
+    "angle": [
+     -83,
+     38
+    ],
+    "span": 0.2139968440587128,
+    "mode": 0,
+    "wire": false,
+    "error": 0
+   },
+   "pixels": [
+    {
+     "padding": [
+      565,
+      604,
+      564,
+      603
+     ],
+     "covered": 0,
+     "colored": 0,
+     "hash": 0
+    },
+    {
+     "padding": [
+      84,
+      62,
+      84,
+      62
+     ],
+     "covered": 121721,
+     "colored": 116956,
+     "hash": 4148977400
+    }
+   ]
+  },
+  {
+   "view": {
+    "view": "case",
+    "compare": "paper",
+    "visible": 49,
+    "q": 16076,
+    "picked": 0,
+    "name": "",
+    "actualWidth": 1130,
+    "actualHeight": 604,
+    "light": 29,
+    "angle": [
+     174,
+     -9
+    ],
+    "span": 0.2511427925749098,
+    "mode": 0,
+    "wire": false,
+    "error": 0
+   },
+   "pixels": [
+    {
+     "padding": [
+      565,
+      604,
+      564,
+      603
+     ],
+     "covered": 0,
+     "colored": 0,
+     "hash": 0
+    },
+    {
+     "padding": [
+      58,
+      189,
+      58,
+      189
+     ],
+     "covered": 93712,
+     "colored": 93712,
+     "hash": 1240145563
+    }
+   ]
+  }
+ ],
+ "modes": {
+  "0": 2761666802,
+  "1": 1172785308,
+  "2": 2458893243,
+  "3": 634994715,
+  "4": 2857145418,
+  "wire": 3288233882
+ },
+ "selection": {
+  "canvas": {
+   "view": "head",
+   "compare": "one",
+   "visible": 50,
+   "q": 48669,
+   "picked": 1,
+   "name": "01 | 头型 · 耳与面部",
+   "actualWidth": 1130,
+   "actualHeight": 637,
+   "light": 29,
+   "angle": [
+    12,
+    1
+   ],
+   "span": 0.453,
+   "mode": 0,
+   "wire": false,
+   "error": 0
+  },
+  "list": {
+   "view": "head",
+   "compare": "one",
+   "visible": 50,
+   "q": 48669,
+   "picked": 28,
+   "name": "04 | 奶油兔 · 圆脸.L",
+   "actualWidth": 1130,
+   "actualHeight": 637,
+   "light": 29,
+   "angle": [
+    12,
+    1
+   ],
+   "span": 0.3321638094712914,
+   "mode": 0,
+   "wire": false,
+   "error": 0
+  }
+ },
+ "light": [
+  [
+   -148,
+   690017377
+  ],
+  [
+   -85,
+   1312560380
+  ],
+  [
+   0,
+   1336029067
+  ],
+  [
+   47,
+   2301022503
+  ],
+  [
+   98,
+   4208736532
+  ]
+ ],
+ "angles": {
+  "0": {
+   "padding": [
+    116,
+    87,
+    116,
+    87
+   ],
+   "covered": 287027,
+   "colored": 287027,
+   "hash": 3908882977
+  },
+  "180": {
+   "padding": [
+    171,
+    66,
+    171,
+    66
+   ],
+   "covered": 279532,
+   "colored": 270362,
+   "hash": 2066518909
+  },
+  "123.96": {
+   "padding": [
+    245,
+    66,
+    245,
+    66
+   ],
+   "covered": 231540,
+   "colored": 225192,
+   "hash": 3052237731
+  }
+ },
+ "interactions": [
+  "component visibility",
+  "group visibility",
+  "isolate",
+  "focus",
+  "show all",
+  "search",
+  "UV",
+  "pointer pick",
+  "pan",
+  "orbit",
+  "wheel zoom",
+  "spin",
+  "keyboard",
+  "hair variants",
+  "intersection lines",
+  "gap pins",
+  "pair visibility restore",
+  "lid lines"
+ ],
+ "version": "159.0.4402.55",
+ "png": {
+  "dimensions": [
+   1130,
+   639
+  ],
+  "alpha": true,
+  "title": "苏月秋_水彩盒_着色_-16度.png"
+ },
+ "plates": [
+  [
+   "01_苏月秋_校服与画具",
+   1980,
+   1344
+  ],
+  [
+   "02_正侧背等比图",
+   1980,
+   1378
+  ],
+  [
+   "03_头发与五官",
+   1980,
+   1611
+  ],
+  [
+   "04_校服和细节",
+   1980,
+   1385
+  ],
+  [
+   "05_书包试背",
+   1980,
+   1415
+  ],
+  [
+   "06_书包与兔子",
+   1980,
+   1423
+  ],
+  [
+   "07_画夹与速写纸",
+   1980,
+   1259
+  ],
+  [
+   "08_水彩盒与开合",
+   1980,
+   1272
+  ],
+  [
+   "09_面部光向",
+   1980,
+   1552
+  ],
+  [
+   "10_整身三视图对照",
+   1980,
+   931
+  ],
+  [
+   "11_头部三视图对照",
+   1980,
+   787
+  ],
+  [
+   "12_校服三视图对照",
+   1980,
+   887
+  ],
+  [
+   "13_书包三视图对照",
+   1980,
+   751
+  ],
+  [
+   "14_画夹三视图对照",
+   1980,
+   838
+  ],
+  [
+   "15_水彩盒三视图对照",
+   1980,
+   648
+  ],
+  [
+   "16_头部低模高模与修复",
+   1980,
+   1611
+  ],
+  [
+   "17_书包低模高模与修复",
+   1980,
+   1611
+  ],
+  [
+   "18_校服和画具修复前后",
+   1980,
+   1187
+  ],
+  [
+   "19_四边面布线",
+   1980,
+   1449
+  ],
+  [
+   "20_分层贴图试改",
+   1980,
+   1311
+  ],
+  [
+   "21_耳廓与后发间距",
+   1980,
+   1393
+  ],
+  [
+   "22_衬衣领座与肩背分层",
+   1980,
+   1423
+  ],
+  [
+   "23_自然垂发与高模轮廓",
+   1980,
+   1507
+  ]
+ ],
+ "hair_and_contacts": {
+  "head": {
+   "natural": {
+    "view": {
+     "view": "head",
+     "compare": "high",
+     "visible": 50,
+     "q": 48669,
+     "picked": 0,
+     "name": "",
+     "actualWidth": 1130,
+     "actualHeight": 602,
+     "light": 29,
+     "angle": [
+      90,
+      0
+     ],
+     "span": 0.5378154563903809,
+     "mode": 0,
+     "wire": false,
+     "error": 0
+    },
+    "locks": [
+     [
+      "03 | 垂发.L",
+      1036956,
+      "长鬓发.L"
+     ],
+     [
+      "03 | 垂发.R",
+      1060500,
+      "长鬓发.R"
+     ]
+    ],
+    "raster": [
+     {
+      "padding": [
+       117,
+       41,
+       121,
+       41
+      ],
+      "covered": 88654,
+      "colored": 88433,
+      "hash": 1836589671
+     },
+     {
+      "padding": [
+       123,
+       41,
+       123,
+       41
+      ],
+      "covered": 89786,
+      "colored": 89669,
+      "hash": 3691161371
+     }
+    ],
+    "camera": [
+     [
+      0.00391777604818344,
+      -0.014308668673038483,
+      1.3681429624557495
+     ],
+     90,
+     0,
+     0.5378154563903809
+    ]
+   },
+   "fitted": {
+    "view": {
+     "view": "head",
+     "compare": "high",
+     "visible": 50,
+     "q": 48669,
+     "picked": 0,
+     "name": "",
+     "actualWidth": 1130,
+     "actualHeight": 602,
+     "light": 29,
+     "angle": [
+      90,
+      0
+     ],
+     "span": 0.5378154563903809,
+     "mode": 0,
+     "wire": false,
+     "error": 0
+    },
+    "locks": [
+     [
+      "03 | 长鬓发.L",
+      178722,
+      "长鬓发.L"
+     ],
+     [
+      "03 | 长鬓发.R",
+      202266,
+      "长鬓发.R"
+     ]
+    ],
+    "raster": [
+     {
+      "padding": [
+       117,
+       41,
+       121,
+       41
+      ],
+      "covered": 88654,
+      "colored": 88433,
+      "hash": 1836589671
+     },
+     {
+      "padding": [
+       105,
+       34,
+       123,
+       41
+      ],
+      "covered": 91048,
+      "colored": 90895,
+      "hash": 3298643328
+     }
+    ],
+    "camera": [
+     [
+      0.00391777604818344,
+      -0.014308668673038483,
+      1.3681429624557495
+     ],
+     90,
+     0,
+     0.5378154563903809
+    ]
+   },
+   "restored": true
+  },
+  "head_lines": {
+   "n": 7384,
+   "left": 0,
+   "red": 6186,
+   "cyan": 0,
+   "pixelBounds": [
+    701,
+    42,
+    987,
+    299
+   ],
+   "maxDifference": 0,
+   "mode": 0,
+   "visible": 50,
+   "pairs": 83,
+   "selection": "*"
+  },
+  "ear": {
+   "n": 251,
+   "left": 0,
+   "red": 0,
+   "cyan": 77,
+   "pixelBounds": [
+    838,
+    265,
+    856,
+    291
+   ],
+   "maxDifference": 0,
+   "mode": 1,
+   "visible": 2,
+   "pairs": 1,
+   "selection": "g左耳外缘与后发"
+  },
+  "wear": {
+   "n": 11766,
+   "left": 2314,
+   "red": 10037,
+   "cyan": 0,
+   "pixelBounds": [
+    448,
+    30,
+    697,
+    572
+   ],
+   "maxDifference": 0,
+   "mode": 0,
+   "visible": 128,
+   "pairs": 213,
+   "selection": "*"
+  },
+  "strap": {
+   "n": 227,
+   "left": 114,
+   "red": 0,
+   "cyan": 77,
+   "pixelBounds": [
+    552,
+    309,
+    577,
+    323
+   ],
+   "maxDifference": 0,
+   "mode": 1,
+   "visible": 2,
+   "pairs": 1,
+   "selection": "g贴肩衬带右与开衫"
+  },
+  "case": {
+   "n": 11735,
+   "left": 5615,
+   "red": 8684,
+   "cyan": 0,
+   "pixelBounds": [
+    292,
+    84,
+    849,
+    503
+   ],
+   "maxDifference": 0,
+   "mode": 0,
+   "visible": 49,
+   "pairs": 27,
+   "selection": "*"
+  },
+  "lid_traces": [
+   {
+    "angle": 123.96,
+    "error_m": 0.0,
+    "overlay": {
+     "n": 2564,
+     "left": 1537,
+     "red": 1870,
+     "cyan": 0,
+     "pixelBounds": [
+      291,
+      84,
+      778,
+      331
+     ],
+     "maxDifference": 0,
+     "mode": 0,
+     "visible": 49,
+     "pairs": 1,
+     "selection": "c159_160"
+    }
+   },
+   {
+    "angle": 0.0,
+    "error_m": 1.3877787807814457e-17,
+    "overlay": {
+     "n": 3683,
+     "left": 1841,
+     "red": 2694,
+     "cyan": 0,
+     "pixelBounds": [
+      153,
+      103,
+      976,
+      417
+     ],
+     "maxDifference": 0,
+     "mode": 0,
+     "visible": 49,
+     "pairs": 1,
+     "selection": "c159_160"
+    }
+   },
+   {
+    "angle": 180.0,
+    "error_m": 1.3877787807814457e-17,
+    "overlay": {
+     "n": 2739,
+     "left": 1709,
+     "red": 2005,
+     "cyan": 0,
+     "pixelBounds": [
+      226,
+      95,
+      831,
+      327
+     ],
+     "maxDifference": 0,
+     "mode": 0,
+     "visible": 49,
+     "pairs": 1,
+     "selection": "c159_160"
+    }
+   }
+  ]
+ },
+ "consoleErrors": [],
+ "externalRequests": []
+}

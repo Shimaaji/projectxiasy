@@ -1,0 +1,79 @@
+{
+ "01_脸与颈_BaseColor.psd": {
+  "resolution": [
+   2048,
+   2048
+  ],
+  "format": "JPEG",
+  "color": "sRGB",
+  "linear_samples": 16777216,
+  "difference": 0,
+  "max_abs_linear_delta": 0.0
+ },
+ "02_眼睛与眉睫_BaseColor.psd": {
+  "resolution": [
+   2048,
+   2048
+  ],
+  "format": "JPEG",
+  "color": "sRGB",
+  "linear_samples": 16777216,
+  "difference": 0,
+  "max_abs_linear_delta": 0.0
+ },
+ "03_发型与雪花_BaseColor.psd": {
+  "resolution": [
+   4096,
+   4096
+  ],
+  "format": "JPEG",
+  "color": "sRGB",
+  "linear_samples": 67108864,
+  "difference": 0,
+  "max_abs_linear_delta": 0.0
+ },
+ "04_高马尾_BaseColor.psd": {
+  "resolution": [
+   2048,
+   2048
+  ],
+  "format": "JPEG",
+  "color": "sRGB",
+  "linear_samples": 16777216,
+  "difference": 0,
+  "max_abs_linear_delta": 0.0
+ },
+ "04B_原马尾对照_BaseColor.psd": {
+  "resolution": [
+   2048,
+   2048
+  ],
+  "format": "JPEG",
+  "color": "sRGB",
+  "linear_samples": 16777216,
+  "difference": 0,
+  "max_abs_linear_delta": 0.0
+ },
+ "05_校服_BaseColor.psd": {
+  "resolution": [
+   4096,
+   4096
+  ],
+  "format": "JPEG",
+  "color": "sRGB",
+  "linear_samples": 67108864,
+  "difference": 0,
+  "max_abs_linear_delta": 0.0
+ },
+ "06_手腿与鞋袜_BaseColor.psd": {
+  "resolution": [
+   2048,
+   2048
+  ],
+  "format": "JPEG",
+  "color": "sRGB",
+  "linear_samples": 16777216,
+  "difference": 0,
+  "max_abs_linear_delta": 0.0
+ }
+}

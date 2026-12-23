@@ -1,0 +1,1620 @@
+{
+ "A": {
+  "file": "顾安涯_H_绑定母版_A-Pose.blend",
+  "sha256": "473df97be031913f6a5a8a286478edc89bc39e618a3a1807603c9dfef71bf120",
+  "version": "5.3.1",
+  "standalone": true,
+  "engine": "CYCLES",
+  "camera": "H 10 · A 姿正面",
+  "fps": 30.0,
+  "bones": 249,
+  "deforming": 240,
+  "action": null,
+  "channels": {
+   "轻眨眼": 0.0,
+   "眉梢": 1.0,
+   "笑意": 1.0,
+   "微露齿": 1.0,
+   "长发实时": true,
+   "服装实时": true,
+   "后发摆幅": 1.0,
+   "耳前摆幅": 1.0,
+   "裙褶摆幅": 1.0,
+   "下摆摆幅": 1.0
+  },
+  "actions": {
+   "H 01 · 抬手与浅笑": {
+    "curves": 1346,
+    "frame_range": [
+     1.0,
+     137.0
+    ]
+   },
+   "H 02 · 转身与回摆": {
+    "curves": 1346,
+    "frame_range": [
+     1.0,
+     145.0
+    ]
+   },
+   "源 01 · 抬手与浅笑": {
+    "curves": 788,
+    "frame_range": [
+     1.0,
+     137.0
+    ]
+   },
+   "源 02 · 转身与回摆": {
+    "curves": 788,
+    "frame_range": [
+     1.0,
+     145.0
+    ]
+   }
+  },
+  "texts": [
+   "00  顾安涯 · 先看这里",
+   "01  动作与物理",
+   "02  将衣发写入动作副本.py",
+   "03  匹配所选手脚的 IK.py"
+  ],
+  "libraries": 0,
+  "images": {
+   "参考 · 正面设定图": {
+    "file": "顾安涯_全身A-Pose_正面.png",
+    "sha256": "d4a67a59a67b78231d13d5d35c63f75c8e20aad39a82b656fa28c747fc1ff61e",
+    "match": true,
+    "unpackedPathAvailable": false
+   },
+   "参考 · 顾安涯校服立绘": {
+    "file": "顾安涯（校服）.png",
+    "sha256": "8dc462605b14459219d64209e84b009ed9429db868e28cc2914aef06eabf7ade",
+    "match": true,
+    "unpackedPathAvailable": false
+   },
+   "顾安涯 · A_面部与颈部": {
+    "file": "A_面部与颈部.png",
+    "sha256": "b61aedc9909a47bde79d5363cff9d62a6e78decc2d44e9874c0dce1e54788aae",
+    "match": true,
+    "unpackedPathAvailable": false
+   },
+   "顾安涯 · B_眉眼与表情": {
+    "file": "B_眉眼与表情.png",
+    "sha256": "79632c76655bd34a42315a45b1f931575e3c58bbdad21a2a57ac4f541a4bf6d1",
+    "match": true,
+    "unpackedPathAvailable": false
+   },
+   "顾安涯 · C_发色": {
+    "file": "C_发色.png",
+    "sha256": "6e1d9e74bbdf47d1012b15952bbd78d4b0de5d5123b23f85568ce8ffaaf8d2e3",
+    "match": true,
+    "unpackedPathAvailable": false
+   },
+   "顾安涯 · D_制服上装": {
+    "file": "D_制服上装.png",
+    "sha256": "1ebc14488836044581e97f2e62b03ef48357f0673b38dc597018301c5b0cb6ca",
+    "match": true,
+    "unpackedPathAvailable": false
+   },
+   "顾安涯 · E_百褶裙": {
+    "file": "E_百褶裙.png",
+    "sha256": "777e10d77729ca79b6a7fa8869e29db60359be55fa303c3a2884f0ed9bf2a812",
+    "match": true,
+    "unpackedPathAvailable": false
+   },
+   "顾安涯 · F_手足与肤色": {
+    "file": "F_手足与肤色.png",
+    "sha256": "d3a9f207a6f8cf33c94358a058e7895abbe88d8629879f3461095f3bfef798c4",
+    "match": true,
+    "unpackedPathAvailable": false
+   },
+   "顾安涯 · G_乐福鞋": {
+    "file": "G_乐福鞋.png",
+    "sha256": "572e309f992d6e2641e273cfd9c7a9f2a9c7a17929dfa3dc79092f15381f28b4",
+    "match": true,
+    "unpackedPathAvailable": false
+   },
+   "顾安涯 · H_校徽与配件": {
+    "file": "H_校徽与配件.png",
+    "sha256": "3388ace5ecc558173db2e0a66ca96bc3dabcfd7c7948390bcb781c5c349896b9",
+    "match": true,
+    "unpackedPathAvailable": false
+   },
+   "顾安涯 · I_面部光影": {
+    "file": "I_面部光影.png",
+    "sha256": "1414e375f11fc78510647392d8518184dc867c831dc6369c79112a5af9e79d18",
+    "match": true,
+    "unpackedPathAvailable": false
+   },
+   "顾安涯 · J_顺发笔触": {
+    "file": "J_顺发笔触.png",
+    "sha256": "444642313501be7f25af2d8755c247dbde6b13d5bcc42d4b41e62af55eebcad0",
+    "match": true,
+    "unpackedPathAvailable": false
+   },
+   "顾安涯 · K_虹膜下光": {
+    "file": "K_虹膜下光.png",
+    "sha256": "dd674fedd918b9cf45c59a7a07b90ac96188240828a9d18de5da51ec3a3fd54f",
+    "match": true,
+    "unpackedPathAvailable": false
+   },
+   "顾安涯 · L_袖山与肘褶": {
+    "file": "L_袖山与肘褶.png",
+    "sha256": "00a266450a9921e10e079de687b36350ec11b4dd7f66a21bf9f1a17502cc1387",
+    "match": true,
+    "unpackedPathAvailable": false
+   },
+   "顾安涯 · M_制服明暗": {
+    "file": "M_制服明暗.png",
+    "sha256": "5018dbd1074a64b28ff1251f5024edfc6719140f2158de0abe9b9396b4be558d",
+    "match": true,
+    "unpackedPathAvailable": false
+   },
+   "顾安涯 · N_发光笔触遮罩": {
+    "file": "N_发光笔触遮罩.png",
+    "sha256": "57077b1e82d8b79525bddcc8c8631359e681081a53489cad1211453ec1b79ff9",
+    "match": true,
+    "unpackedPathAvailable": false
+   },
+   "顾安涯 · O_发内挑染": {
+    "file": "O_发内挑染.png",
+    "sha256": "2e4c45ef88d11b7355af306d8a211bfe866dc0fdf03313ccd7a40f22716c36d0",
+    "match": true,
+    "unpackedPathAvailable": false
+   },
+   "顾安涯 · P_白棉短袜": {
+    "file": "P_白棉短袜.png",
+    "sha256": "1adb237b1a78e7bfb4984dfba5406eeaaabc1ab04ae9766e562c52a4ba65811a",
+    "match": true,
+    "unpackedPathAvailable": false
+   },
+   "顾安涯 · Q_麦穗与贝母": {
+    "file": "Q_麦穗与贝母.png",
+    "sha256": "f230191178abe863c55f023e6c7eaa1ffe3f85d7b9a056d60a98e1d022c81634",
+    "match": true,
+    "unpackedPathAvailable": false
+   }
+  },
+  "objects": 115,
+  "vertices": 309545,
+  "quads": 307643,
+  "triangles": 615286,
+  "uv_layers": 172,
+  "point_attributes": 629,
+  "changed_vs_unbound": [],
+  "missing": [],
+  "keys": {
+   "01 头型与颈部": [
+    "眨眼 · 睑缘"
+   ],
+   "05 西装与衬衫领": [
+    "袖下让位.L",
+    "肘弯厚度.L",
+    "袖肘收褶.L",
+    "袖下让位.R",
+    "肘弯厚度.R",
+    "袖肘收褶.R",
+    "腋下展平.L"
+   ],
+   "06 百褶裙 · 18 道": [
+    "前侧抬褶.L",
+    "后褶抬起.L",
+    "两侧让开.L",
+    "前侧抬褶.R",
+    "后褶抬起.R",
+    "两侧让开.R"
+   ],
+   "15 微笑": [
+    "合唇",
+    "收起笑意",
+    "合唇联动",
+    "露齿 · 唇弧过渡"
+   ],
+   "16 虹膜.L": [
+    "眨眼 · 睑缘"
+   ],
+   "16 虹膜.R": [
+    "眨眼 · 睑缘"
+   ],
+   "17 上眼线.L": [
+    "眨眼 · 睑缘"
+   ],
+   "17 上眼线.R": [
+    "眨眼 · 睑缘"
+   ],
+   "17 上睑褶.L": [
+    "眨眼 · 睑缘"
+   ],
+   "17 上睑褶.R": [
+    "眨眼 · 睑缘"
+   ],
+   "17 眼尾.L": [
+    "眨眼 · 睑缘"
+   ],
+   "17 眼尾.R": [
+    "眨眼 · 睑缘"
+   ],
+   "17 睫羽.L": [
+    "眨眼 · 睑缘"
+   ],
+   "17 睫羽.R": [
+    "眨眼 · 睑缘"
+   ],
+   "18 下眼线.L": [
+    "眨眼 · 睑缘"
+   ],
+   "18 下眼线.R": [
+    "眨眼 · 睑缘"
+   ],
+   "18 下睫 1.L": [
+    "眨眼 · 睑缘"
+   ],
+   "18 下睫 1.R": [
+    "眨眼 · 睑缘"
+   ],
+   "18 下睫 2.L": [
+    "眨眼 · 睑缘"
+   ],
+   "18 下睫 2.R": [
+    "眨眼 · 睑缘"
+   ],
+   "18 下睫 3.L": [
+    "眨眼 · 睑缘"
+   ],
+   "18 下睫 3.R": [
+    "眨眼 · 睑缘"
+   ],
+   "18 下睫 4.L": [
+    "眨眼 · 睑缘"
+   ],
+   "18 下睫 4.R": [
+    "眨眼 · 睑缘"
+   ],
+   "19 眉.L": [
+    "放松眉梢"
+   ],
+   "19 眉.R": [
+    "放松眉梢"
+   ],
+   "21 后发 00": [
+    "背部 · 让位",
+    "袖后 · 托发.L",
+    "袖后 · 托发.R"
+   ],
+   "21 后发 01.L": [
+    "背部 · 让位",
+    "袖后 · 托发.L"
+   ],
+   "21 后发 01.R": [
+    "背部 · 让位",
+    "袖后 · 托发.R"
+   ],
+   "21 后发 02.L": [
+    "背部 · 让位",
+    "袖后 · 托发.L"
+   ],
+   "21 后发 02.R": [
+    "背部 · 让位",
+    "袖后 · 托发.R"
+   ],
+   "21 后发 03.L": [
+    "背部 · 让位",
+    "袖后 · 托发.L"
+   ],
+   "21 后发 03.R": [
+    "背部 · 让位",
+    "袖后 · 托发.R"
+   ],
+   "21 后发 04.L": [
+    "背部 · 让位",
+    "袖后 · 托发.L"
+   ],
+   "21 后发 04.R": [
+    "背部 · 让位",
+    "袖后 · 托发.R"
+   ],
+   "21 后发 05.L": [
+    "背部 · 让位",
+    "袖后 · 托发.L"
+   ],
+   "21 后发 05.R": [
+    "背部 · 让位",
+    "袖后 · 托发.R"
+   ],
+   "21 后发 06.L": [
+    "背部 · 让位",
+    "袖后 · 托发.L"
+   ],
+   "21 后发 06.R": [
+    "背部 · 让位",
+    "袖后 · 托发.R"
+   ],
+   "25 外弧细束.L": [
+    "转头 · 分层",
+    "背部 · 让位",
+    "袖后 · 托发.L"
+   ],
+   "25 外弧细束.R": [
+    "背部 · 让位",
+    "袖后 · 托发.R"
+   ],
+   "25 风丝.L": [
+    "袖后 · 托发.L"
+   ],
+   "25 风丝.R": [
+    "袖后 · 托发.R"
+   ],
+   "27 中束偏右": [
+    "转头 · 分层",
+    "背部 · 让位",
+    "袖后 · 托发.R"
+   ],
+   "27 右侧分梢": [
+    "背部 · 让位",
+    "袖后 · 托发.R"
+   ],
+   "27 右侧小束": [
+    "背部 · 让位",
+    "袖后 · 托发.R"
+   ],
+   "27 左侧内梢": [
+    "背部 · 让位",
+    "袖后 · 托发.L"
+   ],
+   "27 左侧外梢": [
+    "转头 · 分层",
+    "背部 · 让位",
+    "袖后 · 托发.L"
+   ],
+   "28 枕下内层.L": [
+    "转头 · 分层",
+    "背部 · 让位",
+    "袖后 · 托发.L"
+   ],
+   "28 枕下内层.R": [
+    "背部 · 让位",
+    "袖后 · 托发.R"
+   ],
+   "28 耳后内层.L": [
+    "背部 · 让位",
+    "袖后 · 托发.L"
+   ],
+   "28 耳后内层.R": [
+    "背部 · 让位",
+    "袖后 · 托发.R"
+   ]
+  },
+  "weight_histogram": {
+   "1": 172841,
+   "2": 64998,
+   "3": 23931,
+   "4": 47775
+  },
+  "max_sum_error": 4.842877388000488e-08,
+  "bones_unused": [],
+  "drivers": 495,
+  "bad_drivers": [],
+  "expressions_requiring_python": [],
+  "zero_frame_mm": 0.00016875194986024685,
+  "rest_vs_zero_mm": 0.0,
+  "same_render": {
+   "width": 486,
+   "height": 864,
+   "max_error": 0,
+   "unequal_pixels": 0
+  },
+  "frame": 1
+ },
+ "P": {
+  "file": "顾安涯_H_原画托腮.blend",
+  "sha256": "9932f9ae87b9e1c584ba60c62bfe707d6f3917aaf61e15b848086c2305303652",
+  "version": "5.3.1",
+  "standalone": true,
+  "engine": "CYCLES",
+  "camera": "H 01 · 原画正面",
+  "fps": 30.0,
+  "bones": 249,
+  "deforming": 240,
+  "action": null,
+  "channels": {
+   "轻眨眼": 0.0,
+   "眉梢": 1.0,
+   "笑意": 1.0,
+   "微露齿": 1.0,
+   "长发实时": true,
+   "服装实时": true,
+   "后发摆幅": 1.0,
+   "耳前摆幅": 1.0,
+   "裙褶摆幅": 1.0,
+   "下摆摆幅": 1.0
+  },
+  "actions": {
+   "H 01 · 抬手与浅笑": {
+    "curves": 1346,
+    "frame_range": [
+     1.0,
+     137.0
+    ]
+   },
+   "H 02 · 转身与回摆": {
+    "curves": 1346,
+    "frame_range": [
+     1.0,
+     145.0
+    ]
+   },
+   "源 01 · 抬手与浅笑": {
+    "curves": 788,
+    "frame_range": [
+     1.0,
+     137.0
+    ]
+   },
+   "源 02 · 转身与回摆": {
+    "curves": 788,
+    "frame_range": [
+     1.0,
+     145.0
+    ]
+   }
+  },
+  "texts": [
+   "00  顾安涯 · 先看这里",
+   "01  动作与物理",
+   "02  将衣发写入动作副本.py",
+   "03  匹配所选手脚的 IK.py"
+  ],
+  "libraries": 0,
+  "images": {
+   "参考 · 正面设定图": {
+    "file": "顾安涯_全身A-Pose_正面.png",
+    "sha256": "d4a67a59a67b78231d13d5d35c63f75c8e20aad39a82b656fa28c747fc1ff61e",
+    "match": true,
+    "unpackedPathAvailable": false
+   },
+   "参考 · 顾安涯校服立绘": {
+    "file": "顾安涯（校服）.png",
+    "sha256": "8dc462605b14459219d64209e84b009ed9429db868e28cc2914aef06eabf7ade",
+    "match": true,
+    "unpackedPathAvailable": false
+   },
+   "顾安涯 · A_面部与颈部": {
+    "file": "A_面部与颈部.png",
+    "sha256": "b61aedc9909a47bde79d5363cff9d62a6e78decc2d44e9874c0dce1e54788aae",
+    "match": true,
+    "unpackedPathAvailable": false
+   },
+   "顾安涯 · B_眉眼与表情": {
+    "file": "B_眉眼与表情.png",
+    "sha256": "79632c76655bd34a42315a45b1f931575e3c58bbdad21a2a57ac4f541a4bf6d1",
+    "match": true,
+    "unpackedPathAvailable": false
+   },
+   "顾安涯 · C_发色": {
+    "file": "C_发色.png",
+    "sha256": "6e1d9e74bbdf47d1012b15952bbd78d4b0de5d5123b23f85568ce8ffaaf8d2e3",
+    "match": true,
+    "unpackedPathAvailable": false
+   },
+   "顾安涯 · D_制服上装": {
+    "file": "D_制服上装.png",
+    "sha256": "1ebc14488836044581e97f2e62b03ef48357f0673b38dc597018301c5b0cb6ca",
+    "match": true,
+    "unpackedPathAvailable": false
+   },
+   "顾安涯 · E_百褶裙": {
+    "file": "E_百褶裙.png",
+    "sha256": "777e10d77729ca79b6a7fa8869e29db60359be55fa303c3a2884f0ed9bf2a812",
+    "match": true,
+    "unpackedPathAvailable": false
+   },
+   "顾安涯 · F_手足与肤色": {
+    "file": "F_手足与肤色.png",
+    "sha256": "d3a9f207a6f8cf33c94358a058e7895abbe88d8629879f3461095f3bfef798c4",
+    "match": true,
+    "unpackedPathAvailable": false
+   },
+   "顾安涯 · G_乐福鞋": {
+    "file": "G_乐福鞋.png",
+    "sha256": "572e309f992d6e2641e273cfd9c7a9f2a9c7a17929dfa3dc79092f15381f28b4",
+    "match": true,
+    "unpackedPathAvailable": false
+   },
+   "顾安涯 · H_校徽与配件": {
+    "file": "H_校徽与配件.png",
+    "sha256": "3388ace5ecc558173db2e0a66ca96bc3dabcfd7c7948390bcb781c5c349896b9",
+    "match": true,
+    "unpackedPathAvailable": false
+   },
+   "顾安涯 · I_面部光影": {
+    "file": "I_面部光影.png",
+    "sha256": "1414e375f11fc78510647392d8518184dc867c831dc6369c79112a5af9e79d18",
+    "match": true,
+    "unpackedPathAvailable": false
+   },
+   "顾安涯 · J_顺发笔触": {
+    "file": "J_顺发笔触.png",
+    "sha256": "444642313501be7f25af2d8755c247dbde6b13d5bcc42d4b41e62af55eebcad0",
+    "match": true,
+    "unpackedPathAvailable": false
+   },
+   "顾安涯 · K_虹膜下光": {
+    "file": "K_虹膜下光.png",
+    "sha256": "dd674fedd918b9cf45c59a7a07b90ac96188240828a9d18de5da51ec3a3fd54f",
+    "match": true,
+    "unpackedPathAvailable": false
+   },
+   "顾安涯 · L_袖山与肘褶": {
+    "file": "L_袖山与肘褶.png",
+    "sha256": "00a266450a9921e10e079de687b36350ec11b4dd7f66a21bf9f1a17502cc1387",
+    "match": true,
+    "unpackedPathAvailable": false
+   },
+   "顾安涯 · M_制服明暗": {
+    "file": "M_制服明暗.png",
+    "sha256": "5018dbd1074a64b28ff1251f5024edfc6719140f2158de0abe9b9396b4be558d",
+    "match": true,
+    "unpackedPathAvailable": false
+   },
+   "顾安涯 · N_发光笔触遮罩": {
+    "file": "N_发光笔触遮罩.png",
+    "sha256": "57077b1e82d8b79525bddcc8c8631359e681081a53489cad1211453ec1b79ff9",
+    "match": true,
+    "unpackedPathAvailable": false
+   },
+   "顾安涯 · O_发内挑染": {
+    "file": "O_发内挑染.png",
+    "sha256": "2e4c45ef88d11b7355af306d8a211bfe866dc0fdf03313ccd7a40f22716c36d0",
+    "match": true,
+    "unpackedPathAvailable": false
+   },
+   "顾安涯 · P_白棉短袜": {
+    "file": "P_白棉短袜.png",
+    "sha256": "1adb237b1a78e7bfb4984dfba5406eeaaabc1ab04ae9766e562c52a4ba65811a",
+    "match": true,
+    "unpackedPathAvailable": false
+   },
+   "顾安涯 · Q_麦穗与贝母": {
+    "file": "Q_麦穗与贝母.png",
+    "sha256": "f230191178abe863c55f023e6c7eaa1ffe3f85d7b9a056d60a98e1d022c81634",
+    "match": true,
+    "unpackedPathAvailable": false
+   }
+  },
+  "objects": 115,
+  "vertices": 309545,
+  "quads": 307643,
+  "triangles": 615286,
+  "uv_layers": 172,
+  "point_attributes": 629,
+  "changed_vs_unbound": [],
+  "missing": [],
+  "keys": {
+   "01 头型与颈部": [
+    "眨眼 · 睑缘"
+   ],
+   "05 西装与衬衫领": [
+    "袖下让位.L",
+    "肘弯厚度.L",
+    "袖肘收褶.L",
+    "袖下让位.R",
+    "肘弯厚度.R",
+    "袖肘收褶.R",
+    "腋下展平.L"
+   ],
+   "06 百褶裙 · 18 道": [
+    "前侧抬褶.L",
+    "后褶抬起.L",
+    "两侧让开.L",
+    "前侧抬褶.R",
+    "后褶抬起.R",
+    "两侧让开.R"
+   ],
+   "15 微笑": [
+    "合唇",
+    "收起笑意",
+    "合唇联动",
+    "露齿 · 唇弧过渡"
+   ],
+   "16 虹膜.L": [
+    "眨眼 · 睑缘"
+   ],
+   "16 虹膜.R": [
+    "眨眼 · 睑缘"
+   ],
+   "17 上眼线.L": [
+    "眨眼 · 睑缘"
+   ],
+   "17 上眼线.R": [
+    "眨眼 · 睑缘"
+   ],
+   "17 上睑褶.L": [
+    "眨眼 · 睑缘"
+   ],
+   "17 上睑褶.R": [
+    "眨眼 · 睑缘"
+   ],
+   "17 眼尾.L": [
+    "眨眼 · 睑缘"
+   ],
+   "17 眼尾.R": [
+    "眨眼 · 睑缘"
+   ],
+   "17 睫羽.L": [
+    "眨眼 · 睑缘"
+   ],
+   "17 睫羽.R": [
+    "眨眼 · 睑缘"
+   ],
+   "18 下眼线.L": [
+    "眨眼 · 睑缘"
+   ],
+   "18 下眼线.R": [
+    "眨眼 · 睑缘"
+   ],
+   "18 下睫 1.L": [
+    "眨眼 · 睑缘"
+   ],
+   "18 下睫 1.R": [
+    "眨眼 · 睑缘"
+   ],
+   "18 下睫 2.L": [
+    "眨眼 · 睑缘"
+   ],
+   "18 下睫 2.R": [
+    "眨眼 · 睑缘"
+   ],
+   "18 下睫 3.L": [
+    "眨眼 · 睑缘"
+   ],
+   "18 下睫 3.R": [
+    "眨眼 · 睑缘"
+   ],
+   "18 下睫 4.L": [
+    "眨眼 · 睑缘"
+   ],
+   "18 下睫 4.R": [
+    "眨眼 · 睑缘"
+   ],
+   "19 眉.L": [
+    "放松眉梢"
+   ],
+   "19 眉.R": [
+    "放松眉梢"
+   ],
+   "21 后发 00": [
+    "背部 · 让位",
+    "袖后 · 托发.L",
+    "袖后 · 托发.R"
+   ],
+   "21 后发 01.L": [
+    "背部 · 让位",
+    "袖后 · 托发.L"
+   ],
+   "21 后发 01.R": [
+    "背部 · 让位",
+    "袖后 · 托发.R"
+   ],
+   "21 后发 02.L": [
+    "背部 · 让位",
+    "袖后 · 托发.L"
+   ],
+   "21 后发 02.R": [
+    "背部 · 让位",
+    "袖后 · 托发.R"
+   ],
+   "21 后发 03.L": [
+    "背部 · 让位",
+    "袖后 · 托发.L"
+   ],
+   "21 后发 03.R": [
+    "背部 · 让位",
+    "袖后 · 托发.R"
+   ],
+   "21 后发 04.L": [
+    "背部 · 让位",
+    "袖后 · 托发.L"
+   ],
+   "21 后发 04.R": [
+    "背部 · 让位",
+    "袖后 · 托发.R"
+   ],
+   "21 后发 05.L": [
+    "背部 · 让位",
+    "袖后 · 托发.L"
+   ],
+   "21 后发 05.R": [
+    "背部 · 让位",
+    "袖后 · 托发.R"
+   ],
+   "21 后发 06.L": [
+    "背部 · 让位",
+    "袖后 · 托发.L"
+   ],
+   "21 后发 06.R": [
+    "背部 · 让位",
+    "袖后 · 托发.R"
+   ],
+   "25 外弧细束.L": [
+    "转头 · 分层",
+    "背部 · 让位",
+    "袖后 · 托发.L"
+   ],
+   "25 外弧细束.R": [
+    "背部 · 让位",
+    "袖后 · 托发.R"
+   ],
+   "25 风丝.L": [
+    "袖后 · 托发.L"
+   ],
+   "25 风丝.R": [
+    "袖后 · 托发.R"
+   ],
+   "27 中束偏右": [
+    "转头 · 分层",
+    "背部 · 让位",
+    "袖后 · 托发.R"
+   ],
+   "27 右侧分梢": [
+    "背部 · 让位",
+    "袖后 · 托发.R"
+   ],
+   "27 右侧小束": [
+    "背部 · 让位",
+    "袖后 · 托发.R"
+   ],
+   "27 左侧内梢": [
+    "背部 · 让位",
+    "袖后 · 托发.L"
+   ],
+   "27 左侧外梢": [
+    "转头 · 分层",
+    "背部 · 让位",
+    "袖后 · 托发.L"
+   ],
+   "28 枕下内层.L": [
+    "转头 · 分层",
+    "背部 · 让位",
+    "袖后 · 托发.L"
+   ],
+   "28 枕下内层.R": [
+    "背部 · 让位",
+    "袖后 · 托发.R"
+   ],
+   "28 耳后内层.L": [
+    "背部 · 让位",
+    "袖后 · 托发.L"
+   ],
+   "28 耳后内层.R": [
+    "背部 · 让位",
+    "袖后 · 托发.R"
+   ]
+  },
+  "weight_histogram": {
+   "1": 172841,
+   "2": 64998,
+   "3": 23931,
+   "4": 47775
+  },
+  "max_sum_error": 4.842877388000488e-08,
+  "bones_unused": [],
+  "drivers": 495,
+  "bad_drivers": [],
+  "expressions_requiring_python": [],
+  "same_render": {
+   "width": 486,
+   "height": 864,
+   "max_error": 0,
+   "unequal_pixels": 0
+  },
+  "frame": 1
+ },
+ "G": {
+  "file": "顾安涯_H_01_抬手与浅笑.blend",
+  "sha256": "9685ab2a66e59deae4f925d5fd3163ff93290a8ea675f1019e7a4060347d9ebd",
+  "version": "5.3.1",
+  "standalone": true,
+  "engine": "CYCLES",
+  "camera": "H 01 · 原画正面",
+  "fps": 30.0,
+  "bones": 249,
+  "deforming": 240,
+  "action": "H 01 · 抬手与浅笑",
+  "channels": {
+   "轻眨眼": 0.04500000178813934,
+   "眉梢": 0.25999999046325684,
+   "笑意": 0.14000000059604645,
+   "微露齿": 0.0,
+   "长发实时": false,
+   "服装实时": false,
+   "后发摆幅": 1.0,
+   "耳前摆幅": 1.0,
+   "裙褶摆幅": 1.0,
+   "下摆摆幅": 1.0
+  },
+  "actions": {
+   "H 01 · 抬手与浅笑": {
+    "curves": 1346,
+    "frame_range": [
+     1.0,
+     137.0
+    ]
+   },
+   "H 02 · 转身与回摆": {
+    "curves": 1346,
+    "frame_range": [
+     1.0,
+     145.0
+    ]
+   },
+   "源 01 · 抬手与浅笑": {
+    "curves": 788,
+    "frame_range": [
+     1.0,
+     137.0
+    ]
+   },
+   "源 02 · 转身与回摆": {
+    "curves": 788,
+    "frame_range": [
+     1.0,
+     145.0
+    ]
+   }
+  },
+  "texts": [
+   "00  顾安涯 · 先看这里",
+   "01  动作与物理",
+   "02  将衣发写入动作副本.py",
+   "03  匹配所选手脚的 IK.py"
+  ],
+  "libraries": 0,
+  "images": {
+   "参考 · 正面设定图": {
+    "file": "顾安涯_全身A-Pose_正面.png",
+    "sha256": "d4a67a59a67b78231d13d5d35c63f75c8e20aad39a82b656fa28c747fc1ff61e",
+    "match": true,
+    "unpackedPathAvailable": false
+   },
+   "参考 · 顾安涯校服立绘": {
+    "file": "顾安涯（校服）.png",
+    "sha256": "8dc462605b14459219d64209e84b009ed9429db868e28cc2914aef06eabf7ade",
+    "match": true,
+    "unpackedPathAvailable": false
+   },
+   "顾安涯 · A_面部与颈部": {
+    "file": "A_面部与颈部.png",
+    "sha256": "b61aedc9909a47bde79d5363cff9d62a6e78decc2d44e9874c0dce1e54788aae",
+    "match": true,
+    "unpackedPathAvailable": false
+   },
+   "顾安涯 · B_眉眼与表情": {
+    "file": "B_眉眼与表情.png",
+    "sha256": "79632c76655bd34a42315a45b1f931575e3c58bbdad21a2a57ac4f541a4bf6d1",
+    "match": true,
+    "unpackedPathAvailable": false
+   },
+   "顾安涯 · C_发色": {
+    "file": "C_发色.png",
+    "sha256": "6e1d9e74bbdf47d1012b15952bbd78d4b0de5d5123b23f85568ce8ffaaf8d2e3",
+    "match": true,
+    "unpackedPathAvailable": false
+   },
+   "顾安涯 · D_制服上装": {
+    "file": "D_制服上装.png",
+    "sha256": "1ebc14488836044581e97f2e62b03ef48357f0673b38dc597018301c5b0cb6ca",
+    "match": true,
+    "unpackedPathAvailable": false
+   },
+   "顾安涯 · E_百褶裙": {
+    "file": "E_百褶裙.png",
+    "sha256": "777e10d77729ca79b6a7fa8869e29db60359be55fa303c3a2884f0ed9bf2a812",
+    "match": true,
+    "unpackedPathAvailable": false
+   },
+   "顾安涯 · F_手足与肤色": {
+    "file": "F_手足与肤色.png",
+    "sha256": "d3a9f207a6f8cf33c94358a058e7895abbe88d8629879f3461095f3bfef798c4",
+    "match": true,
+    "unpackedPathAvailable": false
+   },
+   "顾安涯 · G_乐福鞋": {
+    "file": "G_乐福鞋.png",
+    "sha256": "572e309f992d6e2641e273cfd9c7a9f2a9c7a17929dfa3dc79092f15381f28b4",
+    "match": true,
+    "unpackedPathAvailable": false
+   },
+   "顾安涯 · H_校徽与配件": {
+    "file": "H_校徽与配件.png",
+    "sha256": "3388ace5ecc558173db2e0a66ca96bc3dabcfd7c7948390bcb781c5c349896b9",
+    "match": true,
+    "unpackedPathAvailable": false
+   },
+   "顾安涯 · I_面部光影": {
+    "file": "I_面部光影.png",
+    "sha256": "1414e375f11fc78510647392d8518184dc867c831dc6369c79112a5af9e79d18",
+    "match": true,
+    "unpackedPathAvailable": false
+   },
+   "顾安涯 · J_顺发笔触": {
+    "file": "J_顺发笔触.png",
+    "sha256": "444642313501be7f25af2d8755c247dbde6b13d5bcc42d4b41e62af55eebcad0",
+    "match": true,
+    "unpackedPathAvailable": false
+   },
+   "顾安涯 · K_虹膜下光": {
+    "file": "K_虹膜下光.png",
+    "sha256": "dd674fedd918b9cf45c59a7a07b90ac96188240828a9d18de5da51ec3a3fd54f",
+    "match": true,
+    "unpackedPathAvailable": false
+   },
+   "顾安涯 · L_袖山与肘褶": {
+    "file": "L_袖山与肘褶.png",
+    "sha256": "00a266450a9921e10e079de687b36350ec11b4dd7f66a21bf9f1a17502cc1387",
+    "match": true,
+    "unpackedPathAvailable": false
+   },
+   "顾安涯 · M_制服明暗": {
+    "file": "M_制服明暗.png",
+    "sha256": "5018dbd1074a64b28ff1251f5024edfc6719140f2158de0abe9b9396b4be558d",
+    "match": true,
+    "unpackedPathAvailable": false
+   },
+   "顾安涯 · N_发光笔触遮罩": {
+    "file": "N_发光笔触遮罩.png",
+    "sha256": "57077b1e82d8b79525bddcc8c8631359e681081a53489cad1211453ec1b79ff9",
+    "match": true,
+    "unpackedPathAvailable": false
+   },
+   "顾安涯 · O_发内挑染": {
+    "file": "O_发内挑染.png",
+    "sha256": "2e4c45ef88d11b7355af306d8a211bfe866dc0fdf03313ccd7a40f22716c36d0",
+    "match": true,
+    "unpackedPathAvailable": false
+   },
+   "顾安涯 · P_白棉短袜": {
+    "file": "P_白棉短袜.png",
+    "sha256": "1adb237b1a78e7bfb4984dfba5406eeaaabc1ab04ae9766e562c52a4ba65811a",
+    "match": true,
+    "unpackedPathAvailable": false
+   },
+   "顾安涯 · Q_麦穗与贝母": {
+    "file": "Q_麦穗与贝母.png",
+    "sha256": "f230191178abe863c55f023e6c7eaa1ffe3f85d7b9a056d60a98e1d022c81634",
+    "match": true,
+    "unpackedPathAvailable": false
+   }
+  },
+  "objects": 115,
+  "vertices": 309545,
+  "quads": 307643,
+  "triangles": 615286,
+  "uv_layers": 172,
+  "point_attributes": 629,
+  "changed_vs_unbound": [],
+  "missing": [],
+  "keys": {
+   "01 头型与颈部": [
+    "眨眼 · 睑缘"
+   ],
+   "05 西装与衬衫领": [
+    "袖下让位.L",
+    "肘弯厚度.L",
+    "袖肘收褶.L",
+    "袖下让位.R",
+    "肘弯厚度.R",
+    "袖肘收褶.R",
+    "腋下展平.L"
+   ],
+   "06 百褶裙 · 18 道": [
+    "前侧抬褶.L",
+    "后褶抬起.L",
+    "两侧让开.L",
+    "前侧抬褶.R",
+    "后褶抬起.R",
+    "两侧让开.R"
+   ],
+   "15 微笑": [
+    "合唇",
+    "收起笑意",
+    "合唇联动",
+    "露齿 · 唇弧过渡"
+   ],
+   "16 虹膜.L": [
+    "眨眼 · 睑缘"
+   ],
+   "16 虹膜.R": [
+    "眨眼 · 睑缘"
+   ],
+   "17 上眼线.L": [
+    "眨眼 · 睑缘"
+   ],
+   "17 上眼线.R": [
+    "眨眼 · 睑缘"
+   ],
+   "17 上睑褶.L": [
+    "眨眼 · 睑缘"
+   ],
+   "17 上睑褶.R": [
+    "眨眼 · 睑缘"
+   ],
+   "17 眼尾.L": [
+    "眨眼 · 睑缘"
+   ],
+   "17 眼尾.R": [
+    "眨眼 · 睑缘"
+   ],
+   "17 睫羽.L": [
+    "眨眼 · 睑缘"
+   ],
+   "17 睫羽.R": [
+    "眨眼 · 睑缘"
+   ],
+   "18 下眼线.L": [
+    "眨眼 · 睑缘"
+   ],
+   "18 下眼线.R": [
+    "眨眼 · 睑缘"
+   ],
+   "18 下睫 1.L": [
+    "眨眼 · 睑缘"
+   ],
+   "18 下睫 1.R": [
+    "眨眼 · 睑缘"
+   ],
+   "18 下睫 2.L": [
+    "眨眼 · 睑缘"
+   ],
+   "18 下睫 2.R": [
+    "眨眼 · 睑缘"
+   ],
+   "18 下睫 3.L": [
+    "眨眼 · 睑缘"
+   ],
+   "18 下睫 3.R": [
+    "眨眼 · 睑缘"
+   ],
+   "18 下睫 4.L": [
+    "眨眼 · 睑缘"
+   ],
+   "18 下睫 4.R": [
+    "眨眼 · 睑缘"
+   ],
+   "19 眉.L": [
+    "放松眉梢"
+   ],
+   "19 眉.R": [
+    "放松眉梢"
+   ],
+   "21 后发 00": [
+    "背部 · 让位",
+    "袖后 · 托发.L",
+    "袖后 · 托发.R"
+   ],
+   "21 后发 01.L": [
+    "背部 · 让位",
+    "袖后 · 托发.L"
+   ],
+   "21 后发 01.R": [
+    "背部 · 让位",
+    "袖后 · 托发.R"
+   ],
+   "21 后发 02.L": [
+    "背部 · 让位",
+    "袖后 · 托发.L"
+   ],
+   "21 后发 02.R": [
+    "背部 · 让位",
+    "袖后 · 托发.R"
+   ],
+   "21 后发 03.L": [
+    "背部 · 让位",
+    "袖后 · 托发.L"
+   ],
+   "21 后发 03.R": [
+    "背部 · 让位",
+    "袖后 · 托发.R"
+   ],
+   "21 后发 04.L": [
+    "背部 · 让位",
+    "袖后 · 托发.L"
+   ],
+   "21 后发 04.R": [
+    "背部 · 让位",
+    "袖后 · 托发.R"
+   ],
+   "21 后发 05.L": [
+    "背部 · 让位",
+    "袖后 · 托发.L"
+   ],
+   "21 后发 05.R": [
+    "背部 · 让位",
+    "袖后 · 托发.R"
+   ],
+   "21 后发 06.L": [
+    "背部 · 让位",
+    "袖后 · 托发.L"
+   ],
+   "21 后发 06.R": [
+    "背部 · 让位",
+    "袖后 · 托发.R"
+   ],
+   "25 外弧细束.L": [
+    "转头 · 分层",
+    "背部 · 让位",
+    "袖后 · 托发.L"
+   ],
+   "25 外弧细束.R": [
+    "背部 · 让位",
+    "袖后 · 托发.R"
+   ],
+   "25 风丝.L": [
+    "袖后 · 托发.L"
+   ],
+   "25 风丝.R": [
+    "袖后 · 托发.R"
+   ],
+   "27 中束偏右": [
+    "转头 · 分层",
+    "背部 · 让位",
+    "袖后 · 托发.R"
+   ],
+   "27 右侧分梢": [
+    "背部 · 让位",
+    "袖后 · 托发.R"
+   ],
+   "27 右侧小束": [
+    "背部 · 让位",
+    "袖后 · 托发.R"
+   ],
+   "27 左侧内梢": [
+    "背部 · 让位",
+    "袖后 · 托发.L"
+   ],
+   "27 左侧外梢": [
+    "转头 · 分层",
+    "背部 · 让位",
+    "袖后 · 托发.L"
+   ],
+   "28 枕下内层.L": [
+    "转头 · 分层",
+    "背部 · 让位",
+    "袖后 · 托发.L"
+   ],
+   "28 枕下内层.R": [
+    "背部 · 让位",
+    "袖后 · 托发.R"
+   ],
+   "28 耳后内层.L": [
+    "背部 · 让位",
+    "袖后 · 托发.L"
+   ],
+   "28 耳后内层.R": [
+    "背部 · 让位",
+    "袖后 · 托发.R"
+   ]
+  },
+  "weight_histogram": {
+   "1": 172841,
+   "2": 64998,
+   "3": 23931,
+   "4": 47775
+  },
+  "max_sum_error": 4.842877388000488e-08,
+  "bones_unused": [],
+  "drivers": 495,
+  "bad_drivers": [],
+  "expressions_requiring_python": [],
+  "same_render": {
+   "width": 486,
+   "height": 864,
+   "max_error": 0,
+   "unequal_pixels": 0
+  },
+  "frame": 98
+ },
+ "T": {
+  "file": "顾安涯_H_02_转身与回摆.blend",
+  "sha256": "1742df8d70cdc2fce1ff4c025f327bb0083e44b5a4aa1c59380ea09b0170b8aa",
+  "version": "5.3.1",
+  "standalone": true,
+  "engine": "CYCLES",
+  "camera": "H 06 · 转身",
+  "fps": 30.0,
+  "bones": 249,
+  "deforming": 240,
+  "action": "H 02 · 转身与回摆",
+  "channels": {
+   "轻眨眼": 0.0,
+   "眉梢": 0.7699999809265137,
+   "笑意": 0.7200000286102295,
+   "微露齿": 0.23999999463558197,
+   "长发实时": false,
+   "服装实时": false,
+   "后发摆幅": 1.0,
+   "耳前摆幅": 1.0,
+   "裙褶摆幅": 1.0,
+   "下摆摆幅": 1.0
+  },
+  "actions": {
+   "H 01 · 抬手与浅笑": {
+    "curves": 1346,
+    "frame_range": [
+     1.0,
+     137.0
+    ]
+   },
+   "H 02 · 转身与回摆": {
+    "curves": 1346,
+    "frame_range": [
+     1.0,
+     145.0
+    ]
+   },
+   "源 01 · 抬手与浅笑": {
+    "curves": 788,
+    "frame_range": [
+     1.0,
+     137.0
+    ]
+   },
+   "源 02 · 转身与回摆": {
+    "curves": 788,
+    "frame_range": [
+     1.0,
+     145.0
+    ]
+   }
+  },
+  "texts": [
+   "00  顾安涯 · 先看这里",
+   "01  动作与物理",
+   "02  将衣发写入动作副本.py",
+   "03  匹配所选手脚的 IK.py"
+  ],
+  "libraries": 0,
+  "images": {
+   "参考 · 正面设定图": {
+    "file": "顾安涯_全身A-Pose_正面.png",
+    "sha256": "d4a67a59a67b78231d13d5d35c63f75c8e20aad39a82b656fa28c747fc1ff61e",
+    "match": true,
+    "unpackedPathAvailable": false
+   },
+   "参考 · 顾安涯校服立绘": {
+    "file": "顾安涯（校服）.png",
+    "sha256": "8dc462605b14459219d64209e84b009ed9429db868e28cc2914aef06eabf7ade",
+    "match": true,
+    "unpackedPathAvailable": false
+   },
+   "顾安涯 · A_面部与颈部": {
+    "file": "A_面部与颈部.png",
+    "sha256": "b61aedc9909a47bde79d5363cff9d62a6e78decc2d44e9874c0dce1e54788aae",
+    "match": true,
+    "unpackedPathAvailable": false
+   },
+   "顾安涯 · B_眉眼与表情": {
+    "file": "B_眉眼与表情.png",
+    "sha256": "79632c76655bd34a42315a45b1f931575e3c58bbdad21a2a57ac4f541a4bf6d1",
+    "match": true,
+    "unpackedPathAvailable": false
+   },
+   "顾安涯 · C_发色": {
+    "file": "C_发色.png",
+    "sha256": "6e1d9e74bbdf47d1012b15952bbd78d4b0de5d5123b23f85568ce8ffaaf8d2e3",
+    "match": true,
+    "unpackedPathAvailable": false
+   },
+   "顾安涯 · D_制服上装": {
+    "file": "D_制服上装.png",
+    "sha256": "1ebc14488836044581e97f2e62b03ef48357f0673b38dc597018301c5b0cb6ca",
+    "match": true,
+    "unpackedPathAvailable": false
+   },
+   "顾安涯 · E_百褶裙": {
+    "file": "E_百褶裙.png",
+    "sha256": "777e10d77729ca79b6a7fa8869e29db60359be55fa303c3a2884f0ed9bf2a812",
+    "match": true,
+    "unpackedPathAvailable": false
+   },
+   "顾安涯 · F_手足与肤色": {
+    "file": "F_手足与肤色.png",
+    "sha256": "d3a9f207a6f8cf33c94358a058e7895abbe88d8629879f3461095f3bfef798c4",
+    "match": true,
+    "unpackedPathAvailable": false
+   },
+   "顾安涯 · G_乐福鞋": {
+    "file": "G_乐福鞋.png",
+    "sha256": "572e309f992d6e2641e273cfd9c7a9f2a9c7a17929dfa3dc79092f15381f28b4",
+    "match": true,
+    "unpackedPathAvailable": false
+   },
+   "顾安涯 · H_校徽与配件": {
+    "file": "H_校徽与配件.png",
+    "sha256": "3388ace5ecc558173db2e0a66ca96bc3dabcfd7c7948390bcb781c5c349896b9",
+    "match": true,
+    "unpackedPathAvailable": false
+   },
+   "顾安涯 · I_面部光影": {
+    "file": "I_面部光影.png",
+    "sha256": "1414e375f11fc78510647392d8518184dc867c831dc6369c79112a5af9e79d18",
+    "match": true,
+    "unpackedPathAvailable": false
+   },
+   "顾安涯 · J_顺发笔触": {
+    "file": "J_顺发笔触.png",
+    "sha256": "444642313501be7f25af2d8755c247dbde6b13d5bcc42d4b41e62af55eebcad0",
+    "match": true,
+    "unpackedPathAvailable": false
+   },
+   "顾安涯 · K_虹膜下光": {
+    "file": "K_虹膜下光.png",
+    "sha256": "dd674fedd918b9cf45c59a7a07b90ac96188240828a9d18de5da51ec3a3fd54f",
+    "match": true,
+    "unpackedPathAvailable": false
+   },
+   "顾安涯 · L_袖山与肘褶": {
+    "file": "L_袖山与肘褶.png",
+    "sha256": "00a266450a9921e10e079de687b36350ec11b4dd7f66a21bf9f1a17502cc1387",
+    "match": true,
+    "unpackedPathAvailable": false
+   },
+   "顾安涯 · M_制服明暗": {
+    "file": "M_制服明暗.png",
+    "sha256": "5018dbd1074a64b28ff1251f5024edfc6719140f2158de0abe9b9396b4be558d",
+    "match": true,
+    "unpackedPathAvailable": false
+   },
+   "顾安涯 · N_发光笔触遮罩": {
+    "file": "N_发光笔触遮罩.png",
+    "sha256": "57077b1e82d8b79525bddcc8c8631359e681081a53489cad1211453ec1b79ff9",
+    "match": true,
+    "unpackedPathAvailable": false
+   },
+   "顾安涯 · O_发内挑染": {
+    "file": "O_发内挑染.png",
+    "sha256": "2e4c45ef88d11b7355af306d8a211bfe866dc0fdf03313ccd7a40f22716c36d0",
+    "match": true,
+    "unpackedPathAvailable": false
+   },
+   "顾安涯 · P_白棉短袜": {
+    "file": "P_白棉短袜.png",
+    "sha256": "1adb237b1a78e7bfb4984dfba5406eeaaabc1ab04ae9766e562c52a4ba65811a",
+    "match": true,
+    "unpackedPathAvailable": false
+   },
+   "顾安涯 · Q_麦穗与贝母": {
+    "file": "Q_麦穗与贝母.png",
+    "sha256": "f230191178abe863c55f023e6c7eaa1ffe3f85d7b9a056d60a98e1d022c81634",
+    "match": true,
+    "unpackedPathAvailable": false
+   }
+  },
+  "objects": 115,
+  "vertices": 309545,
+  "quads": 307643,
+  "triangles": 615286,
+  "uv_layers": 172,
+  "point_attributes": 629,
+  "changed_vs_unbound": [],
+  "missing": [],
+  "keys": {
+   "01 头型与颈部": [
+    "眨眼 · 睑缘"
+   ],
+   "05 西装与衬衫领": [
+    "袖下让位.L",
+    "肘弯厚度.L",
+    "袖肘收褶.L",
+    "袖下让位.R",
+    "肘弯厚度.R",
+    "袖肘收褶.R",
+    "腋下展平.L"
+   ],
+   "06 百褶裙 · 18 道": [
+    "前侧抬褶.L",
+    "后褶抬起.L",
+    "两侧让开.L",
+    "前侧抬褶.R",
+    "后褶抬起.R",
+    "两侧让开.R"
+   ],
+   "15 微笑": [
+    "合唇",
+    "收起笑意",
+    "合唇联动",
+    "露齿 · 唇弧过渡"
+   ],
+   "16 虹膜.L": [
+    "眨眼 · 睑缘"
+   ],
+   "16 虹膜.R": [
+    "眨眼 · 睑缘"
+   ],
+   "17 上眼线.L": [
+    "眨眼 · 睑缘"
+   ],
+   "17 上眼线.R": [
+    "眨眼 · 睑缘"
+   ],
+   "17 上睑褶.L": [
+    "眨眼 · 睑缘"
+   ],
+   "17 上睑褶.R": [
+    "眨眼 · 睑缘"
+   ],
+   "17 眼尾.L": [
+    "眨眼 · 睑缘"
+   ],
+   "17 眼尾.R": [
+    "眨眼 · 睑缘"
+   ],
+   "17 睫羽.L": [
+    "眨眼 · 睑缘"
+   ],
+   "17 睫羽.R": [
+    "眨眼 · 睑缘"
+   ],
+   "18 下眼线.L": [
+    "眨眼 · 睑缘"
+   ],
+   "18 下眼线.R": [
+    "眨眼 · 睑缘"
+   ],
+   "18 下睫 1.L": [
+    "眨眼 · 睑缘"
+   ],
+   "18 下睫 1.R": [
+    "眨眼 · 睑缘"
+   ],
+   "18 下睫 2.L": [
+    "眨眼 · 睑缘"
+   ],
+   "18 下睫 2.R": [
+    "眨眼 · 睑缘"
+   ],
+   "18 下睫 3.L": [
+    "眨眼 · 睑缘"
+   ],
+   "18 下睫 3.R": [
+    "眨眼 · 睑缘"
+   ],
+   "18 下睫 4.L": [
+    "眨眼 · 睑缘"
+   ],
+   "18 下睫 4.R": [
+    "眨眼 · 睑缘"
+   ],
+   "19 眉.L": [
+    "放松眉梢"
+   ],
+   "19 眉.R": [
+    "放松眉梢"
+   ],
+   "21 后发 00": [
+    "背部 · 让位",
+    "袖后 · 托发.L",
+    "袖后 · 托发.R"
+   ],
+   "21 后发 01.L": [
+    "背部 · 让位",
+    "袖后 · 托发.L"
+   ],
+   "21 后发 01.R": [
+    "背部 · 让位",
+    "袖后 · 托发.R"
+   ],
+   "21 后发 02.L": [
+    "背部 · 让位",
+    "袖后 · 托发.L"
+   ],
+   "21 后发 02.R": [
+    "背部 · 让位",
+    "袖后 · 托发.R"
+   ],
+   "21 后发 03.L": [
+    "背部 · 让位",
+    "袖后 · 托发.L"
+   ],
+   "21 后发 03.R": [
+    "背部 · 让位",
+    "袖后 · 托发.R"
+   ],
+   "21 后发 04.L": [
+    "背部 · 让位",
+    "袖后 · 托发.L"
+   ],
+   "21 后发 04.R": [
+    "背部 · 让位",
+    "袖后 · 托发.R"
+   ],
+   "21 后发 05.L": [
+    "背部 · 让位",
+    "袖后 · 托发.L"
+   ],
+   "21 后发 05.R": [
+    "背部 · 让位",
+    "袖后 · 托发.R"
+   ],
+   "21 后发 06.L": [
+    "背部 · 让位",
+    "袖后 · 托发.L"
+   ],
+   "21 后发 06.R": [
+    "背部 · 让位",
+    "袖后 · 托发.R"
+   ],
+   "25 外弧细束.L": [
+    "转头 · 分层",
+    "背部 · 让位",
+    "袖后 · 托发.L"
+   ],
+   "25 外弧细束.R": [
+    "背部 · 让位",
+    "袖后 · 托发.R"
+   ],
+   "25 风丝.L": [
+    "袖后 · 托发.L"
+   ],
+   "25 风丝.R": [
+    "袖后 · 托发.R"
+   ],
+   "27 中束偏右": [
+    "转头 · 分层",
+    "背部 · 让位",
+    "袖后 · 托发.R"
+   ],
+   "27 右侧分梢": [
+    "背部 · 让位",
+    "袖后 · 托发.R"
+   ],
+   "27 右侧小束": [
+    "背部 · 让位",
+    "袖后 · 托发.R"
+   ],
+   "27 左侧内梢": [
+    "背部 · 让位",
+    "袖后 · 托发.L"
+   ],
+   "27 左侧外梢": [
+    "转头 · 分层",
+    "背部 · 让位",
+    "袖后 · 托发.L"
+   ],
+   "28 枕下内层.L": [
+    "转头 · 分层",
+    "背部 · 让位",
+    "袖后 · 托发.L"
+   ],
+   "28 枕下内层.R": [
+    "背部 · 让位",
+    "袖后 · 托发.R"
+   ],
+   "28 耳后内层.L": [
+    "背部 · 让位",
+    "袖后 · 托发.L"
+   ],
+   "28 耳后内层.R": [
+    "背部 · 让位",
+    "袖后 · 托发.R"
+   ]
+  },
+  "weight_histogram": {
+   "1": 172841,
+   "2": 64998,
+   "3": 23931,
+   "4": 47775
+  },
+  "max_sum_error": 4.842877388000488e-08,
+  "bones_unused": [],
+  "drivers": 495,
+  "bad_drivers": [],
+  "expressions_requiring_python": [],
+  "same_render": {
+   "width": 486,
+   "height": 864,
+   "max_error": 0,
+   "unequal_pixels": 0
+  },
+  "frame": 73
+ }
+}

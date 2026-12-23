@@ -1,0 +1,29 @@
+{
+ "part": "06 | 象牙白衬衣 · 领下",
+ "prior_faces": 576,
+ "added_quads": 96,
+ "new_vertices": 115,
+ "points_adjusted": 64,
+ "max_shift_mm": 24.828950881958008,
+ "original_face_indices_unchanged": true,
+ "original_uv_unchanged": true,
+ "new_UV_px_at_4096": [
+  232,
+  383,
+  758,
+  507
+ ],
+ "changed_maps": [
+  "04_校服与针织开衫_BaseColor.png"
+ ],
+ "changes": [
+  "p051.attr.UV岛",
+  "p051.attr.遮蔽",
+  "p051.attr.领座补面",
+  "p051.q",
+  "p051.seam",
+  "p051.uv.UVMap",
+  "p051.v"
+ ],
+ "other_mesh_arrays_unchanged": true
+}

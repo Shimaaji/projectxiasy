@@ -1,0 +1,908 @@
+{
+  "版本": "夏拾言 H · 耳廓避让",
+  "范围": "以 G 短发物理三个工程为起点。局部顺形 41 束，保留全部 163 束。未改头部和耳朵。左右以角色自身为准。长度均为毫米。",
+  "参考": {
+    "file": "夏拾言头部（高模）.glb",
+    "bytes": 120836816,
+    "sha256": "b3e61dbbecf02a3985c9177a1f74c19c112046683991825468b820fde96a18ea",
+    "triangles": 4970580,
+    "usage": "对齐高模判断耳前、耳后和外层走向。未把高模的网格或材质换入成品。"
+  },
+  "复核方法": [
+    "用 Blender 5.3.1 在关闭脚本自动执行的后台环境中重开三个 H 工程，分别与 G 同名用途的文件核对。几何位置与着色方向分开检查。发束仅更新相应顶点的平面位置及 Flow、Radial。根部和尖端的首末环及封口保持原坐标。两套 UV、原有权重和拓扑保留，未改骨架、动作、发梢物理和服装修形。",
+    "以头部局部坐标定义耳朵及邻近鬓角区域，取碰到 |x| ≥ 62、−25 ≤ y ≤ 23、1404 ≤ z ≤ 1472 的头部三角面，检查头发与头部表面相交，并单独计入描边。A-Pose 另对框内头发顶点以封闭头部的绕数绝对值 > 0.5 判断埋入。两项统计有重合，不可相加。受位置影响，框内顶点总数随版本变化。",
+    "走跑坐与回头的连续段按 0.25 帧采样，跳过 96 至 97、184 至 185 的两处剪辑过渡小数帧。交付工程复测时使用渲染用描边，检查两耳与头发网格相交，并将所有发束的逐帧坐标与同批暂存工程做比对。与 G 的发尖对照使用同一采样序列，坐标为头部局部空间下的单精度缓存。",
+    "独立动作使用交付的 A-Pose 母版逐个切换。实时测试在临时副本中去掉 07 的发梢烘焙曲线，打开实时解算顺播。52 组方向测试使用 26 个方向的平移及旋转驱动，沿用物理限幅。不同测试含重复时刻。",
+    "原有的叠发和眼镜腿穿入头发的设计保留。new_hair_pair_samples 只统计原来不接触的发束组合在被检区域出现新接触的采样数。未对全身、其他软件、任意新动作或所有连续时刻作无碰撞保证。",
+    "外轮廓按 A-Pose 头发网格每 0.5 毫米做水平截面，每 5 度取外缘投影，统计与 G 的最大单侧偏移，未计描边。与移动最大的单个内部顶点不是同一量。",
+    "间距以三角形递归细分估计，扣除各顶点在被测动作中的最大位移和头部偏差，覆盖发束四边面的两种三角化方式。low 为保守下界，high 为近似计算的上端，均非某一帧的精确接触距离。"
+  ],
+  "耳侧静态检测": {
+    "G": {
+      "locks_bare": 31,
+      "triangle_pairs_bare": 4538,
+      "locks_with_ink": 31,
+      "triangle_pairs_with_ink": 18502,
+      "vertices_in_skin_region": {
+        "tested": 4426,
+        "inside": 696,
+        "locks": [
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          71,
+          105,
+          107,
+          111,
+          118,
+          121,
+          123,
+          136,
+          147,
+          149,
+          155,
+          156,
+          167,
+          168,
+          173,
+          174,
+          187,
+          194,
+          200,
+          202,
+          204,
+          206
+        ],
+        "count": 32,
+        "closest_inside_mm": 0.004408005844181932
+      }
+    },
+    "H": {
+      "locks_bare": 0,
+      "triangle_pairs_bare": 0,
+      "locks_with_ink": 0,
+      "triangle_pairs_with_ink": 0,
+      "vertices_in_skin_region": {
+        "tested": 3624,
+        "inside": 0,
+        "locks": [],
+        "count": 0,
+        "closest_inside_mm": null
+      }
+    },
+    "additional_pairs": [],
+    "changed_count": 41
+  },
+  "改动发束编号与名称": {
+    "50": "20 | 005 · 侧层 · 右 02a",
+    "51": "20 | 006 · 侧层 · 右 02b",
+    "52": "20 | 007 · 侧层 · 右 02c",
+    "53": "20 | 008 · 侧层 · 右 02d",
+    "54": "20 | 009 · 侧层 · 右 02e",
+    "55": "20 | 010 · 侧层 · 左 01a",
+    "56": "20 | 011 · 侧层 · 左 01b",
+    "57": "20 | 012 · 侧层 · 左 01c",
+    "58": "20 | 013 · 侧层 · 左 01d",
+    "59": "20 | 014 · 侧层 · 左 01e",
+    "66": "20 | 021 · 顶层 · 右 05b",
+    "71": "20 | 026 · 侧层 · 左 12a",
+    "105": "20 | 060 · 顶层 · 右 9",
+    "107": "20 | 062 · 顶层 · 左 11",
+    "111": "20 | 066 · 侧层 · 左 18",
+    "118": "20 | 073 · 侧层 · 右 25",
+    "121": "20 | 076 · 侧层 · 右 28",
+    "123": "20 | 078 · 侧层 · 右 30",
+    "135": "20 | 090 · 侧层 · 左 42",
+    "136": "20 | 091 · 后发 · 左 43",
+    "138": "20 | 093 · 侧层 · 左 45",
+    "147": "20 | 102 · 侧层 · 右 54",
+    "149": "20 | 104 · 侧层 · 左 56",
+    "155": "20 | 110 · 飞丝 · 左 63",
+    "156": "20 | 111 · 侧层 · 左 64",
+    "165": "20 | 120 · 飞丝 · 右 73",
+    "166": "20 | 121 · 飞丝 · 右 74",
+    "167": "20 | 122 · 飞丝 · 左 75",
+    "168": "20 | 123 · 侧层 · 右 76",
+    "170": "20 | 125 · 飞丝 · 右 78",
+    "173": "20 | 128 · 侧层 · 左 81",
+    "174": "20 | 129 · 侧层 · 右 82",
+    "187": "20 | 142 · 飞丝 · 右 96",
+    "194": "20 | 149 · 飞丝 · 左 103",
+    "195": "20 | 150 · 飞丝 · 左 104",
+    "198": "20 | 153 · 飞丝 · 右 107",
+    "200": "20 | 155 · 飞丝 · 左 111",
+    "202": "20 | 157 · 飞丝 · 右 114",
+    "204": "20 | 159 · 飞丝 · 右 116",
+    "205": "20 | 160 · 飞丝 · 左 117",
+    "206": "20 | 161 · 飞丝 · 左 118"
+  },
+  "外轮廓偏移_mm": {
+    "front": 0.4789041002812837,
+    "side": 1.07282760934347,
+    "range_mm": [
+      1371.25,
+      1536.75
+    ],
+    "all": 2.819292497365481,
+    "at_angle": 240.0,
+    "n_angles": 72,
+    "n_heights": 332
+  },
+  "独立动作": {
+    "01 · 走路 · Walk RM": {
+      "samples": 33,
+      "ear_contact_samples": 0,
+      "new_hair_pair_samples": 0,
+      "peak_mm": 3.5225668958389744
+    },
+    "02 · 跑步 · Run RM": {
+      "samples": 23,
+      "ear_contact_samples": 0,
+      "new_hair_pair_samples": 0,
+      "peak_mm": 5.9663181444644495
+    },
+    "03 · 坐下 · Sit": {
+      "samples": 73,
+      "ear_contact_samples": 0,
+      "new_hair_pair_samples": 0,
+      "peak_mm": 3.888201077388779
+    },
+    "04 · 走路 · Walk IP": {
+      "samples": 33,
+      "ear_contact_samples": 0,
+      "new_hair_pair_samples": 0,
+      "peak_mm": 3.522600286781185
+    },
+    "05 · 跑步 · Run IP": {
+      "samples": 23,
+      "ear_contact_samples": 0,
+      "new_hair_pair_samples": 0,
+      "peak_mm": 5.966355329000146
+    },
+    "06 · 放松站姿 · Stand": {
+      "samples": 30,
+      "ear_contact_samples": 0,
+      "new_hair_pair_samples": 0,
+      "peak_mm": 0.0005643304309344527
+    },
+    "07 · 回头与停稳 · 发梢测试": {
+      "samples": 90,
+      "ear_contact_samples": 0,
+      "new_hair_pair_samples": 0,
+      "peak_mm": 3.245248924216358
+    }
+  },
+  "其他直接复测": {
+    "A": {
+      "samples": 1,
+      "ear_contact_samples": 0,
+      "new_hair_pair_samples": 0,
+      "peak_mm": 0.0
+    },
+    "stand": {
+      "samples": 1,
+      "ear_contact_samples": 0,
+      "new_hair_pair_samples": 0,
+      "peak_mm": 0.0005643304309344527
+    },
+    "stress": {
+      "samples": 52,
+      "ear_contact_samples": 0,
+      "new_hair_pair_samples": 0,
+      "peak_mm": 6.3489858722467325
+    },
+    "live": {
+      "samples": 90,
+      "ear_contact_samples": 0,
+      "new_hair_pair_samples": 0,
+      "peak_mm": 3.2452519204159156
+    },
+    "test": {
+      "samples": 7,
+      "ear_contact_samples": 0,
+      "new_hair_pair_samples": 0,
+      "peak_mm": 5.978286777252522
+    }
+  },
+  "动作与发尖位移": {
+    "film": {
+      "peak_tip_delta_vs_G": 0.0,
+      "peak_delta_post_fit_mm": 0.136162531670893,
+      "unchanged_subset_max_delta_vs_G": 0.0,
+      "samples": 1095,
+      "by_part": {
+        "walk": {
+          "peak": 3.532553734457264,
+          "time": 92.75,
+          "n": 381,
+          "ear": 0,
+          "pairs": 0,
+          "pinned": 0.00133191990605007,
+          "tips": 3.5313828685787665
+        },
+        "run": {
+          "peak": 5.978286777252522,
+          "time": 168.25,
+          "n": 349,
+          "ear": 0,
+          "pairs": 0,
+          "pinned": 0.0024100698127011867,
+          "tips": 5.976245084391769
+        },
+        "sit": {
+          "peak": 3.913267584583059,
+          "time": 248.25,
+          "n": 365,
+          "ear": 0,
+          "pairs": 0,
+          "pinned": 0.0008882909619553693,
+          "tips": 3.911987645245574
+        }
+      }
+    },
+    "turn": {
+      "peak_tip_delta_vs_G": 0.0,
+      "peak_delta_post_fit_mm": 0.04237032515535284,
+      "unchanged_subset_max_delta_vs_G": 0.0,
+      "samples": 357,
+      "by_part": {
+        "turn": {
+          "peak": 3.245248924216358,
+          "time": 18.0,
+          "n": 357,
+          "ear": 0,
+          "pairs": 0,
+          "pinned": 0.0007267406303937116,
+          "tips": 3.2442366632251445
+        }
+      }
+    },
+    "stress": {
+      "peak_tip_delta_vs_G": 0.0,
+      "peak_delta_post_fit_mm": 0.1934138004032184,
+      "unchanged_subset_max_delta_vs_G": 0.0,
+      "samples": 52,
+      "by_part": {
+        "stress": {
+          "peak": 6.3489858722467325,
+          "time": 36.0,
+          "n": 52,
+          "ear": 0,
+          "pairs": 0,
+          "pinned": 0.0,
+          "tips": 6.34696573970968
+        }
+      }
+    },
+    "live": {
+      "peak_tip_delta_vs_G": 0.0,
+      "peak_delta_post_fit_mm": 0.042365074711574476,
+      "unchanged_subset_max_delta_vs_G": 0.0,
+      "samples": 90,
+      "by_part": {
+        "live": {
+          "peak": 3.2452519204159156,
+          "time": 18.0,
+          "n": 90,
+          "ear": 0,
+          "pairs": 0,
+          "pinned": 0.0006626440585745121,
+          "tips": 3.2441921898597683
+        }
+      }
+    }
+  },
+  "工程复查": {
+    "rest": {
+      "file": "夏拾言_H_耳廓避让_A-Pose.blend",
+      "sha256": "6d4fd5feb6ab2ce921485f7fc02978463cdcc554ffc0c7408e31799d85ae47f0",
+      "source": "夏拾言_G_短发物理_A-Pose.blend",
+      "source_sha256": "195cbbb8355c1708c32f0c2c19f5eb60aa709896464bc6abf965ac611ce71168",
+      "Blender": "5.3.1",
+      "active_layer": "02 · 单穿西装",
+      "camera": "01  动作全身 · 跟随",
+      "frames": [
+        1,
+        120
+      ],
+      "layers": {
+        "01 · 轻薄开衫": 610,
+        "02 · 单穿西装": 367,
+        "03 · 衬衫与裙腰": 319,
+        "04 · 参考原配内搭": 273
+      },
+      "default": null,
+      "realtime": true,
+      "power": 1.0,
+      "bangs": 1.0,
+      "same_appearance_data_and_weights": true,
+      "original_mesh_count": 610,
+      "changed": [
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        66,
+        71,
+        105,
+        107,
+        111,
+        118,
+        121,
+        123,
+        135,
+        136,
+        138,
+        147,
+        149,
+        155,
+        156,
+        165,
+        166,
+        167,
+        168,
+        170,
+        173,
+        174,
+        187,
+        194,
+        195,
+        198,
+        200,
+        202,
+        204,
+        205,
+        206
+      ],
+      "moved": 8372,
+      "moved_gt_0_1mm": 7980,
+      "largest_mm": 17.60498046875,
+      "zrange_mm": [
+        1373.653076171875,
+        1535.994140625
+      ],
+      "roots_and_tips_unchanged": true,
+      "hashes": {
+        "geometry": "dab40b78d351367efed14e39609c72c38e4d4f634b3185fc3322638ed8513cc7",
+        "weight": "1cb18ee86a4adbf87022831486d1d7951b0997d9d08b2d36b11cb1094d305eaa",
+        "position": "8a359e4b564c34c527165369984faa62c7b9a1fbeb1d4a5df05e545e209c93ee",
+        "shading": "4a7ffcc6b29307552400cc4af7e32f0ac6d21618b59b60a37c9e06a637245702"
+      },
+      "bones": 256,
+      "bone_sha": "5253b71d438c2e1a8dd68a2cb2e66a34ca5cb0fefc57003444dff2ddbc35510c",
+      "drivers": 114,
+      "driver_sha": "429aa6b0b66ba606c01f5225aa98a7b2a7f967566265f4b3a8177c0016c96cdb",
+      "images": 26,
+      "images_sha": "5c08705d2d12e4d63c4b5f89fecc2ec55ece70def19ca9275489d75ffa383088",
+      "tools": "95d38228375204232cd622f991da7e054301fce26058eb0aaa31e3e08d6395d8",
+      "proxy": "359958de699d62cd6b45e1d0e8d3276c98b5d3a66127cd511b6059813ec263aa",
+      "materials": 96,
+      "motion_hash": "215c39d49b1dec018b07f8e4cee274205d7701d0772b24b03ebc9df4c376e56e",
+      "motion_names": [
+        "01 · 走路 · Walk RM",
+        "02 · 跑步 · Run RM",
+        "03 · 坐下 · Sit",
+        "04 · 走路 · Walk IP",
+        "05 · 跑步 · Run IP",
+        "06 · 放松站姿 · Stand",
+        "07 · 回头与停稳 · 发梢测试"
+      ],
+      "hair": {
+        "vertices": 80140,
+        "edges": 159628,
+        "polygons": 79814,
+        "triangles": 159628,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "multi_face_edges": 0,
+        "same_direction_edges": 0,
+        "zero_area_triangles": 0,
+        "components": 163,
+        "isolated_vertices": 0,
+        "invalid_coords": 0,
+        "mirrored_world": 0
+      }
+    },
+    "film": {
+      "file": "夏拾言_H_耳廓避让_走跑坐.blend",
+      "sha256": "2770dcc0e4bba65c64573ce8102dbf8478296a98d54aec23b4355d74ef0706e7",
+      "source": "夏拾言_G_短发物理_走跑坐.blend",
+      "source_sha256": "d5a27e5428eead25f1daaa02aa62de650b5b5c3b9eaa083cae725212f95dc879",
+      "Blender": "5.3.1",
+      "active_layer": "01 · 轻薄开衫",
+      "camera": "12  发梢 · 侧前跟随",
+      "frames": [
+        1,
+        276
+      ],
+      "layers": {
+        "01 · 轻薄开衫": 610,
+        "02 · 单穿西装": 367,
+        "03 · 衬衫与裙腰": 319,
+        "04 · 参考原配内搭": 273
+      },
+      "default": "00 · 三段动作连播",
+      "realtime": false,
+      "power": 1.0,
+      "bangs": 1.0,
+      "same_appearance_data_and_weights": true,
+      "original_mesh_count": 610,
+      "changed": [
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        66,
+        71,
+        105,
+        107,
+        111,
+        118,
+        121,
+        123,
+        135,
+        136,
+        138,
+        147,
+        149,
+        155,
+        156,
+        165,
+        166,
+        167,
+        168,
+        170,
+        173,
+        174,
+        187,
+        194,
+        195,
+        198,
+        200,
+        202,
+        204,
+        205,
+        206
+      ],
+      "moved": 8372,
+      "moved_gt_0_1mm": 7980,
+      "largest_mm": 17.60498046875,
+      "zrange_mm": [
+        1373.653076171875,
+        1535.994140625
+      ],
+      "roots_and_tips_unchanged": true,
+      "hashes": {
+        "geometry": "dab40b78d351367efed14e39609c72c38e4d4f634b3185fc3322638ed8513cc7",
+        "weight": "1cb18ee86a4adbf87022831486d1d7951b0997d9d08b2d36b11cb1094d305eaa",
+        "position": "8a359e4b564c34c527165369984faa62c7b9a1fbeb1d4a5df05e545e209c93ee",
+        "shading": "4a7ffcc6b29307552400cc4af7e32f0ac6d21618b59b60a37c9e06a637245702"
+      },
+      "bones": 256,
+      "bone_sha": "5253b71d438c2e1a8dd68a2cb2e66a34ca5cb0fefc57003444dff2ddbc35510c",
+      "drivers": 114,
+      "driver_sha": "429aa6b0b66ba606c01f5225aa98a7b2a7f967566265f4b3a8177c0016c96cdb",
+      "images": 26,
+      "images_sha": "5c08705d2d12e4d63c4b5f89fecc2ec55ece70def19ca9275489d75ffa383088",
+      "tools": "95d38228375204232cd622f991da7e054301fce26058eb0aaa31e3e08d6395d8",
+      "proxy": "359958de699d62cd6b45e1d0e8d3276c98b5d3a66127cd511b6059813ec263aa",
+      "materials": 96,
+      "motion_hash": "424f417cd445a69fdb58020b0e009977b374fa9faed7d6f93f0cd3462f364066",
+      "motion_names": [
+        "00 · 三段动作连播",
+        "01 · 走路 · Walk RM",
+        "02 · 跑步 · Run RM",
+        "03 · 坐下 · Sit",
+        "04 · 走路 · Walk IP",
+        "05 · 跑步 · Run IP",
+        "06 · 放松站姿 · Stand",
+        "07 · 回头与停稳 · 发梢测试"
+      ],
+      "hair": {
+        "vertices": 80140,
+        "edges": 159628,
+        "polygons": 79814,
+        "triangles": 159628,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "multi_face_edges": 0,
+        "same_direction_edges": 0,
+        "zero_area_triangles": 0,
+        "components": 163,
+        "isolated_vertices": 0,
+        "invalid_coords": 0,
+        "mirrored_world": 0
+      }
+    },
+    "stand": {
+      "file": "夏拾言_H_耳廓避让_站姿.blend",
+      "sha256": "aad2952f99a3fbaa4a06d2d4ca6c289cd54e5e1885b719aa21c553af5267c53d",
+      "source": "夏拾言_G_短发物理_站姿.blend",
+      "source_sha256": "9d7aeb0546d29713e893657252c0ce2b7d29e0d98a687e8788f20690d6bd69a9",
+      "Blender": "5.3.1",
+      "active_layer": "02 · 单穿西装",
+      "camera": "01  动作全身 · 跟随",
+      "frames": [
+        1,
+        30
+      ],
+      "layers": {
+        "01 · 轻薄开衫": 610,
+        "02 · 单穿西装": 367,
+        "03 · 衬衫与裙腰": 319,
+        "04 · 参考原配内搭": 273
+      },
+      "default": "06 · 放松站姿 · Stand",
+      "realtime": false,
+      "power": 1.0,
+      "bangs": 1.0,
+      "same_appearance_data_and_weights": true,
+      "original_mesh_count": 610,
+      "changed": [
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        66,
+        71,
+        105,
+        107,
+        111,
+        118,
+        121,
+        123,
+        135,
+        136,
+        138,
+        147,
+        149,
+        155,
+        156,
+        165,
+        166,
+        167,
+        168,
+        170,
+        173,
+        174,
+        187,
+        194,
+        195,
+        198,
+        200,
+        202,
+        204,
+        205,
+        206
+      ],
+      "moved": 8372,
+      "moved_gt_0_1mm": 7980,
+      "largest_mm": 17.60498046875,
+      "zrange_mm": [
+        1373.653076171875,
+        1535.994140625
+      ],
+      "roots_and_tips_unchanged": true,
+      "hashes": {
+        "geometry": "dab40b78d351367efed14e39609c72c38e4d4f634b3185fc3322638ed8513cc7",
+        "weight": "1cb18ee86a4adbf87022831486d1d7951b0997d9d08b2d36b11cb1094d305eaa",
+        "position": "8a359e4b564c34c527165369984faa62c7b9a1fbeb1d4a5df05e545e209c93ee",
+        "shading": "4a7ffcc6b29307552400cc4af7e32f0ac6d21618b59b60a37c9e06a637245702"
+      },
+      "bones": 256,
+      "bone_sha": "5253b71d438c2e1a8dd68a2cb2e66a34ca5cb0fefc57003444dff2ddbc35510c",
+      "drivers": 114,
+      "driver_sha": "429aa6b0b66ba606c01f5225aa98a7b2a7f967566265f4b3a8177c0016c96cdb",
+      "images": 26,
+      "images_sha": "5c08705d2d12e4d63c4b5f89fecc2ec55ece70def19ca9275489d75ffa383088",
+      "tools": "95d38228375204232cd622f991da7e054301fce26058eb0aaa31e3e08d6395d8",
+      "proxy": "359958de699d62cd6b45e1d0e8d3276c98b5d3a66127cd511b6059813ec263aa",
+      "materials": 96,
+      "motion_hash": "215c39d49b1dec018b07f8e4cee274205d7701d0772b24b03ebc9df4c376e56e",
+      "motion_names": [
+        "01 · 走路 · Walk RM",
+        "02 · 跑步 · Run RM",
+        "03 · 坐下 · Sit",
+        "04 · 走路 · Walk IP",
+        "05 · 跑步 · Run IP",
+        "06 · 放松站姿 · Stand",
+        "07 · 回头与停稳 · 发梢测试"
+      ],
+      "hair": {
+        "vertices": 80140,
+        "edges": 159628,
+        "polygons": 79814,
+        "triangles": 159628,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "multi_face_edges": 0,
+        "same_direction_edges": 0,
+        "zero_area_triangles": 0,
+        "components": 163,
+        "isolated_vertices": 0,
+        "invalid_coords": 0,
+        "mirrored_world": 0
+      }
+    }
+  },
+  "媒体复查": {
+    "视频": {
+      "decoded": 607,
+      "fps": 30,
+      "width": 1920,
+      "height": 1080,
+      "movement": {
+        "0": [
+          7.0606,
+          2.5046
+        ],
+        "192": [
+          1.9598,
+          1.1894
+        ],
+        "224": [
+          1.9675,
+          0.6037
+        ],
+        "288": [
+          5.6938,
+          2.9646
+        ],
+        "332": [
+          5.6998,
+          1.4806
+        ],
+        "420": [
+          7.0928,
+          3.3169
+        ]
+      }
+    },
+    "互动页": {
+      "离线浏览器": "Edge",
+      "视窗宽度": [
+        1440,
+        390,
+        1280,
+        360,
+        320,
+        1024,
+        768,
+        820
+      ],
+      "页面错误及外部请求": 0,
+      "解码图片数": {
+        "G": 39,
+        "H": 39,
+        "walkR": 32,
+        "walkL": 32,
+        "runR": 22,
+        "runL": 22,
+        "turnG": 90,
+        "turnH": 90,
+        "sitG": 73,
+        "sitH": 73
+      },
+      "相对链接": [
+        "05_高模与耳区剖面.jpg",
+        "02_耳廓避让与动作.mp4",
+        "01_耳侧发束对照.jpg"
+      ],
+      "剖面": {
+        "per_side": 57,
+        "z_min": 1410.35,
+        "z_max": 1466.35,
+        "step": 1,
+        "H_overlap": 0
+      }
+    }
+  },
+  "交付版含描边复测": {
+    "turn": {
+      "samples": 357,
+      "ear_contact_samples": 0,
+      "max_abs_coordinate_change_mm": 0.0
+    },
+    "film": {
+      "samples": 1095,
+      "ear_contact_samples": 0,
+      "max_abs_coordinate_change_mm": 0.0
+    }
+  },
+  "间距估计_含两耳及邻近鬓角": {
+    "A": {
+      "R": {
+        "low": 1.018242986247719,
+        "high": 1.0432429862477188,
+        "steps": 16,
+        "samples": 15144,
+        "lip_id": 158,
+        "at": [
+          -82.6389,
+          -33.2563,
+          1457.8193
+        ],
+        "local_d": 1.0432429862477188,
+        "ear_max": 0.0
+      },
+      "L": {
+        "low": 2.3028596898454654,
+        "high": 2.3278596898454653,
+        "steps": 17,
+        "samples": 40241,
+        "lip_id": 136,
+        "at": [
+          102.4742,
+          9.0489,
+          1456.6814
+        ],
+        "local_d": 2.3278596898454653,
+        "ear_max": 0.0
+      }
+    },
+    "A_ink": {
+      "R": {
+        "low": 0.5988055830818676,
+        "high": 0.6338055830818676,
+        "steps": 16,
+        "samples": 29280,
+        "lip_id": 158,
+        "at": [
+          -82.6539,
+          -32.9955,
+          1457.7434
+        ],
+        "local_d": 0.6338055830818676,
+        "ear_max": 0.0
+      },
+      "L": {
+        "low": 1.657116328456747,
+        "high": 1.6921163284567469,
+        "steps": 16,
+        "samples": 59180,
+        "lip_id": 136,
+        "at": [
+          102.2597,
+          9.056,
+          1456.6263
+        ],
+        "local_d": 1.6921163284567469,
+        "ear_max": 0.0
+      }
+    },
+    "all": {
+      "R": {
+        "low": 0.9893688736318015,
+        "high": 1.0243688736318015,
+        "steps": 15,
+        "samples": 29402,
+        "lip_id": 158,
+        "at": [
+          -82.5811,
+          -33.2765,
+          1457.8311
+        ],
+        "local_d": 1.0333755364207908,
+        "ear_max": 0.007195990710282408
+      },
+      "L": {
+        "low": 2.2777118058380137,
+        "high": 2.312711805838014,
+        "steps": 16,
+        "samples": 79275,
+        "lip_id": 136,
+        "at": [
+          103.1923,
+          9.2562,
+          1452.6707
+        ],
+        "local_d": 2.3217255718733627,
+        "ear_max": 0.007195990710282408
+      }
+    },
+    "all_ink": {
+      "R": {
+        "low": 0.5895757134764064,
+        "high": 0.6245757134764064,
+        "steps": 16,
+        "samples": 58665,
+        "lip_id": 158,
+        "at": [
+          -82.6535,
+          -32.9953,
+          1457.7433
+        ],
+        "local_d": 0.6335676516028532,
+        "ear_max": 0.007195990710282408
+      },
+      "L": {
+        "low": 1.639704139889512,
+        "high": 1.674704139889512,
+        "steps": 16,
+        "samples": 119656,
+        "lip_id": 136,
+        "at": [
+          102.9726,
+          9.2694,
+          1452.6512
+        ],
+        "local_d": 1.6837389987244586,
+        "ear_max": 0.007195990710282408
+      }
+    },
+    "modes": [
+      "A",
+      "stand",
+      "film",
+      "turn",
+      "live",
+      "stress",
+      "ind1",
+      "ind2",
+      "ind3",
+      "ind4",
+      "ind5",
+      "ind6",
+      "ind7"
+    ]
+  },
+  "成品校验值_不含本记录": {
+    "00_使用说明.md": {
+      "bytes": 3157,
+      "sha256": "67aa24fd82331804b1df7b369254ea824dd5dd376466d5661e2a1aacdc83ffc1"
+    },
+    "01_耳侧发束对照.jpg": {
+      "bytes": 836403,
+      "sha256": "636cca7f267715ac4fdb6f927c0e97fbe02a6fe11582022718845e78f73e294b"
+    },
+    "02_耳廓避让与动作.mp4": {
+      "bytes": 9133594,
+      "sha256": "10210952699ab854fd0c8cf6d5f5d10196ce8aee2cfbbdd0ba046cb508dc819c"
+    },
+    "03_耳侧互动对照.html": {
+      "bytes": 35380612,
+      "sha256": "6dc4f181865a9d960559391531a300666fad7994e7ca01a2ba86562b9cbc389c"
+    },
+    "05_高模与耳区剖面.jpg": {
+      "bytes": 967671,
+      "sha256": "b0cb69a76943430ab3b537540e03f026e438d8046fe2bfc55cec3ab94d0cc0a4"
+    },
+    "夏拾言_H_耳廓避让_A-Pose.blend": {
+      "bytes": 38827396,
+      "sha256": "6d4fd5feb6ab2ce921485f7fc02978463cdcc554ffc0c7408e31799d85ae47f0"
+    },
+    "夏拾言_H_耳廓避让_走跑坐.blend": {
+      "bytes": 42653129,
+      "sha256": "2770dcc0e4bba65c64573ce8102dbf8478296a98d54aec23b4355d74ef0706e7"
+    },
+    "夏拾言_H_耳廓避让_站姿.blend": {
+      "bytes": 38839708,
+      "sha256": "aad2952f99a3fbaa4a06d2d4ca6c289cd54e5e1885b719aa21c553af5267c53d"
+    }
+  }
+}

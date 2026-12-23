@@ -1,0 +1,57 @@
+{
+ "beforeVersionFolder": "顾安涯_修复与拼装",
+ "originalHashesChecked": 426,
+ "original_blend": "f049170c8d3c9a046e1f406182b2fe1d89475fe0f31ba7c2516e1498845f1d5e",
+ "originalDrawings": 17,
+ "packages": {
+  "顾安涯头部高模.zip": true,
+  "顾安涯头部（四边面）.zip": true,
+  "顾安涯身体高模.zip": true,
+  "顾安涯身体（四边面）（戒指部分请对照原设定图参考图生成存在部分错误）.zip": true
+ },
+ "B": "be989c8654f265b944e7212ea4f335f14ecd9071be4f471e0935ae825524cf1b",
+ "C": "967b6c62859593a2abc485f464510cd0afdb7d2c26897cfdbdccbe867e289ab1",
+ "CFiles": 625,
+ "D": "856e01e650b177d94c80c5ef1816e1b005c84e053880905a31f89aeb2cee84bd",
+ "status": "PASS",
+ "imageFiles": {
+  ".png": 143,
+  ".webp": 648
+ },
+ "uv": {
+  "A_面部与颈部": [
+   0,
+   0
+  ],
+  "B_眉眼与表情": [
+   0,
+   0
+  ],
+  "C_发色": [
+   0,
+   0
+  ],
+  "D_制服上装": [
+   0,
+   0
+  ],
+  "E_百褶裙": [
+   0,
+   0
+  ],
+  "F_手足与短袜": [
+   0,
+   0
+  ],
+  "G_皮鞋": [
+   0,
+   0
+  ],
+  "H_校徽与配件": [
+   0,
+   0
+  ]
+ },
+ "meshCount": 101,
+ "packedImages": 14
+}

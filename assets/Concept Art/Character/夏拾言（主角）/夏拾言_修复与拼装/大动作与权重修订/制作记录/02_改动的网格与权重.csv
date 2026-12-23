@@ -1,0 +1,103 @@
+﻿网格,顶点数,权重有变化的顶点数,原驱动骨,本版驱动骨
+01 | 颈肩与双臂 · 颌下贴合,9056,1319,chest upper_chest neck head clavicle.L upper_arm.L forearm.L hand.L thumb.01.L thumb.02.L thumb.03.L index.01.L index.02.L index.03.L middle.01.L middle.02.L middle.03.L ring.01.L ring.02.L ring.03.L pinky.01.L pinky.02.L pinky.03.L clavicle.R upper_arm.R forearm.R hand.R thumb.01.R thumb.02.R thumb.03.R index.01.R index.02.R index.03.R middle.01.R middle.02.R middle.03.R ring.01.R ring.02.R ring.03.R pinky.01.R pinky.02.R pinky.03.R,chest upper_chest neck head clavicle.L upper_arm.L forearm.L hand.L thumb.01.L thumb.02.L thumb.03.L index.01.L index.02.L index.03.L middle.01.L middle.02.L middle.03.L ring.01.L ring.02.L ring.03.L pinky.01.L pinky.02.L pinky.03.L clavicle.R upper_arm.R forearm.R hand.R thumb.01.R thumb.02.R thumb.03.R index.01.R index.02.R index.03.R middle.01.R middle.02.R middle.03.R ring.01.R ring.02.R ring.03.R pinky.01.R pinky.02.R pinky.03.R uniform.panel
+01 | 腰部、双腿与足部 · 连续网格,3932,1615,hips spine thigh.L shin.L foot.L toe.L thigh.R shin.R foot.R toe.R,hips spine chest thigh.L shin.L foot.L toe.L thigh.R shin.R foot.R toe.R uniform.panel
+17 | 运动背心 · 前后片,4012,2239,spine chest upper_chest,spine chest upper_chest uniform.panel
+17 | 下摆 · 包边,512,512,spine chest,spine chest uniform.panel
+17 | 下摆 · 压线,384,384,spine chest,spine chest uniform.panel
+17 | 侧缝.R,74,50,spine chest upper_chest,spine chest upper_chest
+17 | 侧缝.L,74,50,spine chest upper_chest,spine chest upper_chest
+18 | 运动短裤 · 高腰,1550,1550,hips spine thigh.L thigh.R,hips spine thigh.L thigh.R uniform.panel
+18 | 裤口.L · 包边,256,256,hips thigh.L,hips thigh.L thigh.R
+18 | 裤口.L · 压线,192,192,hips thigh.L thigh.R,hips thigh.L thigh.R
+18 | 裤口.R · 包边,256,256,hips thigh.R,hips thigh.L thigh.R
+18 | 裤口.R · 压线,192,192,hips thigh.L thigh.R,hips thigh.L thigh.R
+18 | 腰头 · 包边,384,384,hips spine,hips spine uniform.panel
+18 | 腰头 · 双排压线,288,288,hips spine,hips spine
+18 | 腰头 · 双排压线.001,288,288,hips spine,hips spine
+18 | 前中缝,38,38,hips spine,hips spine thigh.L thigh.R
+18 | 后中缝,38,38,hips spine,hips spine thigh.L thigh.R
+04 | 衬衫衣身,3552,2398,spine chest upper_chest,spine chest upper_chest uniform.panel hem.00.1 hem.00.2 hem.01.1 hem.01.2 core.02.1 core.02.2 core.03.1 core.03.2 core.04.1 core.04.2 core.05.1 core.05.2 hem.06.1 hem.06.2 hem.07.1 hem.07.2 hem.08.1 hem.08.2 core.09.1 core.09.2 core.10.1 core.10.2 core.11.1 core.11.2 core.12.1 core.12.2 hem.13.1 hem.13.2
+04 | 长袖.R,2640,1893,upper_chest clavicle.R upper_arm.R forearm.R sleeve.fold.R,upper_chest clavicle.R upper_arm.R forearm.R sleeve.fold.R
+04 | 长袖.L,2640,1894,upper_chest clavicle.L upper_arm.L forearm.L sleeve.fold.L,upper_chest clavicle.L upper_arm.L forearm.L sleeve.fold.L
+03 | 两粒扣西装,5494,3980,spine chest upper_chest,spine chest upper_chest uniform.panel hem.00.2 hem.01.2 core.02.1 core.02.2 core.03.1 core.03.2 core.04.1 core.04.2 core.05.1 core.05.2 hem.06.1 hem.06.2 hem.07.1 hem.07.2 hem.08.1 hem.08.2 core.09.1 core.09.2 core.10.1 core.10.2 core.11.1 core.11.2 core.12.1 core.12.2 hem.13.2
+03 | 长袖.R,2280,1632,upper_chest clavicle.R upper_arm.R forearm.R sleeve.fold.R,upper_chest clavicle.R upper_arm.R forearm.R sleeve.fold.R
+03 | 长袖.L,2280,1628,upper_chest clavicle.L upper_arm.L forearm.L sleeve.fold.L,upper_chest clavicle.L upper_arm.L forearm.L sleeve.fold.L
+02 | 开衫衣身,5494,4202,spine chest upper_chest knit.hem.L knit.hem.R,spine chest upper_chest knit.panel hem.01.2 hem.01.3 hem.02.1 hem.02.2 hem.02.3 hem.03.1 hem.03.2 hem.03.3 hem.04.1 hem.04.2 hem.04.3 hem.05.1 hem.05.2 hem.05.3 hem.06.1 hem.06.2 hem.06.3 hem.07.1 hem.07.2 hem.07.3 hem.08.1 hem.08.2 hem.08.3 hem.09.1 hem.09.2 hem.09.3 hem.10.1 hem.10.2 hem.10.3 hem.11.1 hem.11.2 hem.11.3 hem.12.1 hem.12.2 hem.12.3 hem.13.2 hem.13.3
+02 | 落肩袖.R,4928,3591,upper_chest clavicle.R upper_arm.R forearm.R sleeve.fold.R,upper_chest clavicle.R upper_arm.R forearm.R sleeve.fold.R
+02 | 肩线.R,264,198,clavicle.R upper_arm.R,clavicle.R upper_arm.R
+02 | 落肩袖.L,4928,3589,upper_chest clavicle.L upper_arm.L forearm.L sleeve.fold.L,upper_chest clavicle.L upper_arm.L forearm.L sleeve.fold.L
+02 | 肩线.L,264,198,clavicle.L upper_arm.L,clavicle.L upper_arm.L
+02 | 竖襟罗纹,728,728,spine chest upper_chest knit.hem.R,chest upper_chest knit.panel hem.11.2 hem.11.3 hem.12.2 hem.12.3 hem.13.2 hem.13.3
+02 | 门襟拷边,314,314,spine chest upper_chest knit.hem.R,chest upper_chest knit.panel hem.11.3 hem.12.2 hem.12.3 hem.13.2 hem.13.3
+02 | 门襟拷边.001,314,314,spine chest upper_chest knit.hem.R,chest upper_chest knit.panel hem.11.2 hem.11.3 hem.12.2 hem.12.3
+02 | 象牙扣 01,122,122,spine knit.hem.R,hem.11.2 hem.11.3 hem.12.2 hem.12.3 hem.13.2 hem.13.3
+02 | 象牙扣 01 · 针脚,136,136,spine knit.hem.R,hem.11.2 hem.11.3 hem.12.2 hem.12.3
+02 | 象牙扣 01 · 交叉线,34,34,spine knit.hem.R,hem.11.2 hem.11.3 hem.12.2 hem.12.3
+02 | 象牙扣 02,122,122,spine knit.hem.R,knit.panel
+02 | 象牙扣 02 · 针脚,136,136,spine knit.hem.R,knit.panel
+02 | 象牙扣 02 · 交叉线,34,34,spine knit.hem.R,knit.panel
+02 | 象牙扣 03,122,122,spine chest knit.hem.R,chest knit.panel
+02 | 象牙扣 03 · 针脚,136,136,spine chest,chest knit.panel
+02 | 象牙扣 03 · 交叉线,34,34,spine chest,chest knit.panel
+02 | 贴袋,288,288,spine chest knit.hem.R,spine knit.panel hem.09.1 hem.09.2 hem.09.3 hem.10.1 hem.10.2 hem.10.3 hem.11.1 hem.11.2 hem.11.3 hem.12.1 hem.12.2 hem.12.3
+02 | 袋口,86,86,spine chest knit.hem.R,spine knit.panel hem.09.1 hem.10.1 hem.11.1 hem.12.1
+02 | 袋边,74,74,spine chest knit.hem.R,knit.panel hem.11.2 hem.11.3 hem.12.2 hem.12.3
+02 | 竖襟罗纹.001,728,728,spine chest upper_chest knit.hem.L,chest upper_chest knit.panel hem.01.2 hem.01.3 hem.02.2 hem.02.3 hem.03.2 hem.03.3
+02 | 门襟拷边.002,314,314,spine chest upper_chest knit.hem.L,chest upper_chest knit.panel hem.01.2 hem.01.3 hem.02.2 hem.02.3 hem.03.2 hem.03.3
+02 | 门襟拷边.003,314,314,spine chest upper_chest knit.hem.L,chest upper_chest knit.panel hem.02.2 hem.02.3 hem.03.2 hem.03.3
+02 | 扣眼,66,66,spine knit.hem.L,hem.02.2 hem.02.3 hem.03.2 hem.03.3
+02 | 扣眼.001,66,66,spine knit.hem.L,knit.panel
+02 | 扣眼.002,66,66,spine chest,chest knit.panel
+02 | 贴袋.001,288,288,spine chest knit.hem.L,spine knit.panel hem.02.1 hem.02.2 hem.02.3 hem.03.1 hem.03.2 hem.03.3 hem.04.1 hem.04.2 hem.04.3 hem.05.1 hem.05.2 hem.05.3
+02 | 袋口.001,86,86,spine chest knit.hem.L,spine knit.panel hem.02.1 hem.03.1 hem.04.1 hem.05.1
+02 | 袋边.001,74,74,spine chest knit.hem.L,knit.panel hem.02.2 hem.02.3 hem.03.2 hem.03.3
+02 | 下摆罗纹,402,402,spine knit.hem.L knit.hem.R,hem.01.2 hem.01.3 hem.02.2 hem.02.3 hem.03.2 hem.03.3 hem.04.2 hem.04.3 hem.05.2 hem.05.3 hem.06.2 hem.06.3 hem.07.2 hem.07.3 hem.08.2 hem.08.3 hem.09.2 hem.09.3 hem.10.2 hem.10.3 hem.11.2 hem.11.3 hem.12.2 hem.12.3 hem.13.2 hem.13.3
+02 | 下摆包缝,471,471,spine knit.hem.L knit.hem.R,hem.01.2 hem.01.3 hem.02.2 hem.02.3 hem.03.2 hem.03.3 hem.04.2 hem.04.3 hem.05.2 hem.05.3 hem.06.2 hem.06.3 hem.07.2 hem.07.3 hem.08.2 hem.08.3 hem.09.2 hem.09.3 hem.10.2 hem.10.3 hem.11.2 hem.11.3 hem.12.2 hem.12.3 hem.13.2 hem.13.3
+04 | 衬衫钮襟,380,380,spine chest upper_chest,spine chest upper_chest uniform.panel hem.00.1 hem.00.2 hem.01.1 hem.01.2 hem.13.1 hem.13.2
+04 | 压缝,192,192,spine chest upper_chest,spine chest upper_chest uniform.panel hem.00.1 hem.00.2 hem.13.1 hem.13.2
+04 | 收腰省道,142,142,spine chest upper_chest,spine chest uniform.panel core.12.1 core.12.2 hem.13.1 hem.13.2
+04 | 压缝.001,192,192,spine chest upper_chest,spine chest upper_chest uniform.panel hem.00.1 hem.00.2 hem.01.1 hem.01.2
+04 | 收腰省道.001,142,142,spine chest upper_chest,spine chest uniform.panel hem.01.1 hem.01.2 core.02.1 core.02.2
+04 | 衬衫扣 01,122,122,spine,spine uniform.panel hem.00.1 hem.01.1 hem.13.1
+04 | 衬衫扣 01 · 针脚,136,136,spine,spine uniform.panel hem.00.1 hem.01.1 hem.13.1
+04 | 衬衫扣 01 · 交叉线,34,34,spine,spine uniform.panel hem.00.1 hem.01.1 hem.13.1
+04 | 衬衫扣 02,122,122,spine chest,chest uniform.panel
+04 | 衬衫扣 02 · 针脚,136,136,spine chest,uniform.panel
+04 | 衬衫扣 02 · 交叉线,34,34,spine chest,uniform.panel
+04 | 衬衫扣 03,122,122,spine chest,chest uniform.panel
+04 | 衬衫扣 03 · 针脚,136,136,spine chest,chest uniform.panel
+04 | 衬衫扣 03 · 交叉线,34,34,spine chest,chest uniform.panel
+04 | 衬衫扣 04,122,122,chest upper_chest,chest uniform.panel
+04 | 衬衫扣 04 · 针脚,136,136,chest upper_chest,chest uniform.panel
+04 | 衬衫扣 04 · 交叉线,34,34,chest upper_chest,chest uniform.panel
+03 | 驳头,294,294,chest upper_chest,chest upper_chest uniform.panel
+03 | 驳头 · 侧缘,164,164,chest upper_chest,chest upper_chest uniform.panel
+03 | 驳头 · 折边,128,128,chest upper_chest,chest uniform.panel
+03 | 公主线,207,207,spine chest upper_chest,chest uniform.panel
+03 | 背省,162,91,spine chest upper_chest,spine chest upper_chest hem.07.1 hem.07.2 hem.08.1 hem.08.2
+03 | 驳头.001,294,294,chest upper_chest,chest upper_chest uniform.panel
+03 | 驳头 · 侧缘.001,164,164,chest upper_chest,chest upper_chest uniform.panel
+03 | 驳头 · 折边.001,128,128,chest upper_chest,chest uniform.panel
+03 | 公主线.001,207,207,spine chest upper_chest,chest uniform.panel
+03 | 背省.001,162,91,spine chest upper_chest,spine chest upper_chest hem.06.1 hem.06.2 hem.07.1 hem.07.2
+03 | 左侧袋身 · 内衬,1008,1008,spine chest,uniform.panel
+03 | 左袋缝线,374,374,spine chest,uniform.panel
+03 | 左袋口 · 嵌条,322,322,spine chest,uniform.panel
+03 | 袋口上沿,163,163,spine chest,uniform.panel
+03 | 袋口嵌线,140,140,spine chest,uniform.panel
+03 | 西装袋盖,288,288,spine chest,uniform.panel
+03 | 袋口滚边,128,128,spine chest,uniform.panel
+03 | 袋盖嵌线,110,110,spine,uniform.panel
+03 | 前中搭缝,152,152,spine chest upper_chest,chest uniform.panel hem.00.2
+03 | 校服扣 1,122,122,spine chest,chest uniform.panel
+03 | 扣沿,120,120,spine chest,chest uniform.panel
+03 | 校服扣 2,122,122,chest upper_chest,chest uniform.panel
+03 | 扣沿.001,120,120,chest upper_chest,chest uniform.panel
+05 | 斜纹大剑,884,598,tie tie.tip,tie tie.tip tie.tuck
+05 | 领带暗缝,172,116,tie tie.tip,tie tie.tip tie.tuck
+05 | 领带暗缝.001,172,116,tie tie.tip,tie tie.tip tie.tuck
+05 | 小剑,884,546,tie tie.tip,tie tie.tip tie.tuck
+06 | 裙片 · 24褶,7392,7392,hips skirt.Front skirt.low.Front skirt.Front.L skirt.low.Front.L skirt.Side.L skirt.low.Side.L skirt.Back.L skirt.low.Back.L skirt.Back skirt.low.Back skirt.Back.R skirt.low.Back.R skirt.Side.R skirt.low.Side.R skirt.Front.R skirt.low.Front.R,spine chest uniform.panel drape.00.2 drape.00.3 drape.00.4 drape.00.5 drape.01.2 drape.01.3 drape.01.4 drape.01.5 drape.02.1 drape.02.2 drape.02.3 drape.02.4 drape.02.5 drape.03.1 drape.03.2 drape.03.3 drape.03.4 drape.03.5 drape.04.1 drape.04.2 drape.04.3 drape.04.4 drape.04.5 drape.05.1 drape.05.2 drape.05.3 drape.05.4 drape.05.5 drape.06.1 drape.06.2 drape.06.3 drape.06.4 drape.06.5 drape.07.1 drape.07.2 drape.07.3 drape.07.4 drape.07.5 drape.08.1 drape.08.2 drape.08.3 drape.08.4 drape.08.5 drape.09.1 drape.09.2 drape.09.3 drape.09.4 drape.09.5 drape.10.1 drape.10.2 drape.10.3 drape.10.4 drape.10.5 drape.11.1 drape.11.2 drape.11.3 drape.11.4 drape.11.5 drape.12.1 drape.12.2 drape.12.3 drape.12.4 drape.12.5 drape.13.2 drape.13.3 drape.13.4 drape.13.5
+06 | 腰头,864,864,hips,spine chest uniform.panel
+06 | 压线,432,432,hips,spine chest uniform.panel
+06 | 侧链拉头,66,66,hips,spine chest uniform.panel

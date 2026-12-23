@@ -1,0 +1,12 @@
+numpy==2.5.5
+scipy==1.18.1
+networkx==3.7
+meshlib==3.2.0.75
+shapely==2.2.0
+rectpack==0.2.2
+trimesh==5.2.5
+pillow==13.0.0
+libigl==2.6.3
+numba==0.68.1
+playwright==1.66.1
+opencv-python-headless==5.1.0.95

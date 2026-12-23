@@ -1,0 +1,268 @@
+{
+  "Blender": "5.3.1",
+  "extraction": {
+    "source": "夏拾言_A-Pose_绑定母版.blend",
+    "source_SHA256": "5b74d60a59ff83ac315f8779ac7d6130135600c4a0f0466060abcae25eac5216",
+    "rest_check_fields": [
+      "raw vertex positions",
+      "polygon vertex indices",
+      "face loop counts",
+      "UV names and values",
+      "all edge indices",
+      "face material indices",
+      "assigned material slots",
+      "object transforms",
+      "nonbone mask memberships and values"
+    ],
+    "packed_files": {
+      "Tripo19_Head.png": "32a5d669ba6fc5ec302242aabe4b59945c1a4808010bd716bab6cc2f69577b23",
+      "XSY_ClumpColor.png": "cb8d5c17dae5635fa6ede2e82c4b6c336c0e409fc9b38480368590ecf947f662",
+      "XSY_ClumpFlow.png": "1a40f5e02792bf61cd6e58ea5fd0e163ab2b9a9351bfc7ecdf6b46773eb34040",
+      "XSY_FieldNotes.png": "629379b5dc43ab0c676adf200bcea9225cc654a2a01556b0ec3badc7bf8b24ef",
+      "XSY_ForestKnit.png": "f4a5a4df9a9cf45bb33f1ed0bf662eed0abbc9afdd931c65f69d9021bf8abf2d",
+      "XSY_ForestRib.png": "1a9238362e631021876a874e15244cb9caa301933563e1a1f415a82c0b2004cc",
+      "XSY_Fullgrain.png": "4ff89753b6ea74272fbd3b7066e76de6ab4a249c0d28a640325e10c4374769cd",
+      "XSY_HiAccents.png": "4a853ac8ea804b0e36fa90024280610936795a3b21d1243662c6c1f1ba5dd3f9",
+      "XSY_HiFaceFX.png": "0a4de488a9316fc9e6eca9d0702dd4cf393fe80fd2361b82a5160ced6c1cf1c8",
+      "XSY_HiGlint.png": "1a73214dcd7c67f32bf9f3708e2919fe21ef5d10ac70a45dad0a243053f3fad4",
+      "XSY_HiIris.png": "25007b4041772a96129ec0131f83ef66e90319be90e2ee2a508221c4bec62b40",
+      "XSY_HiMask.png": "d4f78bede16348168eeeaf35f4d50380c422503952ec8caf62f7531a6ddbf5c2",
+      "XSY_HiSDF.png": "699d5d8291d3e0f66335d43210b6981002d936952b452a35796a8f29a65867e4",
+      "XSY_HiWhite.png": "4a0c3e60d7f97f523233b5f47f9ba416d67e9c95a1e9e2f089372eaca0954217",
+      "XSY_Knit.png": "9eae68a8002fe500e8d7353b60e0d68da7d7a50ce35c80fd00392e30bd143076",
+      "XSY_LowerSkin.png": "8e00c20b2ac86870e8d8d6045ebbc9fe3f33fa8a1085e08c6146da913ed42bd2",
+      "XSY_NeckSkin.png": "2ef5cb40937cbe1ea715ca6a4f993b2cca6eda49090bd3a7c7c8b0afeb00e65b",
+      "XSY_Pompom.png": "0264b1a826ee56e9d1465d7030042d5f19f25916aea8b923c888ed824eafaee8",
+      "XSY_RibCuff.png": "4f0ed7f3b148b0a842935ecc7c17d117630133b77be73781dc0d38cfbad5fdb0",
+      "XSY_RibHem.png": "74eb4fdc2ab51689d4b4b3522cb33910c8019986c836fe12cbbc264563d70833",
+      "XSY_RibVertical.png": "11f7f9022a8e1c370702ae7857ee763fbad23c3fb833c47f2d9e03622fa1df0e",
+      "XSY_Satchel.png": "a5eccbb068b371378949fe9356cc6897e3d0c0e0725db723d9aaec5a93946a9f",
+      "XSY_Skirt.png": "866bb2d84a99841ee40674ca4f0a80d67a956c6914110e93dde1bedc4dd9d282",
+      "XSY_Tie.png": "308e470b3be15123b311d361d62da064f1f13c38bf20be49e6219516485a3234",
+      "XSY_Webbing.png": "8b44b07b75c6cbc11b6133544a3dc07b6b400f8d525f507ea0e7f0ee7705ba48"
+    },
+    "files": [
+      {
+        "filename": "夏拾言_A-Pose_大动作权重母版.blend",
+        "sha256": "90b29a343a1a405a13ae89e4bb09ea9d45822bcbe4e914608f5c7cf0ddeda7eb",
+        "unchanged_meshes": 635,
+        "original_bones": 109,
+        "total_bones": 236,
+        "extra_bones": 127,
+        "max_rest_matrix_component_delta": 0.0,
+        "max_rest_bone_tail_mm": 0.0,
+        "old_control_shapes": 109,
+        "views": 11,
+        "active": null,
+        "sampled_frames": [
+          [
+            1,
+            -0.0,
+            0
+          ]
+        ]
+      },
+      {
+        "filename": "夏拾言_走路跑步坐下.blend",
+        "sha256": "abe318f953b064a13f4890fef4446da4fe241222c35d6417c3849d243f9a66f8",
+        "unchanged_meshes": 635,
+        "original_bones": 109,
+        "total_bones": 236,
+        "extra_bones": 127,
+        "max_rest_matrix_component_delta": 0.0,
+        "max_rest_bone_tail_mm": 0.0,
+        "old_control_shapes": 109,
+        "views": 11,
+        "active": "00 · 三段动作连播",
+        "sampled_frames": [
+          [
+            1,
+            -0.0,
+            0
+          ],
+          [
+            8,
+            0.249565,
+            0
+          ],
+          [
+            16,
+            0.534783,
+            0
+          ],
+          [
+            32,
+            1.105217,
+            0
+          ],
+          [
+            33,
+            1.140869,
+            0
+          ],
+          [
+            65,
+            2.281739,
+            0
+          ],
+          [
+            96,
+            3.386956,
+            0
+          ],
+          [
+            97,
+            -0.0,
+            0
+          ],
+          [
+            103,
+            0.512095,
+            0
+          ],
+          [
+            106,
+            0.768142,
+            0
+          ],
+          [
+            118,
+            1.792332,
+            0
+          ],
+          [
+            119,
+            1.877681,
+            0
+          ],
+          [
+            165,
+            5.803741,
+            0
+          ],
+          [
+            184,
+            7.425375,
+            0
+          ],
+          [
+            185,
+            -0.0,
+            0
+          ],
+          [
+            207,
+            -0.0,
+            0
+          ],
+          [
+            229,
+            -0.0,
+            0
+          ],
+          [
+            235,
+            -0.0,
+            0
+          ],
+          [
+            251,
+            -0.0,
+            0
+          ],
+          [
+            257,
+            -0.0,
+            0
+          ],
+          [
+            276,
+            -0.0,
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  "action_file": {
+    "file": "夏拾言_走路跑步坐下.blend",
+    "sha256": "abe318f953b064a13f4890fef4446da4fe241222c35d6417c3849d243f9a66f8",
+    "fps": 30,
+    "range": [
+      1,
+      276
+    ],
+    "source_matched_rest_meshes": 635,
+    "packed_images": 25,
+    "non_armature_vertex_groups": 499,
+    "directly_weighted": 213,
+    "bone_count": 236,
+    "initial_109_bones_retained": true,
+    "control_shapes": 109,
+    "changed_meshes": 102,
+    "vertices": 300572,
+    "influence_histogram": {
+      "2": 58930,
+      "3": 19129,
+      "1": 211967,
+      "4": 10546
+    },
+    "max_sum_error": 0.0,
+    "skin_sha256": "55fa57febb977052fe23e245ef5410244b5bd8decda29a77070cbaa2323cf750",
+    "actions": [
+      "00 · 三段动作连播",
+      "01 · 走路 · Walk RM",
+      "02 · 跑步 · Run RM",
+      "03 · 坐下 · Sit",
+      "04 · 走路 · Walk IP",
+      "05 · 跑步 · Run IP"
+    ],
+    "ik_count": 4,
+    "shader_rotation_errors": [
+      2.384185791015625e-07,
+      2.384185791015625e-07,
+      1.7881393432617188e-07,
+      1.1920928955078125e-07,
+      1.7881393432617188e-07,
+      1.1920928955078125e-07
+    ]
+  },
+  "blank_file": {
+    "file": "夏拾言_A-Pose_大动作权重母版.blend",
+    "sha256": "90b29a343a1a405a13ae89e4bb09ea9d45822bcbe4e914608f5c7cf0ddeda7eb",
+    "fps": 30,
+    "range": [
+      1,
+      120
+    ],
+    "source_matched_rest_meshes": 635,
+    "packed_images": 25,
+    "non_armature_vertex_groups": 499,
+    "directly_weighted": 213,
+    "bone_count": 236,
+    "initial_109_bones_retained": true,
+    "control_shapes": 109,
+    "changed_meshes": 102,
+    "vertices": 300572,
+    "influence_histogram": {
+      "2": 58930,
+      "3": 19129,
+      "1": 211967,
+      "4": 10546
+    },
+    "max_sum_error": 0.0,
+    "skin_sha256": "55fa57febb977052fe23e245ef5410244b5bd8decda29a77070cbaa2323cf750",
+    "actions": [
+      "01 · 走路 · Walk RM",
+      "02 · 跑步 · Run RM",
+      "03 · 坐下 · Sit",
+      "04 · 走路 · Walk IP",
+      "05 · 跑步 · Run IP"
+    ],
+    "ik_count": 4,
+    "source_rest_diff_mm": [
+      0.00031855642750737944,
+      5.8935809409623016e-05
+    ]
+  }
+}

@@ -1,0 +1,91 @@
+{
+ "file": "顾安涯_C_校服_A-Pose.blend",
+ "sha256": "967b6c62859593a2abc485f464510cd0afdb7d2c26897cfdbdccbe867e289ab1",
+ "method": "8 horizontal orthographic views, one in six pixels each axis. Registered reference surface to nearest saved triangle of the same scan family. Unsigned and one-way. Visible points may repeat across angles. Groups may overlap. Head includes hair. Body evaluated separately without hair.",
+ "results": {
+  "ankle_and_shoe": {
+   "samples": 5101,
+   "median_mm": 2.625,
+   "p95_mm": 9.31,
+   "p99_mm": 12.595,
+   "max_mm": 17.953
+  },
+  "lower_leg": {
+   "samples": 9420,
+   "median_mm": 2.759,
+   "p95_mm": 8.627,
+   "p99_mm": 13.048,
+   "max_mm": 17.799
+  },
+  "hand_and_cuff": {
+   "samples": 3092,
+   "median_mm": 5.795,
+   "p95_mm": 15.919,
+   "p99_mm": 25.852,
+   "max_mm": 37.087
+  },
+  "hem_and_skirt": {
+   "samples": 9454,
+   "median_mm": 4.736,
+   "p95_mm": 14.157,
+   "p99_mm": 18.236,
+   "max_mm": 22.349
+  },
+  "upper_garment": {
+   "samples": 12811,
+   "median_mm": 4.917,
+   "p95_mm": 15.26,
+   "p99_mm": 17.938,
+   "max_mm": 20.779
+  },
+  "sleeve": {
+   "samples": 1532,
+   "median_mm": 7.231,
+   "p95_mm": 12.079,
+   "p99_mm": 13.757,
+   "max_mm": 15.298
+  },
+  "body_below_collar": {
+   "samples": 41645,
+   "median_mm": 3.994,
+   "p95_mm": 13.575,
+   "p99_mm": 17.408,
+   "max_mm": 37.087
+  },
+  "head_above_chin": {
+   "samples": 27873,
+   "median_mm": 1.05,
+   "p95_mm": 5.793,
+   "p99_mm": 9.696,
+   "max_mm": 16.773
+  },
+  "lower_face": {
+   "samples": 1745,
+   "median_mm": 1.61,
+   "p95_mm": 4.584,
+   "p99_mm": 5.768,
+   "max_mm": 7.323
+  },
+  "crown": {
+   "samples": 5603,
+   "median_mm": 0.681,
+   "p95_mm": 2.236,
+   "p99_mm": 3.612,
+   "max_mm": 5.262
+  },
+  "rear_below_chin": {
+   "samples": 46167,
+   "median_mm": 38.944,
+   "p95_mm": 79.528,
+   "p99_mm": 97.961,
+   "max_mm": 111.535
+  },
+  "front_below_chin": {
+   "samples": 3127,
+   "median_mm": 29.6,
+   "p95_mm": 56.716,
+   "p99_mm": 63.708,
+   "max_mm": 67.272
+  }
+ }
+}

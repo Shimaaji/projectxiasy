@@ -1,0 +1,79 @@
+{
+ "seed": "479d77a156cb9f56353ab098c99439cfa833820500601ff53ff8095c3c1bbd5a",
+ "meshCount": 101,
+ "maxAbsDelta": {
+  "v": 0.0,
+  "q": 0.0,
+  "uv": 0.0,
+  "tan": 0.0,
+  "pigment": 0.0,
+  "shadeNormal": 0.0,
+  "paintRest": 0.0,
+  "flowfield": 0.0,
+  "browRest": 0.0,
+  "drape": 0.0
+ },
+ "hairmeshExact": true,
+ "textures": {
+  "A_面部与颈部.png": {
+   "sha256": "7bbe32b08fe47ba68b36bc1540539a9faf76c5194d41e3a1e1ac0cb36bda7823",
+   "identicalBytes": true
+  },
+  "B_眉眼与表情.png": {
+   "sha256": "b66aeb726763db2ba8167d20984de3ee21e1490bc56e4ab6070fa6715a299141",
+   "identicalBytes": true
+  },
+  "C_发色.png": {
+   "sha256": "4cf0d7be7a64a735751e9e413523ba81e5c3d8dde80ee70081ce4eb31208006d",
+   "identicalBytes": true
+  },
+  "D_制服上装.png": {
+   "sha256": "a8ddf17e468f57159c6548b6aab975ab01d34ec2f0c2ab111f42825450b03596",
+   "identicalBytes": true
+  },
+  "E_百褶裙.png": {
+   "sha256": "ecdf02d6504d4882d5e940cee16d45aa824a569db6b06e88c77c018cc082c508",
+   "identicalBytes": true
+  },
+  "F_手足与短袜.png": {
+   "sha256": "bd60ddd6758a18424968512f226bf42ab0897c7c336fadd7ceb7934150fe0e00",
+   "identicalBytes": true
+  },
+  "G_皮鞋.png": {
+   "sha256": "b1bec20cdd8b3f4cea7c70374a4870a6a16fa4045eed6ba5740163f217fa749e",
+   "identicalBytes": true
+  },
+  "H_校徽与配件.png": {
+   "sha256": "3ea691fdf278d799f6573490a6bb000763068fc74baca6b30a7cc4ed1d7f63c6",
+   "identicalBytes": true
+  },
+  "I_面部光影.png": {
+   "sha256": "ac3d93dc1f01d4278e17d69bdde6114640658c68af62fe0d19de5ea24b1ebf67",
+   "identicalBytes": true
+  },
+  "J_顺发笔触.png": {
+   "sha256": "a949ada17d5ef50c24b18726edb52125319347d4b56d5eea53495f8d2c21da89",
+   "identicalBytes": true
+  },
+  "K_虹膜下光.png": {
+   "sha256": "e481a7efde9558056ec5466ce551add6d92740e2524efbae3c46fa869e48755b",
+   "identicalBytes": true
+  },
+  "L_袖山与肘褶.png": {
+   "sha256": "00a266450a9921e10e079de687b36350ec11b4dd7f66a21bf9f1a17502cc1387",
+   "identicalBytes": true
+  }
+ },
+ "source": "967b6c62859593a2abc485f464510cd0afdb7d2c26897cfdbdccbe867e289ab1",
+ "saved.npz": {
+  "equalArrays": 404
+ },
+ "saved_collisions.npz": {
+  "equalArrays": 6
+ },
+ "rebuildDecodedRenders": {
+  "0": "1a46688a251be9f9984d2e132cfb0f4fdac096d3c898b09073f2c4760fed7d34",
+  "1": "71d3edc20549b02dbbe7e06042711382f7a88fcb939b97a931bc5f71dba090eb"
+ },
+ "hairmeshReportEqual": true
+}

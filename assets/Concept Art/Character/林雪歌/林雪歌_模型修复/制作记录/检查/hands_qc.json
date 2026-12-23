@@ -1,0 +1,51 @@
+{
+ "totals": {
+  "vertices": 3730,
+  "quads": 3680,
+  "self_intersections": 0,
+  "degenerate": 0,
+  "boundary": 96,
+  "nonmanifold_gt2": 0,
+  "inconsistent": 0,
+  "duplicate_vertex": 0,
+  "duplicate_triangles": 0,
+  "concave": 0,
+  "duplicate_quads_all_objects": 0
+ },
+ "objects": {
+  "06 | 手掌与五指.L": {
+   "vertices": 1865,
+   "quads": 1840,
+   "self_intersections": 0,
+   "degenerate": 0,
+   "boundary": 48,
+   "nonmanifold_gt2": 0,
+   "inconsistent": 0,
+   "duplicate_vertex": 0,
+   "duplicate_triangles": 0,
+   "concave": 0,
+   "min_area": 0.27517637610435486,
+   "minimum_edge": 0.4380587785271632,
+   "q_bad": [],
+   "self_quads": []
+  },
+  "06 | 手掌与五指.R": {
+   "vertices": 1865,
+   "quads": 1840,
+   "self_intersections": 0,
+   "degenerate": 0,
+   "boundary": 48,
+   "nonmanifold_gt2": 0,
+   "inconsistent": 0,
+   "duplicate_vertex": 0,
+   "duplicate_triangles": 0,
+   "concave": 0,
+   "min_area": 0.04567562788724899,
+   "minimum_edge": 0.4380587785271632,
+   "q_bad": [],
+   "self_quads": []
+  }
+ },
+ "cross": {},
+ "cross_extents": {}
+}

@@ -1,0 +1,7771 @@
+{
+ "entries": [
+  {
+   "name": "01 | 头型 · 耳与面部",
+   "source": "h · 0",
+   "group": "01 · 头颈",
+   "mat": "Face",
+   "key": "p000.",
+   "kind": "body",
+   "strap": null,
+   "hinge": false,
+   "family": "Skin",
+   "image": "01_脸与颈_BaseColor.png",
+   "vertices": 8822,
+   "faces": 8776,
+   "attrs": [
+    [
+     "POINT",
+     "TripoID",
+     "INT"
+    ],
+    [
+     "POINT",
+     "面中深度调整",
+     "FLOAT"
+    ],
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "POINT",
+     "正脸",
+     "FLOAT"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ],
+    [
+     "FACE",
+     "TripoFace",
+     "INT"
+    ],
+    [
+     "FACE",
+     "补线",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap",
+    "Face_SDF"
+   ],
+   "guide": false,
+   "normal": true
+  },
+  {
+   "name": "02 | 上睫与眼尾.L",
+   "source": "h · 7",
+   "group": "02 · 眉眼与笑容",
+   "mat": "Lash",
+   "key": "p001.",
+   "kind": "body",
+   "strap": null,
+   "hinge": false,
+   "family": "Eye",
+   "image": "02_眼睛与兔夹_BaseColor.png",
+   "vertices": 758,
+   "faces": 695,
+   "attrs": [
+    [
+     "POINT",
+     "TripoID",
+     "INT"
+    ],
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ],
+    [
+     "FACE",
+     "TripoFace",
+     "INT"
+    ],
+    [
+     "FACE",
+     "补线",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap",
+    "draw"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "02 | 眼白.L",
+   "source": "H · 眼线定位与浅眼窝",
+   "group": "02 · 眉眼与笑容",
+   "mat": "Sclera",
+   "key": "p002.",
+   "kind": "body",
+   "strap": null,
+   "hinge": false,
+   "family": "Eye",
+   "image": "02_眼睛与兔夹_BaseColor.png",
+   "vertices": 1073,
+   "faces": 1008,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap",
+    "draw"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "02 | 榛绿虹膜.L",
+   "source": "H · 橄榄虹膜与瞳孔",
+   "group": "02 · 眉眼与笑容",
+   "mat": "Iris",
+   "key": "p003.",
+   "kind": "body",
+   "strap": null,
+   "hinge": false,
+   "family": "Eye",
+   "image": "02_眼睛与兔夹_BaseColor.png",
+   "vertices": 617,
+   "faces": 588,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap",
+    "draw"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "02 | 细眉.L",
+   "source": "h31/32 · 贴额",
+   "group": "02 · 眉眼与笑容",
+   "mat": "Brow",
+   "key": "p004.",
+   "kind": "body",
+   "strap": null,
+   "hinge": false,
+   "family": "Eye",
+   "image": "02_眼睛与兔夹_BaseColor.png",
+   "vertices": 170,
+   "faces": 168,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap",
+    "draw"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "02 | 双眼皮.L",
+   "source": "h29/30 · 眼褶",
+   "group": "02 · 眉眼与笑容",
+   "mat": "Lid",
+   "key": "p005.",
+   "kind": "body",
+   "strap": null,
+   "hinge": false,
+   "family": "Eye",
+   "image": "02_眼睛与兔夹_BaseColor.png",
+   "vertices": 134,
+   "faces": 132,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap",
+    "draw"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "02 | 下眼缘.L",
+   "source": "H · 下睑",
+   "group": "02 · 眉眼与笑容",
+   "mat": "Lid",
+   "key": "p006.",
+   "kind": "body",
+   "strap": null,
+   "hinge": false,
+   "family": "Eye",
+   "image": "02_眼睛与兔夹_BaseColor.png",
+   "vertices": 140,
+   "faces": 138,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap",
+    "draw"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "02 | 上睫与眼尾.R",
+   "source": "h · 6",
+   "group": "02 · 眉眼与笑容",
+   "mat": "Lash",
+   "key": "p007.",
+   "kind": "body",
+   "strap": null,
+   "hinge": false,
+   "family": "Eye",
+   "image": "02_眼睛与兔夹_BaseColor.png",
+   "vertices": 750,
+   "faces": 679,
+   "attrs": [
+    [
+     "POINT",
+     "TripoID",
+     "INT"
+    ],
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ],
+    [
+     "FACE",
+     "TripoFace",
+     "INT"
+    ],
+    [
+     "FACE",
+     "补线",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap",
+    "draw"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "02 | 眼白.R",
+   "source": "H · 眼线定位与浅眼窝",
+   "group": "02 · 眉眼与笑容",
+   "mat": "Sclera",
+   "key": "p008.",
+   "kind": "body",
+   "strap": null,
+   "hinge": false,
+   "family": "Eye",
+   "image": "02_眼睛与兔夹_BaseColor.png",
+   "vertices": 1073,
+   "faces": 1008,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap",
+    "draw"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "02 | 榛绿虹膜.R",
+   "source": "H · 橄榄虹膜与瞳孔",
+   "group": "02 · 眉眼与笑容",
+   "mat": "Iris",
+   "key": "p009.",
+   "kind": "body",
+   "strap": null,
+   "hinge": false,
+   "family": "Eye",
+   "image": "02_眼睛与兔夹_BaseColor.png",
+   "vertices": 617,
+   "faces": 588,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap",
+    "draw"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "02 | 细眉.R",
+   "source": "h31/32 · 贴额",
+   "group": "02 · 眉眼与笑容",
+   "mat": "Brow",
+   "key": "p010.",
+   "kind": "body",
+   "strap": null,
+   "hinge": false,
+   "family": "Eye",
+   "image": "02_眼睛与兔夹_BaseColor.png",
+   "vertices": 170,
+   "faces": 168,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap",
+    "draw"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "02 | 双眼皮.R",
+   "source": "h29/30 · 眼褶",
+   "group": "02 · 眉眼与笑容",
+   "mat": "Lid",
+   "key": "p011.",
+   "kind": "body",
+   "strap": null,
+   "hinge": false,
+   "family": "Eye",
+   "image": "02_眼睛与兔夹_BaseColor.png",
+   "vertices": 134,
+   "faces": 132,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap",
+    "draw"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "02 | 下眼缘.R",
+   "source": "H · 下睑",
+   "group": "02 · 眉眼与笑容",
+   "mat": "Lid",
+   "key": "p012.",
+   "kind": "body",
+   "strap": null,
+   "hinge": false,
+   "family": "Eye",
+   "image": "02_眼睛与兔夹_BaseColor.png",
+   "vertices": 140,
+   "faces": 138,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap",
+    "draw"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "02 | 上齿",
+   "source": "h · 15",
+   "group": "02 · 眉眼与笑容",
+   "mat": "Teeth",
+   "key": "p013.",
+   "kind": "body",
+   "strap": null,
+   "hinge": false,
+   "family": "Eye",
+   "image": "02_眼睛与兔夹_BaseColor.png",
+   "vertices": 401,
+   "faces": 357,
+   "attrs": [
+    [
+     "POINT",
+     "TripoID",
+     "INT"
+    ],
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ],
+    [
+     "FACE",
+     "TripoFace",
+     "INT"
+    ],
+    [
+     "FACE",
+     "补线",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "02 | 舌面",
+   "source": "h · 27",
+   "group": "02 · 眉眼与笑容",
+   "mat": "Tongue",
+   "key": "p014.",
+   "kind": "body",
+   "strap": null,
+   "hinge": false,
+   "family": "Eye",
+   "image": "02_眼睛与兔夹_BaseColor.png",
+   "vertices": 188,
+   "faces": 164,
+   "attrs": [
+    [
+     "POINT",
+     "TripoID",
+     "INT"
+    ],
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ],
+    [
+     "FACE",
+     "TripoFace",
+     "INT"
+    ],
+    [
+     "FACE",
+     "补线",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "02 | 微笑唇线",
+   "source": "H · 口角",
+   "group": "02 · 眉眼与笑容",
+   "mat": "LipLine",
+   "key": "p015.",
+   "kind": "body",
+   "strap": null,
+   "hinge": false,
+   "family": "Eye",
+   "image": "02_眼睛与兔夹_BaseColor.png",
+   "vertices": 248,
+   "faces": 246,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap",
+    "draw"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "03 | 后发与右翘梢",
+   "source": "h · 1",
+   "group": "03 · 头发",
+   "mat": "Hair",
+   "key": "p016.",
+   "kind": "body",
+   "strap": null,
+   "hinge": false,
+   "family": "Hair",
+   "image": "03_奶茶金头发_BaseColor.png",
+   "vertices": 8746,
+   "faces": 8681,
+   "attrs": [
+    [
+     "POINT",
+     "TripoID",
+     "INT"
+    ],
+    [
+     "POINT",
+     "Flow",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "POINT",
+     "RootTip",
+     "FLOAT"
+    ],
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "POINT",
+     "耳廓避让",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ],
+    [
+     "FACE",
+     "TripoFace",
+     "INT"
+    ],
+    [
+     "FACE",
+     "补线",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap",
+    "矩形"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "03 | 分缝刘海与颊发",
+   "source": "h · 2",
+   "group": "03 · 头发",
+   "mat": "Hair",
+   "key": "p017.",
+   "kind": "body",
+   "strap": null,
+   "hinge": false,
+   "family": "Hair",
+   "image": "03_奶茶金头发_BaseColor.png",
+   "vertices": 6162,
+   "faces": 6121,
+   "attrs": [
+    [
+     "POINT",
+     "TripoID",
+     "INT"
+    ],
+    [
+     "POINT",
+     "Flow",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "POINT",
+     "RootTip",
+     "FLOAT"
+    ],
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ],
+    [
+     "FACE",
+     "TripoFace",
+     "INT"
+    ],
+    [
+     "FACE",
+     "补线",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap",
+    "矩形"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "03 | 长鬓发.L",
+   "source": "h · 3",
+   "group": "03 · 头发",
+   "mat": "Hair",
+   "key": "p018.",
+   "kind": "body",
+   "strap": null,
+   "hinge": false,
+   "family": "Hair",
+   "image": "03_奶茶金头发_BaseColor.png",
+   "vertices": 3941,
+   "faces": 3924,
+   "attrs": [
+    [
+     "POINT",
+     "TripoID",
+     "INT"
+    ],
+    [
+     "POINT",
+     "Flow",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "POINT",
+     "RootTip",
+     "FLOAT"
+    ],
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "POINT",
+     "rail.mix",
+     "FLOAT"
+    ],
+    [
+     "POINT",
+     "weight.0",
+     "FLOAT"
+    ],
+    [
+     "POINT",
+     "rail.0",
+     "INT"
+    ],
+    [
+     "POINT",
+     "rest.0",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "POINT",
+     "weight.1",
+     "FLOAT"
+    ],
+    [
+     "POINT",
+     "rail.1",
+     "INT"
+    ],
+    [
+     "POINT",
+     "rest.1",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "POINT",
+     "weight.2",
+     "FLOAT"
+    ],
+    [
+     "POINT",
+     "rail.2",
+     "INT"
+    ],
+    [
+     "POINT",
+     "rest.2",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "POINT",
+     "weight.3",
+     "FLOAT"
+    ],
+    [
+     "POINT",
+     "rail.3",
+     "INT"
+    ],
+    [
+     "POINT",
+     "rest.3",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ],
+    [
+     "FACE",
+     "TripoFace",
+     "INT"
+    ],
+    [
+     "FACE",
+     "补线",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap",
+    "矩形"
+   ],
+   "guide": true,
+   "normal": false
+  },
+  {
+   "name": "03 | 长鬓发.R",
+   "source": "h · 4",
+   "group": "03 · 头发",
+   "mat": "Hair",
+   "key": "p019.",
+   "kind": "body",
+   "strap": null,
+   "hinge": false,
+   "family": "Hair",
+   "image": "03_奶茶金头发_BaseColor.png",
+   "vertices": 3933,
+   "faces": 3916,
+   "attrs": [
+    [
+     "POINT",
+     "TripoID",
+     "INT"
+    ],
+    [
+     "POINT",
+     "Flow",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "POINT",
+     "RootTip",
+     "FLOAT"
+    ],
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "POINT",
+     "rail.mix",
+     "FLOAT"
+    ],
+    [
+     "POINT",
+     "weight.0",
+     "FLOAT"
+    ],
+    [
+     "POINT",
+     "rail.0",
+     "INT"
+    ],
+    [
+     "POINT",
+     "rest.0",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "POINT",
+     "weight.1",
+     "FLOAT"
+    ],
+    [
+     "POINT",
+     "rail.1",
+     "INT"
+    ],
+    [
+     "POINT",
+     "rest.1",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "POINT",
+     "weight.2",
+     "FLOAT"
+    ],
+    [
+     "POINT",
+     "rail.2",
+     "INT"
+    ],
+    [
+     "POINT",
+     "rest.2",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "POINT",
+     "weight.3",
+     "FLOAT"
+    ],
+    [
+     "POINT",
+     "rail.3",
+     "INT"
+    ],
+    [
+     "POINT",
+     "rest.3",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ],
+    [
+     "FACE",
+     "TripoFace",
+     "INT"
+    ],
+    [
+     "FACE",
+     "补线",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap",
+    "矩形"
+   ],
+   "guide": true,
+   "normal": false
+  },
+  {
+   "name": "03 | 小辫 · 外卷.L",
+   "source": "h · 5",
+   "group": "03 · 头发",
+   "mat": "Hair",
+   "key": "p020.",
+   "kind": "body",
+   "strap": null,
+   "hinge": false,
+   "family": "Hair",
+   "image": "03_奶茶金头发_BaseColor.png",
+   "vertices": 2142,
+   "faces": 2121,
+   "attrs": [
+    [
+     "POINT",
+     "TripoID",
+     "INT"
+    ],
+    [
+     "POINT",
+     "Flow",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "POINT",
+     "RootTip",
+     "FLOAT"
+    ],
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "POINT",
+     "rail.mix",
+     "FLOAT"
+    ],
+    [
+     "POINT",
+     "weight.0",
+     "FLOAT"
+    ],
+    [
+     "POINT",
+     "rail.0",
+     "INT"
+    ],
+    [
+     "POINT",
+     "rest.0",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "POINT",
+     "weight.1",
+     "FLOAT"
+    ],
+    [
+     "POINT",
+     "rail.1",
+     "INT"
+    ],
+    [
+     "POINT",
+     "rest.1",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "POINT",
+     "weight.2",
+     "FLOAT"
+    ],
+    [
+     "POINT",
+     "rail.2",
+     "INT"
+    ],
+    [
+     "POINT",
+     "rest.2",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "POINT",
+     "weight.3",
+     "FLOAT"
+    ],
+    [
+     "POINT",
+     "rail.3",
+     "INT"
+    ],
+    [
+     "POINT",
+     "rest.3",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ],
+    [
+     "FACE",
+     "TripoFace",
+     "INT"
+    ],
+    [
+     "FACE",
+     "补线",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap",
+    "矩形"
+   ],
+   "guide": true,
+   "normal": false
+  },
+  {
+   "name": "03 | 小辫 · 贴耳卷.L",
+   "source": "h · 6",
+   "group": "03 · 头发",
+   "mat": "Hair",
+   "key": "p021.",
+   "kind": "body",
+   "strap": null,
+   "hinge": false,
+   "family": "Hair",
+   "image": "03_奶茶金头发_BaseColor.png",
+   "vertices": 1017,
+   "faces": 1005,
+   "attrs": [
+    [
+     "POINT",
+     "TripoID",
+     "INT"
+    ],
+    [
+     "POINT",
+     "Flow",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "POINT",
+     "RootTip",
+     "FLOAT"
+    ],
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "POINT",
+     "rail.mix",
+     "FLOAT"
+    ],
+    [
+     "POINT",
+     "weight.0",
+     "FLOAT"
+    ],
+    [
+     "POINT",
+     "rail.0",
+     "INT"
+    ],
+    [
+     "POINT",
+     "rest.0",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "POINT",
+     "weight.1",
+     "FLOAT"
+    ],
+    [
+     "POINT",
+     "rail.1",
+     "INT"
+    ],
+    [
+     "POINT",
+     "rest.1",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "POINT",
+     "weight.2",
+     "FLOAT"
+    ],
+    [
+     "POINT",
+     "rail.2",
+     "INT"
+    ],
+    [
+     "POINT",
+     "rest.2",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "POINT",
+     "weight.3",
+     "FLOAT"
+    ],
+    [
+     "POINT",
+     "rail.3",
+     "INT"
+    ],
+    [
+     "POINT",
+     "rest.3",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ],
+    [
+     "FACE",
+     "TripoFace",
+     "INT"
+    ],
+    [
+     "FACE",
+     "补线",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap",
+    "矩形"
+   ],
+   "guide": true,
+   "normal": false
+  },
+  {
+   "name": "03 | 小辫 · 飞翘.L",
+   "source": "h · 16",
+   "group": "03 · 头发",
+   "mat": "Hair",
+   "key": "p022.",
+   "kind": "body",
+   "strap": null,
+   "hinge": false,
+   "family": "Hair",
+   "image": "03_奶茶金头发_BaseColor.png",
+   "vertices": 253,
+   "faces": 244,
+   "attrs": [
+    [
+     "POINT",
+     "TripoID",
+     "INT"
+    ],
+    [
+     "POINT",
+     "Flow",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "POINT",
+     "RootTip",
+     "FLOAT"
+    ],
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "POINT",
+     "rail.mix",
+     "FLOAT"
+    ],
+    [
+     "POINT",
+     "weight.0",
+     "FLOAT"
+    ],
+    [
+     "POINT",
+     "rail.0",
+     "INT"
+    ],
+    [
+     "POINT",
+     "rest.0",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "POINT",
+     "weight.1",
+     "FLOAT"
+    ],
+    [
+     "POINT",
+     "rail.1",
+     "INT"
+    ],
+    [
+     "POINT",
+     "rest.1",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "POINT",
+     "weight.2",
+     "FLOAT"
+    ],
+    [
+     "POINT",
+     "rail.2",
+     "INT"
+    ],
+    [
+     "POINT",
+     "rest.2",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "POINT",
+     "weight.3",
+     "FLOAT"
+    ],
+    [
+     "POINT",
+     "rail.3",
+     "INT"
+    ],
+    [
+     "POINT",
+     "rest.3",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ],
+    [
+     "FACE",
+     "TripoFace",
+     "INT"
+    ],
+    [
+     "FACE",
+     "补线",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap",
+    "矩形"
+   ],
+   "guide": true,
+   "normal": false
+  },
+  {
+   "name": "03 | 右侧分缝.R",
+   "source": "h · 8",
+   "group": "03 · 头发",
+   "mat": "Hair",
+   "key": "p023.",
+   "kind": "body",
+   "strap": null,
+   "hinge": false,
+   "family": "Hair",
+   "image": "03_奶茶金头发_BaseColor.png",
+   "vertices": 570,
+   "faces": 568,
+   "attrs": [
+    [
+     "POINT",
+     "TripoID",
+     "INT"
+    ],
+    [
+     "POINT",
+     "Flow",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "POINT",
+     "RootTip",
+     "FLOAT"
+    ],
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ],
+    [
+     "FACE",
+     "TripoFace",
+     "INT"
+    ],
+    [
+     "FACE",
+     "补线",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap",
+    "矩形"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "03 | 小辫扎口.L",
+   "source": "h5 · 扎口",
+   "group": "03 · 头发",
+   "mat": "HairTie",
+   "key": "p024.",
+   "kind": "body",
+   "strap": null,
+   "hinge": false,
+   "family": "Fabric",
+   "image": "03_奶茶金头发_BaseColor.png",
+   "vertices": 338,
+   "faces": 336,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "03 | 绕绳 1.L",
+   "source": "h5 · 扎口环",
+   "group": "03 · 头发",
+   "mat": "Band",
+   "key": "p025.",
+   "kind": "body",
+   "strap": null,
+   "hinge": false,
+   "family": "Fabric",
+   "image": "03_奶茶金头发_BaseColor.png",
+   "vertices": 224,
+   "faces": 224,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "03 | 绕绳 2.L",
+   "source": "h5 · 扎口环",
+   "group": "03 · 头发",
+   "mat": "Band",
+   "key": "p026.",
+   "kind": "body",
+   "strap": null,
+   "hinge": false,
+   "family": "Fabric",
+   "image": "03_奶茶金头发_BaseColor.png",
+   "vertices": 224,
+   "faces": 224,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "04 | 奶油兔 · 圆脸.L",
+   "source": "h6/7/18 · 兔夹正面与高模侧深",
+   "group": "04 · 兔子发夹",
+   "mat": "PinIvory",
+   "key": "p027.",
+   "kind": "body",
+   "strap": null,
+   "hinge": false,
+   "family": "Clip",
+   "image": "02_眼睛与兔夹_BaseColor.png",
+   "vertices": 398,
+   "faces": 396,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "04 | 奶油兔 · 内耳.L",
+   "source": "h6/7/18 · 兔夹正面与高模侧深",
+   "group": "04 · 兔子发夹",
+   "mat": "PinIvory",
+   "key": "p028.",
+   "kind": "body",
+   "strap": null,
+   "hinge": false,
+   "family": "Clip",
+   "image": "02_眼睛与兔夹_BaseColor.png",
+   "vertices": 398,
+   "faces": 396,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "04 | 奶油兔 · 外耳.L",
+   "source": "h6/7/18 · 兔夹正面与高模侧深",
+   "group": "04 · 兔子发夹",
+   "mat": "PinIvory",
+   "key": "p029.",
+   "kind": "body",
+   "strap": null,
+   "hinge": false,
+   "family": "Clip",
+   "image": "02_眼睛与兔夹_BaseColor.png",
+   "vertices": 398,
+   "faces": 396,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "04 | 发夹弹簧片.L",
+   "source": "h6/7 · 补发夹底座",
+   "group": "04 · 兔子发夹",
+   "mat": "PinMetal",
+   "key": "p030.",
+   "kind": "body",
+   "strap": null,
+   "hinge": false,
+   "family": "Metal",
+   "image": "02_眼睛与兔夹_BaseColor.png",
+   "vertices": 114,
+   "faces": 112,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "04 | 奶油兔 · 圆脸.R",
+   "source": "h6/7/18 · 兔夹正面与高模侧深",
+   "group": "04 · 兔子发夹",
+   "mat": "PinIvory",
+   "key": "p031.",
+   "kind": "body",
+   "strap": null,
+   "hinge": false,
+   "family": "Clip",
+   "image": "02_眼睛与兔夹_BaseColor.png",
+   "vertices": 398,
+   "faces": 396,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "04 | 奶油兔 · 外耳.R",
+   "source": "h6/7/18 · 兔夹正面与高模侧深",
+   "group": "04 · 兔子发夹",
+   "mat": "PinIvory",
+   "key": "p032.",
+   "kind": "body",
+   "strap": null,
+   "hinge": false,
+   "family": "Clip",
+   "image": "02_眼睛与兔夹_BaseColor.png",
+   "vertices": 398,
+   "faces": 396,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "04 | 奶油兔 · 内耳.R",
+   "source": "h6/7/18 · 兔夹正面与高模侧深",
+   "group": "04 · 兔子发夹",
+   "mat": "PinIvory",
+   "key": "p033.",
+   "kind": "body",
+   "strap": null,
+   "hinge": false,
+   "family": "Clip",
+   "image": "02_眼睛与兔夹_BaseColor.png",
+   "vertices": 398,
+   "faces": 396,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "04 | 发夹弹簧片.R",
+   "source": "h6/7 · 补发夹底座",
+   "group": "04 · 兔子发夹",
+   "mat": "PinMetal",
+   "key": "p034.",
+   "kind": "body",
+   "strap": null,
+   "hinge": false,
+   "family": "Metal",
+   "image": "02_眼睛与兔夹_BaseColor.png",
+   "vertices": 114,
+   "faces": 112,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "03 | 后发 · 中缝左缘",
+   "source": "h8 · 按原细束走向放样",
+   "group": "03 · 头发",
+   "mat": "Hair",
+   "key": "p035.",
+   "kind": "body",
+   "strap": null,
+   "hinge": false,
+   "family": "Hair",
+   "image": "03_奶茶金头发_BaseColor.png",
+   "vertices": 250,
+   "faces": 248,
+   "attrs": [
+    [
+     "POINT",
+     "Flow",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "POINT",
+     "RootTip",
+     "FLOAT"
+    ],
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap",
+    "矩形"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "03 | 后发 · 中缝右缘",
+   "source": "h16 · 按原细束走向放样",
+   "group": "03 · 头发",
+   "mat": "Hair",
+   "key": "p036.",
+   "kind": "body",
+   "strap": null,
+   "hinge": false,
+   "family": "Hair",
+   "image": "03_奶茶金头发_BaseColor.png",
+   "vertices": 250,
+   "faces": 248,
+   "attrs": [
+    [
+     "POINT",
+     "Flow",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "POINT",
+     "RootTip",
+     "FLOAT"
+    ],
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap",
+    "矩形"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "03 | 后发 · 外轮廓.R",
+   "source": "h9 · 按原细束走向放样",
+   "group": "03 · 头发",
+   "mat": "Hair",
+   "key": "p037.",
+   "kind": "body",
+   "strap": null,
+   "hinge": false,
+   "family": "Hair",
+   "image": "03_奶茶金头发_BaseColor.png",
+   "vertices": 250,
+   "faces": 248,
+   "attrs": [
+    [
+     "POINT",
+     "Flow",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "POINT",
+     "RootTip",
+     "FLOAT"
+    ],
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap",
+    "矩形"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "03 | 后发 · 内层回卷.R",
+   "source": "h1/27 · 按原细束走向放样",
+   "group": "03 · 头发",
+   "mat": "Hair",
+   "key": "p038.",
+   "kind": "body",
+   "strap": null,
+   "hinge": false,
+   "family": "Hair",
+   "image": "03_奶茶金头发_BaseColor.png",
+   "vertices": 250,
+   "faces": 248,
+   "attrs": [
+    [
+     "POINT",
+     "Flow",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "POINT",
+     "RootTip",
+     "FLOAT"
+    ],
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap",
+    "矩形"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "03 | 耳后碎发.R",
+   "source": "h25 · 按原细束走向放样",
+   "group": "03 · 头发",
+   "mat": "Hair",
+   "key": "p039.",
+   "kind": "body",
+   "strap": null,
+   "hinge": false,
+   "family": "Hair",
+   "image": "03_奶茶金头发_BaseColor.png",
+   "vertices": 250,
+   "faces": 248,
+   "attrs": [
+    [
+     "POINT",
+     "Flow",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "POINT",
+     "RootTip",
+     "FLOAT"
+    ],
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap",
+    "矩形"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "03 | 后发 · 外轮廓.L",
+   "source": "h12 · 按原细束走向放样",
+   "group": "03 · 头发",
+   "mat": "Hair",
+   "key": "p040.",
+   "kind": "body",
+   "strap": null,
+   "hinge": false,
+   "family": "Hair",
+   "image": "03_奶茶金头发_BaseColor.png",
+   "vertices": 250,
+   "faces": 248,
+   "attrs": [
+    [
+     "POINT",
+     "Flow",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "POINT",
+     "RootTip",
+     "FLOAT"
+    ],
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap",
+    "矩形"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "03 | 后发 · 内层回卷.L",
+   "source": "h24 · 按原细束走向放样",
+   "group": "03 · 头发",
+   "mat": "Hair",
+   "key": "p041.",
+   "kind": "body",
+   "strap": null,
+   "hinge": false,
+   "family": "Hair",
+   "image": "03_奶茶金头发_BaseColor.png",
+   "vertices": 250,
+   "faces": 248,
+   "attrs": [
+    [
+     "POINT",
+     "Flow",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "POINT",
+     "RootTip",
+     "FLOAT"
+    ],
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap",
+    "矩形"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "03 | 耳后碎发.L",
+   "source": "h27 · 按原细束走向放样",
+   "group": "03 · 头发",
+   "mat": "Hair",
+   "key": "p042.",
+   "kind": "body",
+   "strap": null,
+   "hinge": false,
+   "family": "Hair",
+   "image": "03_奶茶金头发_BaseColor.png",
+   "vertices": 250,
+   "faces": 248,
+   "attrs": [
+    [
+     "POINT",
+     "Flow",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "POINT",
+     "RootTip",
+     "FLOAT"
+    ],
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap",
+    "矩形"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "03 | 飞丝 · 右侧弧线.R",
+   "source": "h13 · 按原细束走向放样",
+   "group": "03 · 头发",
+   "mat": "Hair",
+   "key": "p043.",
+   "kind": "body",
+   "strap": null,
+   "hinge": false,
+   "family": "Hair",
+   "image": "03_奶茶金头发_BaseColor.png",
+   "vertices": 250,
+   "faces": 248,
+   "attrs": [
+    [
+     "POINT",
+     "Flow",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "POINT",
+     "RootTip",
+     "FLOAT"
+    ],
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap",
+    "矩形"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "03 | 飞丝 · 小辫上缘.L",
+   "source": "h10 · 按原细束走向放样",
+   "group": "03 · 头发",
+   "mat": "Hair",
+   "key": "p044.",
+   "kind": "body",
+   "strap": null,
+   "hinge": false,
+   "family": "Hair",
+   "image": "03_奶茶金头发_BaseColor.png",
+   "vertices": 250,
+   "faces": 248,
+   "attrs": [
+    [
+     "POINT",
+     "Flow",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "POINT",
+     "RootTip",
+     "FLOAT"
+    ],
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap",
+    "矩形"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "03 | 小辫 · 上分束.L",
+   "source": "h23 · 按原细束走向放样",
+   "group": "03 · 头发",
+   "mat": "Hair",
+   "key": "p045.",
+   "kind": "body",
+   "strap": null,
+   "hinge": false,
+   "family": "Hair",
+   "image": "03_奶茶金头发_BaseColor.png",
+   "vertices": 250,
+   "faces": 248,
+   "attrs": [
+    [
+     "POINT",
+     "Flow",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "POINT",
+     "RootTip",
+     "FLOAT"
+    ],
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap",
+    "矩形"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "03 | 小辫 · 下分束.L",
+   "source": "h28 · 按原细束走向放样",
+   "group": "03 · 头发",
+   "mat": "Hair",
+   "key": "p046.",
+   "kind": "body",
+   "strap": null,
+   "hinge": false,
+   "family": "Hair",
+   "image": "03_奶茶金头发_BaseColor.png",
+   "vertices": 250,
+   "faces": 248,
+   "attrs": [
+    [
+     "POINT",
+     "Flow",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "POINT",
+     "RootTip",
+     "FLOAT"
+    ],
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap",
+    "矩形"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "03 | 刘海 · 中心左弯",
+   "source": "h14 · 按原细束走向放样",
+   "group": "03 · 头发",
+   "mat": "Hair",
+   "key": "p047.",
+   "kind": "body",
+   "strap": null,
+   "hinge": false,
+   "family": "Hair",
+   "image": "03_奶茶金头发_BaseColor.png",
+   "vertices": 250,
+   "faces": 248,
+   "attrs": [
+    [
+     "POINT",
+     "Flow",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "POINT",
+     "RootTip",
+     "FLOAT"
+    ],
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap",
+    "矩形"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "03 | 刘海 · 中心右弯",
+   "source": "h15 · 按原细束走向放样",
+   "group": "03 · 头发",
+   "mat": "Hair",
+   "key": "p048.",
+   "kind": "body",
+   "strap": null,
+   "hinge": false,
+   "family": "Hair",
+   "image": "03_奶茶金头发_BaseColor.png",
+   "vertices": 250,
+   "faces": 248,
+   "attrs": [
+    [
+     "POINT",
+     "Flow",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "POINT",
+     "RootTip",
+     "FLOAT"
+    ],
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap",
+    "矩形"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "03 | 刘海 · 斜分.L",
+   "source": "h26 · 按原细束走向放样",
+   "group": "03 · 头发",
+   "mat": "Hair",
+   "key": "p049.",
+   "kind": "body",
+   "strap": null,
+   "hinge": false,
+   "family": "Hair",
+   "image": "03_奶茶金头发_BaseColor.png",
+   "vertices": 250,
+   "faces": 248,
+   "attrs": [
+    [
+     "POINT",
+     "Flow",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "POINT",
+     "RootTip",
+     "FLOAT"
+    ],
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap",
+    "矩形"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "06 | V领背心 · 肩背补全",
+   "source": "b4 · 正身断面与衣褶采样，后身续接",
+   "group": "06 · 衬衣与背心",
+   "mat": "Vest",
+   "key": "p050.",
+   "kind": "body",
+   "strap": null,
+   "hinge": false,
+   "family": "Fabric",
+   "image": "04_校服与针织开衫_BaseColor.png",
+   "vertices": 4692,
+   "faces": 4556,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "06 | 象牙白衬衣 · 领下",
+   "source": "03 · V口内层，两侧接后领座",
+   "group": "06 · 衬衣与背心",
+   "mat": "Shirt",
+   "key": "p051.",
+   "kind": "body",
+   "strap": null,
+   "hinge": false,
+   "family": "Fabric",
+   "image": "04_校服与针织开衫_BaseColor.png",
+   "vertices": 740,
+   "faces": 672,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "POINT",
+     "领座补面",
+     "FLOAT"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "06 | 衬衣门襟",
+   "source": "03 · 白色明线",
+   "group": "06 · 衬衣与背心",
+   "mat": "Placket",
+   "key": "p052.",
+   "kind": "body",
+   "strap": null,
+   "hinge": false,
+   "family": "Fabric",
+   "image": "04_校服与针织开衫_BaseColor.png",
+   "vertices": 175,
+   "faces": 144,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "06 | 罗纹V领.L",
+   "source": "03 · 橄榄罗纹滚条",
+   "group": "06 · 衬衣与背心",
+   "mat": "Rib",
+   "key": "p053.",
+   "kind": "body",
+   "strap": null,
+   "hinge": false,
+   "family": "Fabric",
+   "image": "04_校服与针织开衫_BaseColor.png",
+   "vertices": 224,
+   "faces": 186,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "06 | 罗纹V领.R",
+   "source": "03 · 橄榄罗纹滚条",
+   "group": "06 · 衬衣与背心",
+   "mat": "Rib",
+   "key": "p054.",
+   "kind": "body",
+   "strap": null,
+   "hinge": false,
+   "family": "Fabric",
+   "image": "04_校服与针织开衫_BaseColor.png",
+   "vertices": 224,
+   "faces": 186,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "06 | 衬衫扣 1",
+   "source": "03 · 小衣扣",
+   "group": "06 · 衬衣与背心",
+   "mat": "ShirtBtn",
+   "key": "p055.",
+   "kind": "body",
+   "strap": null,
+   "hinge": false,
+   "family": "Clip",
+   "image": "04_校服与针织开衫_BaseColor.png",
+   "vertices": 62,
+   "faces": 60,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "06 | 衬衫扣 2",
+   "source": "03 · 小衣扣",
+   "group": "06 · 衬衣与背心",
+   "mat": "ShirtBtn",
+   "key": "p056.",
+   "kind": "body",
+   "strap": null,
+   "hinge": false,
+   "family": "Clip",
+   "image": "04_校服与针织开衫_BaseColor.png",
+   "vertices": 62,
+   "faces": 60,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "06 | 衬衫扣 3",
+   "source": "03 · 小衣扣",
+   "group": "06 · 衬衣与背心",
+   "mat": "ShirtBtn",
+   "key": "p057.",
+   "kind": "body",
+   "strap": null,
+   "hinge": false,
+   "family": "Clip",
+   "image": "04_校服与针织开衫_BaseColor.png",
+   "vertices": 62,
+   "faces": 60,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "06 | 衬衫翻领",
+   "source": "b · 14",
+   "group": "06 · 衬衣与背心",
+   "mat": "Shirt",
+   "key": "p058.",
+   "kind": "body",
+   "strap": null,
+   "hinge": false,
+   "family": "Fabric",
+   "image": "04_校服与针织开衫_BaseColor.png",
+   "vertices": 381,
+   "faces": 337,
+   "attrs": [
+    [
+     "POINT",
+     "TripoID",
+     "INT"
+    ],
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ],
+    [
+     "FACE",
+     "TripoFace",
+     "INT"
+    ],
+    [
+     "FACE",
+     "补线",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "06 | 衬衫下摆.L",
+   "source": "b11 · 两片独立压边",
+   "group": "06 · 衬衣与背心",
+   "mat": "ShirtTail",
+   "key": "p059.",
+   "kind": "body",
+   "strap": null,
+   "hinge": false,
+   "family": "Fabric",
+   "image": "04_校服与针织开衫_BaseColor.png",
+   "vertices": 180,
+   "faces": 152,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "06 | 衬衫下摆.R",
+   "source": "b11 · 两片独立压边",
+   "group": "06 · 衬衣与背心",
+   "mat": "ShirtTail",
+   "key": "p060.",
+   "kind": "body",
+   "strap": null,
+   "hinge": false,
+   "family": "Fabric",
+   "image": "04_校服与针织开衫_BaseColor.png",
+   "vertices": 180,
+   "faces": 152,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "06 | 蝴蝶结 · 双翼",
+   "source": "b · 10",
+   "group": "06 · 衬衣与背心",
+   "mat": "Bow",
+   "key": "p061.",
+   "kind": "body",
+   "strap": null,
+   "hinge": false,
+   "family": "Fabric",
+   "image": "04_校服与针织开衫_BaseColor.png",
+   "vertices": 875,
+   "faces": 873,
+   "attrs": [
+    [
+     "POINT",
+     "TripoID",
+     "INT"
+    ],
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ],
+    [
+     "FACE",
+     "TripoFace",
+     "INT"
+    ],
+    [
+     "FACE",
+     "补线",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "06 | 蝴蝶结 · 垂带.L",
+   "source": "b · 15",
+   "group": "06 · 衬衣与背心",
+   "mat": "Ribbon",
+   "key": "p062.",
+   "kind": "body",
+   "strap": null,
+   "hinge": false,
+   "family": "Fabric",
+   "image": "04_校服与针织开衫_BaseColor.png",
+   "vertices": 267,
+   "faces": 265,
+   "attrs": [
+    [
+     "POINT",
+     "TripoID",
+     "INT"
+    ],
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ],
+    [
+     "FACE",
+     "TripoFace",
+     "INT"
+    ],
+    [
+     "FACE",
+     "补线",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "06 | 蝴蝶结 · 垂带.R",
+   "source": "b · 16",
+   "group": "06 · 衬衣与背心",
+   "mat": "Ribbon",
+   "key": "p063.",
+   "kind": "body",
+   "strap": null,
+   "hinge": false,
+   "family": "Fabric",
+   "image": "04_校服与针织开衫_BaseColor.png",
+   "vertices": 256,
+   "faces": 254,
+   "attrs": [
+    [
+     "POINT",
+     "TripoID",
+     "INT"
+    ],
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ],
+    [
+     "FACE",
+     "TripoFace",
+     "INT"
+    ],
+    [
+     "FACE",
+     "补线",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "06 | 蝴蝶结 · 束芯",
+   "source": "b · 22",
+   "group": "06 · 衬衣与背心",
+   "mat": "Knot",
+   "key": "p064.",
+   "kind": "body",
+   "strap": null,
+   "hinge": false,
+   "family": "Fabric",
+   "image": "04_校服与针织开衫_BaseColor.png",
+   "vertices": 119,
+   "faces": 102,
+   "attrs": [
+    [
+     "POINT",
+     "TripoID",
+     "INT"
+    ],
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ],
+    [
+     "FACE",
+     "TripoFace",
+     "INT"
+    ],
+    [
+     "FACE",
+     "补线",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "01 | 颈部 · 埋入下颌",
+   "source": "b28 · 领口接至耳后",
+   "group": "01 · 头颈",
+   "mat": "Neck",
+   "key": "p065.",
+   "kind": "body",
+   "strap": null,
+   "hinge": false,
+   "family": "SkinBody",
+   "image": "01_脸与颈_BaseColor.png",
+   "vertices": 561,
+   "faces": 540,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "09 | 手与腕.L",
+   "source": "b · 1",
+   "group": "09 · 双手",
+   "mat": "Hand",
+   "key": "p066.",
+   "kind": "body",
+   "strap": null,
+   "hinge": false,
+   "family": "SkinBody",
+   "image": "05_手腿与鞋袜_BaseColor.png",
+   "vertices": 2334,
+   "faces": 2322,
+   "attrs": [
+    [
+     "POINT",
+     "TripoID",
+     "INT"
+    ],
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ],
+    [
+     "FACE",
+     "TripoFace",
+     "INT"
+    ],
+    [
+     "FACE",
+     "补线",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "09 | 手与腕.R",
+   "source": "b · 1",
+   "group": "09 · 双手",
+   "mat": "Hand",
+   "key": "p067.",
+   "kind": "body",
+   "strap": null,
+   "hinge": false,
+   "family": "SkinBody",
+   "image": "05_手腿与鞋袜_BaseColor.png",
+   "vertices": 2334,
+   "faces": 2322,
+   "attrs": [
+    [
+     "POINT",
+     "TripoID",
+     "INT"
+    ],
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ],
+    [
+     "FACE",
+     "TripoFace",
+     "INT"
+    ],
+    [
+     "FACE",
+     "补线",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "07 | 橄榄百褶裙",
+   "source": "b · 2",
+   "group": "07 · 百褶裙与腿",
+   "mat": "Skirt",
+   "key": "p068.",
+   "kind": "body",
+   "strap": null,
+   "hinge": false,
+   "family": "Fabric",
+   "image": "04_校服与针织开衫_BaseColor.png",
+   "vertices": 1460,
+   "faces": 1313,
+   "attrs": [
+    [
+     "POINT",
+     "TripoID",
+     "INT"
+    ],
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ],
+    [
+     "FACE",
+     "TripoFace",
+     "INT"
+    ],
+    [
+     "FACE",
+     "补线",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "07 | 腰腿 · 连续网格",
+   "source": "b · 7",
+   "group": "07 · 百褶裙与腿",
+   "mat": "Leg",
+   "key": "p069.",
+   "kind": "body",
+   "strap": null,
+   "hinge": false,
+   "family": "SkinBody",
+   "image": "05_手腿与鞋袜_BaseColor.png",
+   "vertices": 935,
+   "faces": 907,
+   "attrs": [
+    [
+     "POINT",
+     "TripoID",
+     "INT"
+    ],
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ],
+    [
+     "FACE",
+     "TripoFace",
+     "INT"
+    ],
+    [
+     "FACE",
+     "补线",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "08 | 短袜.R",
+   "source": "b · 8",
+   "group": "08 · 鞋袜",
+   "mat": "Sock",
+   "key": "p070.",
+   "kind": "body",
+   "strap": null,
+   "hinge": false,
+   "family": "Fabric",
+   "image": "05_手腿与鞋袜_BaseColor.png",
+   "vertices": 898,
+   "faces": 867,
+   "attrs": [
+    [
+     "POINT",
+     "TripoID",
+     "INT"
+    ],
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ],
+    [
+     "FACE",
+     "TripoFace",
+     "INT"
+    ],
+    [
+     "FACE",
+     "补线",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "08 | 短袜.L",
+   "source": "b · 8",
+   "group": "08 · 鞋袜",
+   "mat": "Sock",
+   "key": "p071.",
+   "kind": "body",
+   "strap": null,
+   "hinge": false,
+   "family": "Fabric",
+   "image": "05_手腿与鞋袜_BaseColor.png",
+   "vertices": 898,
+   "faces": 867,
+   "attrs": [
+    [
+     "POINT",
+     "TripoID",
+     "INT"
+    ],
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ],
+    [
+     "FACE",
+     "TripoFace",
+     "INT"
+    ],
+    [
+     "FACE",
+     "补线",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "08 | 乐福鞋.R",
+   "source": "b · 5",
+   "group": "08 · 鞋袜",
+   "mat": "Leather",
+   "key": "p072.",
+   "kind": "body",
+   "strap": null,
+   "hinge": false,
+   "family": "Leather",
+   "image": "05_手腿与鞋袜_BaseColor.png",
+   "vertices": 2110,
+   "faces": 2108,
+   "attrs": [
+    [
+     "POINT",
+     "TripoID",
+     "INT"
+    ],
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ],
+    [
+     "FACE",
+     "TripoFace",
+     "INT"
+    ],
+    [
+     "FACE",
+     "补线",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "08 | 乐福鞋.L",
+   "source": "b · 5",
+   "group": "08 · 鞋袜",
+   "mat": "Leather",
+   "key": "p073.",
+   "kind": "body",
+   "strap": null,
+   "hinge": false,
+   "family": "Leather",
+   "image": "05_手腿与鞋袜_BaseColor.png",
+   "vertices": 2110,
+   "faces": 2108,
+   "attrs": [
+    [
+     "POINT",
+     "TripoID",
+     "INT"
+    ],
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ],
+    [
+     "FACE",
+     "TripoFace",
+     "INT"
+    ],
+    [
+     "FACE",
+     "补线",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "05 | 针织开衫 · 袖与口袋",
+   "source": "b0 · 后肩补网",
+   "group": "05 · 毛领开衫",
+   "mat": "Knit",
+   "key": "p074.",
+   "kind": "body",
+   "strap": null,
+   "hinge": false,
+   "family": "Fabric",
+   "image": "04_校服与针织开衫_BaseColor.png",
+   "vertices": 19717,
+   "faces": 19519,
+   "attrs": [
+    [
+     "POINT",
+     "TripoID",
+     "INT"
+    ],
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "POINT",
+     "后肩重排",
+     "FLOAT"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ],
+    [
+     "FACE",
+     "TripoFace",
+     "INT"
+    ],
+    [
+     "FACE",
+     "补线",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "05 | 绒毛翻领",
+   "source": "b · 1",
+   "group": "05 · 毛领开衫",
+   "mat": "Fleece",
+   "key": "p075.",
+   "kind": "body",
+   "strap": null,
+   "hinge": false,
+   "family": "Fabric",
+   "image": "04_校服与针织开衫_BaseColor.png",
+   "vertices": 8516,
+   "faces": 8273,
+   "attrs": [
+    [
+     "POINT",
+     "TripoID",
+     "INT"
+    ],
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ],
+    [
+     "FACE",
+     "TripoFace",
+     "INT"
+    ],
+    [
+     "FACE",
+     "补线",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "05 | 青果扣 1",
+   "source": "b20/27/32/33 · 门襟扣位",
+   "group": "05 · 毛领开衫",
+   "mat": "Btn",
+   "key": "p076.",
+   "kind": "body",
+   "strap": null,
+   "hinge": false,
+   "family": "Metal",
+   "image": "04_校服与针织开衫_BaseColor.png",
+   "vertices": 146,
+   "faces": 144,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "05 | 青果扣 2",
+   "source": "b20/27/32/33 · 门襟扣位",
+   "group": "05 · 毛领开衫",
+   "mat": "Btn",
+   "key": "p077.",
+   "kind": "body",
+   "strap": null,
+   "hinge": false,
+   "family": "Metal",
+   "image": "04_校服与针织开衫_BaseColor.png",
+   "vertices": 146,
+   "faces": 144,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "05 | 青果扣 3",
+   "source": "b20/27/32/33 · 门襟扣位",
+   "group": "05 · 毛领开衫",
+   "mat": "Btn",
+   "key": "p078.",
+   "kind": "body",
+   "strap": null,
+   "hinge": false,
+   "family": "Metal",
+   "image": "04_校服与针织开衫_BaseColor.png",
+   "vertices": 146,
+   "faces": 144,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "05 | 青果扣 4",
+   "source": "b20/27/32/33 · 门襟扣位",
+   "group": "05 · 毛领开衫",
+   "mat": "Btn",
+   "key": "p079.",
+   "kind": "body",
+   "strap": null,
+   "hinge": false,
+   "family": "Metal",
+   "image": "04_校服与针织开衫_BaseColor.png",
+   "vertices": 146,
+   "faces": 144,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "05 | 锁眼线 1",
+   "source": "b21/29/34 · 暗扣锁眼",
+   "group": "05 · 毛领开衫",
+   "mat": "Stitch",
+   "key": "p080.",
+   "kind": "body",
+   "strap": null,
+   "hinge": false,
+   "family": "Fabric",
+   "image": "04_校服与针织开衫_BaseColor.png",
+   "vertices": 108,
+   "faces": 108,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "05 | 锁眼线 2",
+   "source": "b21/29/34 · 暗扣锁眼",
+   "group": "05 · 毛领开衫",
+   "mat": "Stitch",
+   "key": "p081.",
+   "kind": "body",
+   "strap": null,
+   "hinge": false,
+   "family": "Fabric",
+   "image": "04_校服与针织开衫_BaseColor.png",
+   "vertices": 108,
+   "faces": 108,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "05 | 锁眼线 3",
+   "source": "b21/29/34 · 暗扣锁眼",
+   "group": "05 · 毛领开衫",
+   "mat": "Stitch",
+   "key": "p082.",
+   "kind": "body",
+   "strap": null,
+   "hinge": false,
+   "family": "Fabric",
+   "image": "04_校服与针织开衫_BaseColor.png",
+   "vertices": 108,
+   "faces": 108,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "05 | 锁眼线 4",
+   "source": "b21/29/34 · 暗扣锁眼",
+   "group": "05 · 毛领开衫",
+   "mat": "Stitch",
+   "key": "p083.",
+   "kind": "body",
+   "strap": null,
+   "hinge": false,
+   "family": "Fabric",
+   "image": "04_校服与针织开衫_BaseColor.png",
+   "vertices": 108,
+   "faces": 108,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "10 | 主仓 · 弧顶与背垫",
+   "source": "k1 · 直出剖面、K 高模深度",
+   "group": "10 · 书包",
+   "mat": "BagMain",
+   "key": "p084.",
+   "kind": "bag",
+   "strap": null,
+   "hinge": false,
+   "family": "Fabric",
+   "image": "06_书包与兔子_BaseColor.png",
+   "vertices": 2530,
+   "faces": 2528,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "10 | 前袋 · 独立布层",
+   "source": "k1 · 55/71/74/91/93 分袋",
+   "group": "10 · 书包",
+   "mat": "BagPocket",
+   "key": "p085.",
+   "kind": "bag",
+   "strap": null,
+   "hinge": false,
+   "family": "Fabric",
+   "image": "06_书包与兔子_BaseColor.png",
+   "vertices": 1002,
+   "faces": 1000,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "10 | 前袋滚边",
+   "source": "k1 · 包边",
+   "group": "10 · 书包",
+   "mat": "Piping",
+   "key": "p086.",
+   "kind": "bag",
+   "strap": null,
+   "hinge": false,
+   "family": "Fabric",
+   "image": "06_书包与兔子_BaseColor.png",
+   "vertices": 672,
+   "faces": 672,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "10 | 前袋拉链",
+   "source": "k24 · 前袋拉链",
+   "group": "10 · 书包",
+   "mat": "ZipBed",
+   "key": "p087.",
+   "kind": "bag",
+   "strap": null,
+   "hinge": false,
+   "family": "Fabric",
+   "image": "06_书包与兔子_BaseColor.png",
+   "vertices": 342,
+   "faces": 340,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "10 | 前袋链牙",
+   "source": "k24 · 细齿",
+   "group": "10 · 书包",
+   "mat": "TeethZip",
+   "key": "p088.",
+   "kind": "bag",
+   "strap": null,
+   "hinge": false,
+   "family": "Metal",
+   "image": "06_书包与兔子_BaseColor.png",
+   "vertices": 274,
+   "faces": 272,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "10 | 拉头底座 1",
+   "source": "k15/23 · 拉头",
+   "group": "10 · 书包",
+   "mat": "Nickel",
+   "key": "p089.",
+   "kind": "bag",
+   "strap": null,
+   "hinge": false,
+   "family": "Metal",
+   "image": "06_书包与兔子_BaseColor.png",
+   "vertices": 114,
+   "faces": 112,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "10 | 银色拉片 1",
+   "source": "k27/28 · 水滴拉片",
+   "group": "10 · 书包",
+   "mat": "Pull",
+   "key": "p090.",
+   "kind": "bag",
+   "strap": null,
+   "hinge": false,
+   "family": "Metal",
+   "image": "06_书包与兔子_BaseColor.png",
+   "vertices": 238,
+   "faces": 236,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "10 | 拉片环 1",
+   "source": "k15/23 · 拉环",
+   "group": "10 · 书包",
+   "mat": "Nickel",
+   "key": "p091.",
+   "kind": "bag",
+   "strap": null,
+   "hinge": false,
+   "family": "Metal",
+   "image": "06_书包与兔子_BaseColor.png",
+   "vertices": 120,
+   "faces": 120,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "10 | 侧插袋.R",
+   "source": "k12/28 · 独立翻边内袋",
+   "group": "10 · 书包",
+   "mat": "BagSide",
+   "key": "p092.",
+   "kind": "bag",
+   "strap": null,
+   "hinge": false,
+   "family": "Fabric",
+   "image": "06_书包与兔子_BaseColor.png",
+   "vertices": 930,
+   "faces": 928,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "10 | 插袋包边.R",
+   "source": "k · 侧袋缝边",
+   "group": "10 · 书包",
+   "mat": "Piping",
+   "key": "p093.",
+   "kind": "bag",
+   "strap": null,
+   "hinge": false,
+   "family": "Fabric",
+   "image": "06_书包与兔子_BaseColor.png",
+   "vertices": 264,
+   "faces": 264,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "10 | 侧插袋.L",
+   "source": "k12/28 · 独立翻边内袋",
+   "group": "10 · 书包",
+   "mat": "BagSide",
+   "key": "p094.",
+   "kind": "bag",
+   "strap": null,
+   "hinge": false,
+   "family": "Fabric",
+   "image": "06_书包与兔子_BaseColor.png",
+   "vertices": 930,
+   "faces": 928,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "10 | 插袋包边.L",
+   "source": "k · 侧袋缝边",
+   "group": "10 · 书包",
+   "mat": "Piping",
+   "key": "p095.",
+   "kind": "bag",
+   "strap": null,
+   "hinge": false,
+   "family": "Fabric",
+   "image": "06_书包与兔子_BaseColor.png",
+   "vertices": 264,
+   "faces": 264,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "10 | 侧袋 · 木尺",
+   "source": "k46 · 侧袋插尺",
+   "group": "10 · 书包",
+   "mat": "Ruler",
+   "key": "p096.",
+   "kind": "bag",
+   "strap": null,
+   "hinge": false,
+   "family": "Fabric",
+   "image": "06_书包与兔子_BaseColor.png",
+   "vertices": 312,
+   "faces": 310,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "10 | 主仓齿带",
+   "source": "k11/12 · 沿包体采线",
+   "group": "10 · 书包",
+   "mat": "ZipBed",
+   "key": "p097.",
+   "kind": "bag",
+   "strap": null,
+   "hinge": false,
+   "family": "Fabric",
+   "image": "06_书包与兔子_BaseColor.png",
+   "vertices": 1550,
+   "faces": 1548,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "10 | 织带滚边.R",
+   "source": "k11/12 · 滚边",
+   "group": "10 · 书包",
+   "mat": "Piping",
+   "key": "p098.",
+   "kind": "bag",
+   "strap": null,
+   "hinge": false,
+   "family": "Fabric",
+   "image": "06_书包与兔子_BaseColor.png",
+   "vertices": 1034,
+   "faces": 1032,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "10 | 织带滚边.L",
+   "source": "k11/12 · 滚边",
+   "group": "10 · 书包",
+   "mat": "Piping",
+   "key": "p099.",
+   "kind": "bag",
+   "strap": null,
+   "hinge": false,
+   "family": "Fabric",
+   "image": "06_书包与兔子_BaseColor.png",
+   "vertices": 1034,
+   "faces": 1032,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "10 | 主仓链牙",
+   "source": "k11/12 · 拉链",
+   "group": "10 · 书包",
+   "mat": "TeethZip",
+   "key": "p100.",
+   "kind": "bag",
+   "strap": null,
+   "hinge": false,
+   "family": "Metal",
+   "image": "06_书包与兔子_BaseColor.png",
+   "vertices": 1034,
+   "faces": 1032,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "12 | 趴趴兔 · 躯干与前爪",
+   "source": "k2 · 原分件局部补面",
+   "group": "12 · 趴趴兔",
+   "mat": "BunBody",
+   "key": "p101.",
+   "kind": "bag",
+   "strap": null,
+   "hinge": false,
+   "family": "Fabric",
+   "image": "06_书包与兔子_BaseColor.png",
+   "vertices": 6884,
+   "faces": 6882,
+   "attrs": [
+    [
+     "POINT",
+     "TripoID",
+     "INT"
+    ],
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ],
+    [
+     "FACE",
+     "TripoFace",
+     "INT"
+    ],
+    [
+     "FACE",
+     "补线",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "12 | 趴趴兔 · 垂耳与脸",
+   "source": "k3 · 原分件局部补面",
+   "group": "12 · 趴趴兔",
+   "mat": "BunFace",
+   "key": "p102.",
+   "kind": "bag",
+   "strap": null,
+   "hinge": false,
+   "family": "Fabric",
+   "image": "06_书包与兔子_BaseColor.png",
+   "vertices": 6221,
+   "faces": 6219,
+   "attrs": [
+    [
+     "POINT",
+     "TripoID",
+     "INT"
+    ],
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ],
+    [
+     "FACE",
+     "TripoFace",
+     "INT"
+    ],
+    [
+     "FACE",
+     "补线",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "12 | 趴趴兔 · 后爪",
+   "source": "k29 · 原分件局部补面",
+   "group": "12 · 趴趴兔",
+   "mat": "BunPaw",
+   "key": "p103.",
+   "kind": "bag",
+   "strap": null,
+   "hinge": false,
+   "family": "Fabric",
+   "image": "06_书包与兔子_BaseColor.png",
+   "vertices": 342,
+   "faces": 340,
+   "attrs": [
+    [
+     "POINT",
+     "TripoID",
+     "INT"
+    ],
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ],
+    [
+     "FACE",
+     "TripoFace",
+     "INT"
+    ],
+    [
+     "FACE",
+     "补线",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "12 | 咖啡眼珠.R",
+   "source": "k54/55 · 黑豆眼",
+   "group": "12 · 趴趴兔",
+   "mat": "BunEye",
+   "key": "p104.",
+   "kind": "bag",
+   "strap": null,
+   "hinge": false,
+   "family": "Clip",
+   "image": "06_书包与兔子_BaseColor.png",
+   "vertices": 98,
+   "faces": 96,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "12 | 咖啡眼珠.L",
+   "source": "k54/55 · 黑豆眼",
+   "group": "12 · 趴趴兔",
+   "mat": "BunEye",
+   "key": "p105.",
+   "kind": "bag",
+   "strap": null,
+   "hinge": false,
+   "family": "Clip",
+   "image": "06_书包与兔子_BaseColor.png",
+   "vertices": 98,
+   "faces": 96,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "12 | 橙色小鼻子",
+   "source": "k31 · 软鼻",
+   "group": "12 · 趴趴兔",
+   "mat": "BunNose",
+   "key": "p106.",
+   "kind": "bag",
+   "strap": null,
+   "hinge": false,
+   "family": "Clip",
+   "image": "06_书包与兔子_BaseColor.png",
+   "vertices": 98,
+   "faces": 96,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "13 | 白绒团子与兔耳",
+   "source": "k0 · 原分件局部补面",
+   "group": "13 · 白兔吊坠",
+   "mat": "BunCharm",
+   "key": "p107.",
+   "kind": "bag",
+   "strap": null,
+   "hinge": false,
+   "family": "Fabric",
+   "image": "06_书包与兔子_BaseColor.png",
+   "vertices": 10673,
+   "faces": 10671,
+   "attrs": [
+    [
+     "POINT",
+     "TripoID",
+     "INT"
+    ],
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ],
+    [
+     "FACE",
+     "TripoFace",
+     "INT"
+    ],
+    [
+     "FACE",
+     "补线",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "10 | 拉头底座 2",
+   "source": "k15/23 · 拉头",
+   "group": "10 · 书包",
+   "mat": "Nickel",
+   "key": "p108.",
+   "kind": "bag",
+   "strap": null,
+   "hinge": false,
+   "family": "Metal",
+   "image": "06_书包与兔子_BaseColor.png",
+   "vertices": 114,
+   "faces": 112,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "10 | 银色拉片 2",
+   "source": "k27/28 · 水滴拉片",
+   "group": "10 · 书包",
+   "mat": "Pull",
+   "key": "p109.",
+   "kind": "bag",
+   "strap": null,
+   "hinge": false,
+   "family": "Metal",
+   "image": "06_书包与兔子_BaseColor.png",
+   "vertices": 238,
+   "faces": 236,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "10 | 拉片环 2",
+   "source": "k15/23 · 拉环",
+   "group": "10 · 书包",
+   "mat": "Nickel",
+   "key": "p110.",
+   "kind": "bag",
+   "strap": null,
+   "hinge": false,
+   "family": "Metal",
+   "image": "06_书包与兔子_BaseColor.png",
+   "vertices": 120,
+   "faces": 120,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "13 | 链节 01",
+   "source": "k8/19/22/25/26 · 相扣",
+   "group": "13 · 白兔吊坠",
+   "mat": "Nickel",
+   "key": "p111.",
+   "kind": "bag",
+   "strap": null,
+   "hinge": false,
+   "family": "Metal",
+   "image": "06_书包与兔子_BaseColor.png",
+   "vertices": 160,
+   "faces": 160,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "13 | 链节 02",
+   "source": "k8/19/22/25/26 · 相扣",
+   "group": "13 · 白兔吊坠",
+   "mat": "Nickel",
+   "key": "p112.",
+   "kind": "bag",
+   "strap": null,
+   "hinge": false,
+   "family": "Metal",
+   "image": "06_书包与兔子_BaseColor.png",
+   "vertices": 160,
+   "faces": 160,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "13 | 链节 03",
+   "source": "k8/19/22/25/26 · 相扣",
+   "group": "13 · 白兔吊坠",
+   "mat": "Nickel",
+   "key": "p113.",
+   "kind": "bag",
+   "strap": null,
+   "hinge": false,
+   "family": "Metal",
+   "image": "06_书包与兔子_BaseColor.png",
+   "vertices": 160,
+   "faces": 160,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "13 | 链节 04",
+   "source": "k8/19/22/25/26 · 相扣",
+   "group": "13 · 白兔吊坠",
+   "mat": "Nickel",
+   "key": "p114.",
+   "kind": "bag",
+   "strap": null,
+   "hinge": false,
+   "family": "Metal",
+   "image": "06_书包与兔子_BaseColor.png",
+   "vertices": 160,
+   "faces": 160,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "13 | 链节 05",
+   "source": "k8/19/22/25/26 · 相扣",
+   "group": "13 · 白兔吊坠",
+   "mat": "Nickel",
+   "key": "p115.",
+   "kind": "bag",
+   "strap": null,
+   "hinge": false,
+   "family": "Metal",
+   "image": "06_书包与兔子_BaseColor.png",
+   "vertices": 160,
+   "faces": 160,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "13 | 链节 06",
+   "source": "k8/19/22/25/26 · 相扣",
+   "group": "13 · 白兔吊坠",
+   "mat": "Nickel",
+   "key": "p116.",
+   "kind": "bag",
+   "strap": null,
+   "hinge": false,
+   "family": "Metal",
+   "image": "06_书包与兔子_BaseColor.png",
+   "vertices": 160,
+   "faces": 160,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "13 | 链节 07",
+   "source": "k8/19/22/25/26 · 相扣",
+   "group": "13 · 白兔吊坠",
+   "mat": "Nickel",
+   "key": "p117.",
+   "kind": "bag",
+   "strap": null,
+   "hinge": false,
+   "family": "Metal",
+   "image": "06_书包与兔子_BaseColor.png",
+   "vertices": 160,
+   "faces": 160,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "13 | 穿绳环",
+   "source": "k18 · 吊坠环",
+   "group": "13 · 白兔吊坠",
+   "mat": "Nickel",
+   "key": "p118.",
+   "kind": "bag",
+   "strap": null,
+   "hinge": false,
+   "family": "Metal",
+   "image": "06_书包与兔子_BaseColor.png",
+   "vertices": 96,
+   "faces": 96,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "11 | 原肩带.R",
+   "source": "k5 · 原分件局部补面",
+   "group": "11 · 肩带与扣具",
+   "mat": "BagStrap",
+   "key": "p119.",
+   "kind": "bag",
+   "strap": "solo",
+   "hinge": false,
+   "family": "Fabric",
+   "image": "06_书包与兔子_BaseColor.png",
+   "vertices": 2174,
+   "faces": 2174,
+   "attrs": [
+    [
+     "POINT",
+     "TripoID",
+     "INT"
+    ],
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ],
+    [
+     "FACE",
+     "TripoFace",
+     "INT"
+    ],
+    [
+     "FACE",
+     "补线",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "11 | 原肩带.L",
+   "source": "k4 · 原分件局部补面",
+   "group": "11 · 肩带与扣具",
+   "mat": "BagStrap",
+   "key": "p120.",
+   "kind": "bag",
+   "strap": "solo",
+   "hinge": false,
+   "family": "Fabric",
+   "image": "06_书包与兔子_BaseColor.png",
+   "vertices": 2262,
+   "faces": 2262,
+   "attrs": [
+    [
+     "POINT",
+     "TripoID",
+     "INT"
+    ],
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ],
+    [
+     "FACE",
+     "TripoFace",
+     "INT"
+    ],
+    [
+     "FACE",
+     "补线",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "11 | 原调节带.L",
+   "source": "k6/7/13/14 · 下固定点",
+   "group": "11 · 肩带与扣具",
+   "mat": "Webbing",
+   "key": "p121.",
+   "kind": "bag",
+   "strap": "solo",
+   "hinge": false,
+   "family": "Fabric",
+   "image": "06_书包与兔子_BaseColor.png",
+   "vertices": 434,
+   "faces": 432,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "11 | 原调节扣.L",
+   "source": "k10/11/20/21 · 金属日字扣",
+   "group": "11 · 肩带与扣具",
+   "mat": "Buckle",
+   "key": "p122.",
+   "kind": "bag",
+   "strap": "solo",
+   "hinge": false,
+   "family": "Metal",
+   "image": "06_书包与兔子_BaseColor.png",
+   "vertices": 156,
+   "faces": 156,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "11 | 原调节扣.L · 横档",
+   "source": "k20/21 · 日字扣",
+   "group": "11 · 肩带与扣具",
+   "mat": "Buckle",
+   "key": "p123.",
+   "kind": "bag",
+   "strap": "solo",
+   "hinge": false,
+   "family": "Metal",
+   "image": "06_书包与兔子_BaseColor.png",
+   "vertices": 50,
+   "faces": 48,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "11 | 原调节带.R",
+   "source": "k6/7/13/14 · 下固定点",
+   "group": "11 · 肩带与扣具",
+   "mat": "Webbing",
+   "key": "p124.",
+   "kind": "bag",
+   "strap": "solo",
+   "hinge": false,
+   "family": "Fabric",
+   "image": "06_书包与兔子_BaseColor.png",
+   "vertices": 434,
+   "faces": 432,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "11 | 原调节扣.R",
+   "source": "k10/11/20/21 · 金属日字扣",
+   "group": "11 · 肩带与扣具",
+   "mat": "Buckle",
+   "key": "p125.",
+   "kind": "bag",
+   "strap": "solo",
+   "hinge": false,
+   "family": "Metal",
+   "image": "06_书包与兔子_BaseColor.png",
+   "vertices": 156,
+   "faces": 156,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "11 | 原调节扣.R · 横档",
+   "source": "k20/21 · 日字扣",
+   "group": "11 · 肩带与扣具",
+   "mat": "Buckle",
+   "key": "p126.",
+   "kind": "bag",
+   "strap": "solo",
+   "hinge": false,
+   "family": "Metal",
+   "image": "06_书包与兔子_BaseColor.png",
+   "vertices": 50,
+   "faces": 48,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "11 | 提手",
+   "source": "K · 横向提环",
+   "group": "11 · 肩带与扣具",
+   "mat": "Webbing",
+   "key": "p127.",
+   "kind": "bag",
+   "strap": null,
+   "hinge": false,
+   "family": "Fabric",
+   "image": "06_书包与兔子_BaseColor.png",
+   "vertices": 442,
+   "faces": 440,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "11 | 贴肩衬带.L",
+   "source": "k4/5 · 按毛领与袖窿单独放样",
+   "group": "11 · 肩带与扣具",
+   "mat": "Webbing",
+   "key": "p128.",
+   "kind": "bag",
+   "strap": "wear",
+   "hinge": false,
+   "family": "Fabric",
+   "image": "06_书包与兔子_BaseColor.png",
+   "vertices": 994,
+   "faces": 992,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "11 | 腋下调节织带.L",
+   "source": "k4/5 · 按毛领与袖窿单独放样",
+   "group": "11 · 肩带与扣具",
+   "mat": "Webbing",
+   "key": "p129.",
+   "kind": "bag",
+   "strap": "wear",
+   "hinge": false,
+   "family": "Fabric",
+   "image": "06_书包与兔子_BaseColor.png",
+   "vertices": 754,
+   "faces": 752,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "11 | 胸前调节扣.L",
+   "source": "k10/11/20/21 · 金属日字扣",
+   "group": "11 · 肩带与扣具",
+   "mat": "Buckle",
+   "key": "p130.",
+   "kind": "bag",
+   "strap": "wear",
+   "hinge": false,
+   "family": "Metal",
+   "image": "06_书包与兔子_BaseColor.png",
+   "vertices": 156,
+   "faces": 156,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "11 | 胸前调节扣.L · 横档",
+   "source": "k20/21 · 日字扣",
+   "group": "11 · 肩带与扣具",
+   "mat": "Buckle",
+   "key": "p131.",
+   "kind": "bag",
+   "strap": "wear",
+   "hinge": false,
+   "family": "Metal",
+   "image": "06_书包与兔子_BaseColor.png",
+   "vertices": 50,
+   "faces": 48,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "11 | 贴肩衬带.R",
+   "source": "k4/5 · 按毛领与袖窿单独放样",
+   "group": "11 · 肩带与扣具",
+   "mat": "Webbing",
+   "key": "p132.",
+   "kind": "bag",
+   "strap": "wear",
+   "hinge": false,
+   "family": "Fabric",
+   "image": "06_书包与兔子_BaseColor.png",
+   "vertices": 994,
+   "faces": 992,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "11 | 腋下调节织带.R",
+   "source": "k4/5 · 按毛领与袖窿单独放样",
+   "group": "11 · 肩带与扣具",
+   "mat": "Webbing",
+   "key": "p133.",
+   "kind": "bag",
+   "strap": "wear",
+   "hinge": false,
+   "family": "Fabric",
+   "image": "06_书包与兔子_BaseColor.png",
+   "vertices": 754,
+   "faces": 752,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "11 | 胸前调节扣.R",
+   "source": "k10/11/20/21 · 金属日字扣",
+   "group": "11 · 肩带与扣具",
+   "mat": "Buckle",
+   "key": "p134.",
+   "kind": "bag",
+   "strap": "wear",
+   "hinge": false,
+   "family": "Metal",
+   "image": "06_书包与兔子_BaseColor.png",
+   "vertices": 156,
+   "faces": 156,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "11 | 胸前调节扣.R · 横档",
+   "source": "k20/21 · 日字扣",
+   "group": "11 · 肩带与扣具",
+   "mat": "Buckle",
+   "key": "p135.",
+   "kind": "bag",
+   "strap": "wear",
+   "hinge": false,
+   "family": "Metal",
+   "image": "06_书包与兔子_BaseColor.png",
+   "vertices": 50,
+   "faces": 48,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "14 | 蓝绿封绘",
+   "source": "p5/6 · 封面原绘深度投影",
+   "group": "14 · 画夹与速写纸",
+   "mat": "Artwork",
+   "key": "p136.",
+   "kind": "folio",
+   "strap": null,
+   "hinge": false,
+   "family": "Fabric",
+   "image": "07_画夹_BaseColor.png",
+   "vertices": 592,
+   "faces": 590,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "14 | 象牙衬边",
+   "source": "p3 · 卡纸内衬",
+   "group": "14 · 画夹与速写纸",
+   "mat": "Lining",
+   "key": "p137.",
+   "kind": "folio",
+   "strap": null,
+   "hinge": false,
+   "family": "Fabric",
+   "image": "07_画夹_BaseColor.png",
+   "vertices": 592,
+   "faces": 590,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "14 | 素描纸 01",
+   "source": "p0/3/4/7/8 · 分层",
+   "group": "14 · 画夹与速写纸",
+   "mat": "Paper",
+   "key": "p138.",
+   "kind": "folio",
+   "strap": null,
+   "hinge": false,
+   "family": "Fabric",
+   "image": "07_画夹_BaseColor.png",
+   "vertices": 456,
+   "faces": 454,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "14 | 素描纸 02",
+   "source": "p0/3/4/7/8 · 分层",
+   "group": "14 · 画夹与速写纸",
+   "mat": "Paper",
+   "key": "p139.",
+   "kind": "folio",
+   "strap": null,
+   "hinge": false,
+   "family": "Fabric",
+   "image": "07_画夹_BaseColor.png",
+   "vertices": 456,
+   "faces": 454,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "14 | 素描纸 03",
+   "source": "p0/3/4/7/8 · 分层",
+   "group": "14 · 画夹与速写纸",
+   "mat": "Paper",
+   "key": "p140.",
+   "kind": "folio",
+   "strap": null,
+   "hinge": false,
+   "family": "Fabric",
+   "image": "07_画夹_BaseColor.png",
+   "vertices": 456,
+   "faces": 454,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "14 | 素描纸 04",
+   "source": "p0/3/4/7/8 · 分层",
+   "group": "14 · 画夹与速写纸",
+   "mat": "Paper",
+   "key": "p141.",
+   "kind": "folio",
+   "strap": null,
+   "hinge": false,
+   "family": "Fabric",
+   "image": "07_画夹_BaseColor.png",
+   "vertices": 456,
+   "faces": 454,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "14 | 素描纸 05",
+   "source": "p0/3/4/7/8 · 分层",
+   "group": "14 · 画夹与速写纸",
+   "mat": "Paper",
+   "key": "p142.",
+   "kind": "folio",
+   "strap": null,
+   "hinge": false,
+   "family": "Fabric",
+   "image": "07_画夹_BaseColor.png",
+   "vertices": 456,
+   "faces": 454,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "14 | 素描纸 06",
+   "source": "p0/3/4/7/8 · 分层",
+   "group": "14 · 画夹与速写纸",
+   "mat": "Paper",
+   "key": "p143.",
+   "kind": "folio",
+   "strap": null,
+   "hinge": false,
+   "family": "Fabric",
+   "image": "07_画夹_BaseColor.png",
+   "vertices": 456,
+   "faces": 454,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "14 | 素描纸 07",
+   "source": "p0/3/4/7/8 · 分层",
+   "group": "14 · 画夹与速写纸",
+   "mat": "Paper",
+   "key": "p144.",
+   "kind": "folio",
+   "strap": null,
+   "hinge": false,
+   "family": "Fabric",
+   "image": "07_画夹_BaseColor.png",
+   "vertices": 456,
+   "faces": 454,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "14 | 后衬",
+   "source": "p12 · 衬板",
+   "group": "14 · 画夹与速写纸",
+   "mat": "Lining",
+   "key": "p145.",
+   "kind": "folio",
+   "strap": null,
+   "hinge": false,
+   "family": "Fabric",
+   "image": "07_画夹_BaseColor.png",
+   "vertices": 592,
+   "faces": 590,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "14 | 墨绿背板",
+   "source": "p0/13 · 背板",
+   "group": "14 · 画夹与速写纸",
+   "mat": "BackBoard",
+   "key": "p146.",
+   "kind": "folio",
+   "strap": null,
+   "hinge": false,
+   "family": "Fabric",
+   "image": "07_画夹_BaseColor.png",
+   "vertices": 592,
+   "faces": 590,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "15 | 弹力带 1",
+   "source": "p1/2 · 弹力束带",
+   "group": "15 · 松紧带与铜扣",
+   "mat": "Elastic",
+   "key": "p147.",
+   "kind": "folio",
+   "strap": null,
+   "hinge": false,
+   "family": "Fabric",
+   "image": "07_画夹_BaseColor.png",
+   "vertices": 1024,
+   "faces": 1024,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "15 | 黄铜鸡眼扣 正1",
+   "source": "p9/10/11 · 金属圈",
+   "group": "15 · 松紧带与铜扣",
+   "mat": "Grommet",
+   "key": "p148.",
+   "kind": "folio",
+   "strap": null,
+   "hinge": false,
+   "family": "Metal",
+   "image": "07_画夹_BaseColor.png",
+   "vertices": 256,
+   "faces": 256,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "15 | 鸡眼底 正1",
+   "source": "p9/10/11 · 黑底",
+   "group": "15 · 松紧带与铜扣",
+   "mat": "DarkSnap",
+   "key": "p149.",
+   "kind": "folio",
+   "strap": null,
+   "hinge": false,
+   "family": "Fabric",
+   "image": "07_画夹_BaseColor.png",
+   "vertices": 130,
+   "faces": 128,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "15 | 黄铜鸡眼扣 反1",
+   "source": "p9/10/11 · 金属圈",
+   "group": "15 · 松紧带与铜扣",
+   "mat": "Grommet",
+   "key": "p150.",
+   "kind": "folio",
+   "strap": null,
+   "hinge": false,
+   "family": "Metal",
+   "image": "07_画夹_BaseColor.png",
+   "vertices": 256,
+   "faces": 256,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "15 | 鸡眼底 反1",
+   "source": "p9/10/11 · 黑底",
+   "group": "15 · 松紧带与铜扣",
+   "mat": "DarkSnap",
+   "key": "p151.",
+   "kind": "folio",
+   "strap": null,
+   "hinge": false,
+   "family": "Fabric",
+   "image": "07_画夹_BaseColor.png",
+   "vertices": 130,
+   "faces": 128,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "15 | 弹力带 2",
+   "source": "p1/2 · 弹力束带",
+   "group": "15 · 松紧带与铜扣",
+   "mat": "Elastic",
+   "key": "p152.",
+   "kind": "folio",
+   "strap": null,
+   "hinge": false,
+   "family": "Fabric",
+   "image": "07_画夹_BaseColor.png",
+   "vertices": 1024,
+   "faces": 1024,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "15 | 黄铜鸡眼扣 正2",
+   "source": "p9/10/11 · 金属圈",
+   "group": "15 · 松紧带与铜扣",
+   "mat": "Grommet",
+   "key": "p153.",
+   "kind": "folio",
+   "strap": null,
+   "hinge": false,
+   "family": "Metal",
+   "image": "07_画夹_BaseColor.png",
+   "vertices": 256,
+   "faces": 256,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "15 | 鸡眼底 正2",
+   "source": "p9/10/11 · 黑底",
+   "group": "15 · 松紧带与铜扣",
+   "mat": "DarkSnap",
+   "key": "p154.",
+   "kind": "folio",
+   "strap": null,
+   "hinge": false,
+   "family": "Fabric",
+   "image": "07_画夹_BaseColor.png",
+   "vertices": 130,
+   "faces": 128,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "15 | 黄铜鸡眼扣 反2",
+   "source": "p9/10/11 · 金属圈",
+   "group": "15 · 松紧带与铜扣",
+   "mat": "Grommet",
+   "key": "p155.",
+   "kind": "folio",
+   "strap": null,
+   "hinge": false,
+   "family": "Metal",
+   "image": "07_画夹_BaseColor.png",
+   "vertices": 256,
+   "faces": 256,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "15 | 鸡眼底 反2",
+   "source": "p9/10/11 · 黑底",
+   "group": "15 · 松紧带与铜扣",
+   "mat": "DarkSnap",
+   "key": "p156.",
+   "kind": "folio",
+   "strap": null,
+   "hinge": false,
+   "family": "Fabric",
+   "image": "07_画夹_BaseColor.png",
+   "vertices": 130,
+   "faces": 128,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "16 | 胡桃木槽框",
+   "source": "a22 · 下盒框",
+   "group": "16 · 水彩盒底座",
+   "mat": "Walnut",
+   "key": "p157.",
+   "kind": "case",
+   "strap": null,
+   "hinge": false,
+   "family": "Fabric",
+   "image": "08_水彩盒_BaseColor.png",
+   "vertices": 1650,
+   "faces": 1648,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "18 | 上盖木框",
+   "source": "a27 · 上盖框",
+   "group": "18 · 调色盖",
+   "mat": "Walnut",
+   "key": "p158.",
+   "kind": "case",
+   "strap": null,
+   "hinge": true,
+   "family": "Fabric",
+   "image": "08_水彩盒_BaseColor.png",
+   "vertices": 1650,
+   "faces": 1648,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "18 | 调色区 · 暖橙混色",
+   "source": "a27/53 · 原调色区",
+   "group": "18 · 调色盖",
+   "mat": "Mixing",
+   "key": "p159.",
+   "kind": "case",
+   "strap": null,
+   "hinge": true,
+   "family": "Clip",
+   "image": "08_水彩盒_BaseColor.png",
+   "vertices": 582,
+   "faces": 580,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "16 | 瓷白底盘",
+   "source": "a34/35 · 盘底",
+   "group": "16 · 水彩盒底座",
+   "mat": "Porcelain",
+   "key": "p160.",
+   "kind": "case",
+   "strap": null,
+   "hinge": false,
+   "family": "Clip",
+   "image": "08_水彩盒_BaseColor.png",
+   "vertices": 582,
+   "faces": 580,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "16 | 木框止口",
+   "source": "a22/27 · 合盖内沿",
+   "group": "16 · 水彩盒底座",
+   "mat": "LipWood",
+   "key": "p161.",
+   "kind": "case",
+   "strap": null,
+   "hinge": false,
+   "family": "Fabric",
+   "image": "08_水彩盒_BaseColor.png",
+   "vertices": 1104,
+   "faces": 1104,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "17 | 01 瓷白",
+   "source": "a0–17 · 08 三视图第 1 行第 1 色",
+   "group": "17 · 二十色水彩",
+   "mat": "PaintWell",
+   "key": "p162.",
+   "kind": "case",
+   "strap": null,
+   "hinge": false,
+   "family": "Clip",
+   "image": "08_水彩盒_BaseColor.png",
+   "vertices": 416,
+   "faces": 414,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "17 | 02 蔷薇",
+   "source": "a0–17 · 08 三视图第 1 行第 2 色",
+   "group": "17 · 二十色水彩",
+   "mat": "PaintWell",
+   "key": "p163.",
+   "kind": "case",
+   "strap": null,
+   "hinge": false,
+   "family": "Clip",
+   "image": "08_水彩盒_BaseColor.png",
+   "vertices": 416,
+   "faces": 414,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "17 | 03 丁香",
+   "source": "a0–17 · 08 三视图第 1 行第 3 色",
+   "group": "17 · 二十色水彩",
+   "mat": "PaintWell",
+   "key": "p164.",
+   "kind": "case",
+   "strap": null,
+   "hinge": false,
+   "family": "Clip",
+   "image": "08_水彩盒_BaseColor.png",
+   "vertices": 416,
+   "faces": 414,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "17 | 04 金橙",
+   "source": "a0–17 · 08 三视图第 1 行第 4 色",
+   "group": "17 · 二十色水彩",
+   "mat": "PaintWell",
+   "key": "p165.",
+   "kind": "case",
+   "strap": null,
+   "hinge": false,
+   "family": "Clip",
+   "image": "08_水彩盒_BaseColor.png",
+   "vertices": 416,
+   "faces": 414,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "17 | 05 嫩绿",
+   "source": "a0–17 · 08 三视图第 1 行第 5 色",
+   "group": "17 · 二十色水彩",
+   "mat": "PaintWell",
+   "key": "p166.",
+   "kind": "case",
+   "strap": null,
+   "hinge": false,
+   "family": "Clip",
+   "image": "08_水彩盒_BaseColor.png",
+   "vertices": 416,
+   "faces": 414,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "17 | 06 朱红",
+   "source": "a0–17 · 08 三视图第 1 行第 6 色",
+   "group": "17 · 二十色水彩",
+   "mat": "PaintWell",
+   "key": "p167.",
+   "kind": "case",
+   "strap": null,
+   "hinge": false,
+   "family": "Clip",
+   "image": "08_水彩盒_BaseColor.png",
+   "vertices": 416,
+   "faces": 414,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "17 | 07 天蓝",
+   "source": "a0–17 · 08 三视图第 1 行第 7 色",
+   "group": "17 · 二十色水彩",
+   "mat": "PaintWell",
+   "key": "p168.",
+   "kind": "case",
+   "strap": null,
+   "hinge": false,
+   "family": "Clip",
+   "image": "08_水彩盒_BaseColor.png",
+   "vertices": 416,
+   "faces": 414,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "17 | 08 湖蓝",
+   "source": "a0–17 · 08 三视图第 1 行第 8 色",
+   "group": "17 · 二十色水彩",
+   "mat": "PaintWell",
+   "key": "p169.",
+   "kind": "case",
+   "strap": null,
+   "hinge": false,
+   "family": "Clip",
+   "image": "08_水彩盒_BaseColor.png",
+   "vertices": 416,
+   "faces": 414,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "17 | 09 绯红",
+   "source": "a0–17 · 08 三视图第 1 行第 9 色",
+   "group": "17 · 二十色水彩",
+   "mat": "PaintWell",
+   "key": "p170.",
+   "kind": "case",
+   "strap": null,
+   "hinge": false,
+   "family": "Clip",
+   "image": "08_水彩盒_BaseColor.png",
+   "vertices": 416,
+   "faces": 414,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "17 | 10 肤橙",
+   "source": "a0–17 · 08 三视图第 1 行第 10 色",
+   "group": "17 · 二十色水彩",
+   "mat": "PaintWell",
+   "key": "p171.",
+   "kind": "case",
+   "strap": null,
+   "hinge": false,
+   "family": "Clip",
+   "image": "08_水彩盒_BaseColor.png",
+   "vertices": 416,
+   "faces": 414,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "17 | 11 墨黑",
+   "source": "a0–17 · 08 三视图第 2 行第 1 色",
+   "group": "17 · 二十色水彩",
+   "mat": "PaintWell",
+   "key": "p172.",
+   "kind": "case",
+   "strap": null,
+   "hinge": false,
+   "family": "Clip",
+   "image": "08_水彩盒_BaseColor.png",
+   "vertices": 416,
+   "faces": 414,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "17 | 12 雾蓝灰",
+   "source": "a0–17 · 08 三视图第 2 行第 2 色",
+   "group": "17 · 二十色水彩",
+   "mat": "PaintWell",
+   "key": "p173.",
+   "kind": "case",
+   "strap": null,
+   "hinge": false,
+   "family": "Clip",
+   "image": "08_水彩盒_BaseColor.png",
+   "vertices": 416,
+   "faces": 414,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "17 | 13 藤黄",
+   "source": "a0–17 · 08 三视图第 2 行第 3 色",
+   "group": "17 · 二十色水彩",
+   "mat": "PaintWell",
+   "key": "p174.",
+   "kind": "case",
+   "strap": null,
+   "hinge": false,
+   "family": "Clip",
+   "image": "08_水彩盒_BaseColor.png",
+   "vertices": 416,
+   "faces": 414,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "17 | 14 珊瑚",
+   "source": "a0–17 · 08 三视图第 2 行第 4 色",
+   "group": "17 · 二十色水彩",
+   "mat": "PaintWell",
+   "key": "p175.",
+   "kind": "case",
+   "strap": null,
+   "hinge": false,
+   "family": "Clip",
+   "image": "08_水彩盒_BaseColor.png",
+   "vertices": 416,
+   "faces": 414,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "17 | 15 草绿",
+   "source": "a0–17 · 08 三视图第 2 行第 5 色",
+   "group": "17 · 二十色水彩",
+   "mat": "PaintWell",
+   "key": "p176.",
+   "kind": "case",
+   "strap": null,
+   "hinge": false,
+   "family": "Clip",
+   "image": "08_水彩盒_BaseColor.png",
+   "vertices": 416,
+   "faces": 414,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "17 | 16 孔雀绿",
+   "source": "a0–17 · 08 三视图第 2 行第 6 色",
+   "group": "17 · 二十色水彩",
+   "mat": "PaintWell",
+   "key": "p177.",
+   "kind": "case",
+   "strap": null,
+   "hinge": false,
+   "family": "Clip",
+   "image": "08_水彩盒_BaseColor.png",
+   "vertices": 416,
+   "faces": 414,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "17 | 17 群青",
+   "source": "a0–17 · 08 三视图第 2 行第 7 色",
+   "group": "17 · 二十色水彩",
+   "mat": "PaintWell",
+   "key": "p178.",
+   "kind": "case",
+   "strap": null,
+   "hinge": false,
+   "family": "Clip",
+   "image": "08_水彩盒_BaseColor.png",
+   "vertices": 416,
+   "faces": 414,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "17 | 18 紫藤",
+   "source": "a0–17 · 08 三视图第 2 行第 8 色",
+   "group": "17 · 二十色水彩",
+   "mat": "PaintWell",
+   "key": "p179.",
+   "kind": "case",
+   "strap": null,
+   "hinge": false,
+   "family": "Clip",
+   "image": "08_水彩盒_BaseColor.png",
+   "vertices": 416,
+   "faces": 414,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "17 | 19 橄榄",
+   "source": "a0–17 · 08 三视图第 2 行第 9 色",
+   "group": "17 · 二十色水彩",
+   "mat": "PaintWell",
+   "key": "p180.",
+   "kind": "case",
+   "strap": null,
+   "hinge": false,
+   "family": "Clip",
+   "image": "08_水彩盒_BaseColor.png",
+   "vertices": 416,
+   "faces": 414,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "17 | 20 深松绿",
+   "source": "a0–17 · 08 三视图第 2 行第 10 色",
+   "group": "17 · 二十色水彩",
+   "mat": "PaintWell",
+   "key": "p181.",
+   "kind": "case",
+   "strap": null,
+   "hinge": false,
+   "family": "Clip",
+   "image": "08_水彩盒_BaseColor.png",
+   "vertices": 416,
+   "faces": 414,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "19 | 下合页座.R",
+   "source": "a28/29 · 合页片",
+   "group": "19 · 黄铜合页",
+   "mat": "Hinge",
+   "key": "p182.",
+   "kind": "case",
+   "strap": null,
+   "hinge": false,
+   "family": "Metal",
+   "image": "08_水彩盒_BaseColor.png",
+   "vertices": 150,
+   "faces": 148,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "19 | 下页舌1.R",
+   "source": "a28/29 · 轴套接片",
+   "group": "19 · 黄铜合页",
+   "mat": "Hinge",
+   "key": "p183.",
+   "kind": "case",
+   "strap": null,
+   "hinge": false,
+   "family": "Metal",
+   "image": "08_水彩盒_BaseColor.png",
+   "vertices": 132,
+   "faces": 130,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "19 | 下页舌2.R",
+   "source": "a28/29 · 轴套接片",
+   "group": "19 · 黄铜合页",
+   "mat": "Hinge",
+   "key": "p184.",
+   "kind": "case",
+   "strap": null,
+   "hinge": false,
+   "family": "Metal",
+   "image": "08_水彩盒_BaseColor.png",
+   "vertices": 132,
+   "faces": 130,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "19 | 下铜钉 1.R",
+   "source": "a18–26 · 铆钉",
+   "group": "19 · 黄铜合页",
+   "mat": "Rivet",
+   "key": "p185.",
+   "kind": "case",
+   "strap": null,
+   "hinge": false,
+   "family": "Metal",
+   "image": "08_水彩盒_BaseColor.png",
+   "vertices": 62,
+   "faces": 60,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "19 | 下铜钉 2.R",
+   "source": "a18–26 · 铆钉",
+   "group": "19 · 黄铜合页",
+   "mat": "Rivet",
+   "key": "p186.",
+   "kind": "case",
+   "strap": null,
+   "hinge": false,
+   "family": "Metal",
+   "image": "08_水彩盒_BaseColor.png",
+   "vertices": 62,
+   "faces": 60,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "19 | 上合页座.R",
+   "source": "a28/29 · 合页片",
+   "group": "19 · 黄铜合页",
+   "mat": "Hinge",
+   "key": "p187.",
+   "kind": "case",
+   "strap": null,
+   "hinge": true,
+   "family": "Metal",
+   "image": "08_水彩盒_BaseColor.png",
+   "vertices": 150,
+   "faces": 148,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "19 | 上页舌1.R",
+   "source": "a28/29 · 轴套接片",
+   "group": "19 · 黄铜合页",
+   "mat": "Hinge",
+   "key": "p188.",
+   "kind": "case",
+   "strap": null,
+   "hinge": true,
+   "family": "Metal",
+   "image": "08_水彩盒_BaseColor.png",
+   "vertices": 132,
+   "faces": 130,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "19 | 上铜钉 1.R",
+   "source": "a18–26 · 铆钉",
+   "group": "19 · 黄铜合页",
+   "mat": "Rivet",
+   "key": "p189.",
+   "kind": "case",
+   "strap": null,
+   "hinge": true,
+   "family": "Metal",
+   "image": "08_水彩盒_BaseColor.png",
+   "vertices": 62,
+   "faces": 60,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "19 | 上铜钉 2.R",
+   "source": "a18–26 · 铆钉",
+   "group": "19 · 黄铜合页",
+   "mat": "Rivet",
+   "key": "p190.",
+   "kind": "case",
+   "strap": null,
+   "hinge": true,
+   "family": "Metal",
+   "image": "08_水彩盒_BaseColor.png",
+   "vertices": 62,
+   "faces": 60,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "19 | 合页轴套 1.R",
+   "source": "a28/29 · 轴套",
+   "group": "19 · 黄铜合页",
+   "mat": "Barrel",
+   "key": "p191.",
+   "kind": "case",
+   "strap": null,
+   "hinge": false,
+   "family": "Metal",
+   "image": "08_水彩盒_BaseColor.png",
+   "vertices": 66,
+   "faces": 64,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "19 | 合页轴套 2.R",
+   "source": "a28/29 · 轴套",
+   "group": "19 · 黄铜合页",
+   "mat": "Barrel",
+   "key": "p192.",
+   "kind": "case",
+   "strap": null,
+   "hinge": true,
+   "family": "Metal",
+   "image": "08_水彩盒_BaseColor.png",
+   "vertices": 66,
+   "faces": 64,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "19 | 合页轴套 3.R",
+   "source": "a28/29 · 轴套",
+   "group": "19 · 黄铜合页",
+   "mat": "Barrel",
+   "key": "p193.",
+   "kind": "case",
+   "strap": null,
+   "hinge": false,
+   "family": "Metal",
+   "image": "08_水彩盒_BaseColor.png",
+   "vertices": 66,
+   "faces": 64,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "19 | 下合页座.L",
+   "source": "a28/29 · 合页片",
+   "group": "19 · 黄铜合页",
+   "mat": "Hinge",
+   "key": "p194.",
+   "kind": "case",
+   "strap": null,
+   "hinge": false,
+   "family": "Metal",
+   "image": "08_水彩盒_BaseColor.png",
+   "vertices": 150,
+   "faces": 148,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "19 | 下页舌1.L",
+   "source": "a28/29 · 轴套接片",
+   "group": "19 · 黄铜合页",
+   "mat": "Hinge",
+   "key": "p195.",
+   "kind": "case",
+   "strap": null,
+   "hinge": false,
+   "family": "Metal",
+   "image": "08_水彩盒_BaseColor.png",
+   "vertices": 132,
+   "faces": 130,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "19 | 下页舌2.L",
+   "source": "a28/29 · 轴套接片",
+   "group": "19 · 黄铜合页",
+   "mat": "Hinge",
+   "key": "p196.",
+   "kind": "case",
+   "strap": null,
+   "hinge": false,
+   "family": "Metal",
+   "image": "08_水彩盒_BaseColor.png",
+   "vertices": 132,
+   "faces": 130,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "19 | 下铜钉 1.L",
+   "source": "a18–26 · 铆钉",
+   "group": "19 · 黄铜合页",
+   "mat": "Rivet",
+   "key": "p197.",
+   "kind": "case",
+   "strap": null,
+   "hinge": false,
+   "family": "Metal",
+   "image": "08_水彩盒_BaseColor.png",
+   "vertices": 62,
+   "faces": 60,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "19 | 下铜钉 2.L",
+   "source": "a18–26 · 铆钉",
+   "group": "19 · 黄铜合页",
+   "mat": "Rivet",
+   "key": "p198.",
+   "kind": "case",
+   "strap": null,
+   "hinge": false,
+   "family": "Metal",
+   "image": "08_水彩盒_BaseColor.png",
+   "vertices": 62,
+   "faces": 60,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "19 | 上合页座.L",
+   "source": "a28/29 · 合页片",
+   "group": "19 · 黄铜合页",
+   "mat": "Hinge",
+   "key": "p199.",
+   "kind": "case",
+   "strap": null,
+   "hinge": true,
+   "family": "Metal",
+   "image": "08_水彩盒_BaseColor.png",
+   "vertices": 150,
+   "faces": 148,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "19 | 上页舌1.L",
+   "source": "a28/29 · 轴套接片",
+   "group": "19 · 黄铜合页",
+   "mat": "Hinge",
+   "key": "p200.",
+   "kind": "case",
+   "strap": null,
+   "hinge": true,
+   "family": "Metal",
+   "image": "08_水彩盒_BaseColor.png",
+   "vertices": 132,
+   "faces": 130,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "19 | 上铜钉 1.L",
+   "source": "a18–26 · 铆钉",
+   "group": "19 · 黄铜合页",
+   "mat": "Rivet",
+   "key": "p201.",
+   "kind": "case",
+   "strap": null,
+   "hinge": true,
+   "family": "Metal",
+   "image": "08_水彩盒_BaseColor.png",
+   "vertices": 62,
+   "faces": 60,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "19 | 上铜钉 2.L",
+   "source": "a18–26 · 铆钉",
+   "group": "19 · 黄铜合页",
+   "mat": "Rivet",
+   "key": "p202.",
+   "kind": "case",
+   "strap": null,
+   "hinge": true,
+   "family": "Metal",
+   "image": "08_水彩盒_BaseColor.png",
+   "vertices": 62,
+   "faces": 60,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "19 | 合页轴套 1.L",
+   "source": "a28/29 · 轴套",
+   "group": "19 · 黄铜合页",
+   "mat": "Barrel",
+   "key": "p203.",
+   "kind": "case",
+   "strap": null,
+   "hinge": false,
+   "family": "Metal",
+   "image": "08_水彩盒_BaseColor.png",
+   "vertices": 66,
+   "faces": 64,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "19 | 合页轴套 2.L",
+   "source": "a28/29 · 轴套",
+   "group": "19 · 黄铜合页",
+   "mat": "Barrel",
+   "key": "p204.",
+   "kind": "case",
+   "strap": null,
+   "hinge": true,
+   "family": "Metal",
+   "image": "08_水彩盒_BaseColor.png",
+   "vertices": 66,
+   "faces": 64,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  },
+  {
+   "name": "19 | 合页轴套 3.L",
+   "source": "a28/29 · 轴套",
+   "group": "19 · 黄铜合页",
+   "mat": "Barrel",
+   "key": "p205.",
+   "kind": "case",
+   "strap": null,
+   "hinge": false,
+   "family": "Metal",
+   "image": "08_水彩盒_BaseColor.png",
+   "vertices": 66,
+   "faces": 64,
+   "attrs": [
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap"
+   ],
+   "guide": false,
+   "normal": false
+  }
+ ],
+ "units": {
+  "body": 0.00134,
+  "bag": 0.0005373400000000001,
+  "folio": 0.000375,
+  "case": 0.000207
+ },
+ "portrait": [
+  {
+   "name": "03 | 垂发.L",
+   "source": "h · 3 · 独立头部，按高模截面校正垂发与分叉",
+   "group": "03 · 头发",
+   "mat": "Hair",
+   "key": "h018.",
+   "kind": "body",
+   "strap": null,
+   "hinge": false,
+   "family": "Hair",
+   "image": "03_奶茶金头发_BaseColor.png",
+   "vertices": 3941,
+   "faces": 3924,
+   "attrs": [
+    [
+     "POINT",
+     "TripoID",
+     "INT"
+    ],
+    [
+     "POINT",
+     "Flow",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "POINT",
+     "RootTip",
+     "FLOAT"
+    ],
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "POINT",
+     "rail.mix",
+     "FLOAT"
+    ],
+    [
+     "POINT",
+     "weight.0",
+     "FLOAT"
+    ],
+    [
+     "POINT",
+     "rail.0",
+     "INT"
+    ],
+    [
+     "POINT",
+     "rest.0",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "POINT",
+     "weight.1",
+     "FLOAT"
+    ],
+    [
+     "POINT",
+     "rail.1",
+     "INT"
+    ],
+    [
+     "POINT",
+     "rest.1",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "POINT",
+     "weight.2",
+     "FLOAT"
+    ],
+    [
+     "POINT",
+     "rail.2",
+     "INT"
+    ],
+    [
+     "POINT",
+     "rest.2",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "POINT",
+     "weight.3",
+     "FLOAT"
+    ],
+    [
+     "POINT",
+     "rail.3",
+     "INT"
+    ],
+    [
+     "POINT",
+     "rest.3",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ],
+    [
+     "FACE",
+     "TripoFace",
+     "INT"
+    ],
+    [
+     "FACE",
+     "补线",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap",
+    "矩形"
+   ],
+   "guide": true,
+   "normal": false,
+   "equivalent": "p018."
+  },
+  {
+   "name": "03 | 垂发.R",
+   "source": "h · 4 · 独立头部，按高模截面校正垂发与分叉",
+   "group": "03 · 头发",
+   "mat": "Hair",
+   "key": "h019.",
+   "kind": "body",
+   "strap": null,
+   "hinge": false,
+   "family": "Hair",
+   "image": "03_奶茶金头发_BaseColor.png",
+   "vertices": 3933,
+   "faces": 3916,
+   "attrs": [
+    [
+     "POINT",
+     "TripoID",
+     "INT"
+    ],
+    [
+     "POINT",
+     "Flow",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "POINT",
+     "RootTip",
+     "FLOAT"
+    ],
+    [
+     "POINT",
+     "遮蔽",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "POINT",
+     "rail.mix",
+     "FLOAT"
+    ],
+    [
+     "POINT",
+     "weight.0",
+     "FLOAT"
+    ],
+    [
+     "POINT",
+     "rail.0",
+     "INT"
+    ],
+    [
+     "POINT",
+     "rest.0",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "POINT",
+     "weight.1",
+     "FLOAT"
+    ],
+    [
+     "POINT",
+     "rail.1",
+     "INT"
+    ],
+    [
+     "POINT",
+     "rest.1",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "POINT",
+     "weight.2",
+     "FLOAT"
+    ],
+    [
+     "POINT",
+     "rail.2",
+     "INT"
+    ],
+    [
+     "POINT",
+     "rest.2",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "POINT",
+     "weight.3",
+     "FLOAT"
+    ],
+    [
+     "POINT",
+     "rail.3",
+     "INT"
+    ],
+    [
+     "POINT",
+     "rest.3",
+     "FLOAT_VECTOR"
+    ],
+    [
+     "FACE",
+     "UV岛",
+     "INT"
+    ],
+    [
+     "FACE",
+     "TripoFace",
+     "INT"
+    ],
+    [
+     "FACE",
+     "补线",
+     "INT"
+    ]
+   ],
+   "uvs": [
+    "UVMap",
+    "矩形"
+   ],
+   "guide": true,
+   "normal": false,
+   "equivalent": "p019."
+  }
+ ]
+}

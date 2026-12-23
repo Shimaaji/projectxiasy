@@ -1,0 +1,495 @@
+{
+ "plate": "顾安涯_全身A-Pose_正面.png",
+ "sha256": "d4a67a59a67b78231d13d5d35c63f75c8e20aad39a82b656fa28c747fc1ff61e",
+ "resolution": [
+  941,
+  1672
+ ],
+ "rows": "Pixels from top, +X on right = character left. Projected object vertices for feature centres; central visible collar from depth test.",
+ "calculation": "Fixed orthographic projection applied to the evaluated meshes of each saved A-pose. The largest component above Euclidean near-white colour distance 32, with holes <65 px filled, defines the reference. Including tests at 24 and 40. No alignment optimisation per version. Symmetric boundary distances include the edges of internal gaps.",
+ "limits": "Silhouette IoU is a 2D mask overlap, not facial or texture accuracy, nor an evaluation of the sides. The illustration has coloured edging and diffuse edges; exact pixels vary with threshold.",
+ "versions": {
+  "B": {
+   "name": "顾安涯_B_校服_A-Pose.blend",
+   "sha256": "be989c8654f265b944e7212ea4f335f14ecd9071be4f471e0935ae825524cf1b",
+   "scores": {
+    "24": {
+     "IoU": 0.89858,
+     "boundary_median_px": 4.0,
+     "boundary_p95_px": 37.64,
+     "area": [
+      432205,
+      451930
+     ]
+    },
+    "32": {
+     "IoU": 0.89855,
+     "boundary_median_px": 4.0,
+     "boundary_p95_px": 37.61,
+     "area": [
+      432205,
+      451213
+     ]
+    },
+    "40": {
+     "IoU": 0.89806,
+     "boundary_median_px": 4.0,
+     "boundary_p95_px": 37.19,
+     "area": [
+      432205,
+      450330
+     ]
+    }
+   },
+   "projected": {
+    "irisLeft": [
+     510.62,
+     214.46
+    ],
+    "irisRight": [
+     430.38,
+     215.09
+    ],
+    "nose": [
+     470.78,
+     247.26
+    ],
+    "mouth": [
+     470.5,
+     267.23
+    ],
+    "chinY": 294.89,
+    "frontClothCenterY": 346,
+    "lastNeckRowCenter": 346,
+    "firstShirtButton": [
+     471.17,
+     359.36
+    ],
+    "crest": [
+     552.04,
+     478.09
+    ],
+    "jacketButton1": [
+     466.08,
+     552.57
+    ],
+    "jacketButton2": [
+     466.08,
+     637.58
+    ],
+    "hairEnd": 709.63,
+    "handsEnd": 904.43,
+    "skirtEnd": 980.07,
+    "crownY": 42,
+    "shoeEndY": 1628
+   },
+   "frontLocksToUniform": {
+    "23 耳前长束.L": {
+     "nearest_vertex_mm": 2.992,
+     "lower_quartile_mm_below_neck": 5.392
+    },
+    "23 耳前长束.R": {
+     "nearest_vertex_mm": 3.768,
+     "lower_quartile_mm_below_neck": 6.752
+    },
+    "26 耳前细束.L": {
+     "nearest_vertex_mm": 4.548,
+     "lower_quartile_mm_below_neck": 8.747
+    },
+    "26 耳前细束.R": {
+     "nearest_vertex_mm": 4.123,
+     "lower_quartile_mm_below_neck": 7.601
+    }
+   },
+   "sideSilhouette": {
+    "IoU": 0.74261,
+    "boundary_median_px": 4.0,
+    "boundary_p95_px": 26.17,
+    "area": [
+     40000,
+     49293
+    ]
+   },
+   "backSilhouette": {
+    "IoU": 0.86094,
+    "boundary_median_px": 2.0,
+    "boundary_p95_px": 16.12,
+    "area": [
+     64105,
+     67532
+    ]
+   }
+  },
+  "C": {
+   "name": "顾安涯_C_校服_A-Pose.blend",
+   "sha256": "967b6c62859593a2abc485f464510cd0afdb7d2c26897cfdbdccbe867e289ab1",
+   "scores": {
+    "24": {
+     "IoU": 0.96518,
+     "boundary_median_px": 1.41,
+     "boundary_p95_px": 7.62,
+     "area": [
+      451021,
+      451930
+     ]
+    },
+    "32": {
+     "IoU": 0.96517,
+     "boundary_median_px": 1.41,
+     "boundary_p95_px": 7.62,
+     "area": [
+      451021,
+      451213
+     ]
+    },
+    "40": {
+     "IoU": 0.96459,
+     "boundary_median_px": 1.0,
+     "boundary_p95_px": 8.49,
+     "area": [
+      451021,
+      450330
+     ]
+    }
+   },
+   "projected": {
+    "irisLeft": [
+     511.04,
+     211.08
+    ],
+    "irisRight": [
+     429.96,
+     211.77
+    ],
+    "nose": [
+     470.78,
+     243.52
+    ],
+    "mouth": [
+     470.5,
+     263.4
+    ],
+    "chinY": 292.46,
+    "frontClothCenterY": 328,
+    "lastNeckRowCenter": 327,
+    "firstShirtButton": [
+     471.05,
+     337.52
+    ],
+    "crest": [
+     553.22,
+     464.95
+    ],
+    "jacketButton1": [
+     466.08,
+     541.97
+    ],
+    "jacketButton2": [
+     466.08,
+     629.82
+    ],
+    "hairEnd": 838.53,
+    "handsEnd": 894.37,
+    "skirtEnd": 982.88,
+    "crownY": 41,
+    "shoeEndY": 1628
+   },
+   "frontLocksToUniform": {
+    "23 耳前长束.L": {
+     "nearest_vertex_mm": 16.977,
+     "lower_quartile_mm_below_neck": 24.832
+    },
+    "23 耳前长束.R": {
+     "nearest_vertex_mm": 17.29,
+     "lower_quartile_mm_below_neck": 26.604
+    },
+    "26 拂肩外丝.L": {
+     "nearest_vertex_mm": 37.241,
+     "lower_quartile_mm_below_neck": 39.909
+    },
+    "26 拂肩外丝.R": {
+     "nearest_vertex_mm": 37.774,
+     "lower_quartile_mm_below_neck": 40.774
+    },
+    "26 掠肩短梢.R": {
+     "nearest_vertex_mm": 41.402,
+     "lower_quartile_mm_below_neck": 43.094
+    },
+    "26 耳前细束.L": {
+     "nearest_vertex_mm": 22.232,
+     "lower_quartile_mm_below_neck": 25.949
+    },
+    "26 耳前细束.R": {
+     "nearest_vertex_mm": 22.496,
+     "lower_quartile_mm_below_neck": 26.433
+    }
+   },
+   "sideSilhouette": {
+    "IoU": 0.82315,
+    "boundary_median_px": 3.0,
+    "boundary_p95_px": 11.7,
+    "area": [
+     42816,
+     49293
+    ]
+   },
+   "backSilhouette": {
+    "IoU": 0.92603,
+    "boundary_median_px": 1.0,
+    "boundary_p95_px": 6.71,
+    "area": [
+     66878,
+     67532
+    ]
+   }
+  },
+  "D": {
+   "name": "顾安涯_D_校服_A-Pose.blend",
+   "sha256": "856e01e650b177d94c80c5ef1816e1b005c84e053880905a31f89aeb2cee84bd",
+   "scores": {
+    "24": {
+     "IoU": 0.96518,
+     "boundary_median_px": 1.41,
+     "boundary_p95_px": 7.62,
+     "area": [
+      451021,
+      451930
+     ]
+    },
+    "32": {
+     "IoU": 0.96517,
+     "boundary_median_px": 1.41,
+     "boundary_p95_px": 7.62,
+     "area": [
+      451021,
+      451213
+     ]
+    },
+    "40": {
+     "IoU": 0.96459,
+     "boundary_median_px": 1.0,
+     "boundary_p95_px": 8.49,
+     "area": [
+      451021,
+      450330
+     ]
+    }
+   },
+   "projected": {
+    "irisLeft": [
+     510.9,
+     211.26
+    ],
+    "irisRight": [
+     430.09,
+     211.94
+    ],
+    "nose": [
+     470.78,
+     243.48
+    ],
+    "mouth": [
+     470.5,
+     263.56
+    ],
+    "chinY": 292.42,
+    "frontClothCenterY": 328,
+    "lastNeckRowCenter": 327,
+    "firstShirtButton": [
+     471.05,
+     337.52
+    ],
+    "crest": [
+     553.22,
+     464.95
+    ],
+    "jacketButton1": [
+     466.08,
+     541.97
+    ],
+    "jacketButton2": [
+     466.08,
+     629.82
+    ],
+    "hairEnd": 838.53,
+    "handsEnd": 894.37,
+    "skirtEnd": 982.88,
+    "crownY": 41,
+    "shoeEndY": 1628
+   },
+   "frontLocksToUniform": {
+    "23 耳前长束.L": {
+     "nearest_vertex_mm": 1.798,
+     "lower_quartile_mm_below_neck": 4.583
+    },
+    "23 耳前长束.R": {
+     "nearest_vertex_mm": 2.962,
+     "lower_quartile_mm_below_neck": 5.683
+    },
+    "26 拂肩外丝.L": {
+     "nearest_vertex_mm": 13.238,
+     "lower_quartile_mm_below_neck": 14.8
+    },
+    "26 拂肩外丝.R": {
+     "nearest_vertex_mm": 13.611,
+     "lower_quartile_mm_below_neck": 15.639
+    },
+    "26 掠肩短梢.R": {
+     "nearest_vertex_mm": 16.104,
+     "lower_quartile_mm_below_neck": 17.334
+    },
+    "26 耳前细束.L": {
+     "nearest_vertex_mm": 1.972,
+     "lower_quartile_mm_below_neck": 4.802
+    },
+    "26 耳前细束.R": {
+     "nearest_vertex_mm": 2.093,
+     "lower_quartile_mm_below_neck": 4.718
+    }
+   },
+   "sideSilhouette": {
+    "IoU": 0.86539,
+    "boundary_median_px": 2.83,
+    "boundary_p95_px": 9.86,
+    "area": [
+     45579,
+     49293
+    ]
+   },
+   "backSilhouette": {
+    "IoU": 0.92603,
+    "boundary_median_px": 1.0,
+    "boundary_p95_px": 6.71,
+    "area": [
+     66878,
+     67532
+    ]
+   }
+  },
+  "E": {
+   "name": "顾安涯_E_校服_A-Pose.blend",
+   "sha256": "29c86d5bda8916e66e32743d5d3dcb0a0b51d90d50d2d0649d168ec8ad1e5b00",
+   "scores": {
+    "24": {
+     "IoU": 0.96518,
+     "boundary_median_px": 1.41,
+     "boundary_p95_px": 7.62,
+     "area": [
+      451021,
+      451930
+     ]
+    },
+    "32": {
+     "IoU": 0.96517,
+     "boundary_median_px": 1.41,
+     "boundary_p95_px": 7.62,
+     "area": [
+      451021,
+      451213
+     ]
+    },
+    "40": {
+     "IoU": 0.96459,
+     "boundary_median_px": 1.0,
+     "boundary_p95_px": 8.49,
+     "area": [
+      451021,
+      450330
+     ]
+    }
+   },
+   "projected": {
+    "irisLeft": [
+     510.9,
+     211.26
+    ],
+    "irisRight": [
+     430.09,
+     211.94
+    ],
+    "nose": [
+     470.78,
+     243.48
+    ],
+    "mouth": [
+     470.5,
+     263.56
+    ],
+    "chinY": 292.42,
+    "frontClothCenterY": 328,
+    "lastNeckRowCenter": 327,
+    "firstShirtButton": [
+     471.05,
+     337.52
+    ],
+    "crest": [
+     553.22,
+     464.95
+    ],
+    "jacketButton1": [
+     466.08,
+     541.97
+    ],
+    "jacketButton2": [
+     466.08,
+     629.82
+    ],
+    "hairEnd": 838.53,
+    "handsEnd": 894.37,
+    "skirtEnd": 982.88,
+    "crownY": 41,
+    "shoeEndY": 1628
+   },
+   "frontLocksToUniform": {
+    "23 耳前长束.L": {
+     "nearest_vertex_mm": 1.798,
+     "lower_quartile_mm_below_neck": 4.583
+    },
+    "23 耳前长束.R": {
+     "nearest_vertex_mm": 2.962,
+     "lower_quartile_mm_below_neck": 5.683
+    },
+    "26 拂肩外丝.L": {
+     "nearest_vertex_mm": 13.238,
+     "lower_quartile_mm_below_neck": 14.8
+    },
+    "26 拂肩外丝.R": {
+     "nearest_vertex_mm": 13.611,
+     "lower_quartile_mm_below_neck": 15.639
+    },
+    "26 掠肩短梢.R": {
+     "nearest_vertex_mm": 16.104,
+     "lower_quartile_mm_below_neck": 17.334
+    },
+    "26 耳前细束.L": {
+     "nearest_vertex_mm": 1.972,
+     "lower_quartile_mm_below_neck": 4.802
+    },
+    "26 耳前细束.R": {
+     "nearest_vertex_mm": 2.093,
+     "lower_quartile_mm_below_neck": 4.718
+    }
+   },
+   "sideSilhouette": {
+    "IoU": 0.86539,
+    "boundary_median_px": 2.83,
+    "boundary_p95_px": 9.86,
+    "area": [
+     45579,
+     49293
+    ]
+   },
+   "backSilhouette": {
+    "IoU": 0.92603,
+    "boundary_median_px": 1.0,
+    "boundary_p95_px": 6.71,
+    "area": [
+     66878,
+     67532
+    ]
+   },
+   "derivedFrom": "The geometry, camera and material assignment are unchanged since D. See 18_网格审计.json including the saved mesh comparison to D. Landmark and silhouette results are shared."
+  }
+ },
+ "auxiliary": "352x640 full body side and rear sheets at common head centre and foot level. Angled drawings, approximate only. Clearance is the distance from sampled lock vertices to the nearest jacket or accessory triangle, not the exact triangle gap."
+}

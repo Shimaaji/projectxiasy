@@ -1,0 +1,418 @@
+[
+ {
+  "action": "H 01 · 抬手与浅笑",
+  "live": false,
+  "timeline": [
+   1,
+   137
+  ],
+  "keys": [
+   1,
+   137
+  ],
+  "rate": 2,
+  "samples": 273,
+  "contacts": 0,
+  "first": [],
+  "minima": [
+   [
+    18.5,
+    1.056741
+   ],
+   [
+    13.5,
+    6.282186
+   ]
+  ]
+ },
+ {
+  "action": "H 02 · 转身与回摆",
+  "live": false,
+  "timeline": [
+   1,
+   144
+  ],
+  "keys": [
+   1,
+   145
+  ],
+  "rate": 2,
+  "samples": 289,
+  "contacts": 0,
+  "first": [],
+  "minima": [
+   [
+    34.0,
+    0.975379
+   ],
+   [
+    61.0,
+    4.235531
+   ]
+  ]
+ },
+ {
+  "action": "I 01 · 从容步行",
+  "live": false,
+  "timeline": [
+   1,
+   32
+  ],
+  "keys": [
+   1,
+   33
+  ],
+  "rate": 2,
+  "samples": 65,
+  "contacts": 0,
+  "first": [],
+  "minima": [
+   [
+    8.5,
+    1.794762
+   ],
+   [
+    2.0,
+    8.725532
+   ]
+  ]
+ },
+ {
+  "action": "I 01 · 从容步行 · 原地",
+  "live": false,
+  "timeline": [
+   1,
+   32
+  ],
+  "keys": [
+   1,
+   33
+  ],
+  "rate": 2,
+  "samples": 65,
+  "contacts": 0,
+  "first": [],
+  "minima": [
+   [
+    8.5,
+    1.794763
+   ],
+   [
+    2.0,
+    8.725536
+   ]
+  ]
+ },
+ {
+  "action": "I 02 · 轻快跑步",
+  "live": false,
+  "timeline": [
+   1,
+   20
+  ],
+  "keys": [
+   1,
+   21
+  ],
+  "rate": 2,
+  "samples": 41,
+  "contacts": 0,
+  "first": [],
+  "minima": [
+   [
+    5.0,
+    1.225307
+   ],
+   [
+    18.5,
+    2.061247
+   ]
+  ]
+ },
+ {
+  "action": "I 02 · 轻快跑步 · 原地",
+  "live": false,
+  "timeline": [
+   1,
+   20
+  ],
+  "keys": [
+   1,
+   21
+  ],
+  "rate": 2,
+  "samples": 41,
+  "contacts": 0,
+  "first": [],
+  "minima": [
+   [
+    5.0,
+    1.225302
+   ],
+   [
+    18.5,
+    2.061106
+   ]
+  ]
+ },
+ {
+  "action": "I 03 · 急停回身",
+  "live": false,
+  "timeline": [
+   1,
+   118
+  ],
+  "keys": [
+   1,
+   118
+  ],
+  "rate": 2,
+  "samples": 235,
+  "contacts": 0,
+  "first": [],
+  "minima": [
+   [
+    47.0,
+    1.116524
+   ],
+   [
+    18.5,
+    2.035
+   ]
+  ]
+ },
+ {
+  "action": "I 04 · 侧切续跑",
+  "live": false,
+  "timeline": [
+   1,
+   97
+  ],
+  "keys": [
+   1,
+   97
+  ],
+  "rate": 2,
+  "samples": 193,
+  "contacts": 0,
+  "first": [],
+  "minima": [
+   [
+    71.0,
+    1.221891
+   ],
+   [
+    8.5,
+    2.034854
+   ]
+  ]
+ },
+ {
+  "action": "I 05 · 步行起跑与急停",
+  "live": false,
+  "timeline": [
+   1,
+   207
+  ],
+  "keys": [
+   1,
+   207
+  ],
+  "rate": 2,
+  "samples": 413,
+  "contacts": 0,
+  "first": [],
+  "minima": [
+   [
+    136.0,
+    1.114956
+   ],
+   [
+    107.5,
+    1.714678
+   ]
+  ]
+ },
+ {
+  "action": "源 01 · 抬手与浅笑",
+  "live": true,
+  "timeline": [
+   1,
+   137
+  ],
+  "keys": [
+   1,
+   137
+  ],
+  "rate": 1,
+  "samples": 137,
+  "contacts": 0,
+  "first": [],
+  "minima": [
+   [
+    19.0,
+    1.059851
+   ],
+   [
+    12.0,
+    6.28107
+   ]
+  ]
+ },
+ {
+  "action": "源 02 · 转身与回摆",
+  "live": true,
+  "timeline": [
+   1,
+   145
+  ],
+  "keys": [
+   1,
+   145
+  ],
+  "rate": 1,
+  "samples": 145,
+  "contacts": 0,
+  "first": [],
+  "minima": [
+   [
+    34.0,
+    0.977564
+   ],
+   [
+    61.0,
+    4.251136
+   ]
+  ]
+ },
+ {
+  "action": "源 I 01 · 从容步行",
+  "live": true,
+  "timeline": [
+   1,
+   33
+  ],
+  "keys": [
+   1,
+   33
+  ],
+  "rate": 1,
+  "samples": 33,
+  "contacts": 0,
+  "first": [],
+  "minima": [
+   [
+    9.0,
+    1.795895
+   ],
+   [
+    10.0,
+    8.718785
+   ]
+  ]
+ },
+ {
+  "action": "源 I 02 · 轻快跑步",
+  "live": true,
+  "timeline": [
+   1,
+   21
+  ],
+  "keys": [
+   1,
+   21
+  ],
+  "rate": 1,
+  "samples": 21,
+  "contacts": 0,
+  "first": [],
+  "minima": [
+   [
+    5.0,
+    1.162191
+   ],
+   [
+    19.0,
+    4.572403
+   ]
+  ]
+ },
+ {
+  "action": "源 I 03 · 急停回身",
+  "live": true,
+  "timeline": [
+   1,
+   118
+  ],
+  "keys": [
+   1,
+   118
+  ],
+  "rate": 1,
+  "samples": 118,
+  "contacts": 0,
+  "first": [],
+  "minima": [
+   [
+    47.0,
+    1.116524
+   ],
+   [
+    19.0,
+    4.526815
+   ]
+  ]
+ },
+ {
+  "action": "源 I 04 · 侧切续跑",
+  "live": true,
+  "timeline": [
+   1,
+   97
+  ],
+  "keys": [
+   1,
+   97
+  ],
+  "rate": 1,
+  "samples": 97,
+  "contacts": 0,
+  "first": [],
+  "minima": [
+   [
+    71.0,
+    1.221891
+   ],
+   [
+    36.0,
+    2.924379
+   ]
+  ]
+ },
+ {
+  "action": "源 I 05 · 步行起跑与急停",
+  "live": true,
+  "timeline": [
+   1,
+   207
+  ],
+  "keys": [
+   1,
+   207
+  ],
+  "rate": 1,
+  "samples": 207,
+  "contacts": 0,
+  "first": [],
+  "minima": [
+   [
+    136.0,
+    1.114956
+   ],
+   [
+    95.0,
+    3.822124
+   ]
+  ]
+ }
+]

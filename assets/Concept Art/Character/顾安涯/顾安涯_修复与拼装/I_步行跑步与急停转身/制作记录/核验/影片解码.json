@@ -1,0 +1,92 @@
+{
+ "00_顾安涯动作总览.mp4": {
+  "frames": 618,
+  "width": 1920,
+  "height": 1208,
+  "seconds": 20.6,
+  "fps": 30,
+  "pts_end": 315904,
+  "pts_step": 512,
+  "bytes": 18627271
+ },
+ "01_从容步行.mp4": {
+  "frames": 96,
+  "width": 1920,
+  "height": 1208,
+  "seconds": 3.2,
+  "fps": 30,
+  "pts_end": 48640,
+  "pts_step": 512,
+  "bytes": 2601292
+ },
+ "02_轻快跑步.mp4": {
+  "frames": 100,
+  "width": 1920,
+  "height": 1208,
+  "seconds": 3.33333,
+  "fps": 30,
+  "pts_end": 50688,
+  "pts_step": 512,
+  "bytes": 3410949
+ },
+ "03_急停回身.mp4": {
+  "frames": 118,
+  "width": 1920,
+  "height": 1208,
+  "seconds": 3.93333,
+  "fps": 30,
+  "pts_end": 59904,
+  "pts_step": 512,
+  "bytes": 3299172
+ },
+ "04_侧切续跑.mp4": {
+  "frames": 97,
+  "width": 1920,
+  "height": 1208,
+  "seconds": 3.23333,
+  "fps": 30,
+  "pts_end": 49152,
+  "pts_step": 512,
+  "bytes": 3411133
+ },
+ "05_步行起跑与急停.mp4": {
+  "frames": 207,
+  "width": 1920,
+  "height": 1208,
+  "seconds": 6.9,
+  "fps": 30,
+  "pts_end": 105472,
+  "pts_step": 512,
+  "bytes": 5907969
+ },
+ "06_定机位看落脚.mp4": {
+  "frames": 618,
+  "width": 1920,
+  "height": 664,
+  "seconds": 20.6,
+  "fps": 30,
+  "pts_end": 315904,
+  "pts_step": 512,
+  "bytes": 2276980
+ },
+ "07_穿模修正对照.mp4": {
+  "frames": 388,
+  "width": 1920,
+  "height": 988,
+  "seconds": 12.93333,
+  "fps": 30,
+  "pts_end": 198144,
+  "pts_step": 512,
+  "bytes": 8811541
+ },
+ "08_衣发跟拍.mp4": {
+  "frames": 304,
+  "width": 1920,
+  "height": 1152,
+  "seconds": 10.13333,
+  "fps": 30,
+  "pts_end": 155136,
+  "pts_step": 512,
+  "bytes": 9483584
+ }
+}

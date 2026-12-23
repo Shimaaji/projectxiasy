@@ -1,0 +1,83 @@
+{
+ "seed": "479d77a156cb9f56353ab098c99439cfa833820500601ff53ff8095c3c1bbd5a",
+ "meshCount": 101,
+ "maxAbsDelta": {
+  "v": 0.0,
+  "q": 0.0,
+  "uv": 0.0,
+  "tan": 0.0,
+  "pigment": 0.0,
+  "shadeNormal": 0.0,
+  "paintRest": 0.0,
+  "flowfield": 0.0,
+  "browRest": 0.0,
+  "drape": 0.0
+ },
+ "hairmeshExact": true,
+ "textures": {
+  "A_面部与颈部.png": {
+   "sha256": "b61aedc9909a47bde79d5363cff9d62a6e78decc2d44e9874c0dce1e54788aae",
+   "identicalBytes": true
+  },
+  "B_眉眼与表情.png": {
+   "sha256": "2695a0373f5b5c360032781dd341544874ffc251ae94bdf89486996c21fc341e",
+   "identicalBytes": true
+  },
+  "C_发色.png": {
+   "sha256": "e3787b6ff4f9e03c7cd1459ab9a219dfeae5f34398a1a1aeb5de1f3de67974e8",
+   "identicalBytes": true
+  },
+  "D_制服上装.png": {
+   "sha256": "399fc13bc87f6973723b729731cc27fe0af190c46d0602c31089bc9585f1f6e1",
+   "identicalBytes": true
+  },
+  "E_百褶裙.png": {
+   "sha256": "cbd42eaa2bfef0e3d096c4c73d1a31069cc8114711e5459bad22d8b47623dee5",
+   "identicalBytes": true
+  },
+  "F_手足与短袜.png": {
+   "sha256": "f4a39a74729fcd460a194293decd940350ad28ba81b5db3153473e6abfc90e15",
+   "identicalBytes": true
+  },
+  "G_皮鞋.png": {
+   "sha256": "b1bec20cdd8b3f4cea7c70374a4870a6a16fa4045eed6ba5740163f217fa749e",
+   "identicalBytes": true
+  },
+  "H_校徽与配件.png": {
+   "sha256": "f25ddd2a54bd76cf8b204210462105d658cc1bb74c1542a917b931e8bd5233a3",
+   "identicalBytes": true
+  },
+  "I_面部光影.png": {
+   "sha256": "9f75b80a39a646f9d45a79a464610e8c60b8646f27b293b535c2e4a31a770a9f",
+   "identicalBytes": true
+  },
+  "J_顺发笔触.png": {
+   "sha256": "a949ada17d5ef50c24b18726edb52125319347d4b56d5eea53495f8d2c21da89",
+   "identicalBytes": true
+  },
+  "K_虹膜下光.png": {
+   "sha256": "e481a7efde9558056ec5466ce551add6d92740e2524efbae3c46fa869e48755b",
+   "identicalBytes": true
+  },
+  "L_袖山与肘褶.png": {
+   "sha256": "00a266450a9921e10e079de687b36350ec11b4dd7f66a21bf9f1a17502cc1387",
+   "identicalBytes": true
+  },
+  "M_制服明暗.png": {
+   "sha256": "5018dbd1074a64b28ff1251f5024edfc6719140f2158de0abe9b9396b4be558d",
+   "identicalBytes": true
+  }
+ },
+ "source": "856e01e650b177d94c80c5ef1816e1b005c84e053880905a31f89aeb2cee84bd",
+ "saved.npz": {
+  "equalArrays": 404
+ },
+ "saved_collisions.npz": {
+  "equalArrays": 6
+ },
+ "rebuildDecodedRenders": {
+  "0": "e40e2e6d11a990cf59154c3be36e06dd0261e65fb4cff6999c73bb5b050e4ddb",
+  "1": "1f8aa6a19d0ec5ac8038d72b6b9a455edf331f2450ccacb14933b61daca68a27"
+ },
+ "hairmeshReportEqual": true
+}

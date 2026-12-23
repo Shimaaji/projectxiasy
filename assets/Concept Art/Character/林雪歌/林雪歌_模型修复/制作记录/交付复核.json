@@ -1,0 +1,129 @@
+{
+ "package": "林雪歌_基础校服_交付包.zip",
+ "bytes": 186303011,
+ "uncompressed": 199365443,
+ "sha256": "8c1308ca22bdfde0a0c5cb9ba6cf42cbe5af19ccbd033da1b1b32ccf4adfda4f",
+ "crc_ok": true,
+ "files": 53,
+ "hashes_verified": 53,
+ "links": {
+  "00_打开说明.md": 23,
+  "制作记录/验收/00_验收记录.md": 23
+ },
+ "original_hashes_match": 8,
+ "portable": {
+  "main": {
+   "scenes": [
+    {
+     "scene": "01 · 林雪歌 · 校服",
+     "engine": "BLENDER_EEVEE",
+     "camera": "预览 · 全身",
+     "ok": true
+    },
+    {
+     "scene": "02 · 描边预览",
+     "engine": "BLENDER_EEVEE",
+     "camera": "预览 · 全身",
+     "ok": true
+    }
+   ],
+   "renders_single_vs_unzip": [
+    {
+     "scene": "01",
+     "identical": true,
+     "max": 0,
+     "mean": 0.0,
+     "resolution": [
+      576,
+      828
+     ]
+    },
+    {
+     "scene": "02",
+     "identical": true,
+     "max": 0,
+     "mean": 0.0,
+     "resolution": [
+      576,
+      828
+     ]
+    }
+   ],
+   "sha256": "4a60f74937bdb9c7cb6f2b308bad7e1d180958da24a75bbb33bd6d98b6956c0c",
+   "curves": 6,
+   "packed_equal": 7,
+   "autoexec": "disabled"
+  },
+  "alt": {
+   "scenes": [
+    {
+     "scene": "01 · 林雪歌 · 校服 / 原马尾",
+     "engine": "BLENDER_EEVEE",
+     "camera": "预览 · 全身",
+     "ok": true
+    },
+    {
+     "scene": "02 · 描边预览",
+     "engine": "BLENDER_EEVEE",
+     "camera": "预览 · 全身",
+     "ok": true
+    }
+   ],
+   "renders_single_vs_unzip": [
+    {
+     "scene": "01",
+     "identical": true,
+     "max": 0,
+     "mean": 0.0,
+     "resolution": [
+      576,
+      828
+     ]
+    },
+    {
+     "scene": "02",
+     "identical": true,
+     "max": 0,
+     "mean": 0.0,
+     "resolution": [
+      576,
+      828
+     ]
+    }
+   ],
+   "sha256": "b54cdfe39ca7477e096f8c5b2edc1199d624315caacf294f7df9365fe397d4be",
+   "curves": 1,
+   "packed_equal": 7,
+   "autoexec": "disabled"
+  }
+ },
+ "offline_browser": {
+  "version": "159.0.4402.55",
+  "network": "disabled",
+  "requests": [],
+  "errors": [],
+  "versions_meshes_quads_pairs": [
+   [
+    "C",
+    2,
+    46533,
+    0
+   ],
+   [
+    "B",
+    80,
+    86452,
+    107
+   ],
+   [
+    "A",
+    85,
+    89475,
+    120
+   ]
+  ],
+  "uv_lookup": true,
+  "cape_hide": true,
+  "sha256": "48060c80f26a3a819de640e745405e3c2c9c209b8f6ebf85ab7c0658995feed2"
+ }
+}

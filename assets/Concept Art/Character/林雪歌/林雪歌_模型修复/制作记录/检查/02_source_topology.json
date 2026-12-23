@@ -1,0 +1,1498 @@
+{
+ "h0": {
+  "nv": 1378,
+  "nt": 2651,
+  "boundary": 127,
+  "nonmanifold": 13,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   1378
+  ]
+ },
+ "h1": {
+  "nv": 1288,
+  "nt": 2459,
+  "boundary": 128,
+  "nonmanifold": 9,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   1288
+  ]
+ },
+ "h2": {
+  "nv": 426,
+  "nt": 848,
+  "boundary": 0,
+  "nonmanifold": 0,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   426
+  ]
+ },
+ "h3": {
+  "nv": 1533,
+  "nt": 2787,
+  "boundary": 282,
+  "nonmanifold": 3,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   1533
+  ]
+ },
+ "h4": {
+  "nv": 1103,
+  "nt": 2046,
+  "boundary": 165,
+  "nonmanifold": 3,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   1103
+  ]
+ },
+ "h5": {
+  "nv": 1136,
+  "nt": 2147,
+  "boundary": 129,
+  "nonmanifold": 2,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   1136
+  ]
+ },
+ "h6": {
+  "nv": 971,
+  "nt": 1936,
+  "boundary": 4,
+  "nonmanifold": 4,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   971
+  ]
+ },
+ "h7": {
+  "nv": 847,
+  "nt": 1686,
+  "boundary": 7,
+  "nonmanifold": 1,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   847
+  ]
+ },
+ "h8": {
+  "nv": 1092,
+  "nt": 2022,
+  "boundary": 215,
+  "nonmanifold": 51,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   1092
+  ]
+ },
+ "h9": {
+  "nv": 1376,
+  "nt": 2503,
+  "boundary": 263,
+  "nonmanifold": 14,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   1376
+  ]
+ },
+ "h10": {
+  "nv": 975,
+  "nt": 1778,
+  "boundary": 230,
+  "nonmanifold": 24,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   975
+  ]
+ },
+ "h11": {
+  "nv": 704,
+  "nt": 1295,
+  "boundary": 111,
+  "nonmanifold": 0,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   704
+  ]
+ },
+ "h12": {
+  "nv": 873,
+  "nt": 1578,
+  "boundary": 186,
+  "nonmanifold": 3,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   873
+  ]
+ },
+ "h13": {
+  "nv": 362,
+  "nt": 716,
+  "boundary": 8,
+  "nonmanifold": 0,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   362
+  ]
+ },
+ "h14": {
+  "nv": 488,
+  "nt": 882,
+  "boundary": 94,
+  "nonmanifold": 1,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   488
+  ]
+ },
+ "h15": {
+  "nv": 388,
+  "nt": 755,
+  "boundary": 19,
+  "nonmanifold": 0,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   388
+  ]
+ },
+ "h16": {
+  "nv": 418,
+  "nt": 761,
+  "boundary": 75,
+  "nonmanifold": 0,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   418
+  ]
+ },
+ "h17": {
+  "nv": 325,
+  "nt": 645,
+  "boundary": 14,
+  "nonmanifold": 6,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   325
+  ]
+ },
+ "h18": {
+  "nv": 286,
+  "nt": 540,
+  "boundary": 32,
+  "nonmanifold": 0,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   286
+  ]
+ },
+ "h19": {
+  "nv": 309,
+  "nt": 588,
+  "boundary": 28,
+  "nonmanifold": 0,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   309
+  ]
+ },
+ "h20": {
+  "nv": 489,
+  "nt": 874,
+  "boundary": 106,
+  "nonmanifold": 0,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   489
+  ]
+ },
+ "h21": {
+  "nv": 289,
+  "nt": 512,
+  "boundary": 64,
+  "nonmanifold": 0,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   289
+  ]
+ },
+ "h22": {
+  "nv": 477,
+  "nt": 948,
+  "boundary": 4,
+  "nonmanifold": 4,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   477
+  ]
+ },
+ "h23": {
+  "nv": 1037,
+  "nt": 2077,
+  "boundary": 6,
+  "nonmanifold": 5,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   1037
+  ]
+ },
+ "h24": {
+  "nv": 658,
+  "nt": 1251,
+  "boundary": 63,
+  "nonmanifold": 0,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   658
+  ]
+ },
+ "h25": {
+  "nv": 642,
+  "nt": 1225,
+  "boundary": 74,
+  "nonmanifold": 9,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   642
+  ]
+ },
+ "h26": {
+  "nv": 556,
+  "nt": 1038,
+  "boundary": 94,
+  "nonmanifold": 9,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   556
+  ]
+ },
+ "h27": {
+  "nv": 510,
+  "nt": 927,
+  "boundary": 95,
+  "nonmanifold": 3,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   510
+  ]
+ },
+ "h28": {
+  "nv": 453,
+  "nt": 854,
+  "boundary": 54,
+  "nonmanifold": 3,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   453
+  ]
+ },
+ "h29": {
+  "nv": 418,
+  "nt": 815,
+  "boundary": 29,
+  "nonmanifold": 8,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   418
+  ]
+ },
+ "h30": {
+  "nv": 397,
+  "nt": 790,
+  "boundary": 0,
+  "nonmanifold": 0,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   397
+  ]
+ },
+ "h31": {
+  "nv": 390,
+  "nt": 758,
+  "boundary": 20,
+  "nonmanifold": 0,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   390
+  ]
+ },
+ "h32": {
+  "nv": 296,
+  "nt": 588,
+  "boundary": 0,
+  "nonmanifold": 0,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   296
+  ]
+ },
+ "h33": {
+  "nv": 277,
+  "nt": 550,
+  "boundary": 0,
+  "nonmanifold": 0,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   277
+  ]
+ },
+ "h34": {
+  "nv": 286,
+  "nt": 534,
+  "boundary": 40,
+  "nonmanifold": 0,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   286
+  ]
+ },
+ "h35": {
+  "nv": 239,
+  "nt": 432,
+  "boundary": 44,
+  "nonmanifold": 0,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   239
+  ]
+ },
+ "h36": {
+  "nv": 217,
+  "nt": 430,
+  "boundary": 0,
+  "nonmanifold": 0,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   217
+  ]
+ },
+ "h37": {
+  "nv": 197,
+  "nt": 390,
+  "boundary": 0,
+  "nonmanifold": 0,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   197
+  ]
+ },
+ "h38": {
+  "nv": 197,
+  "nt": 374,
+  "boundary": 24,
+  "nonmanifold": 3,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   197
+  ]
+ },
+ "h39": {
+  "nv": 185,
+  "nt": 366,
+  "boundary": 0,
+  "nonmanifold": 0,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   185
+  ]
+ },
+ "h40": {
+  "nv": 191,
+  "nt": 346,
+  "boundary": 34,
+  "nonmanifold": 0,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   191
+  ]
+ },
+ "h41": {
+  "nv": 168,
+  "nt": 332,
+  "boundary": 0,
+  "nonmanifold": 0,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   168
+  ]
+ },
+ "h42": {
+  "nv": 181,
+  "nt": 316,
+  "boundary": 44,
+  "nonmanifold": 0,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   181
+  ]
+ },
+ "h43": {
+  "nv": 194,
+  "nt": 304,
+  "boundary": 82,
+  "nonmanifold": 0,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   194
+  ]
+ },
+ "h44": {
+  "nv": 175,
+  "nt": 286,
+  "boundary": 62,
+  "nonmanifold": 0,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   175
+  ]
+ },
+ "h45": {
+  "nv": 138,
+  "nt": 260,
+  "boundary": 14,
+  "nonmanifold": 0,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   138
+  ]
+ },
+ "h46": {
+  "nv": 152,
+  "nt": 260,
+  "boundary": 42,
+  "nonmanifold": 0,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   152
+  ]
+ },
+ "h47": {
+  "nv": 128,
+  "nt": 252,
+  "boundary": 0,
+  "nonmanifold": 0,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   128
+  ]
+ },
+ "h48": {
+  "nv": 127,
+  "nt": 243,
+  "boundary": 10,
+  "nonmanifold": 1,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   127
+  ]
+ },
+ "h49": {
+  "nv": 126,
+  "nt": 236,
+  "boundary": 15,
+  "nonmanifold": 1,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   126
+  ]
+ },
+ "h50": {
+  "nv": 124,
+  "nt": 232,
+  "boundary": 18,
+  "nonmanifold": 2,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   124
+  ]
+ },
+ "h51": {
+  "nv": 111,
+  "nt": 218,
+  "boundary": 0,
+  "nonmanifold": 0,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   111
+  ]
+ },
+ "h52": {
+  "nv": 137,
+  "nt": 214,
+  "boundary": 58,
+  "nonmanifold": 0,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   137
+  ]
+ },
+ "h53": {
+  "nv": 137,
+  "nt": 214,
+  "boundary": 58,
+  "nonmanifold": 0,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   137
+  ]
+ },
+ "h54": {
+  "nv": 112,
+  "nt": 209,
+  "boundary": 15,
+  "nonmanifold": 0,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   112
+  ]
+ },
+ "h55": {
+  "nv": 108,
+  "nt": 202,
+  "boundary": 12,
+  "nonmanifold": 0,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   108
+  ]
+ },
+ "h56": {
+  "nv": 136,
+  "nt": 206,
+  "boundary": 64,
+  "nonmanifold": 0,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   136
+  ]
+ },
+ "h57": {
+  "nv": 97,
+  "nt": 188,
+  "boundary": 4,
+  "nonmanifold": 0,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   97
+  ]
+ },
+ "h58": {
+  "nv": 110,
+  "nt": 170,
+  "boundary": 48,
+  "nonmanifold": 0,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   110
+  ]
+ },
+ "h59": {
+  "nv": 109,
+  "nt": 168,
+  "boundary": 48,
+  "nonmanifold": 0,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   109
+  ]
+ },
+ "h60": {
+  "nv": 86,
+  "nt": 168,
+  "boundary": 0,
+  "nonmanifold": 0,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   86
+  ]
+ },
+ "h61": {
+  "nv": 86,
+  "nt": 168,
+  "boundary": 0,
+  "nonmanifold": 0,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   86
+  ]
+ },
+ "h62": {
+  "nv": 92,
+  "nt": 156,
+  "boundary": 26,
+  "nonmanifold": 0,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   92
+  ]
+ },
+ "h63": {
+  "nv": 94,
+  "nt": 155,
+  "boundary": 31,
+  "nonmanifold": 0,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   94
+  ]
+ },
+ "h64": {
+  "nv": 73,
+  "nt": 141,
+  "boundary": 2,
+  "nonmanifold": 1,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   73
+  ]
+ },
+ "h65": {
+  "nv": 90,
+  "nt": 147,
+  "boundary": 31,
+  "nonmanifold": 0,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   90
+  ]
+ },
+ "h66": {
+  "nv": 63,
+  "nt": 122,
+  "boundary": 0,
+  "nonmanifold": 0,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   63
+  ]
+ },
+ "h67": {
+  "nv": 80,
+  "nt": 116,
+  "boundary": 48,
+  "nonmanifold": 5,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   80
+  ]
+ },
+ "h68": {
+  "nv": 60,
+  "nt": 107,
+  "boundary": 12,
+  "nonmanifold": 1,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   60
+  ]
+ },
+ "h69": {
+  "nv": 70,
+  "nt": 91,
+  "boundary": 49,
+  "nonmanifold": 2,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   70
+  ]
+ },
+ "h70": {
+  "nv": 40,
+  "nt": 71,
+  "boundary": 8,
+  "nonmanifold": 3,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   40
+  ]
+ },
+ "h71": {
+  "nv": 38,
+  "nt": 70,
+  "boundary": 3,
+  "nonmanifold": 1,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   38
+  ]
+ },
+ "h72": {
+  "nv": 52,
+  "nt": 80,
+  "boundary": 22,
+  "nonmanifold": 0,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   52
+  ]
+ },
+ "h73": {
+  "nv": 37,
+  "nt": 68,
+  "boundary": 7,
+  "nonmanifold": 5,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   37
+  ]
+ },
+ "h74": {
+  "nv": 49,
+  "nt": 72,
+  "boundary": 24,
+  "nonmanifold": 0,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   49
+  ]
+ },
+ "h75": {
+  "nv": 35,
+  "nt": 64,
+  "boundary": 4,
+  "nonmanifold": 0,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   35
+  ]
+ },
+ "h76": {
+  "nv": 35,
+  "nt": 61,
+  "boundary": 7,
+  "nonmanifold": 2,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   35
+  ]
+ },
+ "h77": {
+  "nv": 35,
+  "nt": 60,
+  "boundary": 13,
+  "nonmanifold": 11,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   35
+  ]
+ },
+ "h78": {
+  "nv": 35,
+  "nt": 58,
+  "boundary": 14,
+  "nonmanifold": 8,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   35
+  ]
+ },
+ "h79": {
+  "nv": 32,
+  "nt": 57,
+  "boundary": 6,
+  "nonmanifold": 5,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   32
+  ]
+ },
+ "h80": {
+  "nv": 29,
+  "nt": 52,
+  "boundary": 3,
+  "nonmanifold": 1,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   29
+  ]
+ },
+ "h81": {
+  "nv": 24,
+  "nt": 30,
+  "boundary": 16,
+  "nonmanifold": 0,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   24
+  ]
+ },
+ "h82": {
+  "nv": 20,
+  "nt": 19,
+  "boundary": 19,
+  "nonmanifold": 0,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   20
+  ]
+ },
+ "h83": {
+  "nv": 20,
+  "nt": 19,
+  "boundary": 19,
+  "nonmanifold": 0,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   20
+  ]
+ },
+ "h84": {
+  "nv": 18,
+  "nt": 16,
+  "boundary": 18,
+  "nonmanifold": 0,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   18
+  ]
+ },
+ "h85": {
+  "nv": 12,
+  "nt": 10,
+  "boundary": 12,
+  "nonmanifold": 0,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   12
+  ]
+ },
+ "h86": {
+  "nv": 8,
+  "nt": 6,
+  "boundary": 8,
+  "nonmanifold": 0,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   8
+  ]
+ },
+ "b0": {
+  "nv": 1940,
+  "nt": 3855,
+  "boundary": 41,
+  "nonmanifold": 16,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   1940
+  ]
+ },
+ "b1": {
+  "nv": 1941,
+  "nt": 3858,
+  "boundary": 38,
+  "nonmanifold": 16,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   1941
+  ]
+ },
+ "b2": {
+  "nv": 2106,
+  "nt": 4076,
+  "boundary": 143,
+  "nonmanifold": 7,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   2106
+  ]
+ },
+ "b3": {
+  "nv": 2205,
+  "nt": 4246,
+  "boundary": 176,
+  "nonmanifold": 7,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   2205
+  ]
+ },
+ "b4": {
+  "nv": 862,
+  "nt": 1617,
+  "boundary": 113,
+  "nonmanifold": 4,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   862
+  ]
+ },
+ "b5": {
+  "nv": 1423,
+  "nt": 2658,
+  "boundary": 194,
+  "nonmanifold": 1,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   1423
+  ]
+ },
+ "b6": {
+  "nv": 1198,
+  "nt": 2353,
+  "boundary": 41,
+  "nonmanifold": 0,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   1198
+  ]
+ },
+ "b7": {
+  "nv": 1155,
+  "nt": 2274,
+  "boundary": 38,
+  "nonmanifold": 0,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   1155
+  ]
+ },
+ "b8": {
+  "nv": 742,
+  "nt": 1484,
+  "boundary": 0,
+  "nonmanifold": 0,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   742
+  ]
+ },
+ "b9": {
+  "nv": 560,
+  "nt": 1070,
+  "boundary": 48,
+  "nonmanifold": 0,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   560
+  ]
+ },
+ "b10": {
+  "nv": 923,
+  "nt": 1712,
+  "boundary": 137,
+  "nonmanifold": 3,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   923
+  ]
+ },
+ "b11": {
+  "nv": 792,
+  "nt": 1526,
+  "boundary": 58,
+  "nonmanifold": 0,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   792
+  ]
+ },
+ "b12": {
+  "nv": 938,
+  "nt": 1750,
+  "boundary": 124,
+  "nonmanifold": 0,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   938
+  ]
+ },
+ "b13": {
+  "nv": 387,
+  "nt": 720,
+  "boundary": 80,
+  "nonmanifold": 16,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   387
+  ]
+ },
+ "b14": {
+  "nv": 280,
+  "nt": 525,
+  "boundary": 35,
+  "nonmanifold": 0,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   280
+  ]
+ },
+ "b15": {
+  "nv": 275,
+  "nt": 516,
+  "boundary": 34,
+  "nonmanifold": 0,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   275
+  ]
+ },
+ "b16": {
+  "nv": 366,
+  "nt": 656,
+  "boundary": 76,
+  "nonmanifold": 1,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   366
+  ]
+ },
+ "b17": {
+  "nv": 356,
+  "nt": 653,
+  "boundary": 59,
+  "nonmanifold": 0,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   356
+  ]
+ },
+ "b18": {
+  "nv": 517,
+  "nt": 925,
+  "boundary": 118,
+  "nonmanifold": 6,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   517
+  ]
+ },
+ "b19": {
+  "nv": 287,
+  "nt": 515,
+  "boundary": 59,
+  "nonmanifold": 0,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   287
+  ]
+ },
+ "b20": {
+  "nv": 292,
+  "nt": 524,
+  "boundary": 60,
+  "nonmanifold": 0,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   292
+  ]
+ },
+ "b21": {
+  "nv": 299,
+  "nt": 542,
+  "boundary": 56,
+  "nonmanifold": 0,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   299
+  ]
+ },
+ "b22": {
+  "nv": 773,
+  "nt": 1493,
+  "boundary": 53,
+  "nonmanifold": 0,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   773
+  ]
+ },
+ "b23": {
+  "nv": 687,
+  "nt": 1318,
+  "boundary": 56,
+  "nonmanifold": 0,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   687
+  ]
+ },
+ "b24": {
+  "nv": 668,
+  "nt": 1290,
+  "boundary": 46,
+  "nonmanifold": 0,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   668
+  ]
+ },
+ "b25": {
+  "nv": 674,
+  "nt": 1220,
+  "boundary": 179,
+  "nonmanifold": 33,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   674
+  ]
+ },
+ "b26": {
+  "nv": 351,
+  "nt": 644,
+  "boundary": 58,
+  "nonmanifold": 0,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   351
+  ]
+ },
+ "b27": {
+  "nv": 328,
+  "nt": 584,
+  "boundary": 70,
+  "nonmanifold": 0,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   328
+  ]
+ },
+ "b28": {
+  "nv": 264,
+  "nt": 524,
+  "boundary": 0,
+  "nonmanifold": 0,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   264
+  ]
+ },
+ "b29": {
+  "nv": 275,
+  "nt": 491,
+  "boundary": 59,
+  "nonmanifold": 0,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   275
+  ]
+ },
+ "b30": {
+  "nv": 291,
+  "nt": 524,
+  "boundary": 58,
+  "nonmanifold": 0,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   291
+  ]
+ },
+ "b31": {
+  "nv": 259,
+  "nt": 456,
+  "boundary": 62,
+  "nonmanifold": 0,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   259
+  ]
+ },
+ "b32": {
+  "nv": 225,
+  "nt": 438,
+  "boundary": 10,
+  "nonmanifold": 0,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   225
+  ]
+ },
+ "b33": {
+  "nv": 225,
+  "nt": 438,
+  "boundary": 10,
+  "nonmanifold": 0,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   225
+  ]
+ },
+ "b34": {
+  "nv": 215,
+  "nt": 346,
+  "boundary": 84,
+  "nonmanifold": 0,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   215
+  ]
+ },
+ "b35": {
+  "nv": 149,
+  "nt": 294,
+  "boundary": 0,
+  "nonmanifold": 0,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   149
+  ]
+ },
+ "b36": {
+  "nv": 136,
+  "nt": 235,
+  "boundary": 35,
+  "nonmanifold": 0,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   136
+  ]
+ },
+ "b37": {
+  "nv": 119,
+  "nt": 208,
+  "boundary": 28,
+  "nonmanifold": 0,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   119
+  ]
+ },
+ "b38": {
+  "nv": 109,
+  "nt": 188,
+  "boundary": 28,
+  "nonmanifold": 0,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   109
+  ]
+ },
+ "b39": {
+  "nv": 116,
+  "nt": 197,
+  "boundary": 33,
+  "nonmanifold": 0,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   116
+  ]
+ },
+ "b40": {
+  "nv": 93,
+  "nt": 180,
+  "boundary": 4,
+  "nonmanifold": 0,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   93
+  ]
+ },
+ "b41": {
+  "nv": 93,
+  "nt": 180,
+  "boundary": 4,
+  "nonmanifold": 0,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   93
+  ]
+ },
+ "b42": {
+  "nv": 85,
+  "nt": 166,
+  "boundary": 0,
+  "nonmanifold": 0,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   85
+  ]
+ },
+ "b43": {
+  "nv": 81,
+  "nt": 158,
+  "boundary": 0,
+  "nonmanifold": 0,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   81
+  ]
+ },
+ "b44": {
+  "nv": 113,
+  "nt": 177,
+  "boundary": 47,
+  "nonmanifold": 0,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   113
+  ]
+ },
+ "b45": {
+  "nv": 86,
+  "nt": 134,
+  "boundary": 38,
+  "nonmanifold": 0,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   86
+  ]
+ },
+ "b46": {
+  "nv": 80,
+  "nt": 132,
+  "boundary": 26,
+  "nonmanifold": 0,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   80
+  ]
+ },
+ "b47": {
+  "nv": 68,
+  "nt": 106,
+  "boundary": 28,
+  "nonmanifold": 0,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   68
+  ]
+ },
+ "b48": {
+  "nv": 63,
+  "nt": 95,
+  "boundary": 31,
+  "nonmanifold": 2,
+  "coincident": 0,
+  "cc": 1,
+  "counts": [
+   63
+  ]
+ }
+}

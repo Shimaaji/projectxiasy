@@ -1,0 +1,97 @@
+{
+  "sha256": "b2337af3de984da20e778cd5a0e1e9d01b43d9a0aee2cdd6ac9747d21f1fb080",
+  "fps": 24.0,
+  "size": [
+    1920,
+    1080
+  ],
+  "format": "H.264 / yuv420p",
+  "check": [
+    {
+      "index": 0,
+      "segment": "main",
+      "sample": 1,
+      "error_per_byte": 1.88739
+    },
+    {
+      "index": 28,
+      "segment": "main",
+      "sample": 12,
+      "error_per_byte": 1.92313
+    },
+    {
+      "index": 49,
+      "segment": "main",
+      "sample": 33,
+      "error_per_byte": 1.96128
+    },
+    {
+      "index": 88,
+      "segment": "main",
+      "sample": 49,
+      "error_per_byte": 1.89713
+    },
+    {
+      "index": 94,
+      "segment": "upper",
+      "sample": 1,
+      "error_per_byte": 1.58583
+    },
+    {
+      "index": 122,
+      "segment": "upper",
+      "sample": 11,
+      "error_per_byte": 1.66693
+    },
+    {
+      "index": 161,
+      "segment": "upper",
+      "sample": 30,
+      "error_per_byte": 1.66502
+    },
+    {
+      "index": 207,
+      "segment": "upper",
+      "sample": 49,
+      "error_per_byte": 1.64034
+    },
+    {
+      "index": 217,
+      "segment": "orbit",
+      "sample": 0,
+      "error_per_byte": 1.86471
+    },
+    {
+      "index": 250,
+      "segment": "orbit",
+      "sample": 25,
+      "error_per_byte": 1.95273
+    },
+    {
+      "index": 295,
+      "segment": "orbit",
+      "sample": 70,
+      "error_per_byte": 1.92279
+    },
+    {
+      "index": 340,
+      "segment": "orbit",
+      "sample": 115,
+      "error_per_byte": 1.95043
+    },
+    {
+      "index": 382,
+      "segment": "orbit",
+      "sample": 157,
+      "error_per_byte": 1.96114
+    },
+    {
+      "index": 414,
+      "segment": "orbit",
+      "sample": 168,
+      "error_per_byte": 1.89918
+    }
+  ],
+  "decoded_frames": 415,
+  "seconds": 17.2917
+}

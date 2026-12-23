@@ -1,0 +1,19 @@
+{
+ "format": "numeric npz + utf8 json + 9 PNG",
+ "blender": "5.3.1",
+ "source_sha256": "26938b0c2111d99b8c620110f7af35963b80a8ad9c154bdb738f7ee0f9dd7940",
+ "arrays": 1549,
+ "hashes": {
+  "制作记录/构建数据/package.npz": "9016d9b2900ee07b48c022110678c46669b405ffe06dec9cceca36b2c9a6bcd6",
+  "制作记录/构建数据/package.json": "027e31e7fc98351f93f20548ed0d7a69fbc1df045cf7b7c0bbe99863afd3d646",
+  "贴图/01_脸与颈_BaseColor.png": "a704f7a283bb246af60dea94a6543869118dd9505d0798c1124068a9343aa41e",
+  "贴图/02_眼睛与兔夹_BaseColor.png": "08e979a6b1a595ff8c5303c3c8fa6849e4325b1fe9c79448218c865e47041a3c",
+  "贴图/03_奶茶金头发_BaseColor.png": "f5d67751e54fe8c934f8a9d61d65800438b8eeeb4f9c24616c7c0c02302978b0",
+  "贴图/04_校服与针织开衫_BaseColor.png": "ba599a0a1bb321f69617e0cfa233177fa40ef8237023e699e8556575210baa7a",
+  "贴图/05_手腿与鞋袜_BaseColor.png": "874fc02f183bd7d77ba70e2890c50c44a0dc252e54c8385fd1c57610a7aad0c8",
+  "贴图/06_书包与兔子_BaseColor.png": "15b2987baa9115e1b5d67e26073bb71f3e1a2775edc697a974e6df83898c9573",
+  "贴图/07_画夹_BaseColor.png": "bb50e0b9a5ea327510611589c1b138de4e7cb323cd99caf1db37db3b08dbf013",
+  "贴图/08_水彩盒_BaseColor.png": "04b6b1285cd3cd46522e62bb75f85972905034c067df9d8f034e93ecbcc3a8a8",
+  "贴图/09_面部方向阴影_SDF.png": "110b5e23438818bff10d6e2158519f9b9ba93c60aaac739a0c40f82bad7eb797"
+ }
+}

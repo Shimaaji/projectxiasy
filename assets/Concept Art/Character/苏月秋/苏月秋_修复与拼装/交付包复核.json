@@ -1,0 +1,124 @@
+{
+  "制作软件": "Blender 5.3.1",
+  "校验对象": {
+    "苏月秋_四边面修复.blend": {
+      "bytes": 46328285,
+      "sha256": "26938b0c2111d99b8c620110f7af35963b80a8ad9c154bdb738f7ee0f9dd7940"
+    },
+    "苏月秋_离线审模.html": {
+      "bytes": 32559520,
+      "sha256": "fda6f5694b14d090d2ed06bb6a460dce6c6da0f2ef5986dbb9a03bf939f452de"
+    },
+    "预览/00_苏月秋_全身面部与试背_360度.mp4": {
+      "bytes": 13804217,
+      "sha256": "543d9d973d14bda07fa863444a250e098358f6d0f2c365b65133a2e254daaa01"
+    },
+    "苏月秋_校服与画具_交付包.zip": {
+      "bytes": 388767395,
+      "sha256": "e74c968e5af26cd581beef3152d8d3f992833e7c4efcdaaec33e93346e6aed08"
+    },
+    "苏月秋_分层贴图.zip": {
+      "bytes": 201512961,
+      "sha256": "e84d0c2e1d7d25b40824ee9e4f438bf72bb347eb993ce6fa137b281c54b73a73"
+    }
+  },
+  "压缩包解压后与原文件逐项比对": [
+    {
+      "archive": "苏月秋_校服与画具_交付包.zip",
+      "manifest_sha256": "e16b39f92b9120f98580582672c5a74faead48b9746b41b7b7b9770892e3b8f3",
+      "extracted_checked": 243,
+      "suffixes": {
+        ".md": 3,
+        ".blend": 1,
+        ".html": 2,
+        ".fbx": 6,
+        ".glb": 6,
+        ".png": 37,
+        ".csv": 6,
+        ".mp4": 1,
+        ".jpg": 35,
+        ".json": 38,
+        ".npz": 1,
+        ".py": 103,
+        ".js": 3,
+        ".css": 1
+      }
+    },
+    {
+      "archive": "苏月秋_分层贴图.zip",
+      "manifest_sha256": "354246c979d22c20d31fd81aa43d61f1f37f3a7f2dbe3f469a8376a6f948c530",
+      "extracted_checked": 21,
+      "suffixes": {
+        ".md": 1,
+        ".psd": 8,
+        ".icc": 1,
+        ".png": 8,
+        ".csv": 1,
+        ".jpg": 1,
+        ".json": 1
+      }
+    }
+  ],
+  "原始分件和高模复核通过数": 7,
+  "主包说明链接通过数": 63,
+  "复核方法": "两个包分别解压。禁用自动脚本，清除制作缓存环境变量，按制作与复核.md 中三条 Blender 命令检查主工程、重建副本并再次检查。随后取各场景相机按工程默认渲染参数输出 PNG，比对解码后的 8 位 RGBA 通道。重建副本仅用于复核。",
+  "主工程和重建副本均通过": "VERIFIED {'人物': 98882, '试背': 141920, '道具': 70048, '独立头部': 48669} images 9 guides 7 hinge 182",
+  "本次重建副本SHA256": "d27d9139e5cd0d17aae3b05f9f5c58eed1e8f0a3e775759aecfaf5849fc8e36a",
+  "默认相机逐像素比较": [
+    {
+      "scene": "01",
+      "size": [
+        1440,
+        2070
+      ],
+      "different_pixels": 0,
+      "max_difference": 0,
+      "master_pixels_sha256": "31b0755b36669cbc3d94e0505ce90235bd361fd12377fe23355e87c3acb6f4cc",
+      "rebuilt_pixels_sha256": "31b0755b36669cbc3d94e0505ce90235bd361fd12377fe23355e87c3acb6f4cc"
+    },
+    {
+      "scene": "02",
+      "size": [
+        1440,
+        2070
+      ],
+      "different_pixels": 0,
+      "max_difference": 0,
+      "master_pixels_sha256": "abc12a62f918d7fb8d923719796b652fa258ae74f3f5fed48b3c05fba66f4c92",
+      "rebuilt_pixels_sha256": "abc12a62f918d7fb8d923719796b652fa258ae74f3f5fed48b3c05fba66f4c92"
+    },
+    {
+      "scene": "03",
+      "size": [
+        1680,
+        1940
+      ],
+      "different_pixels": 0,
+      "max_difference": 0,
+      "master_pixels_sha256": "501231fe9877a1f3d2d328cf4c0e3dcf7bc4ee745afaca6f4b7e3833cefb2d85",
+      "rebuilt_pixels_sha256": "501231fe9877a1f3d2d328cf4c0e3dcf7bc4ee745afaca6f4b7e3833cefb2d85"
+    },
+    {
+      "scene": "04",
+      "size": [
+        2400,
+        1400
+      ],
+      "different_pixels": 0,
+      "max_difference": 0,
+      "master_pixels_sha256": "76de98226ef1e7c740d749fec7dd48aad9eb002147a895733b1ae3fe3cc6b8aa",
+      "rebuilt_pixels_sha256": "76de98226ef1e7c740d749fec7dd48aad9eb002147a895733b1ae3fe3cc6b8aa"
+    },
+    {
+      "scene": "05",
+      "size": [
+        1860,
+        2130
+      ],
+      "different_pixels": 0,
+      "max_difference": 0,
+      "master_pixels_sha256": "e991011fdc218d4a60db4c61efe220bf9d04c79aa84dbce41a2a785c1e39ef8c",
+      "rebuilt_pixels_sha256": "e991011fdc218d4a60db4c61efe220bf9d04c79aa84dbce41a2a785c1e39ef8c"
+    }
+  ]
+}

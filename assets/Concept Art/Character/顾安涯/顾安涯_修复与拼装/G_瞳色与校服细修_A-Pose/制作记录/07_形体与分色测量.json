@@ -1,0 +1,504 @@
+{
+ "F": "057235d4c7f97ee525c3792b33c44e21a6ee4e7becd3ca3439e6379905b345cd",
+ "G": "3baf4337278ce446b2375fa4e986f186a99d7c13c6c0fe178b24ba65afebba67",
+ "units": "mm; x points to character left, front is -Y, Z up. Distances sample vertices, quad and triangle centres to the other surface.",
+ "hair": {
+  "objects": 52,
+  "samePositionConnectivityUVAttributes": true,
+  "fringe": 18,
+  "guideSameAsF": true
+ },
+ "expression": {
+  "F": {
+   "noseCenter": [
+    0.29117,
+    -106.0889,
+    1442.22378
+   ],
+   "chin5": [
+    -0.14638,
+    -70.35171,
+    1391.30352
+   ],
+   "cornerMidpoint": [
+    -0.01679,
+    -86.90419,
+    1424.23588
+   ],
+   "lowestX5": -6.85206,
+   "heightDelta": 1.75893,
+   "lengthX": 35.17772,
+   "cornerL": [
+    17.57208,
+    -87.14374,
+    1425.11535
+   ],
+   "cornerR": [
+    -17.60565,
+    -86.66463,
+    1423.35641
+   ],
+   "toSkin": [
+    0.10161,
+    0.10161,
+    0.10189
+   ]
+  },
+  "G": {
+   "noseCenter": [
+    0.29117,
+    -106.0889,
+    1442.22378
+   ],
+   "chin5": [
+    -0.14638,
+    -70.35171,
+    1391.30352
+   ],
+   "cornerMidpoint": [
+    0.0,
+    -87.03189,
+    1423.99997
+   ],
+   "lowestX5": -0.00071,
+   "heightDelta": 0.62001,
+   "lengthX": 33.78,
+   "cornerL": [
+    16.89,
+    -87.06592,
+    1424.30997
+   ],
+   "cornerR": [
+    -16.89,
+    -86.99786,
+    1423.68996
+   ],
+   "toSkin": [
+    0.06416,
+    0.06416,
+    0.06516
+   ]
+  }
+ },
+ "quads": {
+  "F": {
+   "total": 189913,
+   "objects": 101,
+   "shoes": 11708,
+   "socks": 0,
+   "coat": 29283,
+   "skirt": 6300,
+   "hair": 71172,
+   "emblemPocket": 1216
+  },
+  "G": {
+   "total": 306675,
+   "objects": 115,
+   "shoes": 43288,
+   "socks": 27904,
+   "coat": 62463,
+   "skirt": 17766,
+   "hair": 71172,
+   "emblemPocket": 6414
+  }
+ },
+ "cuff": {
+  "patternAngleDegrees": 56.60823,
+  "clearanceOrder": [
+   "Blender",
+   "diagonal 02",
+   "diagonal 13"
+  ],
+  "09 袖扣 1.L": {
+   "axisF": [
+    0.36421,
+    -0.87217,
+    0.32661
+   ],
+   "axisG": [
+    0.8615,
+    -0.09989,
+    0.49784
+   ],
+   "frontCosine": 0.09989,
+   "sideCosine": 0.8615,
+   "sampledGap": [
+    0.13918,
+    0.13918,
+    0.13928
+   ]
+  },
+  "09 袖扣 1.R": {
+   "axisF": [
+    -0.36569,
+    -0.87367,
+    0.32089
+   ],
+   "axisG": [
+    -0.87171,
+    -0.08957,
+    0.48176
+   ],
+   "frontCosine": 0.08957,
+   "sideCosine": 0.87171,
+   "sampledGap": [
+    0.13913,
+    0.13913,
+    0.13899
+   ]
+  },
+  "09 袖扣 2.L": {
+   "axisF": [
+    0.36913,
+    -0.8788,
+    0.30241
+   ],
+   "axisG": [
+    0.87776,
+    -0.11672,
+    0.46467
+   ],
+   "frontCosine": 0.11672,
+   "sideCosine": 0.87776,
+   "sampledGap": [
+    0.13849,
+    0.13849,
+    0.13864
+   ]
+  },
+  "09 袖扣 2.R": {
+   "axisF": [
+    -0.37039,
+    -0.88019,
+    0.29677
+   ],
+   "axisG": [
+    -0.88456,
+    -0.10744,
+    0.45388
+   ],
+   "frontCosine": 0.10744,
+   "sideCosine": 0.88456,
+   "sampledGap": [
+    0.14792,
+    0.14792,
+    0.13824
+   ]
+  }
+ },
+ "footwear": {
+  "F": {
+   ".L": {
+    "widthLengthHighest": [
+     99.25924,
+     244.3753,
+     146.75428
+    ],
+    "floor": 0.0,
+    "heelFloor": 0.0,
+    "rearMaxZ": 146.75428
+   },
+   ".R": {
+    "widthLengthHighest": [
+     99.16287,
+     244.47241,
+     146.75428
+    ],
+    "floor": 0.0,
+    "heelFloor": 0.0,
+    "rearMaxZ": 146.75428
+   }
+  },
+  "G": {
+   ".L": {
+    "widthLengthHighest": [
+     101.73275,
+     256.80503,
+     109.76435
+    ],
+    "floor": 0.0,
+    "heelFloor": 0.0,
+    "rearMaxZ": 98.72792,
+    "sockToShoe": [
+     0.62215,
+     0.62215,
+     0.62345
+    ],
+    "shoeToSock": [
+     0.54794,
+     0.54794,
+     0.54788
+    ],
+    "sockToLeg": [
+     0.66362,
+     0.66362,
+     0.66363
+    ],
+    "lowHeelToSole": [
+     0.06128,
+     0.06128,
+     0.06124
+    ]
+   },
+   ".R": {
+    "widthLengthHighest": [
+     101.73275,
+     256.80503,
+     109.76435
+    ],
+    "floor": 0.0,
+    "heelFloor": 0.0,
+    "rearMaxZ": 98.72792,
+    "sockToShoe": [
+     0.62345,
+     0.62345,
+     0.62215
+    ],
+    "shoeToSock": [
+     0.54789,
+     0.54789,
+     0.54794
+    ],
+    "sockToLeg": [
+     0.66363,
+     0.66363,
+     0.66362
+    ],
+    "lowHeelToSole": [
+     0.06124,
+     0.06124,
+     0.06128
+    ]
+   }
+  }
+ },
+ "sockBaseMapAtQuadCenters": {
+  "14 短袜 · 罗纹折边.L / 袜口": {
+   "texels": 3200,
+   "rgbMin": [
+    218,
+    218,
+    214
+   ],
+   "rgbMedian": [
+    242.0,
+    240.5,
+    236.0
+   ],
+   "rgbMax": [
+    254,
+    254,
+    248
+   ],
+   "maxGreenExcess": 1,
+   "greenExcessOver4": 0
+  },
+  "14 短袜 · 罗纹折边.R / 袜口": {
+   "texels": 3200,
+   "rgbMin": [
+    218,
+    217,
+    214
+   ],
+   "rgbMedian": [
+    242.0,
+    241.0,
+    236.0
+   ],
+   "rgbMax": [
+    254,
+    254,
+    248
+   ],
+   "maxGreenExcess": 1,
+   "greenExcessOver4": 0
+  },
+  "14 短袜 · 脚尖至袜筒.L / 袜口": {
+   "texels": 1216,
+   "rgbMin": [
+    228,
+    226,
+    220
+   ],
+   "rgbMedian": [
+    238.0,
+    236.0,
+    230.0
+   ],
+   "rgbMax": [
+    247,
+    245,
+    239
+   ],
+   "maxGreenExcess": -1,
+   "greenExcessOver4": 0
+  },
+  "14 短袜 · 脚尖至袜筒.L / 脚背与足弓": {
+   "texels": 5800,
+   "rgbMin": [
+    223,
+    219,
+    214
+   ],
+   "rgbMedian": [
+    245.0,
+    241.0,
+    234.0
+   ],
+   "rgbMax": [
+    254,
+    254,
+    246
+   ],
+   "maxGreenExcess": 0,
+   "greenExcessOver4": 0
+  },
+  "14 短袜 · 脚尖至袜筒.L / 后跟": {
+   "texels": 1520,
+   "rgbMin": [
+    236,
+    232,
+    226
+   ],
+   "rgbMedian": [
+    247.0,
+    244.0,
+    237.0
+   ],
+   "rgbMax": [
+    253,
+    250,
+    242
+   ],
+   "maxGreenExcess": -2,
+   "greenExcessOver4": 0
+  },
+  "14 短袜 · 脚尖至袜筒.L / 袜尖": {
+   "texels": 1674,
+   "rgbMin": [
+    223,
+    219,
+    214
+   ],
+   "rgbMedian": [
+    238.0,
+    234.0,
+    228.0
+   ],
+   "rgbMax": [
+    249,
+    246,
+    238
+   ],
+   "maxGreenExcess": -2,
+   "greenExcessOver4": 0
+  },
+  "14 短袜 · 脚尖至袜筒.R / 袜口": {
+   "texels": 1216,
+   "rgbMin": [
+    228,
+    226,
+    219
+   ],
+   "rgbMedian": [
+    238.0,
+    235.0,
+    229.0
+   ],
+   "rgbMax": [
+    247,
+    245,
+    239
+   ],
+   "maxGreenExcess": -1,
+   "greenExcessOver4": 0
+  },
+  "14 短袜 · 脚尖至袜筒.R / 脚背与足弓": {
+   "texels": 5809,
+   "rgbMin": [
+    224,
+    219,
+    214
+   ],
+   "rgbMedian": [
+    245.0,
+    241.0,
+    234.0
+   ],
+   "rgbMax": [
+    254,
+    254,
+    246
+   ],
+   "maxGreenExcess": 0,
+   "greenExcessOver4": 0
+  },
+  "14 短袜 · 脚尖至袜筒.R / 后跟": {
+   "texels": 1515,
+   "rgbMin": [
+    236,
+    231,
+    225
+   ],
+   "rgbMedian": [
+    247.0,
+    244.0,
+    237.0
+   ],
+   "rgbMax": [
+    253,
+    250,
+    242
+   ],
+   "maxGreenExcess": -2,
+   "greenExcessOver4": 0
+  },
+  "14 短袜 · 脚尖至袜筒.R / 袜尖": {
+   "texels": 1681,
+   "rgbMin": [
+    224,
+    219,
+    214
+   ],
+   "rgbMedian": [
+    238.0,
+    234.0,
+    228.0
+   ],
+   "rgbMax": [
+    249,
+    246,
+    238
+   ],
+   "maxGreenExcess": -2,
+   "greenExcessOver4": 0
+  }
+ },
+ "reference": {
+  "project": "夏拾言_I_服装物理_A-Pose.blend",
+  "sha256": "a80c7433230a1b59c81d4434b8798b6cb4e659d5ceaad3d8bd44b3a442bc2ef8",
+  "axes": "XYZ bounding box. Comparisons only.",
+  "dim": {
+   "08 | 中筒袜 · 足弓至小腿.L": [
+    84.96,
+    226.99001,
+    270.07999
+   ],
+   "08 | 袜口 · 双层罗纹.L": [
+    80.82,
+    88.09,
+    31.34
+   ],
+   "10 | 乐福搭带 · 一片式.L": [
+    101.0,
+    40.34,
+    55.1
+   ],
+   "10 | 底缘 · 连续皮沿条.L": [
+    109.07,
+    266.87,
+    40.03
+   ]
+  }
+ }
+}

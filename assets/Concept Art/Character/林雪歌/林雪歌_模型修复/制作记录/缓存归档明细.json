@@ -1,0 +1,412 @@
+[
+  {
+    "name": "周转",
+    "bytes": 1254506932,
+    "fileCount": 721
+  },
+  {
+    "name": "独立衣装\\前版",
+    "bytes": 99059926,
+    "fileCount": 6
+  },
+  {
+    "name": "收尾前",
+    "bytes": 81954972,
+    "fileCount": 18
+  },
+  {
+    "name": "交换检查",
+    "bytes": 37103028,
+    "fileCount": 2
+  },
+  {
+    "name": "costume",
+    "bytes": 159213680,
+    "fileCount": 6
+  },
+  {
+    "name": "high_h.npz",
+    "bytes": 88849038,
+    "fileCount": 1
+  },
+  {
+    "name": "high_b.npz",
+    "bytes": 88570530,
+    "fileCount": 1
+  },
+  {
+    "name": "high_c.npz",
+    "bytes": 201920824,
+    "fileCount": 1
+  },
+  {
+    "name": "high_g.npz",
+    "bytes": 88849038,
+    "fileCount": 1
+  },
+  {
+    "name": "depth_h-45.npz",
+    "bytes": 14520500,
+    "fileCount": 1
+  },
+  {
+    "name": "depth_h-90.npz",
+    "bytes": 14520500,
+    "fileCount": 1
+  },
+  {
+    "name": "depth_h0.npz",
+    "bytes": 14520500,
+    "fileCount": 1
+  },
+  {
+    "name": "depth_h180.npz",
+    "bytes": 14520500,
+    "fileCount": 1
+  },
+  {
+    "name": "depth_h45.npz",
+    "bytes": 14520500,
+    "fileCount": 1
+  },
+  {
+    "name": "depth_h90.npz",
+    "bytes": 14520500,
+    "fileCount": 1
+  },
+  {
+    "name": "depth_hneck.npz",
+    "bytes": 14520500,
+    "fileCount": 1
+  },
+  {
+    "name": "depth_htop.npz",
+    "bytes": 14520500,
+    "fileCount": 1
+  },
+  {
+    "name": "all1.pkl",
+    "bytes": 17411480,
+    "fileCount": 1
+  },
+  {
+    "name": "all2.pkl",
+    "bytes": 16759371,
+    "fileCount": 1
+  },
+  {
+    "name": "alltail.pkl",
+    "bytes": 1607569,
+    "fileCount": 1
+  },
+  {
+    "name": "body.pkl",
+    "bytes": 7689663,
+    "fileCount": 1
+  },
+  {
+    "name": "core.pkl",
+    "bytes": 2830914,
+    "fileCount": 1
+  },
+  {
+    "name": "curl.pkl",
+    "bytes": 9569726,
+    "fileCount": 1
+  },
+  {
+    "name": "directj.pkl",
+    "bytes": 6322567,
+    "fileCount": 1
+  },
+  {
+    "name": "directk.pkl",
+    "bytes": 5899382,
+    "fileCount": 1
+  },
+  {
+    "name": "face.pkl",
+    "bytes": 2142987,
+    "fileCount": 1
+  },
+  {
+    "name": "hands.pkl",
+    "bytes": 503222,
+    "fileCount": 1
+  },
+  {
+    "name": "head.pkl",
+    "bytes": 11619483,
+    "fileCount": 1
+  },
+  {
+    "name": "healeddirectj.pkl",
+    "bytes": 6322574,
+    "fileCount": 1
+  },
+  {
+    "name": "healeddirectk.pkl",
+    "bytes": 5899389,
+    "fileCount": 1
+  },
+  {
+    "name": "hybrid.pkl",
+    "bytes": 9639967,
+    "fileCount": 1
+  },
+  {
+    "name": "lower.pkl",
+    "bytes": 2586526,
+    "fileCount": 1
+  },
+  {
+    "name": "nativealt.pkl",
+    "bytes": 8917632,
+    "fileCount": 1
+  },
+  {
+    "name": "nlocks.pkl",
+    "bytes": 7380805,
+    "fileCount": 1
+  },
+  {
+    "name": "portrait.pkl",
+    "bytes": 1994113,
+    "fileCount": 1
+  },
+  {
+    "name": "recut.pkl",
+    "bytes": 441579,
+    "fileCount": 1
+  },
+  {
+    "name": "sealtest.pkl",
+    "bytes": 26112710,
+    "fileCount": 1
+  },
+  {
+    "name": "solution.pkl",
+    "bytes": 4974048,
+    "fileCount": 1
+  },
+  {
+    "name": "tipcut.pkl",
+    "bytes": 330292,
+    "fileCount": 1
+  },
+  {
+    "name": "uvready.pkl",
+    "bytes": 26020876,
+    "fileCount": 1
+  },
+  {
+    "name": "wear.pkl",
+    "bytes": 5791120,
+    "fileCount": 1
+  },
+  {
+    "name": "ClothA.png",
+    "bytes": 6192104,
+    "fileCount": 1
+  },
+  {
+    "name": "textile_A.py",
+    "bytes": 12523,
+    "fileCount": 1
+  },
+  {
+    "name": "all1_qc.npz",
+    "bytes": 5090140,
+    "fileCount": 1
+  },
+  {
+    "name": "all2_qc.npz",
+    "bytes": 4916992,
+    "fileCount": 1
+  },
+  {
+    "name": "alltail_qc.npz",
+    "bytes": 433876,
+    "fileCount": 1
+  },
+  {
+    "name": "body_qc.npz",
+    "bytes": 2352468,
+    "fileCount": 1
+  },
+  {
+    "name": "clothfit_qc.npz",
+    "bytes": 5092612,
+    "fileCount": 1
+  },
+  {
+    "name": "curl_qc.npz",
+    "bytes": 2700312,
+    "fileCount": 1
+  },
+  {
+    "name": "directj_qc.npz",
+    "bytes": 1720620,
+    "fileCount": 1
+  },
+  {
+    "name": "directk_qc.npz",
+    "bytes": 1599228,
+    "fileCount": 1
+  },
+  {
+    "name": "hands_qc.npz",
+    "bytes": 208752,
+    "fileCount": 1
+  },
+  {
+    "name": "head_qc.npz",
+    "bytes": 3306916,
+    "fileCount": 1
+  },
+  {
+    "name": "healeddirectj_qc.npz",
+    "bytes": 1720620,
+    "fileCount": 1
+  },
+  {
+    "name": "healeddirectk_qc.npz",
+    "bytes": 1599228,
+    "fileCount": 1
+  },
+  {
+    "name": "hybrid_qc.npz",
+    "bytes": 2714692,
+    "fileCount": 1
+  },
+  {
+    "name": "lower_qc.npz",
+    "bytes": 1149700,
+    "fileCount": 1
+  },
+  {
+    "name": "nativealt_qc.npz",
+    "bytes": 2527164,
+    "fileCount": 1
+  },
+  {
+    "name": "nhead_qc.npz",
+    "bytes": 2610076,
+    "fileCount": 1
+  },
+  {
+    "name": "portrait_qc.npz",
+    "bytes": 607132,
+    "fileCount": 1
+  },
+  {
+    "name": "shfit_qc.npz",
+    "bytes": 5090140,
+    "fileCount": 1
+  },
+  {
+    "name": "uvready_qc.npz",
+    "bytes": 5526396,
+    "fileCount": 1
+  },
+  {
+    "name": "wear_qc.npz",
+    "bytes": 1548372,
+    "fileCount": 1
+  },
+  {
+    "name": "AO_Cloth.npy",
+    "bytes": 33191552,
+    "fileCount": 1
+  },
+  {
+    "name": "near_legsCompare.npz",
+    "bytes": 1450,
+    "fileCount": 1
+  },
+  {
+    "name": "near_try_alt.npz",
+    "bytes": 7498,
+    "fileCount": 1
+  },
+  {
+    "name": "near_try_main.npz",
+    "bytes": 7498,
+    "fileCount": 1
+  },
+  {
+    "name": "reimport_fbx.npz",
+    "bytes": 13023810,
+    "fileCount": 1
+  },
+  {
+    "name": "reimport_glb.npz",
+    "bytes": 15171210,
+    "fileCount": 1
+  },
+  {
+    "name": "split.npz",
+    "bytes": 2355500,
+    "fileCount": 1
+  },
+  {
+    "name": "recut.npz",
+    "bytes": 2316162,
+    "fileCount": 1
+  },
+  {
+    "name": "recut_ANGLE_BASED.npy",
+    "bytes": 1730592,
+    "fileCount": 1
+  },
+  {
+    "name": "recut_CONFORMAL.npy",
+    "bytes": 1730592,
+    "fileCount": 1
+  },
+  {
+    "name": "recut_MINIMUM_STRETCH.npy",
+    "bytes": 1730592,
+    "fileCount": 1
+  },
+  {
+    "name": "tipcut.npz",
+    "bytes": 3882154,
+    "fileCount": 1
+  },
+  {
+    "name": "tipcut_ANGLE_BASED.npy",
+    "bytes": 2913248,
+    "fileCount": 1
+  },
+  {
+    "name": "tipcut_CONFORMAL.npy",
+    "bytes": 2913248,
+    "fileCount": 1
+  },
+  {
+    "name": "tipcut_MINIMUM_STRETCH.npy",
+    "bytes": 2913248,
+    "fileCount": 1
+  },
+  {
+    "name": "unwrap.npz",
+    "bytes": 2905506,
+    "fileCount": 1
+  },
+  {
+    "name": "unwrap_ANGLE_BASED.npy",
+    "bytes": 2204832,
+    "fileCount": 1
+  },
+  {
+    "name": "unwrap_CONFORMAL.npy",
+    "bytes": 2204832,
+    "fileCount": 1
+  },
+  {
+    "name": "unwrap_MINIMUM_STRETCH.npy",
+    "bytes": 2204832,
+    "fileCount": 1
+  }
+]

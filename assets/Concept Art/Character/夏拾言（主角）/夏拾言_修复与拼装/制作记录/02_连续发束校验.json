@@ -1,0 +1,3426 @@
+{
+  "blender": "5.3.1",
+  "scene": "夏拾言 · 发束修复",
+  "packed": [
+    "Tripo19_Head.png",
+    "XSY_ClumpColor.png",
+    "XSY_ClumpFlow.png",
+    "XSY_EyeBase.png",
+    "XSY_EyeLight.png",
+    "XSY_FaceFX.png",
+    "XSY_HairMask.png",
+    "XSY_LightSDF.png",
+    "XSY_White.png"
+  ],
+  "missing": [],
+  "parts": [
+    11,
+    19,
+    20
+  ],
+  "Tripo19": {
+    "same_faces": true,
+    "source_vertices": 24873,
+    "faces": 25550,
+    "max_dev_m": 1.405352735218523e-07,
+    "uv0_error": 0.0,
+    "uv_layers": [
+      "Attribute",
+      "Face_SDF",
+      "UV0",
+      "draw"
+    ]
+  },
+  "hair": {
+    "objects": 163,
+    "quads": 79814,
+    "points": 80140,
+    "by_collection": {
+      "back": 18,
+      "bob": 26,
+      "fringe": 39,
+      "crown": 29,
+      "nape": 19,
+      "accents": 32
+    },
+    "min_root_Z": 185.60580658331173,
+    "max_root_Z": 214.02761416318958,
+    "non_manifold_or_non_quads": [],
+    "self_intersections_within_each_lock": 0,
+    "max_dev_m": 7.004904025056614e-08,
+    "uv_slots": 163
+  },
+  "locks": {
+    "20 | 001 · 后发 · 左 00a": {
+      "source": "00a",
+      "rings": 49,
+      "section": 16,
+      "seams": 80,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 17.848,
+      "uv_slot": 1,
+      "start_xyz": [
+        -1.0,
+        24.0,
+        210.63
+      ],
+      "tip_xyz": [
+        21.57,
+        77.01,
+        16.98
+      ]
+    },
+    "20 | 002 · 后发 · 左 00b": {
+      "source": "00b",
+      "rings": 49,
+      "section": 16,
+      "seams": 80,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 15.073,
+      "uv_slot": 2,
+      "start_xyz": [
+        -1.0,
+        19.0,
+        210.84
+      ],
+      "tip_xyz": [
+        32.0,
+        62.0,
+        25.0
+      ]
+    },
+    "20 | 003 · 后发 · 左 00c": {
+      "source": "00c",
+      "rings": 48,
+      "section": 12,
+      "seams": 71,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 12.871,
+      "uv_slot": 3,
+      "start_xyz": [
+        -1.0,
+        19.0,
+        210.0
+      ],
+      "tip_xyz": [
+        41.56,
+        75.78,
+        22.98
+      ]
+    },
+    "20 | 004 · 后发 · 左 00d": {
+      "source": "00d",
+      "rings": 41,
+      "section": 10,
+      "seams": 60,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 16.239,
+      "uv_slot": 4,
+      "start_xyz": [
+        -1.0,
+        28.0,
+        209.85
+      ],
+      "tip_xyz": [
+        27.81,
+        77.79,
+        21.29
+      ]
+    },
+    "20 | 059 · 后发 · 右 8": {
+      "source": "8",
+      "rings": 40,
+      "section": 10,
+      "seams": 59,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 13.888,
+      "uv_slot": 59,
+      "start_xyz": [
+        -1.8,
+        -26.17,
+        204.59
+      ],
+      "tip_xyz": [
+        -120.32,
+        69.19,
+        106.18
+      ]
+    },
+    "20 | 061 · 后发 · 左 10": {
+      "source": "10",
+      "rings": 43,
+      "section": 10,
+      "seams": 62,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 11.121,
+      "uv_slot": 61,
+      "start_xyz": [
+        -2.42,
+        -33.25,
+        202.72
+      ],
+      "tip_xyz": [
+        117.52,
+        81.16,
+        93.11
+      ]
+    },
+    "20 | 082 · 后发 · 右 34": {
+      "source": "34",
+      "rings": 47,
+      "section": 16,
+      "seams": 78,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 14.112,
+      "uv_slot": 82,
+      "start_xyz": [
+        -0.58,
+        33.97,
+        210.24
+      ],
+      "tip_xyz": [
+        12.64,
+        82.48,
+        19.09
+      ]
+    },
+    "20 | 087 · 后发 · 右 39": {
+      "source": "39",
+      "rings": 50,
+      "section": 12,
+      "seams": 73,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 25.389,
+      "uv_slot": 87,
+      "start_xyz": [
+        -1.99,
+        -11.97,
+        210.11
+      ],
+      "tip_xyz": [
+        -107.91,
+        56.5,
+        44.56
+      ]
+    },
+    "20 | 091 · 后发 · 左 43": {
+      "source": "43",
+      "rings": 55,
+      "section": 12,
+      "seams": 78,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 22.436,
+      "uv_slot": 91,
+      "start_xyz": [
+        -2.0,
+        -11.97,
+        208.68
+      ],
+      "tip_xyz": [
+        100.04,
+        40.51,
+        20.8
+      ]
+    },
+    "20 | 096 · 后发 · 左 48": {
+      "source": "48",
+      "rings": 50,
+      "section": 12,
+      "seams": 73,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 22.551,
+      "uv_slot": 96,
+      "start_xyz": [
+        -2.0,
+        -11.95,
+        208.66
+      ],
+      "tip_xyz": [
+        108.93,
+        38.33,
+        38.35
+      ]
+    },
+    "20 | 103 · 后发 · 左 55": {
+      "source": "55",
+      "rings": 54,
+      "section": 12,
+      "seams": 77,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 17.966,
+      "uv_slot": 103,
+      "start_xyz": [
+        -2.0,
+        -11.98,
+        208.78
+      ],
+      "tip_xyz": [
+        65.49,
+        41.58,
+        21.44
+      ]
+    },
+    "20 | 105 · 后发 · 左 58": {
+      "source": "58",
+      "rings": 57,
+      "section": 12,
+      "seams": 80,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 13.658,
+      "uv_slot": 105,
+      "start_xyz": [
+        -2.0,
+        -11.99,
+        208.6
+      ],
+      "tip_xyz": [
+        39.94,
+        61.41,
+        15.21
+      ]
+    },
+    "20 | 106 · 后发 · 右 59": {
+      "source": "59",
+      "rings": 54,
+      "section": 12,
+      "seams": 77,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 12.385,
+      "uv_slot": 106,
+      "start_xyz": [
+        -2.0,
+        -5.99,
+        210.83
+      ],
+      "tip_xyz": [
+        -45.91,
+        59.69,
+        17.13
+      ]
+    },
+    "20 | 109 · 后发 · 右 62": {
+      "source": "62",
+      "rings": 53,
+      "section": 12,
+      "seams": 76,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 15.314,
+      "uv_slot": 109,
+      "start_xyz": [
+        -2.0,
+        -5.99,
+        210.75
+      ],
+      "tip_xyz": [
+        -62.43,
+        46.96,
+        31.86
+      ]
+    },
+    "20 | 126 · 后发 · 左 79": {
+      "source": "79",
+      "rings": 52,
+      "section": 12,
+      "seams": 75,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 14.971,
+      "uv_slot": 126,
+      "start_xyz": [
+        -2.0,
+        -11.98,
+        208.76
+      ],
+      "tip_xyz": [
+        57.94,
+        47.05,
+        32.19
+      ]
+    },
+    "20 | 138 · 后发 · 左 91": {
+      "source": "91",
+      "rings": 42,
+      "section": 10,
+      "seams": 61,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 12.493,
+      "uv_slot": 138,
+      "start_xyz": [
+        -4.97,
+        8.98,
+        212.82
+      ],
+      "tip_xyz": [
+        -18.35,
+        87.77,
+        63.57
+      ]
+    },
+    "20 | 141 · 后发 · 左 95": {
+      "source": "95",
+      "rings": 47,
+      "section": 12,
+      "seams": 70,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 12.981,
+      "uv_slot": 141,
+      "start_xyz": [
+        -1.0,
+        23.97,
+        210.57
+      ],
+      "tip_xyz": [
+        -4.69,
+        80.93,
+        22.66
+      ]
+    },
+    "20 | 144 · 后发 · 右 98": {
+      "source": "98",
+      "rings": 45,
+      "section": 16,
+      "seams": 76,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 15.03,
+      "uv_slot": 144,
+      "start_xyz": [
+        -1.96,
+        24.23,
+        211.91
+      ],
+      "tip_xyz": [
+        -0.75,
+        103.3,
+        48.06
+      ]
+    },
+    "20 | 005 · 侧层 · 右 02a": {
+      "source": "02a",
+      "rings": 57,
+      "section": 12,
+      "seams": 80,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 15.405,
+      "uv_slot": 5,
+      "start_xyz": [
+        -2.18,
+        -23.0,
+        203.99
+      ],
+      "tip_xyz": [
+        -56.22,
+        -43.86,
+        -7.98
+      ]
+    },
+    "20 | 006 · 侧层 · 右 02b": {
+      "source": "02b",
+      "rings": 51,
+      "section": 10,
+      "seams": 70,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 17.482,
+      "uv_slot": 6,
+      "start_xyz": [
+        -2.18,
+        -21.6,
+        204.0
+      ],
+      "tip_xyz": [
+        -41.76,
+        -49.16,
+        -7.47
+      ]
+    },
+    "20 | 007 · 侧层 · 右 02c": {
+      "source": "02c",
+      "rings": 51,
+      "section": 10,
+      "seams": 70,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 14.109,
+      "uv_slot": 7,
+      "start_xyz": [
+        -2.18,
+        -24.5,
+        203.94
+      ],
+      "tip_xyz": [
+        -31.26,
+        -51.77,
+        -5.79
+      ]
+    },
+    "20 | 008 · 侧层 · 右 02d": {
+      "source": "02d",
+      "rings": 45,
+      "section": 8,
+      "seams": 60,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 13.253,
+      "uv_slot": 8,
+      "start_xyz": [
+        -2.18,
+        -25.6,
+        203.94
+      ],
+      "tip_xyz": [
+        -24.87,
+        -51.66,
+        -3.37
+      ]
+    },
+    "20 | 009 · 侧层 · 右 02e": {
+      "source": "02e",
+      "rings": 49,
+      "section": 10,
+      "seams": 68,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 23.981,
+      "uv_slot": 9,
+      "start_xyz": [
+        -2.18,
+        -21.2,
+        204.0
+      ],
+      "tip_xyz": [
+        -68.16,
+        -38.17,
+        -3.12
+      ]
+    },
+    "20 | 010 · 侧层 · 左 01a": {
+      "source": "01a",
+      "rings": 57,
+      "section": 12,
+      "seams": 80,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 13.334,
+      "uv_slot": 10,
+      "start_xyz": [
+        -1.82,
+        -23.0,
+        204.0
+      ],
+      "tip_xyz": [
+        55.47,
+        -43.65,
+        -7.48
+      ]
+    },
+    "20 | 011 · 侧层 · 左 01b": {
+      "source": "01b",
+      "rings": 51,
+      "section": 10,
+      "seams": 70,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 17.125,
+      "uv_slot": 11,
+      "start_xyz": [
+        -1.82,
+        -21.6,
+        204.0
+      ],
+      "tip_xyz": [
+        37.63,
+        -49.14,
+        -7.48
+      ]
+    },
+    "20 | 012 · 侧层 · 左 01c": {
+      "source": "01c",
+      "rings": 51,
+      "section": 10,
+      "seams": 70,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 14.621,
+      "uv_slot": 12,
+      "start_xyz": [
+        -1.82,
+        -24.5,
+        204.0
+      ],
+      "tip_xyz": [
+        27.15,
+        -51.75,
+        -5.82
+      ]
+    },
+    "20 | 013 · 侧层 · 左 01d": {
+      "source": "01d",
+      "rings": 45,
+      "section": 8,
+      "seams": 60,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 13.019,
+      "uv_slot": 13,
+      "start_xyz": [
+        -1.82,
+        -25.6,
+        203.99
+      ],
+      "tip_xyz": [
+        18.84,
+        -51.44,
+        -3.58
+      ]
+    },
+    "20 | 014 · 侧层 · 左 01e": {
+      "source": "01e",
+      "rings": 49,
+      "section": 10,
+      "seams": 68,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 13.886,
+      "uv_slot": 14,
+      "start_xyz": [
+        -1.82,
+        -21.2,
+        204.0
+      ],
+      "tip_xyz": [
+        70.2,
+        -37.14,
+        4.19
+      ]
+    },
+    "20 | 026 · 侧层 · 左 12a": {
+      "source": "12a",
+      "rings": 52,
+      "section": 12,
+      "seams": 75,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 10.195,
+      "uv_slot": 26,
+      "start_xyz": [
+        -2.0,
+        -30.0,
+        202.85
+      ],
+      "tip_xyz": [
+        33.07,
+        -37.05,
+        17.87
+      ]
+    },
+    "20 | 027 · 侧层 · 左 12b": {
+      "source": "12b",
+      "rings": 42,
+      "section": 10,
+      "seams": 61,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 16.249,
+      "uv_slot": 27,
+      "start_xyz": [
+        -2.0,
+        -39.0,
+        199.0
+      ],
+      "tip_xyz": [
+        49.43,
+        -54.77,
+        39.01
+      ]
+    },
+    "20 | 066 · 侧层 · 左 18": {
+      "source": "18",
+      "rings": 54,
+      "section": 12,
+      "seams": 77,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 20.054,
+      "uv_slot": 66,
+      "start_xyz": [
+        -2.0,
+        -30.92,
+        199.73
+      ],
+      "tip_xyz": [
+        100.11,
+        24.23,
+        14.5
+      ]
+    },
+    "20 | 073 · 侧层 · 右 25": {
+      "source": "25",
+      "rings": 55,
+      "section": 12,
+      "seams": 78,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 43.834,
+      "uv_slot": 73,
+      "start_xyz": [
+        -1.99,
+        -16.96,
+        208.78
+      ],
+      "tip_xyz": [
+        -69.8,
+        -1.29,
+        1.55
+      ]
+    },
+    "20 | 076 · 侧层 · 右 28": {
+      "source": "28",
+      "rings": 53,
+      "section": 12,
+      "seams": 76,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 11.76,
+      "uv_slot": 76,
+      "start_xyz": [
+        -1.99,
+        -16.96,
+        208.77
+      ],
+      "tip_xyz": [
+        -102.23,
+        -7.01,
+        16.43
+      ]
+    },
+    "20 | 078 · 侧层 · 右 30": {
+      "source": "30",
+      "rings": 49,
+      "section": 10,
+      "seams": 68,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 12.343,
+      "uv_slot": 78,
+      "start_xyz": [
+        -1.99,
+        -24.97,
+        200.46
+      ],
+      "tip_xyz": [
+        -31.65,
+        -50.79,
+        18.18
+      ]
+    },
+    "20 | 090 · 侧层 · 左 42": {
+      "source": "42",
+      "rings": 51,
+      "section": 12,
+      "seams": 74,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 22.491,
+      "uv_slot": 90,
+      "start_xyz": [
+        -2.0,
+        -44.94,
+        197.9
+      ],
+      "tip_xyz": [
+        62.12,
+        -38.71,
+        26.78
+      ]
+    },
+    "20 | 093 · 侧层 · 左 45": {
+      "source": "45",
+      "rings": 58,
+      "section": 12,
+      "seams": 81,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 21.815,
+      "uv_slot": 93,
+      "start_xyz": [
+        -2.0,
+        -30.92,
+        199.7
+      ],
+      "tip_xyz": [
+        59.94,
+        -24.12,
+        -2.92
+      ]
+    },
+    "20 | 102 · 侧层 · 右 54": {
+      "source": "54",
+      "rings": 55,
+      "section": 12,
+      "seams": 78,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 16.423,
+      "uv_slot": 102,
+      "start_xyz": [
+        -1.99,
+        -16.96,
+        208.76
+      ],
+      "tip_xyz": [
+        -58.09,
+        -16.42,
+        1.33
+      ]
+    },
+    "20 | 104 · 侧层 · 左 56": {
+      "source": "56",
+      "rings": 50,
+      "section": 10,
+      "seams": 69,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 16.895,
+      "uv_slot": 104,
+      "start_xyz": [
+        -2.0,
+        -30.92,
+        199.71
+      ],
+      "tip_xyz": [
+        61.26,
+        -3.52,
+        3.13
+      ]
+    },
+    "20 | 111 · 侧层 · 左 64": {
+      "source": "64",
+      "rings": 50,
+      "section": 10,
+      "seams": 69,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 15.595,
+      "uv_slot": 111,
+      "start_xyz": [
+        -1.82,
+        -22.94,
+        203.79
+      ],
+      "tip_xyz": [
+        47.91,
+        -30.27,
+        -2.92
+      ]
+    },
+    "20 | 113 · 侧层 · 右 66": {
+      "source": "66",
+      "rings": 51,
+      "section": 12,
+      "seams": 74,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 17.269,
+      "uv_slot": 113,
+      "start_xyz": [
+        -1.99,
+        -24.93,
+        200.57
+      ],
+      "tip_xyz": [
+        -54.47,
+        -28.82,
+        31.79
+      ]
+    },
+    "20 | 123 · 侧层 · 右 76": {
+      "source": "76",
+      "rings": 50,
+      "section": 10,
+      "seams": 69,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 17.346,
+      "uv_slot": 123,
+      "start_xyz": [
+        -2.17,
+        -22.94,
+        203.79
+      ],
+      "tip_xyz": [
+        -51.47,
+        -30.19,
+        -3.37
+      ]
+    },
+    "20 | 128 · 侧层 · 左 81": {
+      "source": "81",
+      "rings": 55,
+      "section": 12,
+      "seams": 78,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 18.334,
+      "uv_slot": 128,
+      "start_xyz": [
+        -2.0,
+        -11.98,
+        208.74
+      ],
+      "tip_xyz": [
+        65.46,
+        7.45,
+        6.34
+      ]
+    },
+    "20 | 129 · 侧层 · 右 82": {
+      "source": "82",
+      "rings": 55,
+      "section": 12,
+      "seams": 78,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 18.745,
+      "uv_slot": 129,
+      "start_xyz": [
+        -1.99,
+        -5.99,
+        210.81
+      ],
+      "tip_xyz": [
+        -69.42,
+        7.17,
+        6.32
+      ]
+    },
+    "20 | 140 · 侧层 · 右 94": {
+      "source": "94",
+      "rings": 43,
+      "section": 10,
+      "seams": 62,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 15.066,
+      "uv_slot": 140,
+      "start_xyz": [
+        -1.99,
+        -11.98,
+        210.01
+      ],
+      "tip_xyz": [
+        -107.65,
+        26.17,
+        60.7
+      ]
+    },
+    "20 | 015 · 额发 · 左 03a": {
+      "source": "03a",
+      "rings": 40,
+      "section": 16,
+      "seams": 71,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 32.804,
+      "uv_slot": 15,
+      "start_xyz": [
+        -5.69,
+        -62.02,
+        187.35
+      ],
+      "tip_xyz": [
+        75.0,
+        -25.0,
+        71.0
+      ]
+    },
+    "20 | 024 · 额发 · 右 07a": {
+      "source": "07a",
+      "rings": 49,
+      "section": 16,
+      "seams": 80,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 39.673,
+      "uv_slot": 24,
+      "start_xyz": [
+        1.74,
+        -47.34,
+        194.26
+      ],
+      "tip_xyz": [
+        -47.38,
+        -57.44,
+        41.33
+      ]
+    },
+    "20 | 032 · 额发 · 右 57a": {
+      "source": "57a",
+      "rings": 28,
+      "section": 12,
+      "seams": 51,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 10.464,
+      "uv_slot": 32,
+      "start_xyz": [
+        -2.1,
+        -69.0,
+        186.95
+      ],
+      "tip_xyz": [
+        3.26,
+        -83.02,
+        80.13
+      ]
+    },
+    "20 | 033 · 额发 · 左 57b": {
+      "source": "57b",
+      "rings": 28,
+      "section": 12,
+      "seams": 51,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 11.062,
+      "uv_slot": 33,
+      "start_xyz": [
+        -2.1,
+        -69.0,
+        186.95
+      ],
+      "tip_xyz": [
+        6.46,
+        -83.15,
+        80.5
+      ]
+    },
+    "20 | 034 · 额发 · 右 44b": {
+      "source": "44b",
+      "rings": 23,
+      "section": 8,
+      "seams": 38,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 9.835,
+      "uv_slot": 34,
+      "start_xyz": [
+        -2.0,
+        -69.0,
+        186.95
+      ],
+      "tip_xyz": [
+        -47.62,
+        -69.59,
+        91.0
+      ]
+    },
+    "20 | 038 · 额发 · 右 coverF": {
+      "source": "coverF",
+      "rings": 39,
+      "section": 16,
+      "seams": 70,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 39.317,
+      "uv_slot": 38,
+      "start_xyz": [
+        1.68,
+        -61.91,
+        186.89
+      ],
+      "tip_xyz": [
+        -61.26,
+        -48.87,
+        66.02
+      ]
+    },
+    "20 | 065 · 额发 · 左 17": {
+      "source": "17",
+      "rings": 39,
+      "section": 16,
+      "seams": 70,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 14.905,
+      "uv_slot": 65,
+      "start_xyz": [
+        -1.22,
+        -67.88,
+        187.12
+      ],
+      "tip_xyz": [
+        49.08,
+        -60.81,
+        55.91
+      ]
+    },
+    "20 | 077 · 额发 · 左 29": {
+      "source": "29",
+      "rings": 32,
+      "section": 10,
+      "seams": 51,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 10.403,
+      "uv_slot": 77,
+      "start_xyz": [
+        -4.1,
+        -66.28,
+        187.26
+      ],
+      "tip_xyz": [
+        101.26,
+        -46.84,
+        87.46
+      ]
+    },
+    "20 | 081 · 额发 · 右 33": {
+      "source": "33",
+      "rings": 42,
+      "section": 16,
+      "seams": 73,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 29.759,
+      "uv_slot": 81,
+      "start_xyz": [
+        -1.83,
+        -55.96,
+        190.04
+      ],
+      "tip_xyz": [
+        -50.04,
+        -59.03,
+        58.15
+      ]
+    },
+    "20 | 086 · 额发 · 右 38": {
+      "source": "38",
+      "rings": 36,
+      "section": 10,
+      "seams": 55,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 12.05,
+      "uv_slot": 86,
+      "start_xyz": [
+        -1.99,
+        -55.93,
+        189.89
+      ],
+      "tip_xyz": [
+        -70.44,
+        -35.34,
+        71.95
+      ]
+    },
+    "20 | 088 · 额发 · 右 40": {
+      "source": "40",
+      "rings": 30,
+      "section": 8,
+      "seams": 45,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 10.765,
+      "uv_slot": 88,
+      "start_xyz": [
+        -6.91,
+        -72.19,
+        191.58
+      ],
+      "tip_xyz": [
+        -67.6,
+        -52.85,
+        76.77
+      ]
+    },
+    "20 | 092 · 额发 · 右 44": {
+      "source": "44",
+      "rings": 32,
+      "section": 16,
+      "seams": 63,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 20.508,
+      "uv_slot": 92,
+      "start_xyz": [
+        -1.35,
+        -55.94,
+        190.25
+      ],
+      "tip_xyz": [
+        -46.42,
+        -60.62,
+        84.54
+      ]
+    },
+    "20 | 094 · 额发 · 右 46": {
+      "source": "46",
+      "rings": 27,
+      "section": 8,
+      "seams": 42,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 20.271,
+      "uv_slot": 94,
+      "start_xyz": [
+        -1.35,
+        -55.87,
+        190.17
+      ],
+      "tip_xyz": [
+        -44.13,
+        -68.07,
+        88.73
+      ]
+    },
+    "20 | 097 · 额发 · 左 49": {
+      "source": "49",
+      "rings": 27,
+      "section": 6,
+      "seams": 38,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 12.065,
+      "uv_slot": 97,
+      "start_xyz": [
+        -4.1,
+        -66.8,
+        187.77
+      ],
+      "tip_xyz": [
+        58.0,
+        -65.98,
+        81.41
+      ]
+    },
+    "20 | 100 · 额发 · 左 52": {
+      "source": "52",
+      "rings": 20,
+      "section": 6,
+      "seams": 31,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 10.991,
+      "uv_slot": 100,
+      "start_xyz": [
+        -1.74,
+        -70.72,
+        186.92
+      ],
+      "tip_xyz": [
+        20.77,
+        -94.18,
+        89.81
+      ]
+    },
+    "20 | 101 · 额发 · 右 53": {
+      "source": "53",
+      "rings": 24,
+      "section": 6,
+      "seams": 35,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 20.117,
+      "uv_slot": 101,
+      "start_xyz": [
+        -1.35,
+        -55.87,
+        190.17
+      ],
+      "tip_xyz": [
+        -31.24,
+        -73.33,
+        85.17
+      ]
+    },
+    "20 | 107 · 额发 · 右 60": {
+      "source": "60",
+      "rings": 27,
+      "section": 12,
+      "seams": 50,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 13.069,
+      "uv_slot": 107,
+      "start_xyz": [
+        -2.3,
+        -69.81,
+        186.99
+      ],
+      "tip_xyz": [
+        -33.76,
+        -88.29,
+        94.52
+      ]
+    },
+    "20 | 108 · 额发 · 右 61": {
+      "source": "61",
+      "rings": 20,
+      "section": 6,
+      "seams": 31,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 10.846,
+      "uv_slot": 108,
+      "start_xyz": [
+        -2.5,
+        -69.51,
+        187.72
+      ],
+      "tip_xyz": [
+        19.13,
+        -98.1,
+        122.05
+      ]
+    },
+    "20 | 112 · 额发 · 左 65": {
+      "source": "65",
+      "rings": 25,
+      "section": 10,
+      "seams": 44,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 11.627,
+      "uv_slot": 112,
+      "start_xyz": [
+        -2.52,
+        -69.89,
+        187.2
+      ],
+      "tip_xyz": [
+        11.58,
+        -77.43,
+        84.33
+      ]
+    },
+    "20 | 114 · 额发 · 右 67": {
+      "source": "67",
+      "rings": 27,
+      "section": 8,
+      "seams": 42,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 20.037,
+      "uv_slot": 114,
+      "start_xyz": [
+        -1.35,
+        -55.87,
+        190.17
+      ],
+      "tip_xyz": [
+        -51.57,
+        -64.78,
+        88.78
+      ]
+    },
+    "20 | 115 · 额发 · 右 68": {
+      "source": "68",
+      "rings": 21,
+      "section": 6,
+      "seams": 32,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 14.223,
+      "uv_slot": 115,
+      "start_xyz": [
+        -2.17,
+        -69.87,
+        187.49
+      ],
+      "tip_xyz": [
+        -28.25,
+        -90.46,
+        90.2
+      ]
+    },
+    "20 | 116 · 额发 · 右 69": {
+      "source": "69",
+      "rings": 21,
+      "section": 6,
+      "seams": 32,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 14.922,
+      "uv_slot": 116,
+      "start_xyz": [
+        -2.1,
+        -68.92,
+        186.87
+      ],
+      "tip_xyz": [
+        7.44,
+        -91.74,
+        91.62
+      ]
+    },
+    "20 | 117 · 额发 · 左 70": {
+      "source": "70",
+      "rings": 33,
+      "section": 12,
+      "seams": 56,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 13.107,
+      "uv_slot": 117,
+      "start_xyz": [
+        -1.02,
+        -70.01,
+        185.76
+      ],
+      "tip_xyz": [
+        62.73,
+        -47.69,
+        68.37
+      ]
+    },
+    "20 | 118 · 额发 · 左 71": {
+      "source": "71",
+      "rings": 37,
+      "section": 10,
+      "seams": 56,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 17.34,
+      "uv_slot": 118,
+      "start_xyz": [
+        -2.0,
+        -54.87,
+        189.74
+      ],
+      "tip_xyz": [
+        104.36,
+        -40.4,
+        67.36
+      ]
+    },
+    "20 | 124 · 额发 · 右 77": {
+      "source": "77",
+      "rings": 31,
+      "section": 8,
+      "seams": 46,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 19.473,
+      "uv_slot": 124,
+      "start_xyz": [
+        -1.82,
+        -55.82,
+        189.91
+      ],
+      "tip_xyz": [
+        -54.24,
+        -55.53,
+        71.82
+      ]
+    },
+    "20 | 127 · 额发 · 右 80": {
+      "source": "80",
+      "rings": 26,
+      "section": 10,
+      "seams": 45,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 7.812,
+      "uv_slot": 127,
+      "start_xyz": [
+        -2.28,
+        -69.98,
+        187.62
+      ],
+      "tip_xyz": [
+        -0.24,
+        -82.01,
+        81.37
+      ]
+    },
+    "20 | 130 · 额发 · 左 83": {
+      "source": "83",
+      "rings": 41,
+      "section": 10,
+      "seams": 60,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 17.177,
+      "uv_slot": 130,
+      "start_xyz": [
+        -2.0,
+        -54.93,
+        189.77
+      ],
+      "tip_xyz": [
+        50.83,
+        -59.02,
+        48.28
+      ]
+    },
+    "20 | 131 · 额发 · 右 84": {
+      "source": "84",
+      "rings": 25,
+      "section": 10,
+      "seams": 44,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 9.225,
+      "uv_slot": 131,
+      "start_xyz": [
+        -2.16,
+        -70.16,
+        187.63
+      ],
+      "tip_xyz": [
+        -14.26,
+        -75.0,
+        83.45
+      ]
+    },
+    "20 | 133 · 额发 · 左 86": {
+      "source": "86",
+      "rings": 34,
+      "section": 10,
+      "seams": 53,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 11.554,
+      "uv_slot": 133,
+      "start_xyz": [
+        -1.21,
+        -67.66,
+        186.95
+      ],
+      "tip_xyz": [
+        53.21,
+        -59.59,
+        60.59
+      ]
+    },
+    "20 | 135 · 额发 · 右 88": {
+      "source": "88",
+      "rings": 46,
+      "section": 12,
+      "seams": 69,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 14.653,
+      "uv_slot": 135,
+      "start_xyz": [
+        -1.99,
+        -42.94,
+        195.72
+      ],
+      "tip_xyz": [
+        -50.78,
+        -60.83,
+        50.82
+      ]
+    },
+    "20 | 136 · 额发 · 左 89": {
+      "source": "89",
+      "rings": 43,
+      "section": 10,
+      "seams": 62,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 15.669,
+      "uv_slot": 136,
+      "start_xyz": [
+        -2.0,
+        -38.9,
+        198.8
+      ],
+      "tip_xyz": [
+        42.68,
+        -63.49,
+        34.1
+      ]
+    },
+    "20 | 145 · 额发 · 左 99": {
+      "source": "99",
+      "rings": 23,
+      "section": 8,
+      "seams": 38,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 7.907,
+      "uv_slot": 145,
+      "start_xyz": [
+        -2.46,
+        -69.84,
+        187.1
+      ],
+      "tip_xyz": [
+        37.22,
+        -68.78,
+        85.86
+      ]
+    },
+    "20 | 146 · 额发 · 右 100": {
+      "source": "100",
+      "rings": 17,
+      "section": 6,
+      "seams": 28,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 16.299,
+      "uv_slot": 146,
+      "start_xyz": [
+        -2.48,
+        -69.42,
+        187.58
+      ],
+      "tip_xyz": [
+        6.95,
+        -102.29,
+        125.98
+      ]
+    },
+    "20 | 147 · 额发 · 左 101": {
+      "source": "101",
+      "rings": 28,
+      "section": 10,
+      "seams": 47,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 27.968,
+      "uv_slot": 147,
+      "start_xyz": [
+        -0.84,
+        -70.02,
+        186.39
+      ],
+      "tip_xyz": [
+        46.64,
+        -59.54,
+        78.44
+      ]
+    },
+    "20 | 148 · 额发 · 右 102": {
+      "source": "102",
+      "rings": 14,
+      "section": 6,
+      "seams": 25,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 11.055,
+      "uv_slot": 148,
+      "start_xyz": [
+        -2.48,
+        -70.96,
+        187.25
+      ],
+      "tip_xyz": [
+        7.92,
+        -102.57,
+        145.35
+      ]
+    },
+    "20 | 151 · 额发 · 右 105": {
+      "source": "105",
+      "rings": 18,
+      "section": 6,
+      "seams": 29,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 9.302,
+      "uv_slot": 151,
+      "start_xyz": [
+        -2.1,
+        -68.92,
+        186.87
+      ],
+      "tip_xyz": [
+        5.12,
+        -103.21,
+        108.66
+      ]
+    },
+    "20 | 154 · 额发 · 左 110": {
+      "source": "110",
+      "rings": 21,
+      "section": 6,
+      "seams": 32,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 15.104,
+      "uv_slot": 154,
+      "start_xyz": [
+        -2.51,
+        -69.73,
+        187.06
+      ],
+      "tip_xyz": [
+        9.75,
+        -76.95,
+        82.4
+      ]
+    },
+    "20 | 158 · 额发 · 左 115": {
+      "source": "115",
+      "rings": 21,
+      "section": 6,
+      "seams": 32,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 14.303,
+      "uv_slot": 158,
+      "start_xyz": [
+        -1.02,
+        -69.85,
+        185.61
+      ],
+      "tip_xyz": [
+        42.85,
+        -69.06,
+        91.64
+      ]
+    },
+    "20 | 162 · 额发 · 右 121": {
+      "source": "121",
+      "rings": 22,
+      "section": 6,
+      "seams": 33,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 11.395,
+      "uv_slot": 162,
+      "start_xyz": [
+        -2.27,
+        -69.82,
+        187.48
+      ],
+      "tip_xyz": [
+        -3.39,
+        -79.86,
+        81.53
+      ]
+    },
+    "20 | 016 · 顶层 · 左 03b": {
+      "source": "03b",
+      "rings": 50,
+      "section": 16,
+      "seams": 81,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 43.31,
+      "uv_slot": 16,
+      "start_xyz": [
+        -5.88,
+        -46.82,
+        195.78
+      ],
+      "tip_xyz": [
+        116.32,
+        -13.03,
+        50.92
+      ]
+    },
+    "20 | 017 · 顶层 · 左 03c": {
+      "source": "03c",
+      "rings": 44,
+      "section": 12,
+      "seams": 67,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 11.959,
+      "uv_slot": 17,
+      "start_xyz": [
+        -2.0,
+        -45.0,
+        197.95
+      ],
+      "tip_xyz": [
+        113.79,
+        -19.34,
+        62.9
+      ]
+    },
+    "20 | 018 · 顶层 · 左 04a": {
+      "source": "04a",
+      "rings": 48,
+      "section": 16,
+      "seams": 79,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 27.446,
+      "uv_slot": 18,
+      "start_xyz": [
+        -5.76,
+        9.01,
+        212.71
+      ],
+      "tip_xyz": [
+        103.13,
+        52.32,
+        75.49
+      ]
+    },
+    "20 | 019 · 顶层 · 左 04b": {
+      "source": "04b",
+      "rings": 39,
+      "section": 10,
+      "seams": 58,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 29.233,
+      "uv_slot": 19,
+      "start_xyz": [
+        -5.77,
+        22.01,
+        210.57
+      ],
+      "tip_xyz": [
+        65.7,
+        72.82,
+        71.98
+      ]
+    },
+    "20 | 020 · 顶层 · 右 05a": {
+      "source": "05a",
+      "rings": 53,
+      "section": 16,
+      "seams": 84,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 40.784,
+      "uv_slot": 20,
+      "start_xyz": [
+        1.65,
+        -20.4,
+        205.38
+      ],
+      "tip_xyz": [
+        -114.73,
+        49.63,
+        37.22
+      ]
+    },
+    "20 | 021 · 顶层 · 右 05b": {
+      "source": "05b",
+      "rings": 53,
+      "section": 12,
+      "seams": 76,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 13.619,
+      "uv_slot": 21,
+      "start_xyz": [
+        -2.0,
+        -17.0,
+        208.78
+      ],
+      "tip_xyz": [
+        -101.72,
+        39.76,
+        18.42
+      ]
+    },
+    "20 | 022 · 顶层 · 左 06a": {
+      "source": "06a",
+      "rings": 46,
+      "section": 12,
+      "seams": 69,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 21.544,
+      "uv_slot": 22,
+      "start_xyz": [
+        -5.79,
+        34.18,
+        207.44
+      ],
+      "tip_xyz": [
+        40.13,
+        83.75,
+        59.05
+      ]
+    },
+    "20 | 023 · 顶层 · 左 06b": {
+      "source": "06b",
+      "rings": 39,
+      "section": 10,
+      "seams": 58,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 8.659,
+      "uv_slot": 23,
+      "start_xyz": [
+        -2.0,
+        17.0,
+        209.91
+      ],
+      "tip_xyz": [
+        25.96,
+        94.88,
+        67.04
+      ]
+    },
+    "20 | 025 · 顶层 · 右 07b": {
+      "source": "07b",
+      "rings": 44,
+      "section": 16,
+      "seams": 75,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 14.831,
+      "uv_slot": 25,
+      "start_xyz": [
+        -2.0,
+        -25.0,
+        200.64
+      ],
+      "tip_xyz": [
+        -96.02,
+        -20.62,
+        60.95
+      ]
+    },
+    "20 | 028 · 顶层 · 右 13a": {
+      "source": "13a",
+      "rings": 47,
+      "section": 16,
+      "seams": 78,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 14.879,
+      "uv_slot": 28,
+      "start_xyz": [
+        -2.01,
+        11.08,
+        211.76
+      ],
+      "tip_xyz": [
+        -44.68,
+        81.72,
+        58.39
+      ]
+    },
+    "20 | 029 · 顶层 · 右 13b": {
+      "source": "13b",
+      "rings": 42,
+      "section": 12,
+      "seams": 65,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 11.011,
+      "uv_slot": 29,
+      "start_xyz": [
+        -2.0,
+        24.0,
+        211.65
+      ],
+      "tip_xyz": [
+        1.83,
+        105.07,
+        72.02
+      ]
+    },
+    "20 | 030 · 顶层 · 左 14a": {
+      "source": "14a",
+      "rings": 49,
+      "section": 16,
+      "seams": 80,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 39.329,
+      "uv_slot": 30,
+      "start_xyz": [
+        -5.99,
+        -5.05,
+        212.7
+      ],
+      "tip_xyz": [
+        61.0,
+        59.0,
+        49.0
+      ]
+    },
+    "20 | 031 · 顶层 · 左 14b": {
+      "source": "14b",
+      "rings": 49,
+      "section": 12,
+      "seams": 72,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 12.729,
+      "uv_slot": 31,
+      "start_xyz": [
+        -1.99,
+        1.0,
+        211.98
+      ],
+      "tip_xyz": [
+        65.6,
+        63.1,
+        50.33
+      ]
+    },
+    "20 | 035 · 顶层 · 右 coverR": {
+      "source": "coverR",
+      "rings": 46,
+      "section": 16,
+      "seams": 77,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 36.743,
+      "uv_slot": 35,
+      "start_xyz": [
+        1.8,
+        -6.03,
+        211.54
+      ],
+      "tip_xyz": [
+        -107.01,
+        -9.75,
+        66.94
+      ]
+    },
+    "20 | 036 · 顶层 · 左 coverL": {
+      "source": "coverL",
+      "rings": 47,
+      "section": 16,
+      "seams": 78,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 33.783,
+      "uv_slot": 36,
+      "start_xyz": [
+        -5.63,
+        -19.53,
+        205.78
+      ],
+      "tip_xyz": [
+        109.52,
+        -9.51,
+        54.94
+      ]
+    },
+    "20 | 037 · 顶层 · 右 coverB": {
+      "source": "coverB",
+      "rings": 45,
+      "section": 16,
+      "seams": 76,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 29.877,
+      "uv_slot": 37,
+      "start_xyz": [
+        1.81,
+        6.99,
+        213.29
+      ],
+      "tip_xyz": [
+        -67.8,
+        58.93,
+        68.99
+      ]
+    },
+    "20 | 039 · 顶层 · 右 coverM": {
+      "source": "coverM",
+      "rings": 47,
+      "section": 16,
+      "seams": 78,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 21.179,
+      "uv_slot": 39,
+      "start_xyz": [
+        -2.0,
+        15.0,
+        210.88
+      ],
+      "tip_xyz": [
+        -54.99,
+        75.88,
+        55.09
+      ]
+    },
+    "20 | 060 · 顶层 · 右 9": {
+      "source": "9",
+      "rings": 53,
+      "section": 12,
+      "seams": 76,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 18.026,
+      "uv_slot": 60,
+      "start_xyz": [
+        -2.75,
+        -30.97,
+        200.63
+      ],
+      "tip_xyz": [
+        -115.53,
+        -8.1,
+        34.74
+      ]
+    },
+    "20 | 062 · 顶层 · 左 11": {
+      "source": "11",
+      "rings": 52,
+      "section": 12,
+      "seams": 75,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 19.507,
+      "uv_slot": 62,
+      "start_xyz": [
+        -3.02,
+        -37.36,
+        196.04
+      ],
+      "tip_xyz": [
+        109.3,
+        -4.98,
+        37.98
+      ]
+    },
+    "20 | 064 · 顶层 · 右 16": {
+      "source": "16",
+      "rings": 43,
+      "section": 16,
+      "seams": 74,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 29.501,
+      "uv_slot": 64,
+      "start_xyz": [
+        1.82,
+        -33.15,
+        200.37
+      ],
+      "tip_xyz": [
+        -112.3,
+        24.02,
+        83.61
+      ]
+    },
+    "20 | 067 · 顶层 · 右 19": {
+      "source": "19",
+      "rings": 50,
+      "section": 16,
+      "seams": 81,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 26.115,
+      "uv_slot": 67,
+      "start_xyz": [
+        -2.35,
+        -20.06,
+        207.82
+      ],
+      "tip_xyz": [
+        -66.02,
+        57.23,
+        50.74
+      ]
+    },
+    "20 | 069 · 顶层 · 左 21": {
+      "source": "21",
+      "rings": 54,
+      "section": 16,
+      "seams": 85,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 17.684,
+      "uv_slot": 69,
+      "start_xyz": [
+        -2.0,
+        -11.98,
+        208.64
+      ],
+      "tip_xyz": [
+        112.52,
+        49.57,
+        32.26
+      ]
+    },
+    "20 | 071 · 顶层 · 右 23": {
+      "source": "23",
+      "rings": 46,
+      "section": 16,
+      "seams": 77,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 31.387,
+      "uv_slot": 71,
+      "start_xyz": [
+        1.67,
+        20.01,
+        212.65
+      ],
+      "tip_xyz": [
+        -77.12,
+        65.88,
+        62.36
+      ]
+    },
+    "20 | 072 · 顶层 · 右 24": {
+      "source": "24",
+      "rings": 51,
+      "section": 16,
+      "seams": 82,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 25.775,
+      "uv_slot": 72,
+      "start_xyz": [
+        -1.87,
+        11.12,
+        211.73
+      ],
+      "tip_xyz": [
+        -28.02,
+        87.88,
+        30.27
+      ]
+    },
+    "20 | 075 · 顶层 · 左 27": {
+      "source": "27",
+      "rings": 42,
+      "section": 16,
+      "seams": 73,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 32.934,
+      "uv_slot": 75,
+      "start_xyz": [
+        -5.67,
+        -30.75,
+        200.78
+      ],
+      "tip_xyz": [
+        103.97,
+        22.79,
+        93.91
+      ]
+    },
+    "20 | 080 · 顶层 · 右 32": {
+      "source": "32",
+      "rings": 53,
+      "section": 12,
+      "seams": 76,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 18.725,
+      "uv_slot": 80,
+      "start_xyz": [
+        -1.99,
+        -2.0,
+        210.76
+      ],
+      "tip_xyz": [
+        -70.0,
+        42.39,
+        20.23
+      ]
+    },
+    "20 | 083 · 顶层 · 左 35": {
+      "source": "35",
+      "rings": 49,
+      "section": 12,
+      "seams": 72,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 28.466,
+      "uv_slot": 83,
+      "start_xyz": [
+        -4.98,
+        9.01,
+        213.08
+      ],
+      "tip_xyz": [
+        -4.06,
+        84.39,
+        54.78
+      ]
+    },
+    "20 | 085 · 顶层 · 右 37": {
+      "source": "37",
+      "rings": 36,
+      "section": 12,
+      "seams": 59,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 19.137,
+      "uv_slot": 85,
+      "start_xyz": [
+        -1.52,
+        24.56,
+        208.41
+      ],
+      "tip_xyz": [
+        -29.9,
+        127.28,
+        108.15
+      ]
+    },
+    "20 | 089 · 顶层 · 右 41": {
+      "source": "41",
+      "rings": 44,
+      "section": 12,
+      "seams": 67,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 28.815,
+      "uv_slot": 89,
+      "start_xyz": [
+        1.82,
+        30.17,
+        209.09
+      ],
+      "tip_xyz": [
+        -77.32,
+        74.68,
+        78.05
+      ]
+    },
+    "20 | 040 · 后颈 · 右 NR1": {
+      "source": "NR1",
+      "rings": 52,
+      "section": 16,
+      "seams": 83,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 17.062,
+      "uv_slot": 40,
+      "start_xyz": [
+        -2.1,
+        23.0,
+        207.99
+      ],
+      "tip_xyz": [
+        -17.43,
+        36.41,
+        1.6
+      ]
+    },
+    "20 | 041 · 后颈 · 右 NR2": {
+      "source": "NR2",
+      "rings": 52,
+      "section": 16,
+      "seams": 83,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 15.526,
+      "uv_slot": 41,
+      "start_xyz": [
+        -2.02,
+        17.0,
+        210.0
+      ],
+      "tip_xyz": [
+        -54.38,
+        70.5,
+        1.33
+      ]
+    },
+    "20 | 042 · 后颈 · 右 NR3": {
+      "source": "NR3",
+      "rings": 51,
+      "section": 16,
+      "seams": 82,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 13.635,
+      "uv_slot": 42,
+      "start_xyz": [
+        -2.05,
+        19.0,
+        210.0
+      ],
+      "tip_xyz": [
+        -32.44,
+        53.89,
+        3.18
+      ]
+    },
+    "20 | 043 · 后颈 · 右 NR4": {
+      "source": "NR4",
+      "rings": 52,
+      "section": 16,
+      "seams": 83,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 12.821,
+      "uv_slot": 43,
+      "start_xyz": [
+        -2.38,
+        9.0,
+        211.0
+      ],
+      "tip_xyz": [
+        -60.97,
+        33.36,
+        6.19
+      ]
+    },
+    "20 | 044 · 后颈 · 右 NR5": {
+      "source": "NR5",
+      "rings": 49,
+      "section": 16,
+      "seams": 80,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 11.893,
+      "uv_slot": 44,
+      "start_xyz": [
+        -2.0,
+        29.0,
+        209.0
+      ],
+      "tip_xyz": [
+        0.6,
+        61.03,
+        0.08
+      ]
+    },
+    "20 | 045 · 后颈 · 右 NR6": {
+      "source": "NR6",
+      "rings": 48,
+      "section": 16,
+      "seams": 79,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 7.439,
+      "uv_slot": 45,
+      "start_xyz": [
+        -2.17,
+        27.0,
+        210.0
+      ],
+      "tip_xyz": [
+        -21.21,
+        68.82,
+        22.01
+      ]
+    },
+    "20 | 046 · 后颈 · 右 NR7": {
+      "source": "NR7",
+      "rings": 47,
+      "section": 12,
+      "seams": 70,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 10.336,
+      "uv_slot": 46,
+      "start_xyz": [
+        -2.22,
+        12.0,
+        210.0
+      ],
+      "tip_xyz": [
+        -65.27,
+        58.25,
+        37.47
+      ]
+    },
+    "20 | 047 · 后颈 · 右 NR8": {
+      "source": "NR8",
+      "rings": 43,
+      "section": 10,
+      "seams": 62,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 8.764,
+      "uv_slot": 47,
+      "start_xyz": [
+        -2.02,
+        17.0,
+        211.0
+      ],
+      "tip_xyz": [
+        -35.94,
+        84.24,
+        22.18
+      ]
+    },
+    "20 | 048 · 后颈 · 右 NR9": {
+      "source": "NR9",
+      "rings": 46,
+      "section": 12,
+      "seams": 69,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 7.153,
+      "uv_slot": 48,
+      "start_xyz": [
+        -2.02,
+        22.0,
+        211.0
+      ],
+      "tip_xyz": [
+        -11.0,
+        74.07,
+        39.95
+      ]
+    },
+    "20 | 049 · 后颈 · 左 NL1": {
+      "source": "NL1",
+      "rings": 51,
+      "section": 16,
+      "seams": 82,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 14.143,
+      "uv_slot": 49,
+      "start_xyz": [
+        -1.4,
+        23.0,
+        207.98
+      ],
+      "tip_xyz": [
+        14.24,
+        38.86,
+        0.02
+      ]
+    },
+    "20 | 050 · 后颈 · 左 NL2": {
+      "source": "NL2",
+      "rings": 51,
+      "section": 16,
+      "seams": 82,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 13.767,
+      "uv_slot": 50,
+      "start_xyz": [
+        -1.48,
+        17.0,
+        210.0
+      ],
+      "tip_xyz": [
+        54.55,
+        70.62,
+        5.23
+      ]
+    },
+    "20 | 051 · 后颈 · 左 NL3": {
+      "source": "NL3",
+      "rings": 50,
+      "section": 16,
+      "seams": 81,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 15.126,
+      "uv_slot": 51,
+      "start_xyz": [
+        -1.45,
+        19.0,
+        210.0
+      ],
+      "tip_xyz": [
+        32.83,
+        54.36,
+        7.23
+      ]
+    },
+    "20 | 052 · 后颈 · 左 NL4": {
+      "source": "NL4",
+      "rings": 52,
+      "section": 16,
+      "seams": 83,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 10.83,
+      "uv_slot": 52,
+      "start_xyz": [
+        -1.12,
+        9.0,
+        211.0
+      ],
+      "tip_xyz": [
+        61.68,
+        33.43,
+        5.36
+      ]
+    },
+    "20 | 053 · 后颈 · 左 NL5": {
+      "source": "NL5",
+      "rings": 48,
+      "section": 16,
+      "seams": 79,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 10.787,
+      "uv_slot": 53,
+      "start_xyz": [
+        -1.5,
+        29.0,
+        208.98
+      ],
+      "tip_xyz": [
+        -0.29,
+        61.01,
+        2.69
+      ]
+    },
+    "20 | 054 · 后颈 · 左 NL6": {
+      "source": "NL6",
+      "rings": 48,
+      "section": 16,
+      "seams": 79,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 7.446,
+      "uv_slot": 54,
+      "start_xyz": [
+        -1.33,
+        27.0,
+        210.0
+      ],
+      "tip_xyz": [
+        21.2,
+        69.18,
+        18.18
+      ]
+    },
+    "20 | 055 · 后颈 · 左 NL7": {
+      "source": "NL7",
+      "rings": 47,
+      "section": 12,
+      "seams": 70,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 10.519,
+      "uv_slot": 55,
+      "start_xyz": [
+        -1.28,
+        12.0,
+        210.0
+      ],
+      "tip_xyz": [
+        59.0,
+        58.0,
+        44.0
+      ]
+    },
+    "20 | 056 · 后颈 · 左 NL8": {
+      "source": "NL8",
+      "rings": 42,
+      "section": 10,
+      "seams": 61,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 8.86,
+      "uv_slot": 56,
+      "start_xyz": [
+        -1.48,
+        17.0,
+        211.0
+      ],
+      "tip_xyz": [
+        31.7,
+        84.52,
+        28.41
+      ]
+    },
+    "20 | 057 · 后颈 · 左 NL9": {
+      "source": "NL9",
+      "rings": 48,
+      "section": 12,
+      "seams": 71,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 7.533,
+      "uv_slot": 57,
+      "start_xyz": [
+        -1.48,
+        22.0,
+        211.0
+      ],
+      "tip_xyz": [
+        5.03,
+        74.09,
+        31.93
+      ]
+    },
+    "20 | 058 · 后颈 · 右 NM": {
+      "source": "NM",
+      "rings": 49,
+      "section": 12,
+      "seams": 72,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 17.451,
+      "uv_slot": 58,
+      "start_xyz": [
+        -2.0,
+        28.0,
+        209.98
+      ],
+      "tip_xyz": [
+        6.33,
+        55.05,
+        1.19
+      ]
+    },
+    "20 | 063 · 飞丝 · 右 15": {
+      "source": "15",
+      "rings": 34,
+      "section": 8,
+      "seams": 49,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 11.98,
+      "uv_slot": 63,
+      "start_xyz": [
+        -0.36,
+        -52.04,
+        194.21
+      ],
+      "tip_xyz": [
+        -115.82,
+        0.73,
+        85.04
+      ]
+    },
+    "20 | 068 · 飞丝 · 左 20": {
+      "source": "20",
+      "rings": 38,
+      "section": 10,
+      "seams": 57,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 12.562,
+      "uv_slot": 68,
+      "start_xyz": [
+        -2.94,
+        -60.33,
+        189.75
+      ],
+      "tip_xyz": [
+        120.39,
+        -2.52,
+        92.98
+      ]
+    },
+    "20 | 070 · 飞丝 · 左 22": {
+      "source": "22",
+      "rings": 43,
+      "section": 8,
+      "seams": 58,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 14.694,
+      "uv_slot": 70,
+      "start_xyz": [
+        -2.61,
+        -15.4,
+        208.12
+      ],
+      "tip_xyz": [
+        48.55,
+        67.93,
+        38.49
+      ]
+    },
+    "20 | 074 · 飞丝 · 右 26": {
+      "source": "26",
+      "rings": 43,
+      "section": 8,
+      "seams": 58,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 15.299,
+      "uv_slot": 74,
+      "start_xyz": [
+        -1.89,
+        -13.63,
+        208.9
+      ],
+      "tip_xyz": [
+        -52.78,
+        67.93,
+        38.49
+      ]
+    },
+    "20 | 079 · 飞丝 · 右 31": {
+      "source": "31",
+      "rings": 43,
+      "section": 10,
+      "seams": 62,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 17.432,
+      "uv_slot": 79,
+      "start_xyz": [
+        -1.99,
+        -2.0,
+        210.83
+      ],
+      "tip_xyz": [
+        -105.74,
+        53.33,
+        52.92
+      ]
+    },
+    "20 | 084 · 飞丝 · 左 36": {
+      "source": "36",
+      "rings": 32,
+      "section": 6,
+      "seams": 43,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 9.496,
+      "uv_slot": 84,
+      "start_xyz": [
+        -2.0,
+        16.99,
+        210.67
+      ],
+      "tip_xyz": [
+        10.95,
+        95.94,
+        65.31
+      ]
+    },
+    "20 | 095 · 飞丝 · 右 47": {
+      "source": "47",
+      "rings": 33,
+      "section": 8,
+      "seams": 48,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 12.492,
+      "uv_slot": 95,
+      "start_xyz": [
+        -4.58,
+        29.11,
+        214.03
+      ],
+      "tip_xyz": [
+        -25.3,
+        90.09,
+        56.23
+      ]
+    },
+    "20 | 098 · 飞丝 · 左 50": {
+      "source": "50",
+      "rings": 31,
+      "section": 10,
+      "seams": 50,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 7.876,
+      "uv_slot": 98,
+      "start_xyz": [
+        -0.94,
+        27.27,
+        211.22
+      ],
+      "tip_xyz": [
+        -6.63,
+        95.85,
+        100.94
+      ]
+    },
+    "20 | 099 · 飞丝 · 右 51": {
+      "source": "51",
+      "rings": 39,
+      "section": 10,
+      "seams": 58,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 8.859,
+      "uv_slot": 99,
+      "start_xyz": [
+        -0.58,
+        33.94,
+        210.32
+      ],
+      "tip_xyz": [
+        20.31,
+        83.18,
+        44.82
+      ]
+    },
+    "20 | 110 · 飞丝 · 左 63": {
+      "source": "63",
+      "rings": 41,
+      "section": 6,
+      "seams": 52,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 13.618,
+      "uv_slot": 110,
+      "start_xyz": [
+        -1.99,
+        -30.84,
+        199.54
+      ],
+      "tip_xyz": [
+        64.73,
+        -0.71,
+        2.54
+      ]
+    },
+    "20 | 119 · 飞丝 · 右 72": {
+      "source": "72",
+      "rings": 28,
+      "section": 8,
+      "seams": 43,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 12.404,
+      "uv_slot": 119,
+      "start_xyz": [
+        -0.34,
+        31.34,
+        211.1
+      ],
+      "tip_xyz": [
+        5.73,
+        119.26,
+        102.96
+      ]
+    },
+    "20 | 120 · 飞丝 · 右 73": {
+      "source": "73",
+      "rings": 46,
+      "section": 10,
+      "seams": 65,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 11.304,
+      "uv_slot": 120,
+      "start_xyz": [
+        -1.99,
+        -16.96,
+        208.78
+      ],
+      "tip_xyz": [
+        -100.96,
+        0.61,
+        24.23
+      ]
+    },
+    "20 | 121 · 飞丝 · 右 74": {
+      "source": "74",
+      "rings": 44,
+      "section": 8,
+      "seams": 59,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 14.469,
+      "uv_slot": 121,
+      "start_xyz": [
+        -1.99,
+        -11.97,
+        210.17
+      ],
+      "tip_xyz": [
+        -58.45,
+        -18.38,
+        10.57
+      ]
+    },
+    "20 | 122 · 飞丝 · 左 75": {
+      "source": "75",
+      "rings": 44,
+      "section": 8,
+      "seams": 59,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 14.824,
+      "uv_slot": 122,
+      "start_xyz": [
+        -2.0,
+        -30.92,
+        199.7
+      ],
+      "tip_xyz": [
+        54.47,
+        -18.38,
+        10.46
+      ]
+    },
+    "20 | 125 · 飞丝 · 右 78": {
+      "source": "78",
+      "rings": 45,
+      "section": 10,
+      "seams": 64,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 13.3,
+      "uv_slot": 125,
+      "start_xyz": [
+        -1.99,
+        -24.93,
+        200.43
+      ],
+      "tip_xyz": [
+        -100.38,
+        -16.91,
+        35.15
+      ]
+    },
+    "20 | 132 · 飞丝 · 右 85": {
+      "source": "85",
+      "rings": 27,
+      "section": 8,
+      "seams": 42,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 13.282,
+      "uv_slot": 132,
+      "start_xyz": [
+        -1.27,
+        26.01,
+        211.42
+      ],
+      "tip_xyz": [
+        -46.35,
+        97.99,
+        109.01
+      ]
+    },
+    "20 | 134 · 飞丝 · 右 87": {
+      "source": "87",
+      "rings": 41,
+      "section": 10,
+      "seams": 60,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 17.944,
+      "uv_slot": 134,
+      "start_xyz": [
+        -1.99,
+        -1.99,
+        210.76
+      ],
+      "tip_xyz": [
+        -113.04,
+        7.8,
+        56.24
+      ]
+    },
+    "20 | 137 · 飞丝 · 左 90": {
+      "source": "90",
+      "rings": 45,
+      "section": 10,
+      "seams": 64,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 20.638,
+      "uv_slot": 137,
+      "start_xyz": [
+        -2.0,
+        -11.95,
+        208.66
+      ],
+      "tip_xyz": [
+        86.46,
+        33.35,
+        51.31
+      ]
+    },
+    "20 | 139 · 飞丝 · 左 93": {
+      "source": "93",
+      "rings": 34,
+      "section": 6,
+      "seams": 45,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 12.644,
+      "uv_slot": 139,
+      "start_xyz": [
+        -1.0,
+        18.96,
+        210.78
+      ],
+      "tip_xyz": [
+        12.33,
+        77.45,
+        41.55
+      ]
+    },
+    "20 | 142 · 飞丝 · 右 96": {
+      "source": "96",
+      "rings": 43,
+      "section": 8,
+      "seams": 58,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 15.215,
+      "uv_slot": 142,
+      "start_xyz": [
+        -1.99,
+        -16.96,
+        208.78
+      ],
+      "tip_xyz": [
+        -60.35,
+        -6.24,
+        9.09
+      ]
+    },
+    "20 | 143 · 飞丝 · 右 97": {
+      "source": "97",
+      "rings": 46,
+      "section": 10,
+      "seams": 65,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 16.174,
+      "uv_slot": 143,
+      "start_xyz": [
+        -1.99,
+        10.98,
+        211.74
+      ],
+      "tip_xyz": [
+        -42.53,
+        66.04,
+        21.81
+      ]
+    },
+    "20 | 149 · 飞丝 · 左 103": {
+      "source": "103",
+      "rings": 40,
+      "section": 6,
+      "seams": 51,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 19.968,
+      "uv_slot": 149,
+      "start_xyz": [
+        -1.82,
+        -22.94,
+        203.79
+      ],
+      "tip_xyz": [
+        43.83,
+        -39.1,
+        -3.46
+      ]
+    },
+    "20 | 150 · 飞丝 · 左 104": {
+      "source": "104",
+      "rings": 37,
+      "section": 6,
+      "seams": 48,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 13.524,
+      "uv_slot": 150,
+      "start_xyz": [
+        -1.99,
+        -30.84,
+        199.56
+      ],
+      "tip_xyz": [
+        51.07,
+        -11.16,
+        21.93
+      ]
+    },
+    "20 | 152 · 飞丝 · 左 106": {
+      "source": "106",
+      "rings": 40,
+      "section": 10,
+      "seams": 59,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 12.232,
+      "uv_slot": 152,
+      "start_xyz": [
+        -4.97,
+        8.98,
+        212.82
+      ],
+      "tip_xyz": [
+        25.18,
+        81.95,
+        64.22
+      ]
+    },
+    "20 | 153 · 飞丝 · 右 107": {
+      "source": "107",
+      "rings": 35,
+      "section": 6,
+      "seams": 46,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 10.776,
+      "uv_slot": 153,
+      "start_xyz": [
+        -1.99,
+        -16.91,
+        208.56
+      ],
+      "tip_xyz": [
+        -60.23,
+        -7.08,
+        30.93
+      ]
+    },
+    "20 | 155 · 飞丝 · 左 111": {
+      "source": "111",
+      "rings": 41,
+      "section": 6,
+      "seams": 52,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 17.817,
+      "uv_slot": 155,
+      "start_xyz": [
+        -1.82,
+        -21.54,
+        203.79
+      ],
+      "tip_xyz": [
+        42.45,
+        -42.82,
+        -5.95
+      ]
+    },
+    "20 | 156 · 飞丝 · 右 112": {
+      "source": "112",
+      "rings": 32,
+      "section": 8,
+      "seams": 47,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 9.889,
+      "uv_slot": 156,
+      "start_xyz": [
+        -2.0,
+        28.0,
+        211.06
+      ],
+      "tip_xyz": [
+        -51.01,
+        109.57,
+        76.94
+      ]
+    },
+    "20 | 157 · 飞丝 · 右 114": {
+      "source": "114",
+      "rings": 40,
+      "section": 6,
+      "seams": 51,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 20.46,
+      "uv_slot": 157,
+      "start_xyz": [
+        -2.17,
+        -22.88,
+        203.57
+      ],
+      "tip_xyz": [
+        -55.66,
+        -30.41,
+        -3.52
+      ]
+    },
+    "20 | 159 · 飞丝 · 右 116": {
+      "source": "116",
+      "rings": 41,
+      "section": 6,
+      "seams": 52,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 18.096,
+      "uv_slot": 159,
+      "start_xyz": [
+        -2.17,
+        -21.54,
+        203.79
+      ],
+      "tip_xyz": [
+        -44.32,
+        -42.7,
+        -6.01
+      ]
+    },
+    "20 | 160 · 飞丝 · 左 117": {
+      "source": "117",
+      "rings": 43,
+      "section": 8,
+      "seams": 58,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 14.721,
+      "uv_slot": 160,
+      "start_xyz": [
+        -1.99,
+        -30.84,
+        199.55
+      ],
+      "tip_xyz": [
+        58.64,
+        -5.07,
+        9.29
+      ]
+    },
+    "20 | 161 · 飞丝 · 左 118": {
+      "source": "118",
+      "rings": 40,
+      "section": 6,
+      "seams": 51,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 14.815,
+      "uv_slot": 161,
+      "start_xyz": [
+        -1.81,
+        -22.88,
+        203.57
+      ],
+      "tip_xyz": [
+        50.84,
+        -29.31,
+        -2.75
+      ]
+    },
+    "20 | 163 · 飞丝 · 右 137": {
+      "source": "137",
+      "rings": 38,
+      "section": 8,
+      "seams": 53,
+      "self_intersections": 0,
+      "concave_rows": 0,
+      "max_longitudinal_dihedral_deg": 19.347,
+      "uv_slot": 163,
+      "start_xyz": [
+        -1.99,
+        -1.98,
+        210.55
+      ],
+      "tip_xyz": [
+        -106.08,
+        1.65,
+        47.94
+      ]
+    }
+  },
+  "head_silhouette": [
+    {
+      "az": 0,
+      "el": 0,
+      "iou": 0.9801146373640781,
+      "actual": 0.9756205518624276,
+      "avg": 0.5638988614082336,
+      "p95": 2.2238378524780273,
+      "max": 10.651346206665039
+    },
+    {
+      "az": 45,
+      "el": 0,
+      "iou": 0.9704770265062305,
+      "actual": 0.9720358833682786,
+      "avg": 0.9320892095565796,
+      "p95": 4.038427352905273,
+      "max": 8.602381706237793
+    },
+    {
+      "az": 90,
+      "el": 0,
+      "iou": 0.9831264567543788,
+      "actual": 0.9809690997227154,
+      "avg": 0.6100942492485046,
+      "p95": 2.34375,
+      "max": 13.69367790222168
+    },
+    {
+      "az": 135,
+      "el": 0,
+      "iou": 0.9825324645081527,
+      "actual": 0.9787168782482747,
+      "avg": 0.5895769000053406,
+      "p95": 2.2238378524780273,
+      "max": 9.256902694702148
+    },
+    {
+      "az": 180,
+      "el": 0,
+      "iou": 0.9801146373640781,
+      "actual": 0.9756205518624276,
+      "avg": 0.5638988614082336,
+      "p95": 2.2238378524780273,
+      "max": 10.651346206665039
+    },
+    {
+      "az": -135,
+      "el": 0,
+      "iou": 0.9704770265062305,
+      "actual": 0.9720358833682786,
+      "avg": 0.9320892095565796,
+      "p95": 4.038427352905273,
+      "max": 8.602381706237793
+    },
+    {
+      "az": -90,
+      "el": 0,
+      "iou": 0.9831264567543788,
+      "actual": 0.9809690997227154,
+      "avg": 0.6100942492485046,
+      "p95": 2.34375,
+      "max": 13.69367790222168
+    },
+    {
+      "az": -45,
+      "el": 0,
+      "iou": 0.9825324645081527,
+      "actual": 0.9787168782482747,
+      "avg": 0.5895769000053406,
+      "p95": 2.2238378524780273,
+      "max": 9.256902694702148
+    },
+    {
+      "az": 0,
+      "el": 90,
+      "iou": 0.9764950706114666,
+      "actual": 0.9695431099273157,
+      "avg": 0.6438198089599609,
+      "p95": 2.9846482276916504,
+      "max": 7.843387126922607
+    },
+    {
+      "az": 28,
+      "el": 40,
+      "iou": 0.9782579578465234,
+      "actual": 0.9734694057641058,
+      "avg": 0.5779489278793335,
+      "p95": 2.3410253524780273,
+      "max": 6.613827228546143
+    },
+    {
+      "az": 148,
+      "el": -17,
+      "iou": 0.9811654928407694,
+      "actual": 0.9794013531259039,
+      "avg": 0.6226693391799927,
+      "p95": 2.05078125,
+      "max": 15.806685447692871
+    },
+    {
+      "az": -39,
+      "el": -20,
+      "iou": 0.9717035304571613,
+      "actual": 0.9688170976043846,
+      "avg": 0.9238176345825195,
+      "p95": 3.7463669776916504,
+      "max": 16.803688049316406
+    }
+  ],
+  "measurement": "静态头发与头部，不含衣领和眼镜。正交 1024 像素，垂直 300 建模单位。iou 为外轮廓填实区域的交并比，actual 保留内部空隙。avg、p95 和 max 是两向轮廓距离，单位乘以 1.1884 转为毫米。自相交只在单根发束内部测量。"
+}

@@ -1,0 +1,117 @@
+{
+  "file": "夏拾言_头部检视.blend",
+  "default_frame": 3,
+  "switches": {
+    "3": {
+      "mode": "四边面和顶点",
+      "hair_objects": 163,
+      "vertices": 80140,
+      "quads": 79814,
+      "glasses": false,
+      "camera": "三分之四 · 头部"
+    },
+    "1": {
+      "mode": "材质与眼镜",
+      "hair_objects": 163,
+      "vertices": 80140,
+      "quads": 79814,
+      "glasses": true,
+      "camera": "三分之四 · 头部"
+    },
+    "2": {
+      "mode": "无镜灰模",
+      "hair_objects": 163,
+      "vertices": 80140,
+      "quads": 79814,
+      "glasses": false,
+      "camera": "三分之四 · 头部"
+    },
+    "4": {
+      "mode": "发束分色",
+      "hair_objects": 163,
+      "vertices": 80140,
+      "quads": 79814,
+      "glasses": false,
+      "camera": "三分之四 · 头部"
+    },
+    "5": {
+      "mode": "刘海与鬓角",
+      "hair_objects": 39,
+      "vertices": 11912,
+      "quads": 11834,
+      "glasses": false,
+      "camera": "05 · 刘海与鬓角"
+    },
+    "6": {
+      "mode": "顶层",
+      "hair_objects": 29,
+      "vertices": 19282,
+      "quads": 19224,
+      "glasses": false,
+      "camera": "06 · 顶层"
+    },
+    "7": {
+      "mode": "中层",
+      "hair_objects": 26,
+      "vertices": 14468,
+      "quads": 14416,
+      "glasses": false,
+      "camera": "07 · 中层"
+    },
+    "8": {
+      "mode": "后脑主束",
+      "hair_objects": 18,
+      "vertices": 10976,
+      "quads": 10940,
+      "glasses": false,
+      "camera": "08 · 后脑主束"
+    },
+    "9": {
+      "mode": "后颈",
+      "hair_objects": 19,
+      "vertices": 13396,
+      "quads": 13358,
+      "glasses": false,
+      "camera": "09 · 后颈"
+    },
+    "10": {
+      "mode": "飞丝",
+      "hair_objects": 32,
+      "vertices": 10106,
+      "quads": 10042,
+      "glasses": false,
+      "camera": "10 · 飞丝"
+    }
+  },
+  "packed": [
+    "Tripo19_Head.png",
+    "XSY_ClumpColor.png",
+    "XSY_ClumpFlow.png",
+    "XSY_EyeBase.png",
+    "XSY_EyeLight.png",
+    "XSY_FaceFX.png",
+    "XSY_HairMask.png",
+    "XSY_LightSDF.png",
+    "XSY_White.png"
+  ],
+  "max_world_drift_m": 5.587935447692871e-09,
+  "max_hair_uv_drift": 0,
+  "hair": 163,
+  "rechecked_sequence": [
+    3,
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    2,
+    9,
+    4,
+    1,
+    3
+  ]
+}

@@ -1,0 +1,194 @@
+[
+ {
+  "id": "J00",
+  "frame": 1,
+  "image": "对照/02_修复后默认材质预览.png",
+  "backend": "VULKAN"
+ },
+ {
+  "id": "J01",
+  "frame": 1,
+  "image": "对照/视口/初始画面/J01.png",
+  "backend": "VULKAN"
+ },
+ {
+  "id": "J01",
+  "frame": 34,
+  "image": "对照/视口/J01.png",
+  "backend": "VULKAN"
+ },
+ {
+  "id": "J02",
+  "frame": 1,
+  "image": "对照/视口/初始画面/J02.png",
+  "backend": "VULKAN"
+ },
+ {
+  "id": "J02",
+  "frame": 39,
+  "image": "对照/视口/J02.png",
+  "backend": "VULKAN"
+ },
+ {
+  "id": "J03",
+  "frame": 1,
+  "image": "对照/视口/初始画面/J03.png",
+  "backend": "VULKAN"
+ },
+ {
+  "id": "J03",
+  "frame": 52,
+  "image": "对照/视口/J03.png",
+  "backend": "VULKAN"
+ },
+ {
+  "id": "J04",
+  "frame": 1,
+  "image": "对照/视口/初始画面/J04.png",
+  "backend": "VULKAN"
+ },
+ {
+  "id": "J04",
+  "frame": 47,
+  "image": "对照/视口/J04.png",
+  "backend": "VULKAN"
+ },
+ {
+  "id": "J05",
+  "frame": 1,
+  "image": "对照/视口/初始画面/J05.png",
+  "backend": "VULKAN"
+ },
+ {
+  "id": "J05",
+  "frame": 63,
+  "image": "对照/视口/J05.png",
+  "backend": "VULKAN"
+ },
+ {
+  "id": "J06",
+  "frame": 1,
+  "image": "对照/视口/初始画面/J06.png",
+  "backend": "VULKAN"
+ },
+ {
+  "id": "J06",
+  "frame": 7,
+  "image": "对照/视口/J06.png",
+  "backend": "VULKAN"
+ },
+ {
+  "id": "I00",
+  "frame": 1,
+  "image": "对照/视口/I00.png",
+  "backend": "VULKAN"
+ },
+ {
+  "id": "I01",
+  "frame": 1,
+  "image": "对照/视口/初始画面/I01.png",
+  "backend": "VULKAN"
+ },
+ {
+  "id": "I01",
+  "frame": 9,
+  "image": "对照/视口/I01.png",
+  "backend": "VULKAN"
+ },
+ {
+  "id": "I02",
+  "frame": 1,
+  "image": "对照/视口/初始画面/I02.png",
+  "backend": "VULKAN"
+ },
+ {
+  "id": "I02",
+  "frame": 7,
+  "image": "对照/视口/I02.png",
+  "backend": "VULKAN"
+ },
+ {
+  "id": "I03",
+  "frame": 1,
+  "image": "对照/视口/初始画面/I03.png",
+  "backend": "VULKAN"
+ },
+ {
+  "id": "I03",
+  "frame": 57,
+  "image": "对照/视口/I03.png",
+  "backend": "VULKAN"
+ },
+ {
+  "id": "I04",
+  "frame": 1,
+  "image": "对照/视口/初始画面/I04.png",
+  "backend": "VULKAN"
+ },
+ {
+  "id": "I04",
+  "frame": 49,
+  "image": "对照/视口/I04.png",
+  "backend": "VULKAN"
+ },
+ {
+  "id": "I05",
+  "frame": 1,
+  "image": "对照/视口/初始画面/I05.png",
+  "backend": "VULKAN"
+ },
+ {
+  "id": "I05",
+  "frame": 139,
+  "image": "对照/视口/I05.png",
+  "backend": "VULKAN"
+ },
+ {
+  "id": "H00",
+  "frame": 1,
+  "image": "对照/视口/H00.png",
+  "backend": "VULKAN"
+ },
+ {
+  "id": "H01",
+  "frame": 1,
+  "image": "对照/视口/初始画面/H01.png",
+  "backend": "VULKAN"
+ },
+ {
+  "id": "H01",
+  "frame": 71,
+  "image": "对照/视口/H01.png",
+  "backend": "VULKAN"
+ },
+ {
+  "id": "H02",
+  "frame": 1,
+  "image": "对照/视口/初始画面/H02.png",
+  "backend": "VULKAN"
+ },
+ {
+  "id": "H02",
+  "frame": 61,
+  "image": "对照/视口/H02.png",
+  "backend": "VULKAN"
+ },
+ {
+  "id": "H03",
+  "frame": 1,
+  "image": "对照/视口/H03.png",
+  "backend": "VULKAN"
+ },
+ {
+  "id": "J00",
+  "frame": 1,
+  "image": "对照/03_OpenGL材质预览.png",
+  "backend": "OPENGL",
+  "mode": "MATERIAL",
+  "gpu": "NVIDIA GeForce RTX 5080/PCIe/SSE2",
+  "version": "5.3.1",
+  "pink": 0,
+  "olive": 31731,
+  "sha256": "f4554e2d7378579956c35c4428818c678b8a895f5cdeaa757d940f73e1452ff5"
+ }
+]

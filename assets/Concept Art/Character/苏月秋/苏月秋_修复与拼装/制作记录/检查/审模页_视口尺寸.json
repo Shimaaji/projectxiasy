@@ -1,0 +1,168 @@
+{
+ "sha256": "fda6f5694b14d090d2ed06bb6a460dce6c6da0f2ef5986dbb9a03bf939f452de",
+ "version": "159.0.4402.55",
+ "viewports": [
+  {
+   "width": 390,
+   "height": 844,
+   "group": "all",
+   "mode": "one",
+   "canvas": [
+    390,
+    564
+   ],
+   "overflow": [],
+   "check_overlay": {
+    "width": 390,
+    "height": 493,
+    "bad": []
+   }
+  },
+  {
+   "width": 390,
+   "height": 844,
+   "group": "head",
+   "mode": "high",
+   "canvas": [
+    390,
+    500
+   ],
+   "overflow": [],
+   "check_overlay": {
+    "width": 390,
+    "height": 429,
+    "bad": []
+   }
+  },
+  {
+   "width": 390,
+   "height": 844,
+   "group": "case",
+   "mode": "one",
+   "canvas": [
+    390,
+    531
+   ],
+   "overflow": [],
+   "check_overlay": {
+    "width": 390,
+    "height": 460,
+    "bad": []
+   }
+  },
+  {
+   "width": 360,
+   "height": 740,
+   "group": "bag",
+   "mode": "one",
+   "canvas": [
+    360,
+    460
+   ],
+   "overflow": [],
+   "check_overlay": {
+    "width": 360,
+    "height": 389,
+    "bad": []
+   }
+  },
+  {
+   "width": 768,
+   "height": 1024,
+   "group": "head",
+   "mode": "one",
+   "canvas": [
+    768,
+    769
+   ],
+   "overflow": [],
+   "check_overlay": {
+    "width": 768,
+    "height": 728,
+    "bad": []
+   }
+  },
+  {
+   "width": 1280,
+   "height": 720,
+   "group": "case",
+   "mode": "paper",
+   "canvas": [
+    1006,
+    424
+   ],
+   "overflow": [],
+   "check_overlay": {
+    "width": 1005,
+    "height": 379,
+    "bad": []
+   }
+  },
+  {
+   "width": 950,
+   "height": 637,
+   "group": "head",
+   "mode": "high",
+   "canvas": [
+    700,
+    390
+   ],
+   "overflow": [],
+   "check_overlay": {
+    "width": 700,
+    "height": 349,
+    "bad": []
+   }
+  },
+  {
+   "width": 1024,
+   "height": 600,
+   "group": "all",
+   "mode": "one",
+   "canvas": [
+    774,
+    426
+   ],
+   "overflow": [],
+   "check_overlay": {
+    "width": 774,
+    "height": 385,
+    "bad": []
+   }
+  },
+  {
+   "width": 320,
+   "height": 600,
+   "group": "all",
+   "mode": "one",
+   "canvas": [
+    320,
+    328
+   ],
+   "overflow": [],
+   "check_overlay": {
+    "width": 320,
+    "height": 257,
+    "bad": []
+   }
+  },
+  {
+   "width": 844,
+   "height": 390,
+   "group": "head",
+   "mode": "high",
+   "canvas": [
+    844,
+    199
+   ],
+   "overflow": [],
+   "check_overlay": {
+    "width": 844,
+    "height": 158,
+    "bad": []
+   }
+  }
+ ],
+ "console_errors": [],
+ "external": []
+}

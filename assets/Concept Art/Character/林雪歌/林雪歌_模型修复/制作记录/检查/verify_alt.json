@@ -1,0 +1,104 @@
+{
+ "blend": "D:\\Gemini WorkSpace\\project\\New GAME\\assets\\Concept Art\\Character\\林雪歌\\林雪歌_模型修复\\对照版本\\林雪歌_原马尾精修对照.blend",
+ "version": "5.3.1",
+ "objects": 80,
+ "controllers": 1,
+ "materials": 11,
+ "images": {
+  "01_脸与颈_BaseColor.png": [
+   [
+    2048,
+    2048
+   ],
+   true,
+   "//..\\贴图\\01_脸与颈_BaseColor.png"
+  ],
+  "02_眼睛与眉睫_BaseColor.png": [
+   [
+    2048,
+    2048
+   ],
+   true,
+   "//..\\贴图\\02_眼睛与眉睫_BaseColor.png"
+  ],
+  "03_发型与雪花_BaseColor.png": [
+   [
+    4096,
+    4096
+   ],
+   true,
+   "//..\\贴图\\03_发型与雪花_BaseColor.png"
+  ],
+  "04B_原马尾对照_BaseColor.png": [
+   [
+    2048,
+    2048
+   ],
+   true,
+   "//..\\贴图\\04B_原马尾对照_BaseColor.png"
+  ],
+  "05_校服_BaseColor.png": [
+   [
+    4096,
+    4096
+   ],
+   true,
+   "//..\\贴图\\05_校服_BaseColor.png"
+  ],
+  "06_手腿与鞋袜_BaseColor.png": [
+   [
+    2048,
+    2048
+   ],
+   true,
+   "//..\\贴图\\06_手腿与鞋袜_BaseColor.png"
+  ],
+  "07_面部方向阴影_SDF.png": [
+   [
+    1024,
+    1024
+   ],
+   true,
+   "//..\\贴图\\07_面部方向阴影_SDF.png"
+  ]
+ },
+ "vertices": 87721,
+ "quads": 86452,
+ "triangles": 172904,
+ "max_offset": 0,
+ "diagonal_change": 0,
+ "curve_tests": [
+  {
+   "name": "引导 | 扎口 · 结心",
+   "points": [
+    18,
+    18,
+    18,
+    18
+   ],
+   "probes": [
+    {
+     "rail": 0,
+     "moved": 7,
+     "max_mm": 1.499999
+    },
+    {
+     "rail": 1,
+     "moved": 7,
+     "max_mm": 1.500003
+    },
+    {
+     "rail": 2,
+     "moved": 7,
+     "max_mm": 1.500003
+    },
+    {
+     "rail": 3,
+     "moved": 7,
+     "max_mm": 1.500003
+    }
+   ],
+   "restored": 0.0
+  }
+ ]
+}

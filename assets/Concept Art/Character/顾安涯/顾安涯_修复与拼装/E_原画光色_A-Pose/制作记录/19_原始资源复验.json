@@ -1,0 +1,34 @@
+{
+ "sourceFiles": 426,
+ "originalModel": "f049170c8d3c9a046e1f406182b2fe1d89475fe0f31ba7c2516e1498845f1d5e",
+ "zipSHA": {
+  "顾安涯头部高模.zip": "43920639f5a1131c4871eed14d966f78fd102422d4292dfee1e02f379b97ee7f",
+  "顾安涯头部（四边面）.zip": "8dd54a298480750017a83eadfbd25c531b0b76d625367dd00e12f27932de089b",
+  "顾安涯身体高模.zip": "c6f03fda85fb0792db1c10d64dad5c7942d4599db8e8af6dc74193fce98b530f",
+  "顾安涯身体（四边面）（戒指部分请对照原设定图参考图生成存在部分错误）.zip": "9c30cfbf58ada0c0872b680ff63c6210901938b896fe12e5c33d997b49a47421"
+ },
+ "originalArtwork": 17,
+ "olderWork": {
+  "C_设定还原_A-Pose": {
+   "manifest": "c8ad5a0406a7e6a394a2bcb0b1af82e5bc064bceb341d97b90b2d104d4d05365",
+   "n": 625
+  },
+  "D_领肩与发束_A-Pose": {
+   "manifest": "7c94324dbcc46ef82bb4060b12aea28ea767816ede0070dc74c8221f42bdfee6",
+   "n": 895
+  }
+ },
+ "versions": {
+  "B": "be989c8654f265b944e7212ea4f335f14ecd9071be4f471e0935ae825524cf1b",
+  "C": "967b6c62859593a2abc485f464510cd0afdb7d2c26897cfdbdccbe867e289ab1",
+  "D": "856e01e650b177d94c80c5ef1816e1b005c84e053880905a31f89aeb2cee84bd",
+  "E": "29c86d5bda8916e66e32743d5d3dcb0a0b51d90d50d2d0649d168ec8ad1e5b00"
+ },
+ "imageFiles": {
+  ".png": 151,
+  ".webp": 648
+ },
+ "tiles": 13,
+ "viewer": "38c34792675c6eedd08c1afea72891b583a11de954d8cb10c7dfc142e3d417a1",
+ "status": "PASS"
+}

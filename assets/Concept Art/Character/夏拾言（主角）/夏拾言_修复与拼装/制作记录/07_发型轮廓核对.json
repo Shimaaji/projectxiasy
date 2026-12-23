@@ -1,0 +1,1281 @@
+{
+  "source": "直接读取原发型试拼及 A-Pose 的 Blender 网格世界坐标和 loop_triangles。raw 仅原发，previous 含短补束，with_head 含 19 号，不含眼镜、衣领。两次比较的目标均为本次连续发束。",
+  "projection": "相同世界坐标，正交投影，1536 像素正方形，水平 12 个方向、斜向 19 个方向和正上方。水平反向投影与正向互为镜像，未重复计入。",
+  "width_mm": 356.5217391304347,
+  "pixels": 1536,
+  "pixel_mm": 0.23211050724637675,
+  "views": 32,
+  "method": "outer_iou 为以最外侧闭合轮廓填充的投影交集面积除以并集面积，including_gaps_iou 保留全部发缝。边界距离在每个视角分别用双向最近像素估算，avg 为平均，p95 为 95 分位，max 为最大。投影不能衡量内层三维距离或逐束曲率。",
+  "summary": {
+    "raw_hair": {
+      "outer_iou": {
+        "min": 0.9059546573979939,
+        "mean": 0.9460062879990059,
+        "max": 0.979743536302634
+      },
+      "including_gaps_iou": {
+        "min": 0.8991911523172942,
+        "mean": 0.9388768150797207,
+        "max": 0.9687630584671101
+      },
+      "avg_edge_mm": {
+        "min": 0.6796900880509528,
+        "mean": 2.491604156360246,
+        "max": 7.5312249142190675
+      },
+      "p95_edge_mm": {
+        "min": 3.017436594202898,
+        "mean": 13.958669722728107,
+        "max": 57.06858427628226
+      },
+      "max_edge_mm": {
+        "min": 7.371039197064827,
+        "mean": 31.554019431705054,
+        "max": 83.47090060469031
+      }
+    },
+    "previous_hair": {
+      "outer_iou": {
+        "min": 0.9500410039334313,
+        "mean": 0.9688008827529577,
+        "max": 0.9800098026456067
+      },
+      "including_gaps_iou": {
+        "min": 0.9489142693755659,
+        "mean": 0.9633894598124211,
+        "max": 0.9738277625711012
+      },
+      "avg_edge_mm": {
+        "min": 0.6696855641793513,
+        "mean": 1.0668568760156631,
+        "max": 1.5569391699804773
+      },
+      "p95_edge_mm": {
+        "min": 2.781727977420972,
+        "mean": 4.703219877852909,
+        "max": 8.355978260869565
+      },
+      "max_edge_mm": {
+        "min": 7.371039197064827,
+        "mean": 15.806210275577458,
+        "max": 26.271325760993403
+      }
+    },
+    "raw_with_head": {
+      "outer_iou": {
+        "min": 0.9263839126493313,
+        "mean": 0.9664227332922041,
+        "max": 0.9835244905952217
+      },
+      "including_gaps_iou": {
+        "min": 0.9304780723835909,
+        "mean": 0.9630328053944526,
+        "max": 0.9795676688904916
+      },
+      "avg_edge_mm": {
+        "min": 0.5707027013751044,
+        "mean": 1.5809127242722805,
+        "max": 3.2833136268284004
+      },
+      "p95_edge_mm": {
+        "min": 2.3646488846212192,
+        "mean": 8.305022945870522,
+        "max": 16.605599361917246
+      },
+      "max_edge_mm": {
+        "min": 5.053532517474629,
+        "mean": 21.168996857992113,
+        "max": 38.01934521440146
+      }
+    },
+    "previous_with_head": {
+      "outer_iou": {
+        "min": 0.9704341901423194,
+        "mean": 0.979799176652763,
+        "max": 0.9888562472464706
+      },
+      "including_gaps_iou": {
+        "min": 0.9679556698532018,
+        "mean": 0.9759472571075244,
+        "max": 0.9859447519881359
+      },
+      "avg_edge_mm": {
+        "min": 0.47041839620341414,
+        "mean": 0.7791869260262752,
+        "max": 1.1674497628557508
+      },
+      "p95_edge_mm": {
+        "min": 1.6697564366934952,
+        "mean": 3.241438715462235,
+        "max": 5.802762681159419
+      },
+      "max_edge_mm": {
+        "min": 5.053532517474629,
+        "mean": 12.163356530925501,
+        "max": 17.991624362226844
+      }
+    }
+  },
+  "per_view": {
+    "raw_hair": [
+      {
+        "azimuth_deg": 0,
+        "elevation_deg": 0,
+        "outer_iou": 0.9059546573979939,
+        "including_gaps_iou": 0.8991911523172942,
+        "avg_edge_mm": 7.5312249142190675,
+        "p95_edge_mm": 57.06858427628226,
+        "max_edge_mm": 83.47090060469031
+      },
+      {
+        "azimuth_deg": 15,
+        "elevation_deg": 0,
+        "outer_iou": 0.9228644767196283,
+        "including_gaps_iou": 0.9174515581232656,
+        "avg_edge_mm": 4.708698811738387,
+        "p95_edge_mm": 28.52642214125481,
+        "max_edge_mm": 81.35059832144472
+      },
+      {
+        "azimuth_deg": 30,
+        "elevation_deg": 0,
+        "outer_iou": 0.9494650112454761,
+        "including_gaps_iou": 0.9275522146418086,
+        "avg_edge_mm": 2.3172842592432876,
+        "p95_edge_mm": 13.444417455922,
+        "max_edge_mm": 38.481043387150415
+      },
+      {
+        "azimuth_deg": 45,
+        "elevation_deg": 0,
+        "outer_iou": 0.9575810052962456,
+        "including_gaps_iou": 0.9539248506394115,
+        "avg_edge_mm": 1.5043159325917559,
+        "p95_edge_mm": 7.659646739130434,
+        "max_edge_mm": 21.12206749294115
+      },
+      {
+        "azimuth_deg": 60,
+        "elevation_deg": 0,
+        "outer_iou": 0.9495189037985015,
+        "including_gaps_iou": 0.9470835050573765,
+        "avg_edge_mm": 2.6729128602622207,
+        "p95_edge_mm": 13.767933942269586,
+        "max_edge_mm": 33.320270261902735
+      },
+      {
+        "azimuth_deg": 75,
+        "elevation_deg": 0,
+        "outer_iou": 0.9394950617158117,
+        "including_gaps_iou": 0.9341087459191287,
+        "avg_edge_mm": 2.532589421756025,
+        "p95_edge_mm": 12.980196441429246,
+        "max_edge_mm": 20.62904800193897
+      },
+      {
+        "azimuth_deg": 90,
+        "elevation_deg": 0,
+        "outer_iou": 0.9357886640075471,
+        "including_gaps_iou": 0.9313934779303704,
+        "avg_edge_mm": 2.5506088699119673,
+        "p95_edge_mm": 14.332049742988916,
+        "max_edge_mm": 34.21990928097047
+      },
+      {
+        "azimuth_deg": 105,
+        "elevation_deg": 0,
+        "outer_iou": 0.9401231654259211,
+        "including_gaps_iou": 0.9336100964473448,
+        "avg_edge_mm": 2.640419372613879,
+        "p95_edge_mm": 14.044414050337194,
+        "max_edge_mm": 29.240903163301766
+      },
+      {
+        "azimuth_deg": 120,
+        "elevation_deg": 0,
+        "outer_iou": 0.9531947374454839,
+        "including_gaps_iou": 0.9491570308038,
+        "avg_edge_mm": 1.886391871217368,
+        "p95_edge_mm": 9.141195186670274,
+        "max_edge_mm": 22.14191663437995
+      },
+      {
+        "azimuth_deg": 135,
+        "elevation_deg": 0,
+        "outer_iou": 0.9645781004462274,
+        "including_gaps_iou": 0.9545604015483499,
+        "avg_edge_mm": 1.3463759525962495,
+        "p95_edge_mm": 6.583302829576574,
+        "max_edge_mm": 22.855148702427957
+      },
+      {
+        "azimuth_deg": 150,
+        "elevation_deg": 0,
+        "outer_iou": 0.9603429755637509,
+        "including_gaps_iou": 0.9369362848966493,
+        "avg_edge_mm": 1.6610263672427852,
+        "p95_edge_mm": 8.538787952367809,
+        "max_edge_mm": 27.248334193575207
+      },
+      {
+        "azimuth_deg": 165,
+        "elevation_deg": 0,
+        "outer_iou": 0.9364938639422885,
+        "including_gaps_iou": 0.9348804627452365,
+        "avg_edge_mm": 5.616161926932956,
+        "p95_edge_mm": 35.18572246164515,
+        "max_edge_mm": 78.80709330240884
+      },
+      {
+        "azimuth_deg": 0,
+        "elevation_deg": -22,
+        "outer_iou": 0.9411289212672839,
+        "including_gaps_iou": 0.9309976911774994,
+        "avg_edge_mm": 3.0368985162265054,
+        "p95_edge_mm": 16.51831538435341,
+        "max_edge_mm": 26.970522396806352
+      },
+      {
+        "azimuth_deg": 45,
+        "elevation_deg": -22,
+        "outer_iou": 0.9252100500888674,
+        "including_gaps_iou": 0.9300336930305144,
+        "avg_edge_mm": 3.3106565959211705,
+        "p95_edge_mm": 16.100697807643723,
+        "max_edge_mm": 34.44375991821288
+      },
+      {
+        "azimuth_deg": 90,
+        "elevation_deg": -22,
+        "outer_iou": 0.9390663038808535,
+        "including_gaps_iou": 0.9361121643898948,
+        "avg_edge_mm": 2.9224220220593438,
+        "p95_edge_mm": 15.810901945915772,
+        "max_edge_mm": 38.01934521440146
+      },
+      {
+        "azimuth_deg": 135,
+        "elevation_deg": -22,
+        "outer_iou": 0.953352482329419,
+        "including_gaps_iou": 0.9443443124820067,
+        "avg_edge_mm": 1.273722842119742,
+        "p95_edge_mm": 6.030842988387397,
+        "max_edge_mm": 18.610943476359047
+      },
+      {
+        "azimuth_deg": 180,
+        "elevation_deg": -22,
+        "outer_iou": 0.9160674206324199,
+        "including_gaps_iou": 0.9093265715250571,
+        "avg_edge_mm": 3.4195314974024673,
+        "p95_edge_mm": 20.823193481003027,
+        "max_edge_mm": 46.92842422706492
+      },
+      {
+        "azimuth_deg": 225,
+        "elevation_deg": -22,
+        "outer_iou": 0.9547532437019723,
+        "including_gaps_iou": 0.9488583199639588,
+        "avg_edge_mm": 1.3266646931136863,
+        "p95_edge_mm": 5.749144360639046,
+        "max_edge_mm": 20.49913638571034
+      },
+      {
+        "azimuth_deg": 270,
+        "elevation_deg": -22,
+        "outer_iou": 0.9503201265219973,
+        "including_gaps_iou": 0.944828077380758,
+        "avg_edge_mm": 2.229467039522917,
+        "p95_edge_mm": 11.962364666703817,
+        "max_edge_mm": 33.79529665518498
+      },
+      {
+        "azimuth_deg": 315,
+        "elevation_deg": -22,
+        "outer_iou": 0.943261364614702,
+        "including_gaps_iou": 0.9334575079337296,
+        "avg_edge_mm": 2.485689895740453,
+        "p95_edge_mm": 14.47505950927734,
+        "max_edge_mm": 22.731717593428012
+      },
+      {
+        "azimuth_deg": 0,
+        "elevation_deg": 27,
+        "outer_iou": 0.9362382291257176,
+        "including_gaps_iou": 0.9305520829254039,
+        "avg_edge_mm": 1.9223685748335242,
+        "p95_edge_mm": 9.599587371383887,
+        "max_edge_mm": 24.17799725739852
+      },
+      {
+        "azimuth_deg": 45,
+        "elevation_deg": 27,
+        "outer_iou": 0.9582024164084137,
+        "including_gaps_iou": 0.9505063235050137,
+        "avg_edge_mm": 1.1942201766414917,
+        "p95_edge_mm": 4.916424682174903,
+        "max_edge_mm": 14.802894067073211
+      },
+      {
+        "azimuth_deg": 90,
+        "elevation_deg": 27,
+        "outer_iou": 0.952317246664957,
+        "including_gaps_iou": 0.9457226197125658,
+        "avg_edge_mm": 2.16046558946803,
+        "p95_edge_mm": 11.605525362318838,
+        "max_edge_mm": 28.050826805225313
+      },
+      {
+        "azimuth_deg": 135,
+        "elevation_deg": 27,
+        "outer_iou": 0.9464276290494033,
+        "including_gaps_iou": 0.9341293454951396,
+        "avg_edge_mm": 2.5478451908498565,
+        "p95_edge_mm": 14.2778573796369,
+        "max_edge_mm": 21.19187064792799
+      },
+      {
+        "azimuth_deg": 180,
+        "elevation_deg": 27,
+        "outer_iou": 0.9378781365834171,
+        "including_gaps_iou": 0.9307519204540943,
+        "avg_edge_mm": 3.1105817020803253,
+        "p95_edge_mm": 16.558655918508332,
+        "max_edge_mm": 27.767976125081375
+      },
+      {
+        "azimuth_deg": 225,
+        "elevation_deg": 27,
+        "outer_iou": 0.9313693332872975,
+        "including_gaps_iou": 0.9276376800909525,
+        "avg_edge_mm": 3.64750611954841,
+        "p95_edge_mm": 18.320338401241578,
+        "max_edge_mm": 44.662744605022915
+      },
+      {
+        "azimuth_deg": 270,
+        "elevation_deg": 27,
+        "outer_iou": 0.9463261700283444,
+        "including_gaps_iou": 0.9416422501159237,
+        "avg_edge_mm": 2.2717529725337373,
+        "p95_edge_mm": 12.529973458552705,
+        "max_edge_mm": 33.350127289260634
+      },
+      {
+        "azimuth_deg": 315,
+        "elevation_deg": 27,
+        "outer_iou": 0.9511586293915056,
+        "including_gaps_iou": 0.947310093359349,
+        "avg_edge_mm": 1.6644352069799448,
+        "p95_edge_mm": 7.92990247754083,
+        "max_edge_mm": 25.848472097645633
+      },
+      {
+        "azimuth_deg": 0,
+        "elevation_deg": 90,
+        "outer_iou": 0.979743536302634,
+        "including_gaps_iou": 0.9687630584671101,
+        "avg_edge_mm": 0.6796900880509528,
+        "p95_edge_mm": 3.017436594202898,
+        "max_edge_mm": 8.028863381648408
+      },
+      {
+        "azimuth_deg": 90,
+        "elevation_deg": 60,
+        "outer_iou": 0.9763312826484372,
+        "including_gaps_iou": 0.967599276291054,
+        "avg_edge_mm": 0.7840087724768596,
+        "p95_edge_mm": 3.384495617686838,
+        "max_edge_mm": 11.228389988774836
+      },
+      {
+        "azimuth_deg": 42,
+        "elevation_deg": 45,
+        "outer_iou": 0.9685902677317232,
+        "including_gaps_iou": 0.9607072899571178,
+        "avg_edge_mm": 0.819825390110845,
+        "p95_edge_mm": 3.2600731089495225,
+        "max_edge_mm": 7.371039197064827
+      },
+      {
+        "azimuth_deg": -36,
+        "elevation_deg": 18,
+        "outer_iou": 0.9490578027039455,
+        "including_gaps_iou": 0.9409280232238798,
+        "avg_edge_mm": 1.9555695575216536,
+        "p95_edge_mm": 12.533967391304346,
+        "max_edge_mm": 28.36104113813759
+      }
+    ],
+    "previous_hair": [
+      {
+        "azimuth_deg": 0,
+        "elevation_deg": 0,
+        "outer_iou": 0.9724789280547488,
+        "including_gaps_iou": 0.9674170974899383,
+        "avg_edge_mm": 1.0812685368717578,
+        "p95_edge_mm": 4.45238387066385,
+        "max_edge_mm": 26.271325760993403
+      },
+      {
+        "azimuth_deg": 15,
+        "elevation_deg": 0,
+        "outer_iou": 0.9752225800340973,
+        "including_gaps_iou": 0.967795258854726,
+        "avg_edge_mm": 0.9409805864527604,
+        "p95_edge_mm": 4.549365092014921,
+        "max_edge_mm": 15.392706359642137
+      },
+      {
+        "azimuth_deg": 30,
+        "elevation_deg": 0,
+        "outer_iou": 0.9708025080766951,
+        "including_gaps_iou": 0.9633609270251798,
+        "avg_edge_mm": 0.9512394770332003,
+        "p95_edge_mm": 4.404342492421468,
+        "max_edge_mm": 13.593038448389024
+      },
+      {
+        "azimuth_deg": 45,
+        "elevation_deg": 0,
+        "outer_iou": 0.9637609239822581,
+        "including_gaps_iou": 0.9641130581116966,
+        "avg_edge_mm": 1.1991219244141507,
+        "p95_edge_mm": 5.384244089541227,
+        "max_edge_mm": 11.233431138854094
+      },
+      {
+        "azimuth_deg": 60,
+        "elevation_deg": 0,
+        "outer_iou": 0.9683757317795366,
+        "including_gaps_iou": 0.9640296726054034,
+        "avg_edge_mm": 1.5569391699804773,
+        "p95_edge_mm": 8.355978260869565,
+        "max_edge_mm": 25.981269228285633
+      },
+      {
+        "azimuth_deg": 75,
+        "elevation_deg": 0,
+        "outer_iou": 0.9650903681484665,
+        "including_gaps_iou": 0.9622788995931998,
+        "avg_edge_mm": 1.3006024118782815,
+        "p95_edge_mm": 6.444035958552705,
+        "max_edge_mm": 19.09927882318911
+      },
+      {
+        "azimuth_deg": 90,
+        "elevation_deg": 0,
+        "outer_iou": 0.960236477070065,
+        "including_gaps_iou": 0.9559841302968402,
+        "avg_edge_mm": 1.3854229070138238,
+        "p95_edge_mm": 6.174138359401536,
+        "max_edge_mm": 20.833448050678637
+      },
+      {
+        "azimuth_deg": 105,
+        "elevation_deg": 0,
+        "outer_iou": 0.9653342716537998,
+        "including_gaps_iou": 0.9609483135015231,
+        "avg_edge_mm": 1.202030247536258,
+        "p95_edge_mm": 4.2657958666483555,
+        "max_edge_mm": 23.61877413763516
+      },
+      {
+        "azimuth_deg": 120,
+        "elevation_deg": 0,
+        "outer_iou": 0.9722674189482885,
+        "including_gaps_iou": 0.9661569199879767,
+        "avg_edge_mm": 1.0678206768588743,
+        "p95_edge_mm": 3.942280230314834,
+        "max_edge_mm": 16.507557606351543
+      },
+      {
+        "azimuth_deg": 135,
+        "elevation_deg": 0,
+        "outer_iou": 0.975943058163975,
+        "including_gaps_iou": 0.9682442605811207,
+        "avg_edge_mm": 0.7938313225041265,
+        "p95_edge_mm": 3.014342259669649,
+        "max_edge_mm": 11.233431138854094
+      },
+      {
+        "azimuth_deg": 150,
+        "elevation_deg": 0,
+        "outer_iou": 0.9768518431006357,
+        "including_gaps_iou": 0.971218169331001,
+        "avg_edge_mm": 0.7750708745873491,
+        "p95_edge_mm": 3.154543862826582,
+        "max_edge_mm": 12.241760889689125
+      },
+      {
+        "azimuth_deg": 165,
+        "elevation_deg": 0,
+        "outer_iou": 0.9800098026456067,
+        "including_gaps_iou": 0.9738277625711012,
+        "avg_edge_mm": 0.6696855641793513,
+        "p95_edge_mm": 2.781727977420972,
+        "max_edge_mm": 11.463381477024242
+      },
+      {
+        "azimuth_deg": 0,
+        "elevation_deg": -22,
+        "outer_iou": 0.9745069884685054,
+        "including_gaps_iou": 0.9719320102582036,
+        "avg_edge_mm": 1.1674497628557508,
+        "p95_edge_mm": 5.802762681159419,
+        "max_edge_mm": 15.206298275270322
+      },
+      {
+        "azimuth_deg": 45,
+        "elevation_deg": -22,
+        "outer_iou": 0.9708071895518853,
+        "including_gaps_iou": 0.9669022452210194,
+        "avg_edge_mm": 1.02904678945956,
+        "p95_edge_mm": 4.311498289522916,
+        "max_edge_mm": 13.230298913043475
+      },
+      {
+        "azimuth_deg": 90,
+        "elevation_deg": -22,
+        "outer_iou": 0.9686388518534929,
+        "including_gaps_iou": 0.9626880475442489,
+        "avg_edge_mm": 1.2354648424231485,
+        "p95_edge_mm": 5.453103728916333,
+        "max_edge_mm": 19.901406495467473
+      },
+      {
+        "azimuth_deg": 135,
+        "elevation_deg": -22,
+        "outer_iou": 0.9590280487363386,
+        "including_gaps_iou": 0.9537148533317116,
+        "avg_edge_mm": 1.1235000689824421,
+        "p95_edge_mm": 4.778597168300462,
+        "max_edge_mm": 15.457846904146496
+      },
+      {
+        "azimuth_deg": 180,
+        "elevation_deg": -22,
+        "outer_iou": 0.9557755989994859,
+        "including_gaps_iou": 0.9533690019360748,
+        "avg_edge_mm": 1.1471884734388709,
+        "p95_edge_mm": 5.239220923271731,
+        "max_edge_mm": 16.292723918306653
+      },
+      {
+        "azimuth_deg": 225,
+        "elevation_deg": -22,
+        "outer_iou": 0.9579739700613219,
+        "including_gaps_iou": 0.9521322145074692,
+        "avg_edge_mm": 1.1361826329991436,
+        "p95_edge_mm": 4.821422010228253,
+        "max_edge_mm": 11.929040715314338
+      },
+      {
+        "azimuth_deg": 270,
+        "elevation_deg": -22,
+        "outer_iou": 0.973229681895851,
+        "including_gaps_iou": 0.9655559656349114,
+        "avg_edge_mm": 1.0314494958822278,
+        "p95_edge_mm": 4.5099252894304795,
+        "max_edge_mm": 17.152428143266317
+      },
+      {
+        "azimuth_deg": 315,
+        "elevation_deg": -22,
+        "outer_iou": 0.9712565543071161,
+        "including_gaps_iou": 0.9678401782931827,
+        "avg_edge_mm": 1.0866596802421238,
+        "p95_edge_mm": 4.940714684085569,
+        "max_edge_mm": 17.991624362226844
+      },
+      {
+        "azimuth_deg": 0,
+        "elevation_deg": 27,
+        "outer_iou": 0.9500410039334313,
+        "including_gaps_iou": 0.9489142693755659,
+        "avg_edge_mm": 1.2541219427965686,
+        "p95_edge_mm": 5.609158377716506,
+        "max_edge_mm": 17.08262158822322
+      },
+      {
+        "azimuth_deg": 45,
+        "elevation_deg": 27,
+        "outer_iou": 0.9606157099500168,
+        "including_gaps_iou": 0.9524579493538433,
+        "avg_edge_mm": 1.0611021656920943,
+        "p95_edge_mm": 4.404342492421468,
+        "max_edge_mm": 13.972332857657168
+      },
+      {
+        "azimuth_deg": 90,
+        "elevation_deg": 27,
+        "outer_iou": 0.9733145507203514,
+        "including_gaps_iou": 0.9640510391573216,
+        "avg_edge_mm": 0.9919902138088058,
+        "p95_edge_mm": 4.0336853594019795,
+        "max_edge_mm": 14.337952240653658
+      },
+      {
+        "azimuth_deg": 135,
+        "elevation_deg": 27,
+        "outer_iou": 0.9726961056024307,
+        "including_gaps_iou": 0.9691308063472083,
+        "avg_edge_mm": 1.0891427838284033,
+        "p95_edge_mm": 4.869282902150914,
+        "max_edge_mm": 14.158025796862614
+      },
+      {
+        "azimuth_deg": 180,
+        "elevation_deg": 27,
+        "outer_iou": 0.9745352440850281,
+        "including_gaps_iou": 0.9712035839434514,
+        "avg_edge_mm": 1.0302594761917554,
+        "p95_edge_mm": 4.821422010228253,
+        "max_edge_mm": 11.218316755433012
+      },
+      {
+        "azimuth_deg": 225,
+        "elevation_deg": 27,
+        "outer_iou": 0.9767931964719613,
+        "including_gaps_iou": 0.9666422662631264,
+        "avg_edge_mm": 0.9031723858653634,
+        "p95_edge_mm": 4.07938778227654,
+        "max_edge_mm": 12.898146283799322
+      },
+      {
+        "azimuth_deg": 270,
+        "elevation_deg": 27,
+        "outer_iou": 0.971260175707262,
+        "including_gaps_iou": 0.9645952683877735,
+        "avg_edge_mm": 0.9703917105992633,
+        "p95_edge_mm": 4.221712720566901,
+        "max_edge_mm": 17.126876720483747
+      },
+      {
+        "azimuth_deg": 315,
+        "elevation_deg": 27,
+        "outer_iou": 0.9538323980258294,
+        "including_gaps_iou": 0.9516344273896786,
+        "avg_edge_mm": 1.4659410559612769,
+        "p95_edge_mm": 6.724007924397785,
+        "max_edge_mm": 25.848472097645633
+      },
+      {
+        "azimuth_deg": 0,
+        "elevation_deg": 90,
+        "outer_iou": 0.979743536302634,
+        "including_gaps_iou": 0.9692636330396629,
+        "avg_edge_mm": 0.6796900880509528,
+        "p95_edge_mm": 3.017436594202898,
+        "max_edge_mm": 8.028863381648408
+      },
+      {
+        "azimuth_deg": 90,
+        "elevation_deg": 60,
+        "outer_iou": 0.9745103572610461,
+        "including_gaps_iou": 0.9671719626902876,
+        "avg_edge_mm": 0.8478344868922577,
+        "p95_edge_mm": 3.8606817134912457,
+        "max_edge_mm": 11.228389988774836
+      },
+      {
+        "azimuth_deg": 42,
+        "elevation_deg": 45,
+        "outer_iou": 0.9685902677317232,
+        "including_gaps_iou": 0.9610545820318704,
+        "avg_edge_mm": 0.819825390110845,
+        "p95_edge_mm": 3.2600731089495225,
+        "max_edge_mm": 7.371039197064827
+      },
+      {
+        "azimuth_deg": -36,
+        "elevation_deg": 18,
+        "outer_iou": 0.9681049067707646,
+        "including_gaps_iou": 0.962833939341157,
+        "avg_edge_mm": 1.1449928871099497,
+        "p95_edge_mm": 4.821422010228253,
+        "max_edge_mm": 17.89662112360415
+      }
+    ],
+    "raw_with_head": [
+      {
+        "azimuth_deg": 0,
+        "elevation_deg": 0,
+        "outer_iou": 0.9804105464829851,
+        "including_gaps_iou": 0.9763524112687944,
+        "avg_edge_mm": 0.5877277393271956,
+        "p95_edge_mm": 2.3646488846212192,
+        "max_edge_mm": 9.96851727582406
+      },
+      {
+        "azimuth_deg": 15,
+        "elevation_deg": 0,
+        "outer_iou": 0.9772513692799879,
+        "including_gaps_iou": 0.9735453064850459,
+        "avg_edge_mm": 0.8637889675472092,
+        "p95_edge_mm": 3.7411892863287437,
+        "max_edge_mm": 17.222607571145762
+      },
+      {
+        "azimuth_deg": 30,
+        "elevation_deg": 0,
+        "outer_iou": 0.9758665081351453,
+        "including_gaps_iou": 0.9727009269716551,
+        "avg_edge_mm": 0.9193464534870092,
+        "p95_edge_mm": 4.543608796769293,
+        "max_edge_mm": 13.722231519395026
+      },
+      {
+        "azimuth_deg": 45,
+        "elevation_deg": 0,
+        "outer_iou": 0.9664883995732297,
+        "including_gaps_iou": 0.9678701716221809,
+        "avg_edge_mm": 1.4009923312975012,
+        "p95_edge_mm": 7.009016506913778,
+        "max_edge_mm": 21.12206749294115
+      },
+      {
+        "azimuth_deg": 60,
+        "elevation_deg": 0,
+        "outer_iou": 0.965027864017763,
+        "including_gaps_iou": 0.9633873117056179,
+        "avg_edge_mm": 2.0117401869400684,
+        "p95_edge_mm": 10.995380733324131,
+        "max_edge_mm": 33.320270261902735
+      },
+      {
+        "azimuth_deg": 75,
+        "elevation_deg": 0,
+        "outer_iou": 0.9643776425446636,
+        "including_gaps_iou": 0.9590133857733243,
+        "avg_edge_mm": 2.120462085889733,
+        "p95_edge_mm": 12.711559129797893,
+        "max_edge_mm": 20.62904800193897
+      },
+      {
+        "azimuth_deg": 90,
+        "elevation_deg": 0,
+        "outer_iou": 0.9601442235032493,
+        "including_gaps_iou": 0.9581067428589469,
+        "avg_edge_mm": 2.2619143430737476,
+        "p95_edge_mm": 14.653551129327301,
+        "max_edge_mm": 34.21990928097047
+      },
+      {
+        "azimuth_deg": 105,
+        "elevation_deg": 0,
+        "outer_iou": 0.9585139701600356,
+        "including_gaps_iou": 0.9541362629203838,
+        "avg_edge_mm": 2.4208494062009063,
+        "p95_edge_mm": 14.1568720444389,
+        "max_edge_mm": 29.240903163301766
+      },
+      {
+        "azimuth_deg": 120,
+        "elevation_deg": 0,
+        "outer_iou": 0.9638941236523499,
+        "including_gaps_iou": 0.9627820022279265,
+        "avg_edge_mm": 1.6466411542201385,
+        "p95_edge_mm": 8.861582493436508,
+        "max_edge_mm": 22.14191663437995
+      },
+      {
+        "azimuth_deg": 135,
+        "elevation_deg": 0,
+        "outer_iou": 0.9736882411113905,
+        "including_gaps_iou": 0.9713537380470119,
+        "avg_edge_mm": 1.2422319460606228,
+        "p95_edge_mm": 6.218473959660184,
+        "max_edge_mm": 22.855148702427957
+      },
+      {
+        "azimuth_deg": 150,
+        "elevation_deg": 0,
+        "outer_iou": 0.9808160420051382,
+        "including_gaps_iou": 0.9795676688904916,
+        "avg_edge_mm": 0.6932702669198961,
+        "p95_edge_mm": 2.781727977420972,
+        "max_edge_mm": 15.457846904146496
+      },
+      {
+        "azimuth_deg": 165,
+        "elevation_deg": 0,
+        "outer_iou": 0.9804402372262774,
+        "including_gaps_iou": 0.9792879524969785,
+        "avg_edge_mm": 0.7474521467651145,
+        "p95_edge_mm": 2.4596516982368795,
+        "max_edge_mm": 18.517386394998297
+      },
+      {
+        "azimuth_deg": 0,
+        "elevation_deg": -22,
+        "outer_iou": 0.9436282560625384,
+        "including_gaps_iou": 0.939690757713566,
+        "avg_edge_mm": 2.786038682080697,
+        "p95_edge_mm": 14.742796939352283,
+        "max_edge_mm": 24.571329365605887
+      },
+      {
+        "azimuth_deg": 45,
+        "elevation_deg": -22,
+        "outer_iou": 0.9263839126493313,
+        "including_gaps_iou": 0.9325844663423154,
+        "avg_edge_mm": 3.2833136268284004,
+        "p95_edge_mm": 15.91169774705085,
+        "max_edge_mm": 33.97953890372013
+      },
+      {
+        "azimuth_deg": 90,
+        "elevation_deg": -22,
+        "outer_iou": 0.9551821964503808,
+        "including_gaps_iou": 0.9534392034746662,
+        "avg_edge_mm": 2.757473392762999,
+        "p95_edge_mm": 16.605599361917246,
+        "max_edge_mm": 38.01934521440146
+      },
+      {
+        "azimuth_deg": 135,
+        "elevation_deg": -22,
+        "outer_iou": 0.9810291745256126,
+        "including_gaps_iou": 0.9770597157272661,
+        "avg_edge_mm": 0.7501857211624365,
+        "p95_edge_mm": 2.5532155797101446,
+        "max_edge_mm": 15.457846904146496
+      },
+      {
+        "azimuth_deg": 180,
+        "elevation_deg": -22,
+        "outer_iou": 0.9795450992017048,
+        "including_gaps_iou": 0.9746025741175058,
+        "avg_edge_mm": 0.627025979152624,
+        "p95_edge_mm": 2.458212624425473,
+        "max_edge_mm": 11.278411616449768
+      },
+      {
+        "azimuth_deg": 225,
+        "elevation_deg": -22,
+        "outer_iou": 0.9802562609751656,
+        "including_gaps_iou": 0.9756213936025604,
+        "avg_edge_mm": 0.7533889991649683,
+        "p95_edge_mm": 3.4780594991601026,
+        "max_edge_mm": 11.929040715314338
+      },
+      {
+        "azimuth_deg": 270,
+        "elevation_deg": -22,
+        "outer_iou": 0.9636050084541538,
+        "including_gaps_iou": 0.9612823560311321,
+        "avg_edge_mm": 2.0636618793874546,
+        "p95_edge_mm": 12.729300623354701,
+        "max_edge_mm": 33.79529665518498
+      },
+      {
+        "azimuth_deg": 315,
+        "elevation_deg": -22,
+        "outer_iou": 0.944592743725618,
+        "including_gaps_iou": 0.9388977047941114,
+        "avg_edge_mm": 2.4775388275367622,
+        "p95_edge_mm": 14.470921640810756,
+        "max_edge_mm": 22.731717593428012
+      },
+      {
+        "azimuth_deg": 0,
+        "elevation_deg": 27,
+        "outer_iou": 0.9769725151995469,
+        "including_gaps_iou": 0.9732177476409677,
+        "avg_edge_mm": 0.6660255452860956,
+        "p95_edge_mm": 2.598918002584706,
+        "max_edge_mm": 9.828532426253608
+      },
+      {
+        "azimuth_deg": 45,
+        "elevation_deg": 27,
+        "outer_iou": 0.9815665755238342,
+        "including_gaps_iou": 0.9760662615989295,
+        "avg_edge_mm": 0.6897454002629154,
+        "p95_edge_mm": 2.968136061792788,
+        "max_edge_mm": 12.347559306932531
+      },
+      {
+        "azimuth_deg": 90,
+        "elevation_deg": 27,
+        "outer_iou": 0.96431270137485,
+        "including_gaps_iou": 0.9607731037167794,
+        "avg_edge_mm": 1.9282927478569138,
+        "p95_edge_mm": 12.104726155598957,
+        "max_edge_mm": 28.050826805225313
+      },
+      {
+        "azimuth_deg": 135,
+        "elevation_deg": 27,
+        "outer_iou": 0.946694746364009,
+        "including_gaps_iou": 0.9390560544707969,
+        "avg_edge_mm": 2.540474152219468,
+        "p95_edge_mm": 14.383655796880305,
+        "max_edge_mm": 21.19187064792799
+      },
+      {
+        "azimuth_deg": 180,
+        "elevation_deg": 27,
+        "outer_iou": 0.9392551451427772,
+        "including_gaps_iou": 0.9350669977385782,
+        "avg_edge_mm": 2.978973457778709,
+        "p95_edge_mm": 15.618160690086473,
+        "max_edge_mm": 27.767976125081375
+      },
+      {
+        "azimuth_deg": 225,
+        "elevation_deg": 27,
+        "outer_iou": 0.9329576308492916,
+        "including_gaps_iou": 0.9304780723835909,
+        "avg_edge_mm": 3.213103881780652,
+        "p95_edge_mm": 15.819968762605084,
+        "max_edge_mm": 36.8745916062507
+      },
+      {
+        "azimuth_deg": 270,
+        "elevation_deg": 27,
+        "outer_iou": 0.9580116939933824,
+        "including_gaps_iou": 0.957027142330601,
+        "avg_edge_mm": 2.3528818565866216,
+        "p95_edge_mm": 14.250039252682006,
+        "max_edge_mm": 33.350127289260634
+      },
+      {
+        "azimuth_deg": 315,
+        "elevation_deg": 27,
+        "outer_iou": 0.9804302875378951,
+        "including_gaps_iou": 0.9759772549598611,
+        "avg_edge_mm": 0.8655933349028877,
+        "p95_edge_mm": 2.8310285098310826,
+        "max_edge_mm": 16.427669884502023
+      },
+      {
+        "azimuth_deg": 0,
+        "elevation_deg": 90,
+        "outer_iou": 0.979743536302634,
+        "including_gaps_iou": 0.9693844238604311,
+        "avg_edge_mm": 0.6796900880509528,
+        "p95_edge_mm": 3.017436594202898,
+        "max_edge_mm": 8.028863381648408
+      },
+      {
+        "azimuth_deg": 90,
+        "elevation_deg": 60,
+        "outer_iou": 0.9804590237121665,
+        "including_gaps_iou": 0.9728744323175522,
+        "avg_edge_mm": 0.6789063750833704,
+        "p95_edge_mm": 2.9245921079663257,
+        "max_edge_mm": 11.228389988774836
+      },
+      {
+        "azimuth_deg": 42,
+        "elevation_deg": 45,
+        "outer_iou": 0.9835244905952217,
+        "including_gaps_iou": 0.9777945122513727,
+        "avg_edge_mm": 0.5707027013751044,
+        "p95_edge_mm": 2.3646488846212192,
+        "max_edge_mm": 5.053532517474629
+      },
+      {
+        "azimuth_deg": -36,
+        "elevation_deg": 18,
+        "outer_iou": 0.9804572990181993,
+        "including_gaps_iou": 0.9780517162815431,
+        "avg_edge_mm": 1.0097734997237937,
+        "p95_edge_mm": 3.43235679294752,
+        "max_edge_mm": 17.077579304791875
+      }
+    ],
+    "previous_with_head": [
+      {
+        "azimuth_deg": 0,
+        "elevation_deg": 0,
+        "outer_iou": 0.9800021851555102,
+        "including_gaps_iou": 0.975408036101519,
+        "avg_edge_mm": 0.6651758145594941,
+        "p95_edge_mm": 2.5532155797101446,
+        "max_edge_mm": 12.518135596012721
+      },
+      {
+        "azimuth_deg": 15,
+        "elevation_deg": 0,
+        "outer_iou": 0.980756562733495,
+        "including_gaps_iou": 0.9757803921278649,
+        "avg_edge_mm": 0.6939281778059143,
+        "p95_edge_mm": 2.8295891526816543,
+        "max_edge_mm": 11.042702716329822
+      },
+      {
+        "azimuth_deg": 30,
+        "elevation_deg": 0,
+        "outer_iou": 0.9756727217909098,
+        "including_gaps_iou": 0.9720680011050936,
+        "avg_edge_mm": 0.9017024282096087,
+        "p95_edge_mm": 4.269393692845883,
+        "max_edge_mm": 13.593038448389024
+      },
+      {
+        "azimuth_deg": 45,
+        "elevation_deg": 0,
+        "outer_iou": 0.9704341901423194,
+        "including_gaps_iou": 0.9720498054385271,
+        "avg_edge_mm": 1.121849837510482,
+        "p95_edge_mm": 4.906277214271435,
+        "max_edge_mm": 10.203506497369295
+      },
+      {
+        "azimuth_deg": 60,
+        "elevation_deg": 0,
+        "outer_iou": 0.9835638429720057,
+        "including_gaps_iou": 0.9799292658790736,
+        "avg_edge_mm": 0.6784169086511583,
+        "p95_edge_mm": 2.6896034530971358,
+        "max_edge_mm": 7.937460235927415
+      },
+      {
+        "azimuth_deg": 75,
+        "elevation_deg": 0,
+        "outer_iou": 0.9888562472464706,
+        "including_gaps_iou": 0.9859447519881359,
+        "avg_edge_mm": 0.47041839620341414,
+        "p95_edge_mm": 1.6697564366934952,
+        "max_edge_mm": 5.981973979784094
+      },
+      {
+        "azimuth_deg": 90,
+        "elevation_deg": 0,
+        "outer_iou": 0.9829767466475363,
+        "including_gaps_iou": 0.9808859659665182,
+        "avg_edge_mm": 0.7208597400914067,
+        "p95_edge_mm": 2.736025554546411,
+        "max_edge_mm": 16.271847572879512
+      },
+      {
+        "azimuth_deg": 105,
+        "elevation_deg": 0,
+        "outer_iou": 0.9826412574649231,
+        "including_gaps_iou": 0.9802348847492537,
+        "avg_edge_mm": 0.669746765192004,
+        "p95_edge_mm": 2.736025554546411,
+        "max_edge_mm": 6.908977218296216
+      },
+      {
+        "azimuth_deg": 120,
+        "elevation_deg": 0,
+        "outer_iou": 0.9826307497214003,
+        "including_gaps_iou": 0.9793702340434958,
+        "avg_edge_mm": 0.7172924435657002,
+        "p95_edge_mm": 2.598918002584706,
+        "max_edge_mm": 15.304899906766586
+      },
+      {
+        "azimuth_deg": 135,
+        "elevation_deg": 0,
+        "outer_iou": 0.982526226654749,
+        "including_gaps_iou": 0.9786709960193306,
+        "avg_edge_mm": 0.694721878438756,
+        "p95_edge_mm": 2.736025554546411,
+        "max_edge_mm": 11.233431138854094
+      },
+      {
+        "azimuth_deg": 150,
+        "elevation_deg": 0,
+        "outer_iou": 0.9802801605502447,
+        "including_gaps_iou": 0.9798400080875855,
+        "avg_edge_mm": 0.7294555781544118,
+        "p95_edge_mm": 3.0595409075419107,
+        "max_edge_mm": 12.241760889689125
+      },
+      {
+        "azimuth_deg": 165,
+        "elevation_deg": 0,
+        "outer_iou": 0.98419373922885,
+        "including_gaps_iou": 0.980053963403135,
+        "avg_edge_mm": 0.5210220001745914,
+        "p95_edge_mm": 1.9939917516017303,
+        "max_edge_mm": 11.463381477024242
+      },
+      {
+        "azimuth_deg": 0,
+        "elevation_deg": -22,
+        "outer_iou": 0.9745069884685054,
+        "including_gaps_iou": 0.9721341872122166,
+        "avg_edge_mm": 1.1674497628557508,
+        "p95_edge_mm": 5.802762681159419,
+        "max_edge_mm": 15.206298275270322
+      },
+      {
+        "azimuth_deg": 45,
+        "elevation_deg": -22,
+        "outer_iou": 0.9712497364031977,
+        "including_gaps_iou": 0.9685826859990097,
+        "avg_edge_mm": 1.0427486620087554,
+        "p95_edge_mm": 4.359359464783599,
+        "max_edge_mm": 13.230298913043475
+      },
+      {
+        "azimuth_deg": 90,
+        "elevation_deg": -22,
+        "outer_iou": 0.9832951223788451,
+        "including_gaps_iou": 0.9785753715519392,
+        "avg_edge_mm": 0.6719249262326005,
+        "p95_edge_mm": 2.5496174701745957,
+        "max_edge_mm": 11.233431138854094
+      },
+      {
+        "azimuth_deg": 135,
+        "elevation_deg": -22,
+        "outer_iou": 0.9810193955627499,
+        "including_gaps_iou": 0.9772346855200851,
+        "avg_edge_mm": 0.7621048308800958,
+        "p95_edge_mm": 2.6971784951030338,
+        "max_edge_mm": 15.457846904146496
+      },
+      {
+        "azimuth_deg": 180,
+        "elevation_deg": -22,
+        "outer_iou": 0.9795450992017048,
+        "including_gaps_iou": 0.9749417763466011,
+        "avg_edge_mm": 0.627025979152624,
+        "p95_edge_mm": 2.458212624425473,
+        "max_edge_mm": 11.278411616449768
+      },
+      {
+        "azimuth_deg": 225,
+        "elevation_deg": -22,
+        "outer_iou": 0.9798832582087019,
+        "including_gaps_iou": 0.9755485691314669,
+        "avg_edge_mm": 0.7861279992089754,
+        "p95_edge_mm": 3.6239825469860127,
+        "max_edge_mm": 11.929040715314338
+      },
+      {
+        "azimuth_deg": 270,
+        "elevation_deg": -22,
+        "outer_iou": 0.9854726392337808,
+        "including_gaps_iou": 0.9808288157848846,
+        "avg_edge_mm": 0.61561071527177,
+        "p95_edge_mm": 2.5532155797101446,
+        "max_edge_mm": 11.914647143820055
+      },
+      {
+        "azimuth_deg": 315,
+        "elevation_deg": -22,
+        "outer_iou": 0.9723936904671758,
+        "including_gaps_iou": 0.9708402506544941,
+        "avg_edge_mm": 1.0589377465455427,
+        "p95_edge_mm": 4.729297202566395,
+        "max_edge_mm": 17.991624362226844
+      },
+      {
+        "azimuth_deg": 0,
+        "elevation_deg": 27,
+        "outer_iou": 0.9769725151995469,
+        "including_gaps_iou": 0.9734869575603885,
+        "avg_edge_mm": 0.6660255452860956,
+        "p95_edge_mm": 2.598918002584706,
+        "max_edge_mm": 9.828532426253608
+      },
+      {
+        "azimuth_deg": 45,
+        "elevation_deg": 27,
+        "outer_iou": 0.9814407126766332,
+        "including_gaps_iou": 0.9759995343791356,
+        "avg_edge_mm": 0.6941192893014437,
+        "p95_edge_mm": 2.968136061792788,
+        "max_edge_mm": 12.347559306932531
+      },
+      {
+        "azimuth_deg": 90,
+        "elevation_deg": 27,
+        "outer_iou": 0.9844514226079417,
+        "including_gaps_iou": 0.9780909113178429,
+        "avg_edge_mm": 0.5998608046683711,
+        "p95_edge_mm": 2.3211050724637676,
+        "max_edge_mm": 12.161151222560715
+      },
+      {
+        "azimuth_deg": 135,
+        "elevation_deg": 27,
+        "outer_iou": 0.9729576408217115,
+        "including_gaps_iou": 0.9715606770872587,
+        "avg_edge_mm": 1.0625537063764487,
+        "p95_edge_mm": 4.6843141749285255,
+        "max_edge_mm": 14.158025796862614
+      },
+      {
+        "azimuth_deg": 180,
+        "elevation_deg": 27,
+        "outer_iou": 0.9745352440850281,
+        "including_gaps_iou": 0.9713980063036658,
+        "avg_edge_mm": 1.0302594761917554,
+        "p95_edge_mm": 4.821422010228253,
+        "max_edge_mm": 11.218316755433012
+      },
+      {
+        "azimuth_deg": 225,
+        "elevation_deg": 27,
+        "outer_iou": 0.976853486087315,
+        "including_gaps_iou": 0.9679556698532018,
+        "avg_edge_mm": 0.9043167172998621,
+        "p95_edge_mm": 4.08356163467186,
+        "max_edge_mm": 12.898146283799322
+      },
+      {
+        "azimuth_deg": 270,
+        "elevation_deg": 27,
+        "outer_iou": 0.9817710885275259,
+        "including_gaps_iou": 0.9788757148458096,
+        "avg_edge_mm": 0.7569417037825652,
+        "p95_edge_mm": 3.013838484667349,
+        "max_edge_mm": 15.037885555322617
+      },
+      {
+        "azimuth_deg": 315,
+        "elevation_deg": 27,
+        "outer_iou": 0.9804659866917312,
+        "including_gaps_iou": 0.976118275723039,
+        "avg_edge_mm": 0.8641762197881504,
+        "p95_edge_mm": 2.8310285098310826,
+        "max_edge_mm": 16.427669884502023
+      },
+      {
+        "azimuth_deg": 0,
+        "elevation_deg": 90,
+        "outer_iou": 0.979743536302634,
+        "including_gaps_iou": 0.9697935891632135,
+        "avg_edge_mm": 0.6796900880509528,
+        "p95_edge_mm": 3.017436594202898,
+        "max_edge_mm": 8.028863381648408
+      },
+      {
+        "azimuth_deg": 90,
+        "elevation_deg": 60,
+        "outer_iou": 0.9786327207965676,
+        "including_gaps_iou": 0.9724215641904047,
+        "avg_edge_mm": 0.74418306350708,
+        "p95_edge_mm": 3.4816576086956514,
+        "max_edge_mm": 11.228389988774836
+      },
+      {
+        "azimuth_deg": 42,
+        "elevation_deg": 45,
+        "outer_iou": 0.9835244905952217,
+        "including_gaps_iou": 0.9777945122513727,
+        "avg_edge_mm": 0.5707027013751044,
+        "p95_edge_mm": 2.3646488846212192,
+        "max_edge_mm": 5.053532517474629
+      },
+      {
+        "azimuth_deg": -36,
+        "elevation_deg": 18,
+        "outer_iou": 0.9803242482634833,
+        "including_gaps_iou": 0.977894167655218,
+        "avg_edge_mm": 1.0446317264999168,
+        "p95_edge_mm": 3.9879829365274175,
+        "max_edge_mm": 17.89662112360415
+      }
+    ]
+  }
+}

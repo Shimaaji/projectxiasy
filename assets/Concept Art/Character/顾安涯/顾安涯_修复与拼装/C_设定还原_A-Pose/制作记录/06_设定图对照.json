@@ -1,0 +1,163 @@
+{
+ "plate": "顾安涯_全身A-Pose_正面.png",
+ "sha256": "d4a67a59a67b78231d13d5d35c63f75c8e20aad39a82b656fa28c747fc1ff61e",
+ "resolution": [
+  941,
+  1672
+ ],
+ "rows": "Pixels from top, +X on right = character left. Projected object vertices for feature centres; central visible collar from depth test.",
+ "calculation": "Fixed orthographic projection applied to the evaluated meshes of each saved A-pose. The largest component above Euclidean near-white colour distance 32, with holes <65 px filled, defines the reference. Including tests at 24 and 40. No alignment optimisation per version. Symmetric boundary distances include the edges of internal gaps.",
+ "limits": "Silhouette IoU is a 2D mask overlap, not facial or texture accuracy, nor an evaluation of the sides. The illustration has coloured edging and diffuse edges; exact pixels vary with threshold.",
+ "versions": {
+  "B": {
+   "name": "顾安涯_B_校服_A-Pose.blend",
+   "sha256": "be989c8654f265b944e7212ea4f335f14ecd9071be4f471e0935ae825524cf1b",
+   "scores": {
+    "24": {
+     "IoU": 0.89858,
+     "boundary_median_px": 4.0,
+     "boundary_p95_px": 37.64,
+     "area": [
+      432205,
+      451930
+     ]
+    },
+    "32": {
+     "IoU": 0.89855,
+     "boundary_median_px": 4.0,
+     "boundary_p95_px": 37.61,
+     "area": [
+      432205,
+      451213
+     ]
+    },
+    "40": {
+     "IoU": 0.89806,
+     "boundary_median_px": 4.0,
+     "boundary_p95_px": 37.19,
+     "area": [
+      432205,
+      450330
+     ]
+    }
+   },
+   "projected": {
+    "irisLeft": [
+     510.62,
+     214.46
+    ],
+    "irisRight": [
+     430.38,
+     215.09
+    ],
+    "nose": [
+     470.78,
+     247.26
+    ],
+    "mouth": [
+     470.5,
+     267.23
+    ],
+    "chinY": 294.89,
+    "frontClothCenterY": 346,
+    "lastNeckRowCenter": 346,
+    "firstShirtButton": [
+     471.17,
+     359.36
+    ],
+    "crest": [
+     552.04,
+     478.09
+    ],
+    "jacketButton1": [
+     466.08,
+     552.57
+    ],
+    "jacketButton2": [
+     466.08,
+     637.58
+    ],
+    "hairEnd": 709.63,
+    "handsEnd": 904.43,
+    "skirtEnd": 980.07,
+    "crownY": 42,
+    "shoeEndY": 1628
+   }
+  },
+  "C": {
+   "name": "顾安涯_C_校服_A-Pose.blend",
+   "sha256": "967b6c62859593a2abc485f464510cd0afdb7d2c26897cfdbdccbe867e289ab1",
+   "scores": {
+    "24": {
+     "IoU": 0.96518,
+     "boundary_median_px": 1.41,
+     "boundary_p95_px": 7.62,
+     "area": [
+      451021,
+      451930
+     ]
+    },
+    "32": {
+     "IoU": 0.96517,
+     "boundary_median_px": 1.41,
+     "boundary_p95_px": 7.62,
+     "area": [
+      451021,
+      451213
+     ]
+    },
+    "40": {
+     "IoU": 0.96459,
+     "boundary_median_px": 1.0,
+     "boundary_p95_px": 8.49,
+     "area": [
+      451021,
+      450330
+     ]
+    }
+   },
+   "projected": {
+    "irisLeft": [
+     511.04,
+     211.08
+    ],
+    "irisRight": [
+     429.96,
+     211.77
+    ],
+    "nose": [
+     470.78,
+     243.52
+    ],
+    "mouth": [
+     470.5,
+     263.4
+    ],
+    "chinY": 292.46,
+    "frontClothCenterY": 328,
+    "lastNeckRowCenter": 327,
+    "firstShirtButton": [
+     471.05,
+     337.52
+    ],
+    "crest": [
+     553.22,
+     464.95
+    ],
+    "jacketButton1": [
+     466.08,
+     541.97
+    ],
+    "jacketButton2": [
+     466.08,
+     629.82
+    ],
+    "hairEnd": 838.53,
+    "handsEnd": 894.37,
+    "skirtEnd": 982.88,
+    "crownY": 41,
+    "shoeEndY": 1628
+   }
+  }
+ }
+}

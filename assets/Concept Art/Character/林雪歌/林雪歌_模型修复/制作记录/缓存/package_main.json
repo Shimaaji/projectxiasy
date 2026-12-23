@@ -1,0 +1,3418 @@
+[
+ {
+  "id": 0,
+  "name": "01 | 头型与双耳",
+  "group": "01 · 头脸",
+  "src": "j / 2,71,73,80,81,120,123,127,128,130,131",
+  "orig": "01 | 头型与双耳",
+  "tag": "",
+  "mat": "Face",
+  "family": "Skin",
+  "atlas": "Face",
+  "image": "01_脸与颈_BaseColor.png",
+  "quad": 3275,
+  "line": 1.0,
+  "uvs": [
+   "UVMap",
+   "Face_SDF"
+  ],
+  "attrs": {
+   "TripoID": [
+    "POINT",
+    "INT"
+   ],
+   "TripoFace": [
+    "FACE",
+    "INT"
+   ],
+   "补线": [
+    "FACE",
+    "INT"
+   ],
+   "UV分区": [
+    "FACE",
+    "INT"
+   ],
+   "正脸": [
+    "POINT",
+    "FLOAT"
+   ]
+  },
+  "groups": [
+   "颈部过渡",
+   "表情 · 眼周",
+   "表情 · 唇周",
+   "耳朵",
+   "原始点",
+   "补线点"
+  ]
+ },
+ {
+  "id": 1,
+  "name": "02 | 眼白.L",
+  "group": "02 · 眼睛与眉睫",
+  "src": "j66/67 • 眼窝回折面",
+  "orig": "02 | 眼白.L",
+  "tag": "",
+  "mat": "Sclera",
+  "family": "Eye",
+  "atlas": "Eye",
+  "image": "02_眼睛与眉睫_BaseColor.png",
+  "quad": 928,
+  "line": 0.0,
+  "uvs": [
+   "UVMap",
+   "draw"
+  ],
+  "attrs": {
+   "UV分区": [
+    "FACE",
+    "INT"
+   ]
+  },
+  "groups": []
+ },
+ {
+  "id": 2,
+  "name": "02 | 虹膜.L",
+  "group": "02 · 眼睛与眉睫",
+  "src": "j27,28,45,46",
+  "orig": "02 | 虹膜.L",
+  "tag": "",
+  "mat": "Iris",
+  "family": "Eye",
+  "atlas": "Eye",
+  "image": "02_眼睛与眉睫_BaseColor.png",
+  "quad": 644,
+  "line": 0.0,
+  "uvs": [
+   "UVMap",
+   "draw"
+  ],
+  "attrs": {
+   "UV分区": [
+    "FACE",
+    "INT"
+   ]
+  },
+  "groups": []
+ },
+ {
+  "id": 3,
+  "name": "02 | 上睫线.L",
+  "group": "02 · 眼睛与眉睫",
+  "src": "j6,7,29,30,34,35 · 眼线",
+  "orig": "02 | 上睫线.L",
+  "tag": "",
+  "mat": "Ink",
+  "family": "Eye",
+  "atlas": "Eye",
+  "image": "02_眼睛与眉睫_BaseColor.png",
+  "quad": 440,
+  "line": 0.0,
+  "uvs": [
+   "UVMap",
+   "draw",
+   "矩形",
+   "高光"
+  ],
+  "attrs": {
+   "UV分区": [
+    "FACE",
+    "INT"
+   ]
+  },
+  "groups": []
+ },
+ {
+  "id": 4,
+  "name": "02 | 外眼角.L",
+  "group": "02 · 眼睛与眉睫",
+  "src": "j6,7,29,30,34,35 · 眼线",
+  "orig": "02 | 外眼角.L",
+  "tag": "",
+  "mat": "Ink",
+  "family": "Eye",
+  "atlas": "Eye",
+  "image": "02_眼睛与眉睫_BaseColor.png",
+  "quad": 290,
+  "line": 0.0,
+  "uvs": [
+   "UVMap",
+   "draw",
+   "矩形",
+   "高光"
+  ],
+  "attrs": {
+   "UV分区": [
+    "FACE",
+    "INT"
+   ]
+  },
+  "groups": []
+ },
+ {
+  "id": 5,
+  "name": "02 | 外睫.L",
+  "group": "02 · 眼睛与眉睫",
+  "src": "j6,7,29,30,34,35 · 眼线",
+  "orig": "02 | 外睫.L",
+  "tag": "",
+  "mat": "Ink",
+  "family": "Eye",
+  "atlas": "Eye",
+  "image": "02_眼睛与眉睫_BaseColor.png",
+  "quad": 160,
+  "line": 0.0,
+  "uvs": [
+   "UVMap",
+   "draw",
+   "矩形",
+   "高光"
+  ],
+  "attrs": {
+   "UV分区": [
+    "FACE",
+    "INT"
+   ]
+  },
+  "groups": []
+ },
+ {
+  "id": 6,
+  "name": "02 | 双眼皮.L",
+  "group": "02 · 眼睛与眉睫",
+  "src": "j6,7,29,30,34,35 · 眼线",
+  "orig": "02 | 双眼皮.L",
+  "tag": "",
+  "mat": "Lid",
+  "family": "Eye",
+  "atlas": "Eye",
+  "image": "02_眼睛与眉睫_BaseColor.png",
+  "quad": 250,
+  "line": 0.0,
+  "uvs": [
+   "UVMap",
+   "draw",
+   "矩形"
+  ],
+  "attrs": {
+   "UV分区": [
+    "FACE",
+    "INT"
+   ]
+  },
+  "groups": []
+ },
+ {
+  "id": 7,
+  "name": "02 | 平眉.L",
+  "group": "02 · 眼睛与眉睫",
+  "src": "j6,7,29,30,34,35 · 眼线",
+  "orig": "02 | 平眉.L",
+  "tag": "",
+  "mat": "Brow",
+  "family": "Eye",
+  "atlas": "Eye",
+  "image": "02_眼睛与眉睫_BaseColor.png",
+  "quad": 320,
+  "line": 0.0,
+  "uvs": [
+   "UVMap",
+   "draw",
+   "矩形"
+  ],
+  "attrs": {
+   "UV分区": [
+    "FACE",
+    "INT"
+   ]
+  },
+  "groups": []
+ },
+ {
+  "id": 8,
+  "name": "02 | 下眼线.L",
+  "group": "02 · 眼睛与眉睫",
+  "src": "j6,7,29,30,34,35 · 眼线",
+  "orig": "02 | 下眼线.L",
+  "tag": "",
+  "mat": "Lid",
+  "family": "Eye",
+  "atlas": "Eye",
+  "image": "02_眼睛与眉睫_BaseColor.png",
+  "quad": 230,
+  "line": 0.0,
+  "uvs": [
+   "UVMap",
+   "draw",
+   "矩形"
+  ],
+  "attrs": {
+   "UV分区": [
+    "FACE",
+    "INT"
+   ]
+  },
+  "groups": []
+ },
+ {
+  "id": 9,
+  "name": "02 | 下睫 1.L",
+  "group": "02 · 眼睛与眉睫",
+  "src": "j6,7,29,30,34,35 · 眼线",
+  "orig": "02 | 下睫 1.L",
+  "tag": "",
+  "mat": "Lid",
+  "family": "Eye",
+  "atlas": "Eye",
+  "image": "02_眼睛与眉睫_BaseColor.png",
+  "quad": 90,
+  "line": 0.0,
+  "uvs": [
+   "UVMap",
+   "draw",
+   "矩形"
+  ],
+  "attrs": {
+   "UV分区": [
+    "FACE",
+    "INT"
+   ]
+  },
+  "groups": []
+ },
+ {
+  "id": 10,
+  "name": "02 | 下睫 2.L",
+  "group": "02 · 眼睛与眉睫",
+  "src": "j6,7,29,30,34,35 · 眼线",
+  "orig": "02 | 下睫 2.L",
+  "tag": "",
+  "mat": "Lid",
+  "family": "Eye",
+  "atlas": "Eye",
+  "image": "02_眼睛与眉睫_BaseColor.png",
+  "quad": 90,
+  "line": 0.0,
+  "uvs": [
+   "UVMap",
+   "draw",
+   "矩形"
+  ],
+  "attrs": {
+   "UV分区": [
+    "FACE",
+    "INT"
+   ]
+  },
+  "groups": []
+ },
+ {
+  "id": 11,
+  "name": "02 | 下睫 3.L",
+  "group": "02 · 眼睛与眉睫",
+  "src": "j6,7,29,30,34,35 · 眼线",
+  "orig": "02 | 下睫 3.L",
+  "tag": "",
+  "mat": "Lid",
+  "family": "Eye",
+  "atlas": "Eye",
+  "image": "02_眼睛与眉睫_BaseColor.png",
+  "quad": 90,
+  "line": 0.0,
+  "uvs": [
+   "UVMap",
+   "draw",
+   "矩形"
+  ],
+  "attrs": {
+   "UV分区": [
+    "FACE",
+    "INT"
+   ]
+  },
+  "groups": []
+ },
+ {
+  "id": 12,
+  "name": "02 | 眼白.R",
+  "group": "02 · 眼睛与眉睫",
+  "src": "j66/67 • 眼窝回折面",
+  "orig": "02 | 眼白.R",
+  "tag": "",
+  "mat": "Sclera",
+  "family": "Eye",
+  "atlas": "Eye",
+  "image": "02_眼睛与眉睫_BaseColor.png",
+  "quad": 928,
+  "line": 0.0,
+  "uvs": [
+   "UVMap",
+   "draw"
+  ],
+  "attrs": {
+   "UV分区": [
+    "FACE",
+    "INT"
+   ]
+  },
+  "groups": []
+ },
+ {
+  "id": 13,
+  "name": "02 | 虹膜.R",
+  "group": "02 · 眼睛与眉睫",
+  "src": "j27,28,45,46",
+  "orig": "02 | 虹膜.R",
+  "tag": "",
+  "mat": "Iris",
+  "family": "Eye",
+  "atlas": "Eye",
+  "image": "02_眼睛与眉睫_BaseColor.png",
+  "quad": 644,
+  "line": 0.0,
+  "uvs": [
+   "UVMap",
+   "draw"
+  ],
+  "attrs": {
+   "UV分区": [
+    "FACE",
+    "INT"
+   ]
+  },
+  "groups": []
+ },
+ {
+  "id": 14,
+  "name": "02 | 上睫线.R",
+  "group": "02 · 眼睛与眉睫",
+  "src": "j6,7,29,30,34,35 · 眼线",
+  "orig": "02 | 上睫线.R",
+  "tag": "",
+  "mat": "Ink",
+  "family": "Eye",
+  "atlas": "Eye",
+  "image": "02_眼睛与眉睫_BaseColor.png",
+  "quad": 440,
+  "line": 0.0,
+  "uvs": [
+   "UVMap",
+   "draw",
+   "矩形",
+   "高光"
+  ],
+  "attrs": {
+   "UV分区": [
+    "FACE",
+    "INT"
+   ]
+  },
+  "groups": []
+ },
+ {
+  "id": 15,
+  "name": "02 | 外眼角.R",
+  "group": "02 · 眼睛与眉睫",
+  "src": "j6,7,29,30,34,35 · 眼线",
+  "orig": "02 | 外眼角.R",
+  "tag": "",
+  "mat": "Ink",
+  "family": "Eye",
+  "atlas": "Eye",
+  "image": "02_眼睛与眉睫_BaseColor.png",
+  "quad": 290,
+  "line": 0.0,
+  "uvs": [
+   "UVMap",
+   "draw",
+   "矩形",
+   "高光"
+  ],
+  "attrs": {
+   "UV分区": [
+    "FACE",
+    "INT"
+   ]
+  },
+  "groups": []
+ },
+ {
+  "id": 16,
+  "name": "02 | 外睫.R",
+  "group": "02 · 眼睛与眉睫",
+  "src": "j6,7,29,30,34,35 · 眼线",
+  "orig": "02 | 外睫.R",
+  "tag": "",
+  "mat": "Ink",
+  "family": "Eye",
+  "atlas": "Eye",
+  "image": "02_眼睛与眉睫_BaseColor.png",
+  "quad": 160,
+  "line": 0.0,
+  "uvs": [
+   "UVMap",
+   "draw",
+   "矩形",
+   "高光"
+  ],
+  "attrs": {
+   "UV分区": [
+    "FACE",
+    "INT"
+   ]
+  },
+  "groups": []
+ },
+ {
+  "id": 17,
+  "name": "02 | 双眼皮.R",
+  "group": "02 · 眼睛与眉睫",
+  "src": "j6,7,29,30,34,35 · 眼线",
+  "orig": "02 | 双眼皮.R",
+  "tag": "",
+  "mat": "Lid",
+  "family": "Eye",
+  "atlas": "Eye",
+  "image": "02_眼睛与眉睫_BaseColor.png",
+  "quad": 250,
+  "line": 0.0,
+  "uvs": [
+   "UVMap",
+   "draw",
+   "矩形"
+  ],
+  "attrs": {
+   "UV分区": [
+    "FACE",
+    "INT"
+   ]
+  },
+  "groups": []
+ },
+ {
+  "id": 18,
+  "name": "02 | 平眉.R",
+  "group": "02 · 眼睛与眉睫",
+  "src": "j6,7,29,30,34,35 · 眼线",
+  "orig": "02 | 平眉.R",
+  "tag": "",
+  "mat": "Brow",
+  "family": "Eye",
+  "atlas": "Eye",
+  "image": "02_眼睛与眉睫_BaseColor.png",
+  "quad": 320,
+  "line": 0.0,
+  "uvs": [
+   "UVMap",
+   "draw",
+   "矩形"
+  ],
+  "attrs": {
+   "UV分区": [
+    "FACE",
+    "INT"
+   ]
+  },
+  "groups": []
+ },
+ {
+  "id": 19,
+  "name": "02 | 下眼线.R",
+  "group": "02 · 眼睛与眉睫",
+  "src": "j6,7,29,30,34,35 · 眼线",
+  "orig": "02 | 下眼线.R",
+  "tag": "",
+  "mat": "Lid",
+  "family": "Eye",
+  "atlas": "Eye",
+  "image": "02_眼睛与眉睫_BaseColor.png",
+  "quad": 230,
+  "line": 0.0,
+  "uvs": [
+   "UVMap",
+   "draw",
+   "矩形"
+  ],
+  "attrs": {
+   "UV分区": [
+    "FACE",
+    "INT"
+   ]
+  },
+  "groups": []
+ },
+ {
+  "id": 20,
+  "name": "02 | 下睫 1.R",
+  "group": "02 · 眼睛与眉睫",
+  "src": "j6,7,29,30,34,35 · 眼线",
+  "orig": "02 | 下睫 1.R",
+  "tag": "",
+  "mat": "Lid",
+  "family": "Eye",
+  "atlas": "Eye",
+  "image": "02_眼睛与眉睫_BaseColor.png",
+  "quad": 90,
+  "line": 0.0,
+  "uvs": [
+   "UVMap",
+   "draw",
+   "矩形"
+  ],
+  "attrs": {
+   "UV分区": [
+    "FACE",
+    "INT"
+   ]
+  },
+  "groups": []
+ },
+ {
+  "id": 21,
+  "name": "02 | 下睫 2.R",
+  "group": "02 · 眼睛与眉睫",
+  "src": "j6,7,29,30,34,35 · 眼线",
+  "orig": "02 | 下睫 2.R",
+  "tag": "",
+  "mat": "Lid",
+  "family": "Eye",
+  "atlas": "Eye",
+  "image": "02_眼睛与眉睫_BaseColor.png",
+  "quad": 90,
+  "line": 0.0,
+  "uvs": [
+   "UVMap",
+   "draw",
+   "矩形"
+  ],
+  "attrs": {
+   "UV分区": [
+    "FACE",
+    "INT"
+   ]
+  },
+  "groups": []
+ },
+ {
+  "id": 22,
+  "name": "02 | 下睫 3.R",
+  "group": "02 · 眼睛与眉睫",
+  "src": "j6,7,29,30,34,35 · 眼线",
+  "orig": "02 | 下睫 3.R",
+  "tag": "",
+  "mat": "Lid",
+  "family": "Eye",
+  "atlas": "Eye",
+  "image": "02_眼睛与眉睫_BaseColor.png",
+  "quad": 90,
+  "line": 0.0,
+  "uvs": [
+   "UVMap",
+   "draw",
+   "矩形"
+  ],
+  "attrs": {
+   "UV分区": [
+    "FACE",
+    "INT"
+   ]
+  },
+  "groups": []
+ },
+ {
+  "id": 23,
+  "name": "01 | 唇内侧",
+  "group": "01 · 头脸",
+  "src": "j46/60",
+  "orig": "01 | 唇内侧",
+  "tag": "",
+  "mat": "Mouth",
+  "family": "Eye",
+  "atlas": "Face",
+  "image": "01_脸与颈_BaseColor.png",
+  "quad": 198,
+  "line": 0.0,
+  "uvs": [
+   "UVMap"
+  ],
+  "attrs": {
+   "UV分区": [
+    "FACE",
+    "INT"
+   ]
+  },
+  "groups": []
+ },
+ {
+  "id": 24,
+  "name": "01 | 唇线",
+  "group": "01 · 头脸",
+  "src": "j15/16",
+  "orig": "01 | 唇线",
+  "tag": "",
+  "mat": "Lips",
+  "family": "Eye",
+  "atlas": "Face",
+  "image": "01_脸与颈_BaseColor.png",
+  "quad": 280,
+  "line": 0.0,
+  "uvs": [
+   "UVMap",
+   "draw",
+   "矩形"
+  ],
+  "attrs": {
+   "UV分区": [
+    "FACE",
+    "INT"
+   ]
+  },
+  "groups": []
+ },
+ {
+  "id": 25,
+  "name": "04 | 发壳 · 后枕与分缝",
+  "group": "04 · 发壳与扎发",
+  "src": "j / 0,32,109,110,111,114,116,117",
+  "orig": "04 | 发壳 · 后枕与分缝",
+  "tag": "Cap",
+  "mat": "Crown",
+  "family": "Hair",
+  "atlas": "Hair",
+  "image": "03_发型与雪花_BaseColor.png",
+  "quad": 10461,
+  "line": 1.0,
+  "uvs": [
+   "UVMap",
+   "矩形"
+  ],
+  "attrs": {
+   "TripoID": [
+    "POINT",
+    "INT"
+   ],
+   "TripoFace": [
+    "FACE",
+    "INT"
+   ],
+   "补线": [
+    "FACE",
+    "INT"
+   ],
+   "TripoJoin": [
+    "POINT",
+    "INT"
+   ],
+   "UV分区": [
+    "FACE",
+    "INT"
+   ],
+   "Flow": [
+    "POINT",
+    "FLOAT_VECTOR"
+   ],
+   "Radial": [
+    "POINT",
+    "FLOAT_VECTOR"
+   ],
+   "发根到发梢": [
+    "POINT",
+    "FLOAT"
+   ]
+  },
+  "groups": [
+   "根",
+   "梢",
+   "原始点",
+   "补线点",
+   "合缝 · 双编号"
+  ]
+ },
+ {
+  "id": 26,
+  "name": "03 | 右额 · 外鬓侧翘",
+  "group": "03 · 前发与鬓发",
+  "src": "j / 4,35",
+  "orig": "03 | 右额 · 外鬓侧翘",
+  "tag": "Fringe1",
+  "mat": "Hair",
+  "family": "Hair",
+  "atlas": "Hair",
+  "image": "03_发型与雪花_BaseColor.png",
+  "quad": 957,
+  "line": 0.7,
+  "uvs": [
+   "UVMap",
+   "矩形"
+  ],
+  "attrs": {
+   "TripoID": [
+    "POINT",
+    "INT"
+   ],
+   "TripoFace": [
+    "FACE",
+    "INT"
+   ],
+   "补线": [
+    "FACE",
+    "INT"
+   ],
+   "UV分区": [
+    "FACE",
+    "INT"
+   ],
+   "Flow": [
+    "POINT",
+    "FLOAT_VECTOR"
+   ],
+   "Radial": [
+    "POINT",
+    "FLOAT_VECTOR"
+   ],
+   "发根到发梢": [
+    "POINT",
+    "FLOAT"
+   ]
+  },
+  "groups": [
+   "根",
+   "梢",
+   "原始点",
+   "补线点"
+  ]
+ },
+ {
+  "id": 27,
+  "name": "03 | 右额 · 月弧片",
+  "group": "03 · 前发与鬓发",
+  "src": "j / 6",
+  "orig": "03 | 右额 · 月弧片",
+  "tag": "Fringe2",
+  "mat": "Hair",
+  "family": "Hair",
+  "atlas": "Hair",
+  "image": "03_发型与雪花_BaseColor.png",
+  "quad": 548,
+  "line": 0.7,
+  "uvs": [
+   "UVMap",
+   "矩形"
+  ],
+  "attrs": {
+   "TripoID": [
+    "POINT",
+    "INT"
+   ],
+   "TripoFace": [
+    "FACE",
+    "INT"
+   ],
+   "补线": [
+    "FACE",
+    "INT"
+   ],
+   "UV分区": [
+    "FACE",
+    "INT"
+   ],
+   "Flow": [
+    "POINT",
+    "FLOAT_VECTOR"
+   ],
+   "Radial": [
+    "POINT",
+    "FLOAT_VECTOR"
+   ],
+   "发根到发梢": [
+    "POINT",
+    "FLOAT"
+   ]
+  },
+  "groups": [
+   "根",
+   "梢",
+   "原始点",
+   "补线点"
+  ]
+ },
+ {
+  "id": 28,
+  "name": "03 | 左额 · 外翻与颊侧",
+  "group": "03 · 前发与鬓发",
+  "src": "j / 7,13,55,132",
+  "orig": "03 | 左额 · 外翻与颊侧",
+  "tag": "Fringe3",
+  "mat": "Hair",
+  "family": "Hair",
+  "atlas": "Hair",
+  "image": "03_发型与雪花_BaseColor.png",
+  "quad": 1256,
+  "line": 0.7,
+  "uvs": [
+   "UVMap",
+   "矩形"
+  ],
+  "attrs": {
+   "TripoID": [
+    "POINT",
+    "INT"
+   ],
+   "TripoFace": [
+    "FACE",
+    "INT"
+   ],
+   "补线": [
+    "FACE",
+    "INT"
+   ],
+   "UV分区": [
+    "FACE",
+    "INT"
+   ],
+   "Flow": [
+    "POINT",
+    "FLOAT_VECTOR"
+   ],
+   "Radial": [
+    "POINT",
+    "FLOAT_VECTOR"
+   ],
+   "发根到发梢": [
+    "POINT",
+    "FLOAT"
+   ]
+  },
+  "groups": [
+   "根",
+   "梢",
+   "原始点",
+   "补线点"
+  ]
+ },
+ {
+  "id": 29,
+  "name": "03 | 中分 · 扫眉",
+  "group": "03 · 前发与鬓发",
+  "src": "j / 8,11,74,133,135",
+  "orig": "03 | 中分 · 扫眉",
+  "tag": "Fringe4",
+  "mat": "Hair",
+  "family": "Hair",
+  "atlas": "Hair",
+  "image": "03_发型与雪花_BaseColor.png",
+  "quad": 1392,
+  "line": 0.7,
+  "uvs": [
+   "UVMap",
+   "矩形"
+  ],
+  "attrs": {
+   "TripoID": [
+    "POINT",
+    "INT"
+   ],
+   "TripoFace": [
+    "FACE",
+    "INT"
+   ],
+   "补线": [
+    "FACE",
+    "INT"
+   ],
+   "UV分区": [
+    "FACE",
+    "INT"
+   ],
+   "Flow": [
+    "POINT",
+    "FLOAT_VECTOR"
+   ],
+   "Radial": [
+    "POINT",
+    "FLOAT_VECTOR"
+   ],
+   "发根到发梢": [
+    "POINT",
+    "FLOAT"
+   ]
+  },
+  "groups": [
+   "根",
+   "梢",
+   "原始点",
+   "补线点"
+  ]
+ },
+ {
+  "id": 30,
+  "name": "03 | 右额 · 内鬓",
+  "group": "03 · 前发与鬓发",
+  "src": "j / 29,31",
+  "orig": "03 | 右额 · 内鬓",
+  "tag": "Fringe6",
+  "mat": "Hair",
+  "family": "Hair",
+  "atlas": "Hair",
+  "image": "03_发型与雪花_BaseColor.png",
+  "quad": 548,
+  "line": 0.7,
+  "uvs": [
+   "UVMap",
+   "矩形"
+  ],
+  "attrs": {
+   "TripoID": [
+    "POINT",
+    "INT"
+   ],
+   "TripoFace": [
+    "FACE",
+    "INT"
+   ],
+   "补线": [
+    "FACE",
+    "INT"
+   ],
+   "UV分区": [
+    "FACE",
+    "INT"
+   ],
+   "Flow": [
+    "POINT",
+    "FLOAT_VECTOR"
+   ],
+   "Radial": [
+    "POINT",
+    "FLOAT_VECTOR"
+   ],
+   "发根到发梢": [
+    "POINT",
+    "FLOAT"
+   ]
+  },
+  "groups": [
+   "根",
+   "梢",
+   "原始点",
+   "补线点"
+  ]
+ },
+ {
+  "id": 31,
+  "name": "03 | 右额 · 收尖",
+  "group": "03 · 前发与鬓发",
+  "src": "j / 34,101",
+  "orig": "03 | 右额 · 收尖",
+  "tag": "Fringe7",
+  "mat": "Hair",
+  "family": "Hair",
+  "atlas": "Hair",
+  "image": "03_发型与雪花_BaseColor.png",
+  "quad": 325,
+  "line": 0.7,
+  "uvs": [
+   "UVMap",
+   "矩形"
+  ],
+  "attrs": {
+   "TripoID": [
+    "POINT",
+    "INT"
+   ],
+   "TripoFace": [
+    "FACE",
+    "INT"
+   ],
+   "补线": [
+    "FACE",
+    "INT"
+   ],
+   "UV分区": [
+    "FACE",
+    "INT"
+   ],
+   "Flow": [
+    "POINT",
+    "FLOAT_VECTOR"
+   ],
+   "Radial": [
+    "POINT",
+    "FLOAT_VECTOR"
+   ],
+   "发根到发梢": [
+    "POINT",
+    "FLOAT"
+   ]
+  },
+  "groups": [
+   "根",
+   "梢",
+   "原始点",
+   "补线点"
+  ]
+ },
+ {
+  "id": 32,
+  "name": "03 | 耳前 · 主鬓.L",
+  "group": "03 · 前发与鬓发",
+  "src": "j / 9,16,27",
+  "orig": "03 | 耳前 · 主鬓.L",
+  "tag": "SideL",
+  "mat": "Hair",
+  "family": "Hair",
+  "atlas": "Hair",
+  "image": "03_发型与雪花_BaseColor.png",
+  "quad": 1436,
+  "line": 0.7,
+  "uvs": [
+   "UVMap",
+   "矩形"
+  ],
+  "attrs": {
+   "TripoID": [
+    "POINT",
+    "INT"
+   ],
+   "TripoFace": [
+    "FACE",
+    "INT"
+   ],
+   "补线": [
+    "FACE",
+    "INT"
+   ],
+   "UV分区": [
+    "FACE",
+    "INT"
+   ],
+   "Flow": [
+    "POINT",
+    "FLOAT_VECTOR"
+   ],
+   "Radial": [
+    "POINT",
+    "FLOAT_VECTOR"
+   ],
+   "发根到发梢": [
+    "POINT",
+    "FLOAT"
+   ]
+  },
+  "groups": [
+   "根",
+   "梢",
+   "原始点",
+   "补线点"
+  ]
+ },
+ {
+  "id": 33,
+  "name": "03 | 耳前 · 主鬓.R",
+  "group": "03 · 前发与鬓发",
+  "src": "j / 10,15,25,145",
+  "orig": "03 | 耳前 · 主鬓.R",
+  "tag": "SideR",
+  "mat": "Hair",
+  "family": "Hair",
+  "atlas": "Hair",
+  "image": "03_发型与雪花_BaseColor.png",
+  "quad": 1454,
+  "line": 0.7,
+  "uvs": [
+   "UVMap",
+   "矩形"
+  ],
+  "attrs": {
+   "TripoID": [
+    "POINT",
+    "INT"
+   ],
+   "TripoFace": [
+    "FACE",
+    "INT"
+   ],
+   "补线": [
+    "FACE",
+    "INT"
+   ],
+   "UV分区": [
+    "FACE",
+    "INT"
+   ],
+   "Flow": [
+    "POINT",
+    "FLOAT_VECTOR"
+   ],
+   "Radial": [
+    "POINT",
+    "FLOAT_VECTOR"
+   ],
+   "发根到发梢": [
+    "POINT",
+    "FLOAT"
+   ]
+  },
+  "groups": [
+   "根",
+   "梢",
+   "原始点",
+   "补线点"
+  ]
+ },
+ {
+  "id": 34,
+  "name": "04 | 右顶 · 后掠",
+  "group": "04 · 发壳与扎发",
+  "src": "j / 3",
+  "orig": "04 | 右顶 · 后掠",
+  "tag": "Wisp1",
+  "mat": "Hair",
+  "family": "Hair",
+  "atlas": "Hair",
+  "image": "03_发型与雪花_BaseColor.png",
+  "quad": 634,
+  "line": 0.7,
+  "uvs": [
+   "UVMap",
+   "矩形"
+  ],
+  "attrs": {
+   "TripoID": [
+    "POINT",
+    "INT"
+   ],
+   "TripoFace": [
+    "FACE",
+    "INT"
+   ],
+   "补线": [
+    "FACE",
+    "INT"
+   ],
+   "UV分区": [
+    "FACE",
+    "INT"
+   ],
+   "Flow": [
+    "POINT",
+    "FLOAT_VECTOR"
+   ],
+   "Radial": [
+    "POINT",
+    "FLOAT_VECTOR"
+   ],
+   "发根到发梢": [
+    "POINT",
+    "FLOAT"
+   ]
+  },
+  "groups": [
+   "根",
+   "梢",
+   "原始点",
+   "补线点"
+  ]
+ },
+ {
+  "id": 35,
+  "name": "03 | 中分 · 飞翘",
+  "group": "03 · 前发与鬓发",
+  "src": "j / 14",
+  "orig": "03 | 中分 · 飞翘",
+  "tag": "Wisp2",
+  "mat": "Hair",
+  "family": "Hair",
+  "atlas": "Hair",
+  "image": "03_发型与雪花_BaseColor.png",
+  "quad": 380,
+  "line": 0.7,
+  "uvs": [
+   "UVMap",
+   "矩形"
+  ],
+  "attrs": {
+   "TripoID": [
+    "POINT",
+    "INT"
+   ],
+   "TripoFace": [
+    "FACE",
+    "INT"
+   ],
+   "补线": [
+    "FACE",
+    "INT"
+   ],
+   "UV分区": [
+    "FACE",
+    "INT"
+   ],
+   "Flow": [
+    "POINT",
+    "FLOAT_VECTOR"
+   ],
+   "Radial": [
+    "POINT",
+    "FLOAT_VECTOR"
+   ],
+   "发根到发梢": [
+    "POINT",
+    "FLOAT"
+   ]
+  },
+  "groups": [
+   "根",
+   "梢",
+   "原始点",
+   "补线点"
+  ]
+ },
+ {
+  "id": 36,
+  "name": "04 | 右顶 · 外须",
+  "group": "04 · 发壳与扎发",
+  "src": "j / 30,36",
+  "orig": "04 | 右顶 · 外须",
+  "tag": "Wisp3",
+  "mat": "Hair",
+  "family": "Hair",
+  "atlas": "Hair",
+  "image": "03_发型与雪花_BaseColor.png",
+  "quad": 458,
+  "line": 0.7,
+  "uvs": [
+   "UVMap",
+   "矩形"
+  ],
+  "attrs": {
+   "TripoID": [
+    "POINT",
+    "INT"
+   ],
+   "TripoFace": [
+    "FACE",
+    "INT"
+   ],
+   "补线": [
+    "FACE",
+    "INT"
+   ],
+   "UV分区": [
+    "FACE",
+    "INT"
+   ],
+   "Flow": [
+    "POINT",
+    "FLOAT_VECTOR"
+   ],
+   "Radial": [
+    "POINT",
+    "FLOAT_VECTOR"
+   ],
+   "发根到发梢": [
+    "POINT",
+    "FLOAT"
+   ]
+  },
+  "groups": [
+   "根",
+   "梢",
+   "原始点",
+   "补线点"
+  ]
+ },
+ {
+  "id": 37,
+  "name": "04 | 发结 · 后掠",
+  "group": "04 · 发壳与扎发",
+  "src": "j / 21,23,79,113,134",
+  "orig": "04 | 发结 · 后掠",
+  "tag": "N8",
+  "mat": "Hair",
+  "family": "Hair",
+  "atlas": "Hair",
+  "image": "03_发型与雪花_BaseColor.png",
+  "quad": 837,
+  "line": 0.7,
+  "uvs": [
+   "UVMap",
+   "矩形"
+  ],
+  "attrs": {
+   "TripoID": [
+    "POINT",
+    "INT"
+   ],
+   "TripoFace": [
+    "FACE",
+    "INT"
+   ],
+   "补线": [
+    "FACE",
+    "INT"
+   ],
+   "UV分区": [
+    "FACE",
+    "INT"
+   ],
+   "Flow": [
+    "POINT",
+    "FLOAT_VECTOR"
+   ],
+   "Radial": [
+    "POINT",
+    "FLOAT_VECTOR"
+   ],
+   "发根到发梢": [
+    "POINT",
+    "FLOAT"
+   ]
+  },
+  "groups": [
+   "根",
+   "梢",
+   "原始点",
+   "补线点"
+  ]
+ },
+ {
+  "id": 38,
+  "name": "03 | 右眉 · 轻挑",
+  "group": "03 · 前发与鬓发",
+  "src": "j / 45,48,58",
+  "orig": "03 | 右眉 · 轻挑",
+  "tag": "N10",
+  "mat": "Hair",
+  "family": "Hair",
+  "atlas": "Hair",
+  "image": "03_发型与雪花_BaseColor.png",
+  "quad": 603,
+  "line": 0.7,
+  "uvs": [
+   "UVMap",
+   "矩形"
+  ],
+  "attrs": {
+   "TripoID": [
+    "POINT",
+    "INT"
+   ],
+   "TripoFace": [
+    "FACE",
+    "INT"
+   ],
+   "补线": [
+    "FACE",
+    "INT"
+   ],
+   "UV分区": [
+    "FACE",
+    "INT"
+   ],
+   "Flow": [
+    "POINT",
+    "FLOAT_VECTOR"
+   ],
+   "Radial": [
+    "POINT",
+    "FLOAT_VECTOR"
+   ],
+   "发根到发梢": [
+    "POINT",
+    "FLOAT"
+   ]
+  },
+  "groups": [
+   "根",
+   "梢",
+   "原始点",
+   "补线点"
+  ]
+ },
+ {
+  "id": 39,
+  "name": "04 | 发结 · 内收",
+  "group": "04 · 发壳与扎发",
+  "src": "j / 17,154",
+  "orig": "04 | 发结 · 内收",
+  "tag": "N13",
+  "mat": "Hair",
+  "family": "Hair",
+  "atlas": "Hair",
+  "image": "03_发型与雪花_BaseColor.png",
+  "quad": 404,
+  "line": 0.7,
+  "uvs": [
+   "UVMap",
+   "矩形"
+  ],
+  "attrs": {
+   "TripoID": [
+    "POINT",
+    "INT"
+   ],
+   "TripoFace": [
+    "FACE",
+    "INT"
+   ],
+   "补线": [
+    "FACE",
+    "INT"
+   ],
+   "UV分区": [
+    "FACE",
+    "INT"
+   ],
+   "Flow": [
+    "POINT",
+    "FLOAT_VECTOR"
+   ],
+   "Radial": [
+    "POINT",
+    "FLOAT_VECTOR"
+   ],
+   "发根到发梢": [
+    "POINT",
+    "FLOAT"
+   ]
+  },
+  "groups": [
+   "根",
+   "梢",
+   "原始点",
+   "补线点"
+  ]
+ },
+ {
+  "id": 40,
+  "name": "04 | 发结 · 上翘",
+  "group": "04 · 发壳与扎发",
+  "src": "j / 33,59",
+  "orig": "04 | 发结 · 上翘",
+  "tag": "N14",
+  "mat": "Hair",
+  "family": "Hair",
+  "atlas": "Hair",
+  "image": "03_发型与雪花_BaseColor.png",
+  "quad": 477,
+  "line": 0.7,
+  "uvs": [
+   "UVMap",
+   "矩形"
+  ],
+  "attrs": {
+   "TripoID": [
+    "POINT",
+    "INT"
+   ],
+   "TripoFace": [
+    "FACE",
+    "INT"
+   ],
+   "补线": [
+    "FACE",
+    "INT"
+   ],
+   "UV分区": [
+    "FACE",
+    "INT"
+   ],
+   "Flow": [
+    "POINT",
+    "FLOAT_VECTOR"
+   ],
+   "Radial": [
+    "POINT",
+    "FLOAT_VECTOR"
+   ],
+   "发根到发梢": [
+    "POINT",
+    "FLOAT"
+   ]
+  },
+  "groups": [
+   "根",
+   "梢",
+   "原始点",
+   "补线点"
+  ]
+ },
+ {
+  "id": 41,
+  "name": "04 | 发结 · 左翘",
+  "group": "04 · 发壳与扎发",
+  "src": "j / 50,69,87",
+  "orig": "04 | 发结 · 左翘",
+  "tag": "N17",
+  "mat": "Hair",
+  "family": "Hair",
+  "atlas": "Hair",
+  "image": "03_发型与雪花_BaseColor.png",
+  "quad": 531,
+  "line": 0.7,
+  "uvs": [
+   "UVMap",
+   "矩形"
+  ],
+  "attrs": {
+   "TripoID": [
+    "POINT",
+    "INT"
+   ],
+   "TripoFace": [
+    "FACE",
+    "INT"
+   ],
+   "补线": [
+    "FACE",
+    "INT"
+   ],
+   "UV分区": [
+    "FACE",
+    "INT"
+   ],
+   "Flow": [
+    "POINT",
+    "FLOAT_VECTOR"
+   ],
+   "Radial": [
+    "POINT",
+    "FLOAT_VECTOR"
+   ],
+   "发根到发梢": [
+    "POINT",
+    "FLOAT"
+   ]
+  },
+  "groups": [
+   "根",
+   "梢",
+   "原始点",
+   "补线点"
+  ]
+ },
+ {
+  "id": 42,
+  "name": "04 | 发根 · 碎发",
+  "group": "04 · 发壳与扎发",
+  "src": "j / 44,61",
+  "orig": "04 | 发根 · 碎发",
+  "tag": "N18",
+  "mat": "Hair",
+  "family": "Hair",
+  "atlas": "Hair",
+  "image": "03_发型与雪花_BaseColor.png",
+  "quad": 367,
+  "line": 0.7,
+  "uvs": [
+   "UVMap",
+   "矩形"
+  ],
+  "attrs": {
+   "TripoID": [
+    "POINT",
+    "INT"
+   ],
+   "TripoFace": [
+    "FACE",
+    "INT"
+   ],
+   "补线": [
+    "FACE",
+    "INT"
+   ],
+   "UV分区": [
+    "FACE",
+    "INT"
+   ],
+   "Flow": [
+    "POINT",
+    "FLOAT_VECTOR"
+   ],
+   "Radial": [
+    "POINT",
+    "FLOAT_VECTOR"
+   ],
+   "发根到发梢": [
+    "POINT",
+    "FLOAT"
+   ]
+  },
+  "groups": [
+   "根",
+   "梢",
+   "原始点",
+   "补线点"
+  ]
+ },
+ {
+  "id": 43,
+  "name": "04 | 发结 · 立梢",
+  "group": "04 · 发壳与扎发",
+  "src": "j / 75,78,90",
+  "orig": "04 | 发结 · 立梢",
+  "tag": "N19",
+  "mat": "Hair",
+  "family": "Hair",
+  "atlas": "Hair",
+  "image": "03_发型与雪花_BaseColor.png",
+  "quad": 364,
+  "line": 0.7,
+  "uvs": [
+   "UVMap",
+   "矩形"
+  ],
+  "attrs": {
+   "TripoID": [
+    "POINT",
+    "INT"
+   ],
+   "TripoFace": [
+    "FACE",
+    "INT"
+   ],
+   "补线": [
+    "FACE",
+    "INT"
+   ],
+   "UV分区": [
+    "FACE",
+    "INT"
+   ],
+   "Flow": [
+    "POINT",
+    "FLOAT_VECTOR"
+   ],
+   "Radial": [
+    "POINT",
+    "FLOAT_VECTOR"
+   ],
+   "发根到发梢": [
+    "POINT",
+    "FLOAT"
+   ]
+  },
+  "groups": [
+   "根",
+   "梢",
+   "原始点",
+   "补线点"
+  ]
+ },
+ {
+  "id": 44,
+  "name": "04 | 发结 · 飞翘",
+  "group": "04 · 发壳与扎发",
+  "src": "j / 70,77",
+  "orig": "04 | 发结 · 飞翘",
+  "tag": "N20",
+  "mat": "Hair",
+  "family": "Hair",
+  "atlas": "Hair",
+  "image": "03_发型与雪花_BaseColor.png",
+  "quad": 310,
+  "line": 0.7,
+  "uvs": [
+   "UVMap",
+   "矩形"
+  ],
+  "attrs": {
+   "TripoID": [
+    "POINT",
+    "INT"
+   ],
+   "TripoFace": [
+    "FACE",
+    "INT"
+   ],
+   "补线": [
+    "FACE",
+    "INT"
+   ],
+   "UV分区": [
+    "FACE",
+    "INT"
+   ],
+   "Flow": [
+    "POINT",
+    "FLOAT_VECTOR"
+   ],
+   "Radial": [
+    "POINT",
+    "FLOAT_VECTOR"
+   ],
+   "发根到发梢": [
+    "POINT",
+    "FLOAT"
+   ]
+  },
+  "groups": [
+   "根",
+   "梢",
+   "原始点",
+   "补线点"
+  ]
+ },
+ {
+  "id": 45,
+  "name": "03 | 耳前 · 内鬓.L",
+  "group": "03 · 前发与鬓发",
+  "src": "j / 42",
+  "orig": "03 | 耳前 · 内鬓.L",
+  "tag": "N21",
+  "mat": "Hair",
+  "family": "Hair",
+  "atlas": "Hair",
+  "image": "03_发型与雪花_BaseColor.png",
+  "quad": 215,
+  "line": 0.7,
+  "uvs": [
+   "UVMap",
+   "矩形"
+  ],
+  "attrs": {
+   "TripoID": [
+    "POINT",
+    "INT"
+   ],
+   "TripoFace": [
+    "FACE",
+    "INT"
+   ],
+   "补线": [
+    "FACE",
+    "INT"
+   ],
+   "UV分区": [
+    "FACE",
+    "INT"
+   ],
+   "Flow": [
+    "POINT",
+    "FLOAT_VECTOR"
+   ],
+   "Radial": [
+    "POINT",
+    "FLOAT_VECTOR"
+   ],
+   "发根到发梢": [
+    "POINT",
+    "FLOAT"
+   ]
+  },
+  "groups": [
+   "根",
+   "梢",
+   "原始点",
+   "补线点"
+  ]
+ },
+ {
+  "id": 46,
+  "name": "03 | 耳前 · 内鬓.R",
+  "group": "03 · 前发与鬓发",
+  "src": "j / 43",
+  "orig": "03 | 耳前 · 内鬓.R",
+  "tag": "N22",
+  "mat": "Hair",
+  "family": "Hair",
+  "atlas": "Hair",
+  "image": "03_发型与雪花_BaseColor.png",
+  "quad": 200,
+  "line": 0.7,
+  "uvs": [
+   "UVMap",
+   "矩形"
+  ],
+  "attrs": {
+   "TripoID": [
+    "POINT",
+    "INT"
+   ],
+   "TripoFace": [
+    "FACE",
+    "INT"
+   ],
+   "补线": [
+    "FACE",
+    "INT"
+   ],
+   "UV分区": [
+    "FACE",
+    "INT"
+   ],
+   "Flow": [
+    "POINT",
+    "FLOAT_VECTOR"
+   ],
+   "Radial": [
+    "POINT",
+    "FLOAT_VECTOR"
+   ],
+   "发根到发梢": [
+    "POINT",
+    "FLOAT"
+   ]
+  },
+  "groups": [
+   "根",
+   "梢",
+   "原始点",
+   "补线点"
+  ]
+ },
+ {
+  "id": 47,
+  "name": "05 | 结顶与外掠",
+  "group": "05 · 高马尾",
+  "src": "j / 1,47,57,82,86,51,84",
+  "orig": "05 | 结顶与外掠",
+  "tag": "TailCore",
+  "mat": "Hair",
+  "family": "Hair",
+  "atlas": "Pony",
+  "image": "04_高马尾_BaseColor.png",
+  "quad": 5871,
+  "line": 0.95,
+  "uvs": [
+   "UVMap",
+   "矩形"
+  ],
+  "attrs": {
+   "TripoID": [
+    "POINT",
+    "INT"
+   ],
+   "TripoFace": [
+    "FACE",
+    "INT"
+   ],
+   "补线": [
+    "FACE",
+    "INT"
+   ],
+   "UV分区": [
+    "FACE",
+    "INT"
+   ],
+   "Flow": [
+    "POINT",
+    "FLOAT_VECTOR"
+   ],
+   "Radial": [
+    "POINT",
+    "FLOAT_VECTOR"
+   ],
+   "发根到发梢": [
+    "POINT",
+    "FLOAT"
+   ]
+  },
+  "groups": [
+   "根",
+   "梢",
+   "原始点",
+   "补线点"
+  ]
+ },
+ {
+  "id": 48,
+  "name": "05 | 前卷 · 向外",
+  "group": "05 · 高马尾",
+  "src": "j18,104",
+  "orig": "05 | 前卷 · 向外",
+  "tag": "Curl0",
+  "mat": "Hair",
+  "family": "Hair",
+  "atlas": "Pony",
+  "image": "04_高马尾_BaseColor.png",
+  "quad": 1000,
+  "line": 0.84,
+  "uvs": [
+   "UVMap",
+   "矩形"
+  ],
+  "guide": 50,
+  "attrs": {
+   "UV分区": [
+    "FACE",
+    "INT"
+   ],
+   "Flow": [
+    "POINT",
+    "FLOAT_VECTOR"
+   ],
+   "Radial": [
+    "POINT",
+    "FLOAT_VECTOR"
+   ],
+   "发根到发梢": [
+    "POINT",
+    "FLOAT"
+   ],
+   "rail.0": [
+    "POINT",
+    "INT"
+   ],
+   "rest.0": [
+    "POINT",
+    "FLOAT_VECTOR"
+   ],
+   "weight.0": [
+    "POINT",
+    "FLOAT"
+   ],
+   "rail.1": [
+    "POINT",
+    "INT"
+   ],
+   "rest.1": [
+    "POINT",
+    "FLOAT_VECTOR"
+   ],
+   "weight.1": [
+    "POINT",
+    "FLOAT"
+   ],
+   "rail.2": [
+    "POINT",
+    "INT"
+   ],
+   "rest.2": [
+    "POINT",
+    "FLOAT_VECTOR"
+   ],
+   "weight.2": [
+    "POINT",
+    "FLOAT"
+   ],
+   "rail.3": [
+    "POINT",
+    "INT"
+   ],
+   "rest.3": [
+    "POINT",
+    "FLOAT_VECTOR"
+   ],
+   "weight.3": [
+    "POINT",
+    "FLOAT"
+   ]
+  },
+  "groups": [
+   "根",
+   "梢"
+  ]
+ },
+ {
+  "id": 49,
+  "name": "05 | 后卷 · 远梢",
+  "group": "05 · 高马尾",
+  "src": "j26",
+  "orig": "05 | 后卷 · 远梢",
+  "tag": "Curl1",
+  "mat": "Hair",
+  "family": "Hair",
+  "atlas": "Pony",
+  "image": "04_高马尾_BaseColor.png",
+  "quad": 980,
+  "line": 0.84,
+  "uvs": [
+   "UVMap",
+   "矩形"
+  ],
+  "guide": 49,
+  "attrs": {
+   "UV分区": [
+    "FACE",
+    "INT"
+   ],
+   "Flow": [
+    "POINT",
+    "FLOAT_VECTOR"
+   ],
+   "Radial": [
+    "POINT",
+    "FLOAT_VECTOR"
+   ],
+   "发根到发梢": [
+    "POINT",
+    "FLOAT"
+   ],
+   "rail.0": [
+    "POINT",
+    "INT"
+   ],
+   "rest.0": [
+    "POINT",
+    "FLOAT_VECTOR"
+   ],
+   "weight.0": [
+    "POINT",
+    "FLOAT"
+   ],
+   "rail.1": [
+    "POINT",
+    "INT"
+   ],
+   "rest.1": [
+    "POINT",
+    "FLOAT_VECTOR"
+   ],
+   "weight.1": [
+    "POINT",
+    "FLOAT"
+   ],
+   "rail.2": [
+    "POINT",
+    "INT"
+   ],
+   "rest.2": [
+    "POINT",
+    "FLOAT_VECTOR"
+   ],
+   "weight.2": [
+    "POINT",
+    "FLOAT"
+   ],
+   "rail.3": [
+    "POINT",
+    "INT"
+   ],
+   "rest.3": [
+    "POINT",
+    "FLOAT_VECTOR"
+   ],
+   "weight.3": [
+    "POINT",
+    "FLOAT"
+   ]
+  },
+  "groups": [
+   "根",
+   "梢"
+  ]
+ },
+ {
+  "id": 50,
+  "name": "05 | 里卷 · 轻钩",
+  "group": "05 · 高马尾",
+  "src": "j19",
+  "orig": "05 | 里卷 · 轻钩",
+  "tag": "Curl2",
+  "mat": "Hair",
+  "family": "Hair",
+  "atlas": "Pony",
+  "image": "04_高马尾_BaseColor.png",
+  "quad": 672,
+  "line": 0.84,
+  "uvs": [
+   "UVMap",
+   "矩形"
+  ],
+  "guide": 42,
+  "attrs": {
+   "UV分区": [
+    "FACE",
+    "INT"
+   ],
+   "Flow": [
+    "POINT",
+    "FLOAT_VECTOR"
+   ],
+   "Radial": [
+    "POINT",
+    "FLOAT_VECTOR"
+   ],
+   "发根到发梢": [
+    "POINT",
+    "FLOAT"
+   ],
+   "rail.0": [
+    "POINT",
+    "INT"
+   ],
+   "rest.0": [
+    "POINT",
+    "FLOAT_VECTOR"
+   ],
+   "weight.0": [
+    "POINT",
+    "FLOAT"
+   ],
+   "rail.1": [
+    "POINT",
+    "INT"
+   ],
+   "rest.1": [
+    "POINT",
+    "FLOAT_VECTOR"
+   ],
+   "weight.1": [
+    "POINT",
+    "FLOAT"
+   ],
+   "rail.2": [
+    "POINT",
+    "INT"
+   ],
+   "rest.2": [
+    "POINT",
+    "FLOAT_VECTOR"
+   ],
+   "weight.2": [
+    "POINT",
+    "FLOAT"
+   ],
+   "rail.3": [
+    "POINT",
+    "INT"
+   ],
+   "rest.3": [
+    "POINT",
+    "FLOAT_VECTOR"
+   ],
+   "weight.3": [
+    "POINT",
+    "FLOAT"
+   ]
+  },
+  "groups": [
+   "根",
+   "梢"
+  ]
+ },
+ {
+  "id": 51,
+  "name": "05 | 下弦 · 长梢",
+  "group": "05 · 高马尾",
+  "src": "j41,65",
+  "orig": "05 | 下弦 · 长梢",
+  "tag": "Curl3",
+  "mat": "Hair",
+  "family": "Hair",
+  "atlas": "Pony",
+  "image": "04_高马尾_BaseColor.png",
+  "quad": 1160,
+  "line": 0.84,
+  "uvs": [
+   "UVMap",
+   "矩形"
+  ],
+  "guide": 58,
+  "attrs": {
+   "UV分区": [
+    "FACE",
+    "INT"
+   ],
+   "Flow": [
+    "POINT",
+    "FLOAT_VECTOR"
+   ],
+   "Radial": [
+    "POINT",
+    "FLOAT_VECTOR"
+   ],
+   "发根到发梢": [
+    "POINT",
+    "FLOAT"
+   ],
+   "rail.0": [
+    "POINT",
+    "INT"
+   ],
+   "rest.0": [
+    "POINT",
+    "FLOAT_VECTOR"
+   ],
+   "weight.0": [
+    "POINT",
+    "FLOAT"
+   ],
+   "rail.1": [
+    "POINT",
+    "INT"
+   ],
+   "rest.1": [
+    "POINT",
+    "FLOAT_VECTOR"
+   ],
+   "weight.1": [
+    "POINT",
+    "FLOAT"
+   ],
+   "rail.2": [
+    "POINT",
+    "INT"
+   ],
+   "rest.2": [
+    "POINT",
+    "FLOAT_VECTOR"
+   ],
+   "weight.2": [
+    "POINT",
+    "FLOAT"
+   ],
+   "rail.3": [
+    "POINT",
+    "INT"
+   ],
+   "rest.3": [
+    "POINT",
+    "FLOAT_VECTOR"
+   ],
+   "weight.3": [
+    "POINT",
+    "FLOAT"
+   ]
+  },
+  "groups": [
+   "根",
+   "梢"
+  ]
+ },
+ {
+  "id": 52,
+  "name": "05 | 向内 · 收尖",
+  "group": "05 · 高马尾",
+  "src": "j49,72",
+  "orig": "05 | 向内 · 收尖",
+  "tag": "Curl4",
+  "mat": "Hair",
+  "family": "Hair",
+  "atlas": "Pony",
+  "image": "04_高马尾_BaseColor.png",
+  "quad": 1060,
+  "line": 0.84,
+  "uvs": [
+   "UVMap",
+   "矩形"
+  ],
+  "guide": 53,
+  "attrs": {
+   "UV分区": [
+    "FACE",
+    "INT"
+   ],
+   "Flow": [
+    "POINT",
+    "FLOAT_VECTOR"
+   ],
+   "Radial": [
+    "POINT",
+    "FLOAT_VECTOR"
+   ],
+   "发根到发梢": [
+    "POINT",
+    "FLOAT"
+   ],
+   "rail.0": [
+    "POINT",
+    "INT"
+   ],
+   "rest.0": [
+    "POINT",
+    "FLOAT_VECTOR"
+   ],
+   "weight.0": [
+    "POINT",
+    "FLOAT"
+   ],
+   "rail.1": [
+    "POINT",
+    "INT"
+   ],
+   "rest.1": [
+    "POINT",
+    "FLOAT_VECTOR"
+   ],
+   "weight.1": [
+    "POINT",
+    "FLOAT"
+   ],
+   "rail.2": [
+    "POINT",
+    "INT"
+   ],
+   "rest.2": [
+    "POINT",
+    "FLOAT_VECTOR"
+   ],
+   "weight.2": [
+    "POINT",
+    "FLOAT"
+   ],
+   "rail.3": [
+    "POINT",
+    "INT"
+   ],
+   "rest.3": [
+    "POINT",
+    "FLOAT_VECTOR"
+   ],
+   "weight.3": [
+    "POINT",
+    "FLOAT"
+   ]
+  },
+  "groups": [
+   "根",
+   "梢"
+  ]
+ },
+ {
+  "id": 53,
+  "name": "06 | 雪花 · 六枝一体",
+  "group": "06 · 雪花发饰",
+  "src": "j3 / h23",
+  "orig": "06 | 雪花 · 六枝一体",
+  "tag": "Pin",
+  "mat": "Snow",
+  "family": "Clip",
+  "atlas": "Hair",
+  "image": "03_发型与雪花_BaseColor.png",
+  "quad": 1404,
+  "line": 1.05,
+  "uvs": [
+   "UVMap"
+  ],
+  "attrs": {
+   "UV分区": [
+    "FACE",
+    "INT"
+   ]
+  },
+  "groups": []
+ },
+ {
+  "id": 54,
+  "name": "04 | 扎口 · 结心",
+  "group": "04 · 发壳与扎发",
+  "src": "h2,4,8",
+  "orig": "04 | 扎口 · 结心",
+  "tag": "TieIn",
+  "mat": "Hair",
+  "family": "Hair",
+  "atlas": "Hair",
+  "image": "03_发型与雪花_BaseColor.png",
+  "quad": 288,
+  "line": 0.95,
+  "uvs": [
+   "UVMap",
+   "矩形"
+  ],
+  "guide": 18,
+  "attrs": {
+   "UV分区": [
+    "FACE",
+    "INT"
+   ],
+   "Flow": [
+    "POINT",
+    "FLOAT_VECTOR"
+   ],
+   "Radial": [
+    "POINT",
+    "FLOAT_VECTOR"
+   ],
+   "发根到发梢": [
+    "POINT",
+    "FLOAT"
+   ],
+   "rail.0": [
+    "POINT",
+    "INT"
+   ],
+   "rest.0": [
+    "POINT",
+    "FLOAT_VECTOR"
+   ],
+   "weight.0": [
+    "POINT",
+    "FLOAT"
+   ],
+   "rail.1": [
+    "POINT",
+    "INT"
+   ],
+   "rest.1": [
+    "POINT",
+    "FLOAT_VECTOR"
+   ],
+   "weight.1": [
+    "POINT",
+    "FLOAT"
+   ],
+   "rail.2": [
+    "POINT",
+    "INT"
+   ],
+   "rest.2": [
+    "POINT",
+    "FLOAT_VECTOR"
+   ],
+   "weight.2": [
+    "POINT",
+    "FLOAT"
+   ],
+   "rail.3": [
+    "POINT",
+    "INT"
+   ],
+   "rest.3": [
+    "POINT",
+    "FLOAT_VECTOR"
+   ],
+   "weight.3": [
+    "POINT",
+    "FLOAT"
+   ]
+  },
+  "groups": [
+   "根",
+   "梢"
+  ]
+ },
+ {
+  "id": 55,
+  "name": "06 | 雪花 · 夹脚",
+  "group": "06 · 雪花发饰",
+  "src": "j3 • 遮挡区补夹具",
+  "orig": "06 | 雪花 · 夹脚",
+  "tag": "",
+  "mat": "SnowBase",
+  "family": "Clip",
+  "atlas": "Hair",
+  "image": "03_发型与雪花_BaseColor.png",
+  "quad": 252,
+  "line": 0.36,
+  "uvs": [
+   "UVMap"
+  ],
+  "attrs": {
+   "UV分区": [
+    "FACE",
+    "INT"
+   ]
+  },
+  "groups": []
+ },
+ {
+  "id": 56,
+  "name": "10 | 湖青外套 · 翻领与双袖",
+  "group": "10 · 湖青外套",
+  "src": "k / 0,57,63,82,83,84,87,95",
+  "orig": "Jacket",
+  "tag": "",
+  "mat": "Jacket",
+  "family": "Fabric",
+  "atlas": "Cloth",
+  "image": "05_校服_BaseColor.png",
+  "quad": 6988,
+  "line": 0.72,
+  "uvs": [
+   "UVMap"
+  ],
+  "attrs": {
+   "TripoID": [
+    "POINT",
+    "INT"
+   ],
+   "TripoFace": [
+    "FACE",
+    "INT"
+   ],
+   "补线": [
+    "FACE",
+    "INT"
+   ],
+   "UV分区": [
+    "FACE",
+    "INT"
+   ]
+  },
+  "groups": [
+   "袖.L",
+   "袖.R",
+   "袖口",
+   "前襟",
+   "原始点",
+   "补线点"
+  ]
+ },
+ {
+  "id": 57,
+  "name": "12 | 披肩 · 兜帽与内衬",
+  "group": "12 · 披肩与兜帽",
+  "src": "k / 2,25,27,35,50,52",
+  "orig": "Cape",
+  "tag": "",
+  "mat": "Cape",
+  "family": "Fabric",
+  "atlas": "Cloth",
+  "image": "05_校服_BaseColor.png",
+  "quad": 5994,
+  "line": 1.0,
+  "uvs": [
+   "UVMap"
+  ],
+  "attrs": {
+   "TripoID": [
+    "POINT",
+    "INT"
+   ],
+   "TripoFace": [
+    "FACE",
+    "INT"
+   ],
+   "补线": [
+    "FACE",
+    "INT"
+   ],
+   "UV分区": [
+    "FACE",
+    "INT"
+   ]
+  },
+  "groups": [
+   "内衬",
+   "兜帽与肩部",
+   "下摆",
+   "原始点",
+   "补线点"
+  ]
+ },
+ {
+  "id": 58,
+  "name": "09 | 百褶裙 · 内外层",
+  "group": "09 · 百褶裙",
+  "src": "k / 1,91,94",
+  "orig": "Skirt",
+  "tag": "",
+  "mat": "Skirt",
+  "family": "Fabric",
+  "atlas": "Cloth",
+  "image": "05_校服_BaseColor.png",
+  "quad": 3521,
+  "line": 0.85,
+  "uvs": [
+   "UVMap"
+  ],
+  "attrs": {
+   "TripoID": [
+    "POINT",
+    "INT"
+   ],
+   "TripoFace": [
+    "FACE",
+    "INT"
+   ],
+   "补线": [
+    "FACE",
+    "INT"
+   ],
+   "UV分区": [
+    "FACE",
+    "INT"
+   ]
+  },
+  "groups": [
+   "腰口",
+   "下摆",
+   "原始点",
+   "补线点"
+  ]
+ },
+ {
+  "id": 59,
+  "name": "08 | 双腿与短袜",
+  "group": "08 · 腰腿与短袜",
+  "src": "k / 3,4,22,23,65",
+  "orig": "Legs",
+  "tag": "",
+  "mat": "Legs",
+  "family": "SkinBody",
+  "atlas": "Lower",
+  "image": "06_手腿与鞋袜_BaseColor.png",
+  "quad": 4003,
+  "line": 0.63,
+  "uvs": [
+   "UVMap"
+  ],
+  "attrs": {
+   "TripoID": [
+    "POINT",
+    "INT"
+   ],
+   "TripoFace": [
+    "FACE",
+    "INT"
+   ],
+   "补线": [
+    "FACE",
+    "INT"
+   ],
+   "UV分区": [
+    "FACE",
+    "INT"
+   ]
+  },
+  "groups": [
+   "短袜",
+   "腿.L",
+   "腿.R",
+   "原始点",
+   "补线点"
+  ]
+ },
+ {
+  "id": 60,
+  "name": "11 | 衬衫领尖",
+  "group": "11 · 领结与衬衫",
+  "src": "k / 5,15,89",
+  "orig": "Collar",
+  "tag": "",
+  "mat": "Collar",
+  "family": "Fabric",
+  "atlas": "Cloth",
+  "image": "05_校服_BaseColor.png",
+  "quad": 1927,
+  "line": 0.61,
+  "uvs": [
+   "UVMap"
+  ],
+  "attrs": {
+   "TripoID": [
+    "POINT",
+    "INT"
+   ],
+   "TripoFace": [
+    "FACE",
+    "INT"
+   ],
+   "补线": [
+    "FACE",
+    "INT"
+   ],
+   "UV分区": [
+    "FACE",
+    "INT"
+   ]
+  },
+  "groups": [
+   "原始点",
+   "补线点"
+  ]
+ },
+ {
+  "id": 61,
+  "name": "11 | 领带与结",
+  "group": "11 · 领结与衬衫",
+  "src": "k / 32,46,78",
+  "orig": "Tie",
+  "tag": "",
+  "mat": "Tie",
+  "family": "Fabric",
+  "atlas": "Cloth",
+  "image": "05_校服_BaseColor.png",
+  "quad": 570,
+  "line": 0.61,
+  "uvs": [
+   "UVMap"
+  ],
+  "attrs": {
+   "TripoID": [
+    "POINT",
+    "INT"
+   ],
+   "TripoFace": [
+    "FACE",
+    "INT"
+   ],
+   "补线": [
+    "FACE",
+    "INT"
+   ],
+   "UV分区": [
+    "FACE",
+    "INT"
+   ]
+  },
+  "groups": [
+   "原始点",
+   "补线点"
+  ]
+ },
+ {
+  "id": 62,
+  "name": "11 | 蝴蝶结.L",
+  "group": "11 · 领结与衬衫",
+  "src": "k / 7,110",
+  "orig": "BowL",
+  "tag": "",
+  "mat": "Ribbon",
+  "family": "Fabric",
+  "atlas": "Cloth",
+  "image": "05_校服_BaseColor.png",
+  "quad": 1185,
+  "line": 0.61,
+  "uvs": [
+   "UVMap"
+  ],
+  "attrs": {
+   "TripoID": [
+    "POINT",
+    "INT"
+   ],
+   "TripoFace": [
+    "FACE",
+    "INT"
+   ],
+   "补线": [
+    "FACE",
+    "INT"
+   ],
+   "UV分区": [
+    "FACE",
+    "INT"
+   ]
+  },
+  "groups": [
+   "原始点",
+   "补线点"
+  ]
+ },
+ {
+  "id": 63,
+  "name": "11 | 蝴蝶结.R",
+  "group": "11 · 领结与衬衫",
+  "src": "k / 6,100,101",
+  "orig": "BowR",
+  "tag": "",
+  "mat": "Ribbon",
+  "family": "Fabric",
+  "atlas": "Cloth",
+  "image": "05_校服_BaseColor.png",
+  "quad": 1266,
+  "line": 0.61,
+  "uvs": [
+   "UVMap"
+  ],
+  "attrs": {
+   "TripoID": [
+    "POINT",
+    "INT"
+   ],
+   "TripoFace": [
+    "FACE",
+    "INT"
+   ],
+   "补线": [
+    "FACE",
+    "INT"
+   ],
+   "UV分区": [
+    "FACE",
+    "INT"
+   ]
+  },
+  "groups": [
+   "原始点",
+   "补线点"
+  ]
+ },
+ {
+  "id": 64,
+  "name": "11 | 象牙扣与挂环",
+  "group": "11 · 领结与衬衫",
+  "src": "k / 8,39,42",
+  "orig": "Buckle",
+  "tag": "",
+  "mat": "Buckle",
+  "family": "Metal",
+  "atlas": "Cloth",
+  "image": "05_校服_BaseColor.png",
+  "quad": 1615,
+  "line": 0.61,
+  "uvs": [
+   "UVMap"
+  ],
+  "attrs": {
+   "TripoID": [
+    "POINT",
+    "INT"
+   ],
+   "TripoFace": [
+    "FACE",
+    "INT"
+   ],
+   "补线": [
+    "FACE",
+    "INT"
+   ],
+   "UV分区": [
+    "FACE",
+    "INT"
+   ]
+  },
+  "groups": [
+   "原始点",
+   "补线点"
+  ]
+ },
+ {
+  "id": 65,
+  "name": "10 | 嵌线口袋.L",
+  "group": "10 · 湖青外套",
+  "src": "k / 49,72,111",
+  "orig": "PocketL",
+  "tag": "",
+  "mat": "Pocket",
+  "family": "Fabric",
+  "atlas": "Cloth",
+  "image": "05_校服_BaseColor.png",
+  "quad": 209,
+  "line": 0.61,
+  "uvs": [
+   "UVMap"
+  ],
+  "attrs": {
+   "TripoID": [
+    "POINT",
+    "INT"
+   ],
+   "TripoFace": [
+    "FACE",
+    "INT"
+   ],
+   "补线": [
+    "FACE",
+    "INT"
+   ],
+   "UV分区": [
+    "FACE",
+    "INT"
+   ]
+  },
+  "groups": [
+   "原始点",
+   "补线点"
+  ]
+ },
+ {
+  "id": 66,
+  "name": "10 | 嵌线口袋.R",
+  "group": "10 · 湖青外套",
+  "src": "k / 47",
+  "orig": "PocketR",
+  "tag": "",
+  "mat": "Pocket",
+  "family": "Fabric",
+  "atlas": "Cloth",
+  "image": "05_校服_BaseColor.png",
+  "quad": 221,
+  "line": 0.61,
+  "uvs": [
+   "UVMap"
+  ],
+  "attrs": {
+   "TripoID": [
+    "POINT",
+    "INT"
+   ],
+   "TripoFace": [
+    "FACE",
+    "INT"
+   ],
+   "补线": [
+    "FACE",
+    "INT"
+   ],
+   "UV分区": [
+    "FACE",
+    "INT"
+   ]
+  },
+  "groups": [
+   "原始点",
+   "补线点"
+  ]
+ },
+ {
+  "id": 67,
+  "name": "10 | 黄铜扣 · 上",
+  "group": "10 · 湖青外套",
+  "src": "k · 15",
+  "orig": "Button15",
+  "tag": "",
+  "mat": "Brass",
+  "family": "Metal",
+  "atlas": "Cloth",
+  "image": "05_校服_BaseColor.png",
+  "quad": 215,
+  "line": 0.4,
+  "uvs": [
+   "UVMap"
+  ],
+  "attrs": {
+   "TripoID": [
+    "POINT",
+    "INT"
+   ],
+   "TripoFace": [
+    "FACE",
+    "INT"
+   ],
+   "补线": [
+    "FACE",
+    "INT"
+   ],
+   "UV分区": [
+    "FACE",
+    "INT"
+   ]
+  },
+  "groups": [
+   "原始点",
+   "补线点"
+  ]
+ },
+ {
+  "id": 68,
+  "name": "10 | 黄铜扣 · 下",
+  "group": "10 · 湖青外套",
+  "src": "k · 16",
+  "orig": "Button16",
+  "tag": "",
+  "mat": "Brass",
+  "family": "Metal",
+  "atlas": "Cloth",
+  "image": "05_校服_BaseColor.png",
+  "quad": 214,
+  "line": 0.4,
+  "uvs": [
+   "UVMap"
+  ],
+  "attrs": {
+   "TripoID": [
+    "POINT",
+    "INT"
+   ],
+   "TripoFace": [
+    "FACE",
+    "INT"
+   ],
+   "补线": [
+    "FACE",
+    "INT"
+   ],
+   "UV分区": [
+    "FACE",
+    "INT"
+   ]
+  },
+  "groups": [
+   "原始点",
+   "补线点"
+  ]
+ },
+ {
+  "id": 69,
+  "name": "07 | 手掌与五指.L",
+  "group": "07 · 双手",
+  "src": "b0,1 · B15,17,37,46",
+  "orig": "06 | 手掌与五指.L",
+  "tag": "",
+  "mat": "Hand",
+  "family": "SkinBody",
+  "atlas": "Lower",
+  "image": "06_手腿与鞋袜_BaseColor.png",
+  "quad": 1840,
+  "line": 0.45,
+  "uvs": [
+   "UVMap"
+  ],
+  "attrs": {
+   "UV分区": [
+    "FACE",
+    "INT"
+   ]
+  },
+  "groups": [
+   "拇指",
+   "食指",
+   "中指",
+   "无名指",
+   "小指"
+  ]
+ },
+ {
+  "id": 70,
+  "name": "07 | 手掌与五指.R",
+  "group": "07 · 双手",
+  "src": "b0,1 · B15,17,37,46",
+  "orig": "06 | 手掌与五指.R",
+  "tag": "",
+  "mat": "Hand",
+  "family": "SkinBody",
+  "atlas": "Lower",
+  "image": "06_手腿与鞋袜_BaseColor.png",
+  "quad": 1840,
+  "line": 0.45,
+  "uvs": [
+   "UVMap"
+  ],
+  "attrs": {
+   "UV分区": [
+    "FACE",
+    "INT"
+   ]
+  },
+  "groups": [
+   "拇指",
+   "食指",
+   "中指",
+   "无名指",
+   "小指"
+  ]
+ },
+ {
+  "id": 71,
+  "name": "13 | 曲底与后跟.L",
+  "group": "13 · 乐福鞋",
+  "src": "b5,9 · B12,13",
+  "orig": "08 | 曲底与后跟.L",
+  "tag": "",
+  "mat": "Sole",
+  "family": "Leather",
+  "atlas": "Lower",
+  "image": "06_手腿与鞋袜_BaseColor.png",
+  "quad": 946,
+  "line": 0.78,
+  "uvs": [
+   "UVMap"
+  ],
+  "attrs": {
+   "UV分区": [
+    "FACE",
+    "INT"
+   ]
+  },
+  "groups": []
+ },
+ {
+  "id": 72,
+  "name": "13 | 曲底与后跟.R",
+  "group": "13 · 乐福鞋",
+  "src": "b5,9 · B12,13",
+  "orig": "08 | 曲底与后跟.R",
+  "tag": "",
+  "mat": "Sole",
+  "family": "Leather",
+  "atlas": "Lower",
+  "image": "06_手腿与鞋袜_BaseColor.png",
+  "quad": 946,
+  "line": 0.78,
+  "uvs": [
+   "UVMap"
+  ],
+  "attrs": {
+   "UV分区": [
+    "FACE",
+    "INT"
+   ]
+  },
+  "groups": []
+ },
+ {
+  "id": 73,
+  "name": "13 | 乐福鞋面.L",
+  "group": "13 · 乐福鞋",
+  "src": "b5,9,27,36,37 · B14,18",
+  "orig": "08 | 乐福鞋面.L",
+  "tag": "",
+  "mat": "Leather",
+  "family": "Leather",
+  "atlas": "Lower",
+  "image": "06_手腿与鞋袜_BaseColor.png",
+  "quad": 1440,
+  "line": 0.68,
+  "uvs": [
+   "UVMap"
+  ],
+  "attrs": {
+   "UV分区": [
+    "FACE",
+    "INT"
+   ]
+  },
+  "groups": []
+ },
+ {
+  "id": 74,
+  "name": "13 | 乐福鞋面.R",
+  "group": "13 · 乐福鞋",
+  "src": "b5,9,27,36,37 · B14,18",
+  "orig": "08 | 乐福鞋面.R",
+  "tag": "",
+  "mat": "Leather",
+  "family": "Leather",
+  "atlas": "Lower",
+  "image": "06_手腿与鞋袜_BaseColor.png",
+  "quad": 1440,
+  "line": 0.68,
+  "uvs": [
+   "UVMap"
+  ],
+  "attrs": {
+   "UV分区": [
+    "FACE",
+    "INT"
+   ]
+  },
+  "groups": []
+ },
+ {
+  "id": 75,
+  "name": "13 | 鞋头围缝.L",
+  "group": "13 · 乐福鞋",
+  "src": "b36,37",
+  "orig": "08 | 鞋头围缝.L",
+  "tag": "",
+  "mat": "Welt",
+  "family": "Leather",
+  "atlas": "Lower",
+  "image": "06_手腿与鞋袜_BaseColor.png",
+  "quad": 368,
+  "line": 0.27,
+  "uvs": [
+   "UVMap"
+  ],
+  "attrs": {
+   "UV分区": [
+    "FACE",
+    "INT"
+   ]
+  },
+  "groups": []
+ },
+ {
+  "id": 76,
+  "name": "13 | 鞋头围缝.R",
+  "group": "13 · 乐福鞋",
+  "src": "b36,37",
+  "orig": "08 | 鞋头围缝.R",
+  "tag": "",
+  "mat": "Welt",
+  "family": "Leather",
+  "atlas": "Lower",
+  "image": "06_手腿与鞋袜_BaseColor.png",
+  "quad": 368,
+  "line": 0.27,
+  "uvs": [
+   "UVMap"
+  ],
+  "attrs": {
+   "UV分区": [
+    "FACE",
+    "INT"
+   ]
+  },
+  "groups": []
+ },
+ {
+  "id": 77,
+  "name": "13 | 鞋舌.L",
+  "group": "13 · 乐福鞋",
+  "src": "b5,39",
+  "orig": "08 | 鞋舌.L",
+  "tag": "",
+  "mat": "Tongue",
+  "family": "Leather",
+  "atlas": "Lower",
+  "image": "06_手腿与鞋袜_BaseColor.png",
+  "quad": 698,
+  "line": 0.53,
+  "uvs": [
+   "UVMap"
+  ],
+  "attrs": {
+   "UV分区": [
+    "FACE",
+    "INT"
+   ]
+  },
+  "groups": []
+ },
+ {
+  "id": 78,
+  "name": "13 | 鞋舌.R",
+  "group": "13 · 乐福鞋",
+  "src": "b5,39",
+  "orig": "08 | 鞋舌.R",
+  "tag": "",
+  "mat": "Tongue",
+  "family": "Leather",
+  "atlas": "Lower",
+  "image": "06_手腿与鞋袜_BaseColor.png",
+  "quad": 698,
+  "line": 0.53,
+  "uvs": [
+   "UVMap"
+  ],
+  "attrs": {
+   "UV分区": [
+    "FACE",
+    "INT"
+   ]
+  },
+  "groups": []
+ },
+ {
+  "id": 79,
+  "name": "13 | 横皮带.L",
+  "group": "13 · 乐福鞋",
+  "src": "b16,46",
+  "orig": "08 | 横皮带.L",
+  "tag": "",
+  "mat": "Keeper",
+  "family": "Leather",
+  "atlas": "Lower",
+  "image": "06_手腿与鞋袜_BaseColor.png",
+  "quad": 462,
+  "line": 0.6,
+  "uvs": [
+   "UVMap"
+  ],
+  "attrs": {
+   "UV分区": [
+    "FACE",
+    "INT"
+   ]
+  },
+  "groups": []
+ },
+ {
+  "id": 80,
+  "name": "13 | 横皮带.R",
+  "group": "13 · 乐福鞋",
+  "src": "b16,46",
+  "orig": "08 | 横皮带.R",
+  "tag": "",
+  "mat": "Keeper",
+  "family": "Leather",
+  "atlas": "Lower",
+  "image": "06_手腿与鞋袜_BaseColor.png",
+  "quad": 462,
+  "line": 0.6,
+  "uvs": [
+   "UVMap"
+  ],
+  "attrs": {
+   "UV分区": [
+    "FACE",
+    "INT"
+   ]
+  },
+  "groups": []
+ },
+ {
+  "id": 81,
+  "name": "13 | 后提环.L",
+  "group": "13 · 乐福鞋",
+  "src": "b32,33,40,41",
+  "orig": "08 | 后提环.L",
+  "tag": "",
+  "mat": "Tongue",
+  "family": "Leather",
+  "atlas": "Lower",
+  "image": "06_手腿与鞋袜_BaseColor.png",
+  "quad": 336,
+  "line": 0.45,
+  "uvs": [
+   "UVMap"
+  ],
+  "attrs": {
+   "UV分区": [
+    "FACE",
+    "INT"
+   ]
+  },
+  "groups": []
+ },
+ {
+  "id": 82,
+  "name": "13 | 后提环.R",
+  "group": "13 · 乐福鞋",
+  "src": "b32,33,40,41",
+  "orig": "08 | 后提环.R",
+  "tag": "",
+  "mat": "Tongue",
+  "family": "Leather",
+  "atlas": "Lower",
+  "image": "06_手腿与鞋袜_BaseColor.png",
+  "quad": 336,
+  "line": 0.45,
+  "uvs": [
+   "UVMap"
+  ],
+  "attrs": {
+   "UV分区": [
+    "FACE",
+    "INT"
+   ]
+  },
+  "groups": []
+ },
+ {
+  "id": 83,
+  "name": "11 | 衬衫前襟",
+  "group": "11 · 领结与衬衫",
+  "src": "k44 · b4 / B19",
+  "orig": "Shirt",
+  "tag": "",
+  "mat": "Shirt",
+  "family": "Fabric",
+  "atlas": "Cloth",
+  "image": "05_校服_BaseColor.png",
+  "quad": 586,
+  "line": 0.37,
+  "uvs": [
+   "UVMap"
+  ],
+  "attrs": {
+   "UV分区": [
+    "FACE",
+    "INT"
+   ]
+  },
+  "groups": []
+ },
+ {
+  "id": 84,
+  "name": "11 | 衣领内侧",
+  "group": "11 · 领结与衬衫",
+  "src": "k44 · b4",
+  "orig": "Yoke",
+  "tag": "",
+  "mat": "Stand",
+  "family": "Fabric",
+  "atlas": "Cloth",
+  "image": "05_校服_BaseColor.png",
+  "quad": 1120,
+  "line": 0.14,
+  "uvs": [
+   "UVMap"
+  ],
+  "attrs": {
+   "UV分区": [
+    "FACE",
+    "INT"
+   ]
+  },
+  "groups": []
+ }
+]

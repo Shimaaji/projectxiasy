@@ -1,0 +1,36 @@
+{
+ "finalSHA256": "29c86d5bda8916e66e32743d5d3dcb0a0b51d90d50d2d0649d168ec8ad1e5b00",
+ "baseSHA256": "856e01e650b177d94c80c5ef1816e1b005c84e053880905a31f89aeb2cee84bd",
+ "scriptSHA256": "dacd9b8918e30af521c19633b81e418b7c1e1c72fd937e5078b778c2725c8859",
+ "secondBuildSHA256": "8a80ea5543c71e719c5249254addf6020ce8d397fb6466f037f671d450989da6",
+ "secondBuildRendered": {
+  "1": {
+   "value": 1.0,
+   "shaderValue": 1.0,
+   "hashRGBA": "c87efdd5f7329a8fc6ea3999012e641623c010a397f631c7979be4f04658772f",
+   "comparedWith": "对照",
+   "dimensions": [
+    1882,
+    3344
+   ],
+   "changedChannels": 0,
+   "maxDelta": 0.0,
+   "meanDelta": 0.0
+  },
+  "0": {
+   "value": 0.0,
+   "shaderValue": 0.0,
+   "hashRGBA": "ef243d558c7d61e60cbf805d171c61a5910f8c5650016d338d579c5a9dc0690b",
+   "comparedWith": "D版",
+   "dimensions": [
+    1882,
+    3344
+   ],
+   "changedChannels": 0,
+   "maxDelta": 0.0,
+   "meanDelta": 0.0
+  }
+ },
+ "fullRenderComparison": "Both states in the second independently built E project match the exported E camera and the D camera at 1882 x 3344.",
+ "status": "PASS"
+}

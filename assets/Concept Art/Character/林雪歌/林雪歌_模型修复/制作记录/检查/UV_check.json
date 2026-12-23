@@ -1,0 +1,65 @@
+{
+ "Face": {
+  "quads": 3753,
+  "min_px_corner_2": 0.02729485183954239,
+  "min_uv": 0.0029492645990103483,
+  "max_uv": 0.996973991394043,
+  "overlaps": 0,
+  "area": 0.0,
+  "negative": 0
+ },
+ "Eye": {
+  "quads": 7064,
+  "min_px_corner_2": 0.3578406199812889,
+  "min_uv": 0.0029296875,
+  "max_uv": 0.9970669150352478,
+  "overlaps": 0,
+  "area": 0.0,
+  "negative": 0
+ },
+ "Hair": {
+  "quads": 26101,
+  "min_px_corner_2": 0.005360394716262817,
+  "min_uv": 0.0026953560300171375,
+  "max_uv": 0.997314453125,
+  "overlaps": 0,
+  "area": 0.0,
+  "negative": 0
+ },
+ "Pony": {
+  "quads": 10743,
+  "min_px_corner_2": 0.04008006490767002,
+  "min_uv": 0.003022772027179599,
+  "max_uv": 0.9969991445541382,
+  "overlaps": 0,
+  "area": 0.0,
+  "negative": 0
+ },
+ "Cloth": {
+  "quads": 25631,
+  "min_px_corner_2": 0.003001779317855835,
+  "min_uv": 0.00271261902526021,
+  "max_uv": 0.9973083734512329,
+  "overlaps": 0,
+  "area": 0.0,
+  "negative": 0
+ },
+ "Lower": {
+  "quads": 16183,
+  "min_px_corner_2": 0.49823078513145447,
+  "min_uv": 0.0029569428879767656,
+  "max_uv": 0.9970703125,
+  "overlaps": 0,
+  "area": 0.0,
+  "negative": 0
+ },
+ "Extra": {
+  "quads": 7720,
+  "min_px_corner_2": 0.02917081117630005,
+  "min_uv": 0.0029584188014268875,
+  "max_uv": 0.997000515460968,
+  "overlaps": 0,
+  "area": 0.0,
+  "negative": 0
+ }
+}

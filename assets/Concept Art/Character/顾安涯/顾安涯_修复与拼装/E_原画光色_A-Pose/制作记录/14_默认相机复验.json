@@ -1,0 +1,49 @@
+{
+ "filename": "顾安涯_E_校服_A-Pose.blend",
+ "sha256": "29c86d5bda8916e66e32743d5d3dcb0a0b51d90d50d2d0649d168ec8ad1e5b00",
+ "packedFiles": 14,
+ "externalImagesPresent": false,
+ "libraries": 0,
+ "pythonAutoExecution": false,
+ "driver": "AVERAGE",
+ "valid": true,
+ "camera": "取景 · 01 正面",
+ "engine": "CYCLES",
+ "samples": 16,
+ "referenceVisible": false,
+ "variable": "原画光色",
+ "states": {
+  "1": {
+   "value": 1.0,
+   "shaderValue": 1.0,
+   "hashRGBA": "c87efdd5f7329a8fc6ea3999012e641623c010a397f631c7979be4f04658772f",
+   "comparedWith": "对照",
+   "dimensions": [
+    1882,
+    3344
+   ],
+   "changedChannels": 0,
+   "maxDelta": 0.0,
+   "meanDelta": 0.0
+  },
+  "0": {
+   "value": 0.0,
+   "shaderValue": 0.0,
+   "hashRGBA": "ef243d558c7d61e60cbf805d171c61a5910f8c5650016d338d579c5a9dc0690b",
+   "comparedWith": "D版",
+   "dimensions": [
+    1882,
+    3344
+   ],
+   "changedChannels": 0,
+   "maxDelta": 0.0,
+   "meanDelta": 0.0
+  }
+ },
+ "intermediateControls": [
+  0.25,
+  0.5,
+  0.75,
+  1.0
+ ]
+}

@@ -1,0 +1,619 @@
+{
+  "olda": {
+    "Tripo19_Head.png": {
+      "sha256": "32a5d669ba6fc5ec302242aabe4b59945c1a4808010bd716bab6cc2f69577b23",
+      "size": [
+        4096,
+        4096
+      ]
+    },
+    "XSY_ClumpColor.png": {
+      "sha256": "cb8d5c17dae5635fa6ede2e82c4b6c336c0e409fc9b38480368590ecf947f662",
+      "size": [
+        2560,
+        4224
+      ]
+    },
+    "XSY_ClumpFlow.png": {
+      "sha256": "1a40f5e02792bf61cd6e58ea5fd0e163ab2b9a9351bfc7ecdf6b46773eb34040",
+      "size": [
+        768,
+        1024
+      ]
+    },
+    "XSY_FieldNotes.png": {
+      "sha256": "629379b5dc43ab0c676adf200bcea9225cc654a2a01556b0ec3badc7bf8b24ef",
+      "size": [
+        704,
+        960
+      ]
+    },
+    "XSY_ForestKnit.png": {
+      "sha256": "f4a5a4df9a9cf45bb33f1ed0bf662eed0abbc9afdd931c65f69d9021bf8abf2d",
+      "size": [
+        768,
+        1024
+      ]
+    },
+    "XSY_ForestRib.png": {
+      "sha256": "1a9238362e631021876a874e15244cb9caa301933563e1a1f415a82c0b2004cc",
+      "size": [
+        768,
+        144
+      ]
+    },
+    "XSY_Fullgrain.png": {
+      "sha256": "4ff89753b6ea74272fbd3b7066e76de6ab4a249c0d28a640325e10c4374769cd",
+      "size": [
+        768,
+        1024
+      ]
+    },
+    "XSY_HiAccents.png": {
+      "sha256": "4a853ac8ea804b0e36fa90024280610936795a3b21d1243662c6c1f1ba5dd3f9",
+      "size": [
+        2048,
+        2048
+      ]
+    },
+    "XSY_HiFaceFX.png": {
+      "sha256": "0a4de488a9316fc9e6eca9d0702dd4cf393fe80fd2361b82a5160ced6c1cf1c8",
+      "size": [
+        1536,
+        1536
+      ]
+    },
+    "XSY_HiGlint.png": {
+      "sha256": "1a73214dcd7c67f32bf9f3708e2919fe21ef5d10ac70a45dad0a243053f3fad4",
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    "XSY_HiIris.png": {
+      "sha256": "25007b4041772a96129ec0131f83ef66e90319be90e2ee2a508221c4bec62b40",
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    "XSY_HiMask.png": {
+      "sha256": "d4f78bede16348168eeeaf35f4d50380c422503952ec8caf62f7531a6ddbf5c2",
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    "XSY_HiSDF.png": {
+      "sha256": "699d5d8291d3e0f66335d43210b6981002d936952b452a35796a8f29a65867e4",
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    "XSY_HiWhite.png": {
+      "sha256": "4a0c3e60d7f97f523233b5f47f9ba416d67e9c95a1e9e2f089372eaca0954217",
+      "size": [
+        768,
+        384
+      ]
+    },
+    "XSY_Knit.png": {
+      "sha256": "9eae68a8002fe500e8d7353b60e0d68da7d7a50ce35c80fd00392e30bd143076",
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    "XSY_Pompom.png": {
+      "sha256": "0264b1a826ee56e9d1465d7030042d5f19f25916aea8b923c888ed824eafaee8",
+      "size": [
+        1048,
+        1048
+      ]
+    },
+    "XSY_RibCuff.png": {
+      "sha256": "4f0ed7f3b148b0a842935ecc7c17d117630133b77be73781dc0d38cfbad5fdb0",
+      "size": [
+        1024,
+        192
+      ]
+    },
+    "XSY_RibHem.png": {
+      "sha256": "74eb4fdc2ab51689d4b4b3522cb33910c8019986c836fe12cbbc264563d70833",
+      "size": [
+        1024,
+        192
+      ]
+    },
+    "XSY_RibVertical.png": {
+      "sha256": "11f7f9022a8e1c370702ae7857ee763fbad23c3fb833c47f2d9e03622fa1df0e",
+      "size": [
+        192,
+        1024
+      ]
+    },
+    "XSY_Satchel.png": {
+      "sha256": "a5eccbb068b371378949fe9356cc6897e3d0c0e0725db723d9aaec5a93946a9f",
+      "size": [
+        1024,
+        1360
+      ]
+    },
+    "XSY_Skin.png": {
+      "sha256": "c2fe9dd67ad108a3ab7ad1eb964b9719960a4a8f40f90775c3b99953b28dd5ee",
+      "size": [
+        1536,
+        1536
+      ]
+    },
+    "XSY_Skirt.png": {
+      "sha256": "866bb2d84a99841ee40674ca4f0a80d67a956c6914110e93dde1bedc4dd9d282",
+      "size": [
+        2048,
+        512
+      ]
+    },
+    "XSY_Tie.png": {
+      "sha256": "308e470b3be15123b311d361d62da064f1f13c38bf20be49e6219516485a3234",
+      "size": [
+        384,
+        1024
+      ]
+    },
+    "XSY_UpperSkin.png": {
+      "sha256": "5a575f971131a718e5a989d1cb498b688a264d40f65da94d74efebccc20a2e75",
+      "size": [
+        1536,
+        1536
+      ]
+    },
+    "XSY_Webbing.png": {
+      "sha256": "8b44b07b75c6cbc11b6133544a3dc07b6b400f8d525f507ea0e7f0ee7705ba48",
+      "size": [
+        256,
+        512
+      ]
+    }
+  },
+  "fina": {
+    "Tripo19_Head.png": {
+      "sha256": "32a5d669ba6fc5ec302242aabe4b59945c1a4808010bd716bab6cc2f69577b23",
+      "size": [
+        4096,
+        4096
+      ]
+    },
+    "XSY_ClumpColor.png": {
+      "sha256": "cb8d5c17dae5635fa6ede2e82c4b6c336c0e409fc9b38480368590ecf947f662",
+      "size": [
+        2560,
+        4224
+      ]
+    },
+    "XSY_ClumpFlow.png": {
+      "sha256": "1a40f5e02792bf61cd6e58ea5fd0e163ab2b9a9351bfc7ecdf6b46773eb34040",
+      "size": [
+        768,
+        1024
+      ]
+    },
+    "XSY_FieldNotes.png": {
+      "sha256": "629379b5dc43ab0c676adf200bcea9225cc654a2a01556b0ec3badc7bf8b24ef",
+      "size": [
+        704,
+        960
+      ]
+    },
+    "XSY_ForestKnit.png": {
+      "sha256": "f4a5a4df9a9cf45bb33f1ed0bf662eed0abbc9afdd931c65f69d9021bf8abf2d",
+      "size": [
+        768,
+        1024
+      ]
+    },
+    "XSY_ForestRib.png": {
+      "sha256": "1a9238362e631021876a874e15244cb9caa301933563e1a1f415a82c0b2004cc",
+      "size": [
+        768,
+        144
+      ]
+    },
+    "XSY_Fullgrain.png": {
+      "sha256": "4ff89753b6ea74272fbd3b7066e76de6ab4a249c0d28a640325e10c4374769cd",
+      "size": [
+        768,
+        1024
+      ]
+    },
+    "XSY_HiAccents.png": {
+      "sha256": "4a853ac8ea804b0e36fa90024280610936795a3b21d1243662c6c1f1ba5dd3f9",
+      "size": [
+        2048,
+        2048
+      ]
+    },
+    "XSY_HiFaceFX.png": {
+      "sha256": "0a4de488a9316fc9e6eca9d0702dd4cf393fe80fd2361b82a5160ced6c1cf1c8",
+      "size": [
+        1536,
+        1536
+      ]
+    },
+    "XSY_HiGlint.png": {
+      "sha256": "1a73214dcd7c67f32bf9f3708e2919fe21ef5d10ac70a45dad0a243053f3fad4",
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    "XSY_HiIris.png": {
+      "sha256": "25007b4041772a96129ec0131f83ef66e90319be90e2ee2a508221c4bec62b40",
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    "XSY_HiMask.png": {
+      "sha256": "d4f78bede16348168eeeaf35f4d50380c422503952ec8caf62f7531a6ddbf5c2",
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    "XSY_HiSDF.png": {
+      "sha256": "699d5d8291d3e0f66335d43210b6981002d936952b452a35796a8f29a65867e4",
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    "XSY_HiWhite.png": {
+      "sha256": "4a0c3e60d7f97f523233b5f47f9ba416d67e9c95a1e9e2f089372eaca0954217",
+      "size": [
+        768,
+        384
+      ]
+    },
+    "XSY_Knit.png": {
+      "sha256": "9eae68a8002fe500e8d7353b60e0d68da7d7a50ce35c80fd00392e30bd143076",
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    "XSY_LowerSkin.png": {
+      "sha256": "8e00c20b2ac86870e8d8d6045ebbc9fe3f33fa8a1085e08c6146da913ed42bd2",
+      "size": [
+        2048,
+        2048
+      ]
+    },
+    "XSY_NeckSkin.png": {
+      "sha256": "2ef5cb40937cbe1ea715ca6a4f993b2cca6eda49090bd3a7c7c8b0afeb00e65b",
+      "size": [
+        2048,
+        2048
+      ]
+    },
+    "XSY_Pompom.png": {
+      "sha256": "0264b1a826ee56e9d1465d7030042d5f19f25916aea8b923c888ed824eafaee8",
+      "size": [
+        1048,
+        1048
+      ]
+    },
+    "XSY_RibCuff.png": {
+      "sha256": "4f0ed7f3b148b0a842935ecc7c17d117630133b77be73781dc0d38cfbad5fdb0",
+      "size": [
+        1024,
+        192
+      ]
+    },
+    "XSY_RibHem.png": {
+      "sha256": "74eb4fdc2ab51689d4b4b3522cb33910c8019986c836fe12cbbc264563d70833",
+      "size": [
+        1024,
+        192
+      ]
+    },
+    "XSY_RibVertical.png": {
+      "sha256": "11f7f9022a8e1c370702ae7857ee763fbad23c3fb833c47f2d9e03622fa1df0e",
+      "size": [
+        192,
+        1024
+      ]
+    },
+    "XSY_Satchel.png": {
+      "sha256": "a5eccbb068b371378949fe9356cc6897e3d0c0e0725db723d9aaec5a93946a9f",
+      "size": [
+        1024,
+        1360
+      ]
+    },
+    "XSY_Skirt.png": {
+      "sha256": "866bb2d84a99841ee40674ca4f0a80d67a956c6914110e93dde1bedc4dd9d282",
+      "size": [
+        2048,
+        512
+      ]
+    },
+    "XSY_Tie.png": {
+      "sha256": "308e470b3be15123b311d361d62da064f1f13c38bf20be49e6219516485a3234",
+      "size": [
+        384,
+        1024
+      ]
+    },
+    "XSY_Webbing.png": {
+      "sha256": "8b44b07b75c6cbc11b6133544a3dc07b6b400f8d525f507ea0e7f0ee7705ba48",
+      "size": [
+        256,
+        512
+      ]
+    }
+  },
+  "finb": {
+    "Tripo19_Head.png": {
+      "sha256": "32a5d669ba6fc5ec302242aabe4b59945c1a4808010bd716bab6cc2f69577b23",
+      "size": [
+        4096,
+        4096
+      ]
+    },
+    "XSY_ClumpColor.png": {
+      "sha256": "cb8d5c17dae5635fa6ede2e82c4b6c336c0e409fc9b38480368590ecf947f662",
+      "size": [
+        2560,
+        4224
+      ]
+    },
+    "XSY_ClumpFlow.png": {
+      "sha256": "1a40f5e02792bf61cd6e58ea5fd0e163ab2b9a9351bfc7ecdf6b46773eb34040",
+      "size": [
+        768,
+        1024
+      ]
+    },
+    "XSY_FieldNotes.png": {
+      "sha256": "629379b5dc43ab0c676adf200bcea9225cc654a2a01556b0ec3badc7bf8b24ef",
+      "size": [
+        704,
+        960
+      ]
+    },
+    "XSY_ForestKnit.png": {
+      "sha256": "f4a5a4df9a9cf45bb33f1ed0bf662eed0abbc9afdd931c65f69d9021bf8abf2d",
+      "size": [
+        768,
+        1024
+      ]
+    },
+    "XSY_ForestRib.png": {
+      "sha256": "1a9238362e631021876a874e15244cb9caa301933563e1a1f415a82c0b2004cc",
+      "size": [
+        768,
+        144
+      ]
+    },
+    "XSY_Fullgrain.png": {
+      "sha256": "4ff89753b6ea74272fbd3b7066e76de6ab4a249c0d28a640325e10c4374769cd",
+      "size": [
+        768,
+        1024
+      ]
+    },
+    "XSY_HiAccents.png": {
+      "sha256": "4a853ac8ea804b0e36fa90024280610936795a3b21d1243662c6c1f1ba5dd3f9",
+      "size": [
+        2048,
+        2048
+      ]
+    },
+    "XSY_HiFaceFX.png": {
+      "sha256": "0a4de488a9316fc9e6eca9d0702dd4cf393fe80fd2361b82a5160ced6c1cf1c8",
+      "size": [
+        1536,
+        1536
+      ]
+    },
+    "XSY_HiGlint.png": {
+      "sha256": "1a73214dcd7c67f32bf9f3708e2919fe21ef5d10ac70a45dad0a243053f3fad4",
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    "XSY_HiIris.png": {
+      "sha256": "25007b4041772a96129ec0131f83ef66e90319be90e2ee2a508221c4bec62b40",
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    "XSY_HiMask.png": {
+      "sha256": "d4f78bede16348168eeeaf35f4d50380c422503952ec8caf62f7531a6ddbf5c2",
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    "XSY_HiSDF.png": {
+      "sha256": "699d5d8291d3e0f66335d43210b6981002d936952b452a35796a8f29a65867e4",
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    "XSY_HiWhite.png": {
+      "sha256": "4a0c3e60d7f97f523233b5f47f9ba416d67e9c95a1e9e2f089372eaca0954217",
+      "size": [
+        768,
+        384
+      ]
+    },
+    "XSY_Knit.png": {
+      "sha256": "9eae68a8002fe500e8d7353b60e0d68da7d7a50ce35c80fd00392e30bd143076",
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    "XSY_LowerSkin.png": {
+      "sha256": "8e00c20b2ac86870e8d8d6045ebbc9fe3f33fa8a1085e08c6146da913ed42bd2",
+      "size": [
+        2048,
+        2048
+      ]
+    },
+    "XSY_NeckSkin.png": {
+      "sha256": "2ef5cb40937cbe1ea715ca6a4f993b2cca6eda49090bd3a7c7c8b0afeb00e65b",
+      "size": [
+        2048,
+        2048
+      ]
+    },
+    "XSY_Pompom.png": {
+      "sha256": "0264b1a826ee56e9d1465d7030042d5f19f25916aea8b923c888ed824eafaee8",
+      "size": [
+        1048,
+        1048
+      ]
+    },
+    "XSY_RibCuff.png": {
+      "sha256": "4f0ed7f3b148b0a842935ecc7c17d117630133b77be73781dc0d38cfbad5fdb0",
+      "size": [
+        1024,
+        192
+      ]
+    },
+    "XSY_RibHem.png": {
+      "sha256": "74eb4fdc2ab51689d4b4b3522cb33910c8019986c836fe12cbbc264563d70833",
+      "size": [
+        1024,
+        192
+      ]
+    },
+    "XSY_RibVertical.png": {
+      "sha256": "11f7f9022a8e1c370702ae7857ee763fbad23c3fb833c47f2d9e03622fa1df0e",
+      "size": [
+        192,
+        1024
+      ]
+    },
+    "XSY_Satchel.png": {
+      "sha256": "a5eccbb068b371378949fe9356cc6897e3d0c0e0725db723d9aaec5a93946a9f",
+      "size": [
+        1024,
+        1360
+      ]
+    },
+    "XSY_Skirt.png": {
+      "sha256": "866bb2d84a99841ee40674ca4f0a80d67a956c6914110e93dde1bedc4dd9d282",
+      "size": [
+        2048,
+        512
+      ]
+    },
+    "XSY_Tie.png": {
+      "sha256": "308e470b3be15123b311d361d62da064f1f13c38bf20be49e6219516485a3234",
+      "size": [
+        384,
+        1024
+      ]
+    },
+    "XSY_Webbing.png": {
+      "sha256": "8b44b07b75c6cbc11b6133544a3dc07b6b400f8d525f507ea0e7f0ee7705ba48",
+      "size": [
+        256,
+        512
+      ]
+    }
+  },
+  "finh": {
+    "Tripo19_Head.png": {
+      "sha256": "32a5d669ba6fc5ec302242aabe4b59945c1a4808010bd716bab6cc2f69577b23",
+      "size": [
+        4096,
+        4096
+      ]
+    },
+    "XSY_ClumpColor.png": {
+      "sha256": "cb8d5c17dae5635fa6ede2e82c4b6c336c0e409fc9b38480368590ecf947f662",
+      "size": [
+        2560,
+        4224
+      ]
+    },
+    "XSY_ClumpFlow.png": {
+      "sha256": "1a40f5e02792bf61cd6e58ea5fd0e163ab2b9a9351bfc7ecdf6b46773eb34040",
+      "size": [
+        768,
+        1024
+      ]
+    },
+    "XSY_HiAccents.png": {
+      "sha256": "4a853ac8ea804b0e36fa90024280610936795a3b21d1243662c6c1f1ba5dd3f9",
+      "size": [
+        2048,
+        2048
+      ]
+    },
+    "XSY_HiFaceFX.png": {
+      "sha256": "0a4de488a9316fc9e6eca9d0702dd4cf393fe80fd2361b82a5160ced6c1cf1c8",
+      "size": [
+        1536,
+        1536
+      ]
+    },
+    "XSY_HiGlint.png": {
+      "sha256": "1a73214dcd7c67f32bf9f3708e2919fe21ef5d10ac70a45dad0a243053f3fad4",
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    "XSY_HiIris.png": {
+      "sha256": "25007b4041772a96129ec0131f83ef66e90319be90e2ee2a508221c4bec62b40",
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    "XSY_HiMask.png": {
+      "sha256": "d4f78bede16348168eeeaf35f4d50380c422503952ec8caf62f7531a6ddbf5c2",
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    "XSY_HiSDF.png": {
+      "sha256": "699d5d8291d3e0f66335d43210b6981002d936952b452a35796a8f29a65867e4",
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    "XSY_HiWhite.png": {
+      "sha256": "4a0c3e60d7f97f523233b5f47f9ba416d67e9c95a1e9e2f089372eaca0954217",
+      "size": [
+        768,
+        384
+      ]
+    },
+    "XSY_LowerSkin.png": {
+      "sha256": "8e00c20b2ac86870e8d8d6045ebbc9fe3f33fa8a1085e08c6146da913ed42bd2",
+      "size": [
+        2048,
+        2048
+      ]
+    },
+    "XSY_NeckSkin.png": {
+      "sha256": "2ef5cb40937cbe1ea715ca6a4f993b2cca6eda49090bd3a7c7c8b0afeb00e65b",
+      "size": [
+        2048,
+        2048
+      ]
+    }
+  }
+}

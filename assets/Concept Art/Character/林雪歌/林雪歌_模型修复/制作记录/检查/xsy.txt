@@ -1,0 +1,229 @@
+夏拾言_I_服装物理_A-Pose.blend
+BLENDER_EEVEE
+('01 | 参考素体 · 身体.001', 7281, (['UVMap', 'SkinMask'], ['XSY · 原配内搭 · 肩颈', 'XSY · 原配内搭 · 下身', 'XSY · Ink · Skin', 'XSY · Ink · Skin'], ['position', 'sharp_face', 'UVMap', 'SkinMask', 'BaseTint', 'Cast', 'Contact', 'ShoulderBlend', 'LegZone', 'LocalSkin', 'material_index']))
+('02 | 开衫衣身', 12978, (['UVMap'], ['XSY · Knit', 'XSY · Ink · Trim'], ['position', 'sharp_face', 'UVMap', 'Contact', 'Cast', 'Bounce', 'sharp_edge', 'custom_normal']))
+('02 | 竖襟罗纹', 728, (['UVMap'], ['XSY · RibVertical', 'XSY · Ink · Trim'], ['Contact', 'Cast', 'Bounce', 'UVMap', 'sharp_edge', 'position']))
+('02 | 门襟拷边', 314, (['UVMap'], ['XSY · RibEdge'], ['Contact', 'Cast', 'Bounce', 'UVMap', 'position']))
+('02 | 贴袋', 288, (['UVMap'], ['XSY · Knit', 'XSY · Ink · Trim'], ['Contact', 'Cast', 'Bounce', 'UVMap', 'sharp_edge', 'position']))
+('02 | 下摆罗纹', 402, (['UVMap'], ['XSY · RibHem', 'XSY · Ink · Trim'], ['Contact', 'Cast', 'Bounce', 'UVMap', 'sharp_edge', 'position']))
+('02 | 袖口.R', 704, (['UVMap'], ['XSY · RibCuff', 'XSY · Ink · Trim'], ['Contact', 'Cast', 'Bounce', 'UVMap', 'sharp_edge', 'position']))
+('02 | 象牙扣 01', 122, (['UVMap'], ['XSY · CreamButton', 'XSY · Ink · Trim'], ['Contact', 'Cast', 'Bounce', 'UVMap', 'sharp_edge', 'position']))
+('02 | 象牙扣 01 · 针脚', 136, (['UVMap'], ['XSY · ButtonHole'], ['UVMap', 'position']))
+('02 | 象牙扣 01 · 交叉线', 34, (['UVMap'], ['XSY · CreamButton'], ['Contact', 'Cast', 'Bounce', 'UVMap', 'position']))
+('02 | 扣眼', 66, (['UVMap'], ['XSY · ButtonHole'], ['UVMap', 'sharp_edge', 'position']))
+('03 | 两粒扣西装', 9158, (['UVMap'], ['XSY · Navy', 'XSY · Ink · Textile'], ['position', 'sharp_face', 'UVMap', 'Contact', 'Cast', 'Bounce', 'sharp_edge', 'custom_normal']))
+('03 | 驳头', 294, (['UVMap'], ['XSY · Lapel', 'XSY · Ink · Textile'], ['Contact', 'Cast', 'Bounce', 'UVMap', 'sharp_edge', 'position']))
+('03 | 驳头 · 侧缘', 164, (['UVMap'], ['XSY · Piping'], ['Contact', 'Cast', 'Bounce', 'UVMap', 'position']))
+('03 | 驳头 · 折边', 128, (['UVMap'], ['XSY · JacketSeam'], ['Contact', 'Cast', 'Bounce', 'UVMap', 'position']))
+('03 | 袖口.R', 480, (['UVMap'], ['XSY · Navy', 'XSY · Ink · Textile'], ['Contact', 'Cast', 'Bounce', 'UVMap', 'sharp_edge', 'position']))
+('03 | 胸章底座', 112, (['UVMap'], ['XSY · Piping', 'XSY · Ink · Textile'], ['Contact', 'Cast', 'Bounce', 'UVMap', 'sharp_edge', 'position']))
+('03 | 胸章织带', 112, (['UVMap'], ['XSY · Badge'], ['UVMap', 'sharp_edge', 'position']))
+('03 | 校服扣 1', 122, (['UVMap'], ['XSY · Brass', 'XSY · Ink · Textile'], ['UVMap', 'sharp_edge', 'position']))
+('03 | 扣沿', 120, (['UVMap'], ['XSY · ButtonRim'], ['UVMap', 'position']))
+('04 | 衬衫衣身', 7804, (['UVMap'], ['XSY · Poplin', 'XSY · Ink · Trim'], ['position', 'sharp_face', 'UVMap', 'Contact', 'Cast', 'sharp_edge', 'custom_normal']))
+('04 | 衬衫钮襟', 380, (['UVMap'], ['XSY · Poplin'], ['Contact', 'Cast', 'UVMap', 'sharp_edge', 'position']))
+('04 | 收腰省道', 142, (['UVMap'], ['XSY · ShirtSeam'], ['Contact', 'Cast', 'UVMap', 'position']))
+('04 | 立领 · 后领座', 756, (['UVMap'], ['XSY · Poplin', 'XSY · Ink · Trim'], ['Contact', 'Cast', 'UVMap', 'sharp_edge', 'position']))
+('04 | 领座折线', 429, (['UVMap'], ['XSY · Poplin'], ['Contact', 'Cast', 'UVMap', 'position']))
+('04 | 袖扣.R', 122, (['UVMap'], ['XSY · ShirtButton', 'XSY · Ink · Trim'], ['Contact', 'Cast', 'UVMap', 'sharp_edge', 'position']))
+('04 | 袖扣.R · 交叉线', 34, (['UVMap'], ['XSY · ShirtButton'], ['Contact', 'Cast', 'UVMap', 'position']))
+('05 | 环领', 512, (['UVMap'], ['XSY · Knot', 'XSY · Ink · Textile'], ['Contact', 'Cast', 'UVMap', 'sharp_edge', 'position']))
+('05 | 斜纹大剑', 884, (['UVMap'], ['XSY · Bias', 'XSY · Ink · Textile'], ['Contact', 'Cast', 'UVMap', 'sharp_edge', 'position']))
+('05 | 领带暗缝', 172, (['UVMap'], ['XSY · TieSeam'], ['Contact', 'Cast', 'UVMap', 'position']))
+('06 | 裙片 · 24褶', 7392, (['UVMap'], ['XSY · Pleats', 'XSY · Ink · Textile'], ['Contact', 'Cast', 'Bounce', 'UVMap', 'sharp_edge', 'position']))
+('06 | 腰头', 864, (['UVMap'], ['XSY · Wool'], ['Contact', 'Cast', 'Bounce', 'UVMap', 'sharp_edge', 'position']))
+('06 | 压线', 432, (['UVMap'], ['XSY · SkirtEdge'], ['Contact', 'Cast', 'Bounce', 'UVMap', 'position']))
+('06 | 侧链拉头', 66, (['UVMap'], ['XSY · ZipDark'], ['UVMap', 'sharp_edge', 'position']))
+('07 | 中筒袜 · 足弓至小腿.R', 6722, (['UVMap'], ['XSY · Sock', 'XSY · Ink · Textile'], ['Contact', 'Cast', 'Bounce', 'UVMap', 'position']))
+('07 | 袜口 · 双层罗纹.R', 672, (['UVMap'], ['XSY · SockCuff', 'XSY · Ink · Textile'], ['Contact', 'Cast', 'UVMap', 'sharp_edge', 'position']))
+('07 | 袜口包边.R', 288, (['UVMap'], ['XSY · SockEdge'], ['Contact', 'Cast', 'UVMap', 'position']))
+('09 | 底缘 · 连续皮沿条.R', 936, (['UVMap'], ['XSY · Welt', 'XSY · Ink · Trim'], ['Contact', 'Cast', 'UVMap', 'position']))
+('09 | 围条 · 车缝槽.R', 624, (['UVMap'], ['XSY · EdgeLeather', 'XSY · Ink · Trim'], ['Contact', 'Cast', 'UVMap', 'position']))
+('09 | 鞋底 · 外缘.R', 624, (['UVMap'], ['XSY · Rubber', 'XSY · Ink · Trim'], ['Contact', 'Cast', 'UVMap', 'position']))
+('09 | 跟部 · 跟掌.R', 254, (['UVMap'], ['XSY · Rubber', 'XSY · Ink · Trim'], ['Contact', 'Cast', 'UVMap', 'sharp_edge', 'position']))
+('09 | 跟掌压线.R', 216, (['UVMap'], ['XSY · Welt'], ['Contact', 'Cast', 'UVMap', 'position']))
+('09 | 弧面鞋帮 · 环形鞋口.R', 5240, (['UVMap'], ['XSY · Leather', 'XSY · Ink · Trim'], ['Contact', 'Cast', 'UVMap', 'sharp_edge', 'position']))
+('09 | 后跟 · 合缝线.R', 104, (['UVMap'], ['XSY · RoundEdge'], ['Contact', 'Cast', 'UVMap', 'position']))
+('09 | 鞋口 · 卷边.R', 512, (['UVMap'], ['XSY · RoundEdge', 'XSY · Ink · Trim'], ['Contact', 'Cast', 'UVMap', 'position']))
+('09 | 后帮压线.R', 152, (['UVMap'], ['XSY · ToeSeam'], ['Contact', 'Cast', 'UVMap', 'position']))
+('09 | 鞋垫 · 软底.R', 830, (['UVMap'], ['XSY · Footbed'], ['Contact', 'Cast', 'UVMap', 'position']))
+('09 | 围裙缝 · 滚条.R', 731, (['UVMap'], ['XSY · Cordovan', 'XSY · Ink · Trim'], ['Contact', 'Cast', 'UVMap', 'position']))
+('09 | 乐福搭带 · 一片式.R', 768, (['UVMap'], ['XSY · Cordovan', 'XSY · Ink · Trim'], ['Contact', 'Cast', 'UVMap', 'sharp_edge', 'position']))
+('11 | 镜圈.L', 448, (['UVMap'], ['XSY · Frame', 'XSY · Ink · Trim'], ['UVMap', 'position']))
+('11 | 镜圈迎光边.L', 280, (['UVMap'], ['XSY · Silver'], ['UVMap', 'position']))
+('11 | 镜片.L', 786, (['UVMap'], ['XSY · Glass'], ['UVMap', 'sharp_edge', 'position']))
+('11 | 铰座.L', 66, (['UVMap'], ['XSY · Frame', 'XSY · Ink · Trim'], ['UVMap', 'sharp_edge', 'position']))
+('11 | 枢轴.L', 136, (['UVMap'], ['XSY · Silver', 'XSY · Ink · Trim'], ['UVMap', 'position']))
+('12 | 钛灰护壳', 122, (['UVMap'], ['XSY · CaseWall', 'XSY · Ink · Trim'], ['UVMap', 'sharp_edge', 'position']))
+('12 | 表底与胶圈', 74, (['UVMap'], ['XSY · StrapBed'], ['Contact', 'Cast', 'UVMap', 'sharp_edge', 'position']))
+('12 | 表圈 · 切角护肩', 144, (['UVMap'], ['XSY · CaseFace'], ['UVMap', 'sharp_edge', 'position']))
+('12 | 表圈 · 内包边', 144, (['UVMap'], ['XSY · Driver'], ['Contact', 'Cast', 'UVMap', 'sharp_edge', 'position']))
+('12 | 读数窗', 50, (['UVMap'], ['XSY · Display'], ['UVMap', 'sharp_edge', 'position']))
+('12 | 棘轴', 50, (['UVMap'], ['XSY · Driver'], ['Contact', 'Cast', 'UVMap', 'position']))
+('12 | 槽口螺钉', 26, (['UVMap'], ['XSY · Screw'], ['UVMap', 'sharp_edge', 'position']))
+('12 | 内六角', 14, (['UVMap'], ['XSY · WatchRubber'], ['Contact', 'Cast', 'UVMap', 'position']))
+('12 | 背面锁钉', 26, (['UVMap'], ['XSY · SteelEdge'], ['UVMap', 'position']))
+('12 | 传感器嵌盖', 66, (['UVMap'], ['XSY · Carbon'], ['Contact', 'Cast', 'UVMap', 'sharp_edge', 'position']))
+('12 | 侧槽', 66, (['UVMap'], ['XSY · WatchRubber'], ['Contact', 'Cast', 'UVMap', 'sharp_edge', 'position']))
+('12 | 表耳亮沿', 66, (['UVMap'], ['XSY · SteelEdge'], ['UVMap', 'sharp_edge', 'position']))
+('12 | 电子管外腔.1', 98, (['UVMap'], ['XSY · TubeShell'], ['UVMap', 'sharp_edge', 'position']))
+('12 | 琥珀内腔.1', 98, (['UVMap'], ['XSY · TubeHalo'], ['UVMap', 'sharp_edge', 'position']))
+('12 | 管座金线.1', 20, (['UVMap'], ['XSY · OpticEdge'], ['UVMap', 'position']))
+('12 | 辉光管 0.1', 256, (['UVMap'], ['XSY · Amber'], ['UVMap', 'position']))
+('12 | 灯丝 0.1', 192, (['UVMap'], ['XSY · TubeHot'], ['UVMap', 'position']))
+('12 | 表扣 · 回字框', 200, (['UVMap'], ['XSY · Screw'], ['UVMap', 'position']))
+('13 | 主袋 · 弧顶帆布', 4354, (['UVMap'], ['XSY · Duck', 'XSY · Ink · Textile'], ['Contact', 'Cast', 'UVMap', 'position']))
+('13 | 背垫 · 包芯牙条', 1224, (['UVMap'], ['XSY · Edge', 'XSY · Ink · Textile'], ['Contact', 'Cast', 'UVMap', 'position']))
+('13 | 背垫 · 针迹', 680, (['UVMap'], ['XSY · Wax'], ['Contact', 'Cast', 'UVMap', 'position']))
+('13 | 背面 · 衬垫', 146, (['UVMap'], ['XSY · SatchelPad'], ['Contact', 'Cast', 'UVMap', 'sharp_edge', 'position']))
+('13 | 背面 · 双股压线', 192, (['UVMap'], ['XSY · Darts'], ['Contact', 'Cast', 'UVMap', 'position']))
+('13 | 前袋 · 镶边', 742, (['UVMap'], ['XSY · Cord', 'XSY · Ink · Textile'], ['Contact', 'Cast', 'UVMap', 'position']))
+('13 | 前袋 · 松紧织带', 590, (['UVMap'], ['XSY · Webbing', 'XSY · Ink · Textile'], ['Contact', 'Cast', 'UVMap', 'sharp_edge', 'position']))
+('13 | 前袋 · 封边', 212, (['UVMap'], ['XSY · Edge'], ['Contact', 'Cast', 'UVMap', 'position']))
+('13 | 侧袋', 98, (['UVMap'], ['XSY · Spruce', 'XSY · Ink · Textile'], ['Contact', 'Cast', 'UVMap', 'sharp_edge', 'position']))
+('13 | 侧袋 · 罗口', 82, (['UVMap'], ['XSY · Darts', 'XSY · Ink · Textile'], ['Contact', 'Cast', 'UVMap', 'sharp_edge', 'position']))
+('13 | 侧袋 · 收边', 14, (['UVMap'], ['XSY · Cord'], ['Contact', 'Cast', 'UVMap', 'position']))
+('13 | 下耳 · 加固片', 184, (['UVMap'], ['XSY · DarkPine'], ['Contact', 'Cast', 'UVMap', 'position']))
+('13 | 提手 · 弯折织带', 470, (['UVMap'], ['XSY · SatchelPad', 'XSY · Ink · Textile'], ['Contact', 'Cast', 'UVMap', 'position']))
+('13 | 提手 · 皮质端头', 82, (['UVMap'], ['XSY · DarkPine'], ['Contact', 'Cast', 'UVMap', 'sharp_edge', 'position']))
+('13 | 拉链 · 底带', 1002, (['UVMap'], ['XSY · Liner'], ['Contact', 'Cast', 'UVMap', 'position']))
+('13 | 拉链 · 牙床', 702, (['UVMap'], ['XSY · ZincLo'], ['UVMap', 'position']))
+('13 | 拉链 · 交错链牙', 1854, (['UVMap'], ['XSY · Zinc'], ['UVMap', 'sharp_edge', 'position']))
+('13 | 拉链 · 滑块', 66, (['UVMap'], ['XSY · Zinc', 'XSY · Ink · Textile'], ['UVMap', 'sharp_edge', 'position']))
+('13 | 拉链 · 拉鼻', 86, (['UVMap'], ['XSY · ZincHi'], ['UVMap', 'position']))
+('13 | 拉片 · 压槽', 66, (['UVMap'], ['XSY · ZincLo'], ['UVMap', 'sharp_edge', 'position']))
+('13 | D 环 · 挂件座', 234, (['UVMap'], ['XSY · Zinc', 'XSY · Ink · Textile'], ['UVMap', 'position']))
+('13 | 右肩带 · 负重侧 · 包边', 800, (['UVMap'], ['XSY · DarkPine', 'XSY · Ink · Textile'], ['Contact', 'Cast', 'UVMap', 'position']))
+('13 | 肩带调整 · 横杆', 18, (['UVMap'], ['XSY · ZincLo', 'XSY · Ink · Textile'], ['UVMap', 'position']))
+('14 | 毛球', 1190, (['UVMap'], ['XSY · Pom', 'XSY · Ink · Trim'], ['Contact', 'Cast', 'UVMap', 'position']))
+('14 | 毛球 · 绒边', 1180, (['UVMap'], ['XSY · Wisp'], ['UVMap', 'position']))
+('14 | 龙虾扣 · 钩体', 625, (['UVMap'], ['XSY · Zinc', 'XSY · Ink · Trim'], ['UVMap', 'position']))
+('14 | 耳圈', 558, (['UVMap'], ['XSY · ZincLo', 'XSY · Ink · Trim'], ['UVMap', 'position']))
+('15 | 正封 · 观测笔记', 368, (['UVMap'], ['XSY · CanvasCover'], ['Contact', 'Cast', 'UVMap', 'sharp_edge', 'position']))
+('15 | 底板 · 包边', 368, (['UVMap'], ['XSY · BookBoard'], ['Contact', 'Cast', 'UVMap', 'sharp_edge', 'position']))
+('15 | 内页 · 纸芯', 368, (['UVMap'], ['XSY · PaperEdges'], ['Contact', 'Cast', 'UVMap', 'sharp_edge', 'position']))
+('15 | 纸芯 · 书口', 252, (['UVMap'], ['XSY · Leaf'], ['Contact', 'Cast', 'UVMap', 'position']))
+('15 | 双线圈 · 8 环', 2240, (['UVMap'], ['XSY · Wire'], ['UVMap', 'position']))
+('16 | 笔管 · 铝合金', 110, (['UVMap'], ['XSY · Alloy'], ['UVMap', 'sharp_edge', 'position']))
+('16 | 防滑握位', 74, (['UVMap'], ['XSY · Grip'], ['Contact', 'Cast', 'UVMap', 'sharp_edge', 'position']))
+('16 | 握位镶环', 74, (['UVMap'], ['XSY · Point'], ['UVMap', 'sharp_edge', 'position']))
+('16 | 笔尖 · 钢珠', 74, (['UVMap'], ['XSY · Machined'], ['UVMap', 'sharp_edge', 'position']))
+('16 | 夹点', 62, (['UVMap'], ['XSY · Machined'], ['UVMap', 'position']))
+('19 | 整头校形 · 面部与耳廓', 14629, (['Attribute', 'Face_SDF', 'UV0', 'draw'], ['XSY · FaceTone', 'XSY · 面部线稿'], ['position', 'sharp_face', 'Attribute', 'Face_SDF', 'UV0', 'draw', 'Tripo19Index', 'LocalSkin', 'custom_normal', 'sharp_edge']))
+('19 | 虹膜.R', 268, (['Attribute', 'Face_SDF', 'UV0', 'draw'], ['XSY · Iris'], ['Attribute', 'Face_SDF', 'UV0', 'draw', 'sharp_edge', 'position']))
+('19 | 上睫毛.R', 1405, (['Attribute', 'Face_SDF', 'UV0', 'draw'], ['XSY · LidsOriginal'], ['Attribute', 'Face_SDF', 'UV0', 'draw', 'position']))
+('19 | 下睫毛 10.R', 79, (['Attribute', 'Face_SDF', 'UV0', 'draw'], ['XSY · LowerLashes'], ['Attribute', 'Face_SDF', 'UV0', 'draw', 'position']))
+('19 | 上睑褶.R', 428, (['UVMap'], ['XSY · LidFold'], ['UVMap', 'position']))
+('19 | 口腔 · 内衬', 540, (['Attribute', 'Detail'], ['XSY · LipsOriginal'], ['Attribute', 'Detail', 'sharp_edge', 'position']))
+('19 | 眼窝衬面.L', 1794, (['UV0', 'draw'], ['XSY · Sclera'], ['UV0', 'draw', 'sharp_edge', 'position']))
+('20 | 001 · 后发 · 左 00a', 786, (['UVMap', '矩形'], ['XSY · InkLock', 'XSY · 墨色发缘'], ['Sheen', 'Moss', 'Radial', 'Flow', 'UVMap', '矩形', 'position', 'uv_seam']))
+('承影地面 | 可隐藏', 4, ([], ['XSY · 地面投影'], ['position', 'sharp_face']))
+('G_HairSolver', 20, ([], [], ['position', 'sharp_face', 'axis', 'curl', 'gain', 'stiffness', 'damping', 'limit']))
+('I_ClothSolver', 65, ([], [], ['position', 'sharp_face', 'wh', 'ws', 'wc', 'wl', 'wr', 'rad', 'tan', 'gain', 'damping', 'stiffness', 'lift', 'air', 'out', 'inside', 'slope', 'press', 'rot', 'roll', 'pitch', 'fold', 'tau']))
+('XSY_Bench', 1248, ([], ['坐凳 · 枫木', '坐凳 · 铜色收边', '坐凳 · 墨绿钢管', '坐凳 · 防滑脚垫'], ['position', 'sharp_face', 'material_index']))
+XSY · Alloy | 28 nodes | [('GROUP', '', '', '', 'XSY · 站姿光色')]
+XSY · Amber | 3 nodes | []
+XSY · Badge | 28 nodes | [('GROUP', '', '', '', 'XSY · 站姿光色')]
+XSY · Bias | 46 nodes | [('UVMAP', 'UVMap', '', '', ''), ('TEX_IMAGE', '', '', 'XSY_Tie.png', ''), ('GROUP', '', '', '', 'XSY · 站姿光色'), ('ATTRIBUTE', '', 'Cast', '', ''), ('ATTRIBUTE', '', 'Contact', '', '')]
+XSY · BookBoard | 44 nodes | [('GROUP', '', '', '', 'XSY · 站姿光色'), ('ATTRIBUTE', '', 'Cast', '', ''), ('ATTRIBUTE', '', 'Contact', '', '')]
+XSY · Brass | 28 nodes | [('GROUP', '', '', '', 'XSY · 站姿光色')]
+XSY · ButtonHole | 2 nodes | []
+XSY · ButtonRim | 28 nodes | [('GROUP', '', '', '', 'XSY · 站姿光色')]
+XSY · CanvasCover | 46 nodes | [('UVMAP', 'UVMap', '', '', ''), ('TEX_IMAGE', '', '', 'XSY_FieldNotes.png', ''), ('GROUP', '', '', '', 'XSY · 站姿光色'), ('ATTRIBUTE', '', 'Cast', '', ''), ('ATTRIBUTE', '', 'Contact', '', '')]
+XSY · Carbon | 44 nodes | [('GROUP', '', '', '', 'XSY · 站姿光色'), ('ATTRIBUTE', '', 'Cast', '', ''), ('ATTRIBUTE', '', 'Contact', '', '')]
+XSY · CaseFace | 28 nodes | [('GROUP', '', '', '', 'XSY · 站姿光色')]
+XSY · CaseWall | 28 nodes | [('GROUP', '', '', '', 'XSY · 站姿光色')]
+XSY · Cord | 44 nodes | [('GROUP', '', '', '', 'XSY · 站姿光色'), ('ATTRIBUTE', '', 'Cast', '', ''), ('ATTRIBUTE', '', 'Contact', '', '')]
+XSY · Cordovan | 51 nodes | [('GROUP', '', '', '', 'XSY · 站姿光色'), ('ATTRIBUTE', '', 'Cast', '', ''), ('ATTRIBUTE', '', 'Contact', '', '')]
+XSY · CreamButton | 44 nodes | [('GROUP', '', '', '', 'XSY · 站姿光色'), ('ATTRIBUTE', '', 'Cast', '', ''), ('ATTRIBUTE', '', 'Contact', '', '')]
+XSY · DarkPine | 44 nodes | [('GROUP', '', '', '', 'XSY · 站姿光色'), ('ATTRIBUTE', '', 'Cast', '', ''), ('ATTRIBUTE', '', 'Contact', '', '')]
+XSY · Darts | 44 nodes | [('GROUP', '', '', '', 'XSY · 站姿光色'), ('ATTRIBUTE', '', 'Cast', '', ''), ('ATTRIBUTE', '', 'Contact', '', '')]
+XSY · Display | 2 nodes | []
+XSY · Driver | 44 nodes | [('GROUP', '', '', '', 'XSY · 站姿光色'), ('ATTRIBUTE', '', 'Cast', '', ''), ('ATTRIBUTE', '', 'Contact', '', '')]
+XSY · Duck | 46 nodes | [('UVMAP', 'UVMap', '', '', ''), ('TEX_IMAGE', '', '', 'XSY_Satchel.png', ''), ('GROUP', '', '', '', 'XSY · 站姿光色'), ('ATTRIBUTE', '', 'Cast', '', ''), ('ATTRIBUTE', '', 'Contact', '', '')]
+XSY · Edge | 44 nodes | [('GROUP', '', '', '', 'XSY · 站姿光色'), ('ATTRIBUTE', '', 'Cast', '', ''), ('ATTRIBUTE', '', 'Contact', '', '')]
+XSY · EdgeLeather | 44 nodes | [('GROUP', '', '', '', 'XSY · 站姿光色'), ('ATTRIBUTE', '', 'Cast', '', ''), ('ATTRIBUTE', '', 'Contact', '', '')]
+XSY · FaceTone | 158 nodes | [('UVMAP', 'Attribute', '', '', ''), ('TEX_IMAGE', '', '', 'Tripo19_Head.png', ''), ('UVMAP', 'Face_SDF', '', '', ''), ('TEX_IMAGE', '', '', 'XSY_HiSDF.png', ''), ('GROUP', '', '', '', 'XSY · 站姿光色'), ('TEX_IMAGE', '', '', 'XSY_HiMask.png', ''), ('TEX_IMAGE', '', '', 'XSY_HiFaceFX.png', ''), ('TEX_IMAGE', '', '', 'XSY_HiAccents.png', ''), ('ATTRIBUTE', '', 'LocalSkin', '', '')]
+XSY · Footbed | 44 nodes | [('GROUP', '', '', '', 'XSY · 站姿光色'), ('ATTRIBUTE', '', 'Cast', '', ''), ('ATTRIBUTE', '', 'Contact', '', '')]
+XSY · Frame | 28 nodes | [('GROUP', '', '', '', 'XSY · 站姿光色')]
+XSY · Glass | 33 nodes | [('UVMAP', 'UVMap', '', '', ''), ('GROUP', '', '', '', 'XSY · 站姿光色')]
+XSY · Grip | 44 nodes | [('GROUP', '', '', '', 'XSY · 站姿光色'), ('ATTRIBUTE', '', 'Cast', '', ''), ('ATTRIBUTE', '', 'Contact', '', '')]
+XSY · Ink · Skin | 2 nodes | []
+XSY · Ink · Textile | 2 nodes | []
+XSY · Ink · Trim | 2 nodes | []
+XSY · InkLock | 94 nodes | [('UVMAP', 'UVMap', '', '', ''), ('TEX_IMAGE', '', '', 'XSY_ClumpColor.png', ''), ('ATTRIBUTE', '', 'Moss', '', ''), ('UVMAP', '矩形', '', '', ''), ('TEX_IMAGE', '', '', 'XSY_ClumpFlow.png', ''), ('ATTRIBUTE', '', 'Radial', '', ''), ('ATTRIBUTE', '', 'Flow', '', ''), ('ATTRIBUTE', '', 'Sheen', '', ''), ('ATTRIBUTE', '', 'Moss', '', ''), ('GROUP', '', '', '', 'XSY · 站姿光色')]
+XSY · Iris | 33 nodes | [('UVMAP', 'UV0', '', '', ''), ('UVMAP', 'draw', '', '', ''), ('TEX_IMAGE', '', '', 'XSY_HiIris.png', ''), ('TEX_IMAGE', '', '', 'XSY_HiGlint.png', ''), ('GROUP', '', '', '', 'XSY · 站姿光色')]
+XSY · JacketSeam | 44 nodes | [('GROUP', '', '', '', 'XSY · 站姿光色'), ('ATTRIBUTE', '', 'Cast', '', ''), ('ATTRIBUTE', '', 'Contact', '', '')]
+XSY · Knit | 46 nodes | [('UVMAP', 'UVMap', '', '', ''), ('TEX_IMAGE', '', '', 'XSY_Knit.png', ''), ('GROUP', '', '', '', 'XSY · 站姿光色'), ('ATTRIBUTE', '', 'Cast', '', ''), ('ATTRIBUTE', '', 'Contact', '', '')]
+XSY · Knot | 44 nodes | [('GROUP', '', '', '', 'XSY · 站姿光色'), ('ATTRIBUTE', '', 'Cast', '', ''), ('ATTRIBUTE', '', 'Contact', '', '')]
+XSY · Lapel | 47 nodes | [('GROUP', '', '', '', 'XSY · 站姿光色'), ('ATTRIBUTE', '', 'Cast', '', ''), ('ATTRIBUTE', '', 'Bounce', '', ''), ('ATTRIBUTE', '', 'Contact', '', '')]
+XSY · Leaf | 44 nodes | [('GROUP', '', '', '', 'XSY · 站姿光色'), ('ATTRIBUTE', '', 'Cast', '', ''), ('ATTRIBUTE', '', 'Contact', '', '')]
+XSY · Leather | 53 nodes | [('UVMAP', 'UVMap', '', '', ''), ('TEX_IMAGE', '', '', 'XSY_Fullgrain.png', ''), ('GROUP', '', '', '', 'XSY · 站姿光色'), ('ATTRIBUTE', '', 'Cast', '', ''), ('ATTRIBUTE', '', 'Contact', '', '')]
+XSY · LidFold | 6 nodes | [('GROUP', '', '', '', 'XSY · 站姿光色')]
+XSY · LidsOriginal | 8 nodes | [('UVMAP', 'Attribute', '', '', ''), ('TEX_IMAGE', '', '', 'Tripo19_Head.png', ''), ('GROUP', '', '', '', 'XSY · 站姿光色')]
+XSY · Liner | 44 nodes | [('GROUP', '', '', '', 'XSY · 站姿光色'), ('ATTRIBUTE', '', 'Cast', '', ''), ('ATTRIBUTE', '', 'Contact', '', '')]
+XSY · LipsOriginal | 20 nodes | [('UVMAP', 'Attribute', '', '', ''), ('TEX_IMAGE', '', '', 'Tripo19_Head.png', ''), ('UVMAP', 'Detail', '', '', ''), ('GROUP', '', '', '', 'XSY · 站姿光色')]
+XSY · LowerLashes | 8 nodes | [('UVMAP', 'Attribute', '', '', ''), ('TEX_IMAGE', '', '', 'Tripo19_Head.png', ''), ('GROUP', '', '', '', 'XSY · 站姿光色')]
+XSY · Machined | 28 nodes | [('GROUP', '', '', '', 'XSY · 站姿光色')]
+XSY · Navy | 47 nodes | [('GROUP', '', '', '', 'XSY · 站姿光色'), ('ATTRIBUTE', '', 'Cast', '', ''), ('ATTRIBUTE', '', 'Bounce', '', ''), ('ATTRIBUTE', '', 'Contact', '', '')]
+XSY · OpticEdge | 2 nodes | []
+XSY · PaperEdges | 44 nodes | [('GROUP', '', '', '', 'XSY · 站姿光色'), ('ATTRIBUTE', '', 'Cast', '', ''), ('ATTRIBUTE', '', 'Contact', '', '')]
+XSY · Piping | 44 nodes | [('GROUP', '', '', '', 'XSY · 站姿光色'), ('ATTRIBUTE', '', 'Cast', '', ''), ('ATTRIBUTE', '', 'Contact', '', '')]
+XSY · Pleats | 49 nodes | [('UVMAP', 'UVMap', '', '', ''), ('TEX_IMAGE', '', '', 'XSY_Skirt.png', ''), ('GROUP', '', '', '', 'XSY · 站姿光色'), ('ATTRIBUTE', '', 'Cast', '', ''), ('ATTRIBUTE', '', 'Bounce', '', ''), ('ATTRIBUTE', '', 'Contact', '', '')]
+XSY · Point | 28 nodes | [('GROUP', '', '', '', 'XSY · 站姿光色')]
+XSY · Pom | 46 nodes | [('UVMAP', 'UVMap', '', '', ''), ('TEX_IMAGE', '', '', 'XSY_Pompom.png', ''), ('GROUP', '', '', '', 'XSY · 站姿光色'), ('ATTRIBUTE', '', 'Cast', '', ''), ('ATTRIBUTE', '', 'Contact', '', '')]
+XSY · Poplin | 44 nodes | [('GROUP', '', '', '', 'XSY · 站姿光色'), ('ATTRIBUTE', '', 'Cast', '', ''), ('ATTRIBUTE', '', 'Contact', '', '')]
+XSY · RibCuff | 46 nodes | [('UVMAP', 'UVMap', '', '', ''), ('TEX_IMAGE', '', '', 'XSY_RibCuff.png', ''), ('GROUP', '', '', '', 'XSY · 站姿光色'), ('ATTRIBUTE', '', 'Cast', '', ''), ('ATTRIBUTE', '', 'Contact', '', '')]
+XSY · RibEdge | 44 nodes | [('GROUP', '', '', '', 'XSY · 站姿光色'), ('ATTRIBUTE', '', 'Cast', '', ''), ('ATTRIBUTE', '', 'Contact', '', '')]
+XSY · RibHem | 46 nodes | [('UVMAP', 'UVMap', '', '', ''), ('TEX_IMAGE', '', '', 'XSY_RibHem.png', ''), ('GROUP', '', '', '', 'XSY · 站姿光色'), ('ATTRIBUTE', '', 'Cast', '', ''), ('ATTRIBUTE', '', 'Contact', '', '')]
+XSY · RibVertical | 46 nodes | [('UVMAP', 'UVMap', '', '', ''), ('TEX_IMAGE', '', '', 'XSY_RibVertical.png', ''), ('GROUP', '', '', '', 'XSY · 站姿光色'), ('ATTRIBUTE', '', 'Cast', '', ''), ('ATTRIBUTE', '', 'Contact', '', '')]
+XSY · RoundEdge | 44 nodes | [('GROUP', '', '', '', 'XSY · 站姿光色'), ('ATTRIBUTE', '', 'Cast', '', ''), ('ATTRIBUTE', '', 'Contact', '', '')]
+XSY · Rubber | 44 nodes | [('GROUP', '', '', '', 'XSY · 站姿光色'), ('ATTRIBUTE', '', 'Cast', '', ''), ('ATTRIBUTE', '', 'Contact', '', '')]
+XSY · SatchelPad | 44 nodes | [('GROUP', '', '', '', 'XSY · 站姿光色'), ('ATTRIBUTE', '', 'Cast', '', ''), ('ATTRIBUTE', '', 'Contact', '', '')]
+XSY · Sclera | 7 nodes | [('UVMAP', 'UV0', '', '', ''), ('TEX_IMAGE', '', '', 'XSY_HiWhite.png', ''), ('GROUP', '', '', '', 'XSY · 站姿光色')]
+XSY · Screw | 28 nodes | [('GROUP', '', '', '', 'XSY · 站姿光色')]
+XSY · ShirtButton | 44 nodes | [('GROUP', '', '', '', 'XSY · 站姿光色'), ('ATTRIBUTE', '', 'Cast', '', ''), ('ATTRIBUTE', '', 'Contact', '', '')]
+XSY · ShirtSeam | 44 nodes | [('GROUP', '', '', '', 'XSY · 站姿光色'), ('ATTRIBUTE', '', 'Cast', '', ''), ('ATTRIBUTE', '', 'Contact', '', '')]
+XSY · Silver | 28 nodes | [('GROUP', '', '', '', 'XSY · 站姿光色')]
+XSY · SkirtEdge | 44 nodes | [('GROUP', '', '', '', 'XSY · 站姿光色'), ('ATTRIBUTE', '', 'Cast', '', ''), ('ATTRIBUTE', '', 'Contact', '', '')]
+XSY · Sock | 46 nodes | [('UVMAP', 'UVMap', '', '', ''), ('TEX_IMAGE', '', '', 'XSY_ForestKnit.png', ''), ('GROUP', '', '', '', 'XSY · 站姿光色'), ('ATTRIBUTE', '', 'Cast', '', ''), ('ATTRIBUTE', '', 'Contact', '', '')]
+XSY · SockCuff | 46 nodes | [('UVMAP', 'UVMap', '', '', ''), ('TEX_IMAGE', '', '', 'XSY_ForestRib.png', ''), ('GROUP', '', '', '', 'XSY · 站姿光色'), ('ATTRIBUTE', '', 'Cast', '', ''), ('ATTRIBUTE', '', 'Contact', '', '')]
+XSY · SockEdge | 44 nodes | [('GROUP', '', '', '', 'XSY · 站姿光色'), ('ATTRIBUTE', '', 'Cast', '', ''), ('ATTRIBUTE', '', 'Contact', '', '')]
+XSY · Spruce | 44 nodes | [('GROUP', '', '', '', 'XSY · 站姿光色'), ('ATTRIBUTE', '', 'Cast', '', ''), ('ATTRIBUTE', '', 'Contact', '', '')]
+XSY · SteelEdge | 28 nodes | [('GROUP', '', '', '', 'XSY · 站姿光色')]
+XSY · StrapBed | 44 nodes | [('GROUP', '', '', '', 'XSY · 站姿光色'), ('ATTRIBUTE', '', 'Cast', '', ''), ('ATTRIBUTE', '', 'Contact', '', '')]
+XSY · TieSeam | 44 nodes | [('GROUP', '', '', '', 'XSY · 站姿光色'), ('ATTRIBUTE', '', 'Cast', '', ''), ('ATTRIBUTE', '', 'Contact', '', '')]
+XSY · ToeSeam | 44 nodes | [('GROUP', '', '', '', 'XSY · 站姿光色'), ('ATTRIBUTE', '', 'Cast', '', ''), ('ATTRIBUTE', '', 'Contact', '', '')]
+XSY · TubeHalo | 2 nodes | []
+XSY · TubeHot | 3 nodes | []
+XSY · TubeShell | 28 nodes | [('GROUP', '', '', '', 'XSY · 站姿光色')]
+XSY · WatchRubber | 44 nodes | [('GROUP', '', '', '', 'XSY · 站姿光色'), ('ATTRIBUTE', '', 'Cast', '', ''), ('ATTRIBUTE', '', 'Contact', '', '')]
+XSY · Wax | 44 nodes | [('GROUP', '', '', '', 'XSY · 站姿光色'), ('ATTRIBUTE', '', 'Cast', '', ''), ('ATTRIBUTE', '', 'Contact', '', '')]
+XSY · Webbing | 46 nodes | [('UVMAP', 'UVMap', '', '', ''), ('TEX_IMAGE', '', '', 'XSY_Webbing.png', ''), ('GROUP', '', '', '', 'XSY · 站姿光色'), ('ATTRIBUTE', '', 'Cast', '', ''), ('ATTRIBUTE', '', 'Contact', '', '')]
+XSY · Welt | 44 nodes | [('GROUP', '', '', '', 'XSY · 站姿光色'), ('ATTRIBUTE', '', 'Cast', '', ''), ('ATTRIBUTE', '', 'Contact', '', '')]
+XSY · Wire | 28 nodes | [('GROUP', '', '', '', 'XSY · 站姿光色')]
+XSY · Wisp | 24 nodes | [('GROUP', '', '', '', 'XSY · 站姿光色')]
+XSY · Wool | 47 nodes | [('GROUP', '', '', '', 'XSY · 站姿光色'), ('ATTRIBUTE', '', 'Cast', '', ''), ('ATTRIBUTE', '', 'Bounce', '', ''), ('ATTRIBUTE', '', 'Contact', '', '')]
+XSY · Zinc | 28 nodes | [('GROUP', '', '', '', 'XSY · 站姿光色')]
+XSY · ZincHi | 28 nodes | [('GROUP', '', '', '', 'XSY · 站姿光色')]
+XSY · ZincLo | 28 nodes | [('GROUP', '', '', '', 'XSY · 站姿光色')]
+XSY · ZipDark | 28 nodes | [('GROUP', '', '', '', 'XSY · 站姿光色')]
+XSY · 原配内搭 · 下身 | 76 nodes | [('UVMAP', 'UVMap', '', '', ''), ('TEX_IMAGE', '', '', 'XSY_LowerSkin.png', ''), ('GROUP', '', '', '', 'XSY · 站姿光色'), ('UVMAP', 'SkinMask', '', '', ''), ('ATTRIBUTE', '', 'Cast', '', ''), ('UVMAP', 'SkinMask', '', '', ''), ('ATTRIBUTE', '', 'Contact', '', ''), ('ATTRIBUTE', '', 'BaseTint', '', ''), ('UVMAP', 'UVMap', '', '', ''), ('TEX_IMAGE', '', '', '身体UV贴图_basecolor.jpg', '')]
+XSY · 原配内搭 · 肩颈 | 93 nodes | [('UVMAP', 'UVMap', '', '', ''), ('TEX_IMAGE', '', '', 'XSY_NeckSkin.png', ''), ('GROUP', '', '', '', 'XSY · 站姿光色'), ('ATTRIBUTE', '', 'Cast', '', ''), ('UVMAP', 'SkinMask', '', '', ''), ('ATTRIBUTE', '', 'Contact', '', ''), ('ATTRIBUTE', '', 'LocalSkin', '', ''), ('ATTRIBUTE', '', 'BaseTint', '', ''), ('UVMAP', 'UVMap', '', '', ''), ('TEX_IMAGE', '', '', '身体UV贴图_basecolor.jpg', '')]
+XSY · 地面投影 | 63 nodes | []
+XSY · 墨色发缘 | 7 nodes | [('ATTRIBUTE', '', 'Moss', '', ''), ('GROUP', '', '', '', 'XSY · 站姿光色')]
+XSY · 面部线稿 | 24 nodes | [('UVMAP', 'Face_SDF', '', '', ''), ('GROUP', '', '', '', 'XSY · 站姿光色')]
+坐凳 · 墨绿钢管 | 16 nodes | []
+坐凳 · 枫木 | 16 nodes | []
+坐凳 · 铜色收边 | 16 nodes | []
+坐凳 · 防滑脚垫 | 16 nodes | []
+G · 01 头发惯性 | 24 nodes | []
+G · 02 阻尼弹簧积分 | 19 nodes | []
+G · 03 发梢摆幅限制 | 11 nodes | []
+G · 夏拾言短发物理 | 11 nodes | [('GROUP', '', '', '', 'G · 01 头发惯性'), ('GROUP', '', '', '', 'G · 02 阻尼弹簧积分'), ('GROUP', '', '', '', 'G · 03 发梢摆幅限制')]
+I · 01 取样腰胯与胸廓 | 39 nodes | []
+I · 02 运动与布面受力 | 42 nodes | []
+I · 03 阻尼弹簧和布面缓冲 | 49 nodes | []
+I · 04 落座与领带扭转 | 38 nodes | []
+I · 裙摆、开衫和领带物理 | 15 nodes | [('GROUP', '', '', '', 'I · 01 取样腰胯与胸廓'), ('GROUP', '', '', '', 'I · 02 运动与布面受力'), ('GROUP', '', '', '', 'I · 03 阻尼弹簧和布面缓冲'), ('GROUP', '', '', '', 'I · 04 落座与领带扭转')]
+XSY · 站姿光色 | 2 nodes | []

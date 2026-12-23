@@ -1,0 +1,10 @@
+{
+ "file": "顾安涯_D_校服_A-Pose.blend",
+ "source": "856e01e650b177d94c80c5ef1816e1b005c84e053880905a31f89aeb2cee84bd",
+ "external_atlases_in_directory": false,
+ "compared_pixels": "Exact equality of the two decoded renders in this Blender build, at 611x641 and 542x874, 7 samples.",
+ "hash": {
+  "0": "e40e2e6d11a990cf59154c3be36e06dd0261e65fb4cff6999c73bb5b050e4ddb",
+  "1": "1f8aa6a19d0ec5ac8038d72b6b9a455edf331f2450ccacb14933b61daca68a27"
+ }
+}

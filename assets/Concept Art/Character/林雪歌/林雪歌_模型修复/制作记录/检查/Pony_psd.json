@@ -1,0 +1,22 @@
+{
+ "name": "04_高马尾_BaseColor.psd",
+ "sha256": "95ee8243865a5d6a80a08d55cf45b8a3196c0ff5efc4967a899931da4c85a48f",
+ "rgb_sha": "58d8b1f2ab9cdd468bdacbd42869fcb3b94a74e4b5cd5e9c450e352ef6e31886",
+ "size": 2048,
+ "depth": 8,
+ "profile": "sRGB",
+ "groups": 2,
+ "passes": 12,
+ "detail_layers": 18,
+ "split_light_pairs": 6,
+ "guides_off": 2,
+ "guide_difference": 0,
+ "reassembled_difference": 0,
+ "preview_difference": 0,
+ "psdpreview_difference": 0,
+ "switch_layers": [
+  "薰衣草色挑染"
+ ],
+ "changed_pixels": 1663418,
+ "largest_rgb_delta": 68
+}

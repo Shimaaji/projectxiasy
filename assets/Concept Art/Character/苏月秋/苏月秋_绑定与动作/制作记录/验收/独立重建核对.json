@@ -1,0 +1,145 @@
+{
+ "master": {
+  "file": "苏月秋_A-Pose_绑定母版.blend",
+  "sha256_delivery": "56560e999baacbef103e7fae562af6a06dfe70049da8c5d412ef4bcd5ccb8253",
+  "sha256_rebuilt": "a237cbf25973764ab0341b0e4d6261f859947ae76e7e0e5592f37ae7034f8459",
+  "matched_keys": [
+   "file",
+   "scene",
+   "images",
+   "objects",
+   "prop",
+   "mesh_drivers",
+   "weights",
+   "hist",
+   "max_error",
+   "actions",
+   "rig",
+   "viewports",
+   "shapes"
+  ],
+  "both": {
+   "actions": {},
+   "surfaces": {
+    "1": "0d1a8dc3fa9f01df809fd790bd44a84d65abfe0763734f4dac015823f9e75961"
+   }
+  }
+ },
+ "stand": {
+  "file": "苏月秋_放松站姿.blend",
+  "sha256_delivery": "f6f5037c5333707a101dc44bedc7a7317a0b8e271a8a27bd4a8512e428cf4343",
+  "sha256_rebuilt": "a13786eb33287e7bf54794fe0d69ce1428f63125af25b67b26d0f1e226f75d63",
+  "matched_keys": [
+   "file",
+   "scene",
+   "images",
+   "objects",
+   "prop",
+   "mesh_drivers",
+   "weights",
+   "hist",
+   "max_error",
+   "actions",
+   "rig",
+   "viewports",
+   "shapes"
+  ],
+  "both": {
+   "actions": {},
+   "surfaces": {
+    "1": "64e77874d5416270b1a7afa222aa9cad030f70addefd26c8b6fa74f9d1ec18e3"
+   }
+  }
+ },
+ "act": {
+  "file": "苏月秋_动作检查.blend",
+  "sha256_delivery": "15db1a8369e7ee30ad039bfaf30c1d1d33273d6aaa47dd6ee7e6fb532786f7fc",
+  "sha256_rebuilt": "8dd4afa747f3a90571233408d918f1da84e2e25f3c95c03a0c6f63ad0bb02c71",
+  "matched_keys": [
+   "file",
+   "scene",
+   "images",
+   "objects",
+   "prop",
+   "mesh_drivers",
+   "weights",
+   "hist",
+   "max_error",
+   "actions",
+   "rig",
+   "viewports",
+   "shapes"
+  ],
+  "both": {
+   "actions": {
+    "00 · 八段动作连播": {
+     "keys": 3505852,
+     "curves": 1837,
+     "sha256": "4e80fd8f6594e34dab3cc6a04311f8282bef88548f20a768bc236aa19de4a602"
+    },
+    "01 · 走路 · Walk RM": {
+     "keys": 165726,
+     "curves": 1837,
+     "sha256": "29e4393c55c3301ffbe44a1a7dea1945efd3fea9d75f0c78dfb91d82ffd71850"
+    },
+    "02 · 跑步 · Run RM": {
+     "keys": 117383,
+     "curves": 1837,
+     "sha256": "ab609d7d0cf3db8bf436a4db5d7ed25b837a7b8ebcf0cae3bec4224ba269c337"
+    },
+    "03 · 坐下 · Sit": {
+     "keys": 503888,
+     "curves": 1837,
+     "sha256": "0a4ecf59047075687f805a16233ebccc18bf53e8e82f29421428626500f821cd"
+    },
+    "04 · 原地走 · Walk IP": {
+     "keys": 165599,
+     "curves": 1837,
+     "sha256": "bd2571b83c76bb79e480ac1534c3f6cf37df768f53b5dbc3865686fe421489ce"
+    },
+    "05 · 原地跑 · Run IP": {
+     "keys": 117296,
+     "curves": 1837,
+     "sha256": "35054bb2793667e40b105fd36ca3fc22ab772367de33d5941d3197068144c74a"
+    },
+    "06 · 呼吸站立 · Stand": {
+     "keys": 208629,
+     "curves": 1837,
+     "sha256": "06f72a760e6ac881deedaf89b568ec8b00c9fc130d6681e61b991ca62c5ad4d7"
+    },
+    "07 · 回身招手 · Turn": {
+     "keys": 246244,
+     "curves": 1837,
+     "sha256": "0d938fa627e9a8d9272b2e8176f6ae4a9637a4ba7eca0f1f6b5a29f23950e0c7"
+    },
+    "08 · 左右回望 · Look": {
+     "keys": 329794,
+     "curves": 1837,
+     "sha256": "1806e3d4dbc20d54d8afb41e57009e42480cdcb348bf872f34d820e26a9be896"
+    },
+    "09 · 鞠躬 · Bow": {
+     "keys": 258792,
+     "curves": 1837,
+     "sha256": "2fee2b7a1c764690fb2c4f531256185e5434ec56fc159f43d674f2c197889e5a"
+    },
+    "10 · 整理肩带 · Strap": {
+     "keys": 464630,
+     "curves": 1837,
+     "sha256": "580525314e46d03223779eaa3f24dc336c5e288fb3e66770c695fa99eb35146a"
+    }
+   },
+   "surfaces": {
+    "1": "64e77874d5416270b1a7afa222aa9cad030f70addefd26c8b6fa74f9d1ec18e3",
+    "94": "5ae1629989b483b058bdb43c5a9a2ba65c05e0f86b0f64e77850e631f0087ee0",
+    "196.5": "9d3fb862260f1002d70b371ba120ca15cc970207ce23cf49bc5bfae37fc1f254",
+    "320.5": "4bcc7d6e7c07d3fb99dc9cc9bfb13ac3aa8bf5f6c86dd135769e04442ffec646",
+    "343": "209a94645230b7beed14e8e177cc4afb8dbd2a3452763b9fb2bd1b1c3079cd73",
+    "415": "95995d201320ed1ad3bcbce5a28fc07a08e1e9892841dfecfb07e3d8ffa51461",
+    "493": "667f1ff4696cdedf14057f7d5bedf2f8ed456bd9f11b157bdc2a95fb014c2ac8",
+    "644": "e3f102a9795b63cb9ab3f77915447fe7f75eea381032c6f6c815a21a4cd0dfca",
+    "738.53125": "7b6cf2854d46de38dadc9152496861246a5baaeae460f9b3f51f12671882bfa4",
+    "788": "64e77874d5416270b1a7afa222aa9cad030f70addefd26c8b6fa74f9d1ec18e3"
+   }
+  }
+ }
+}

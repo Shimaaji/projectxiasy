@@ -1,0 +1,4891 @@
+{
+ "totals": {
+  "vertices": 58239,
+  "quads": 57800,
+  "self_intersections": 0,
+  "degenerate": 0,
+  "boundary": 500,
+  "nonmanifold_gt2": 0,
+  "inconsistent": 0,
+  "duplicate_vertex": 0,
+  "duplicate_triangles": 0,
+  "concave": 0,
+  "duplicate_quads_all_objects": 0
+ },
+ "objects": {
+  "01 | 头型 · 下颌与头壳": {
+   "vertices": 4962,
+   "quads": 4960,
+   "self_intersections": 0,
+   "degenerate": 0,
+   "boundary": 0,
+   "nonmanifold_gt2": 0,
+   "inconsistent": 0,
+   "duplicate_vertex": 0,
+   "duplicate_triangles": 0,
+   "concave": 0,
+   "min_area": 0.004233242943882942,
+   "minimum_edge": 0.10492540842725749,
+   "q_bad": [],
+   "self_quads": []
+  },
+  "01 | 耳廓.L": {
+   "vertices": 450,
+   "quads": 448,
+   "self_intersections": 0,
+   "degenerate": 0,
+   "boundary": 0,
+   "nonmanifold_gt2": 0,
+   "inconsistent": 0,
+   "duplicate_vertex": 0,
+   "duplicate_triangles": 0,
+   "concave": 0,
+   "min_area": 0.03629442676901817,
+   "minimum_edge": 0.42447449483933697,
+   "q_bad": [],
+   "self_quads": []
+  },
+  "01 | 耳廓.R": {
+   "vertices": 450,
+   "quads": 448,
+   "self_intersections": 0,
+   "degenerate": 0,
+   "boundary": 0,
+   "nonmanifold_gt2": 0,
+   "inconsistent": 0,
+   "duplicate_vertex": 0,
+   "duplicate_triangles": 0,
+   "concave": 0,
+   "min_area": 0.02323363721370697,
+   "minimum_edge": 0.42447449483933697,
+   "q_bad": [],
+   "self_quads": []
+  },
+  "01 | 对耳轮.L": {
+   "vertices": 146,
+   "quads": 144,
+   "self_intersections": 0,
+   "degenerate": 0,
+   "boundary": 0,
+   "nonmanifold_gt2": 0,
+   "inconsistent": 0,
+   "duplicate_vertex": 0,
+   "duplicate_triangles": 0,
+   "concave": 0,
+   "min_area": 0.07455356419086456,
+   "minimum_edge": 0.4592024505916799,
+   "q_bad": [],
+   "self_quads": []
+  },
+  "01 | 对耳轮.R": {
+   "vertices": 146,
+   "quads": 144,
+   "self_intersections": 0,
+   "degenerate": 0,
+   "boundary": 0,
+   "nonmanifold_gt2": 0,
+   "inconsistent": 0,
+   "duplicate_vertex": 0,
+   "duplicate_triangles": 0,
+   "concave": 0,
+   "min_area": 0.1272740364074707,
+   "minimum_edge": 0.4592024505916799,
+   "q_bad": [],
+   "self_quads": []
+  },
+  "02 | 眼白.L": {
+   "vertices": 741,
+   "quads": 684,
+   "self_intersections": 0,
+   "degenerate": 0,
+   "boundary": 112,
+   "nonmanifold_gt2": 0,
+   "inconsistent": 0,
+   "duplicate_vertex": 0,
+   "duplicate_triangles": 0,
+   "concave": 0,
+   "min_area": 0.04651666060090065,
+   "minimum_edge": 0.23764232665563892,
+   "q_bad": [],
+   "self_quads": []
+  },
+  "02 | 眼白.R": {
+   "vertices": 741,
+   "quads": 684,
+   "self_intersections": 0,
+   "degenerate": 0,
+   "boundary": 112,
+   "nonmanifold_gt2": 0,
+   "inconsistent": 0,
+   "duplicate_vertex": 0,
+   "duplicate_triangles": 0,
+   "concave": 0,
+   "min_area": 0.046731848269701004,
+   "minimum_edge": 0.23764232665563892,
+   "q_bad": [],
+   "self_quads": []
+  },
+  "02 | 虹膜.L": {
+   "vertices": 625,
+   "quads": 600,
+   "self_intersections": 0,
+   "degenerate": 0,
+   "boundary": 48,
+   "nonmanifold_gt2": 0,
+   "inconsistent": 0,
+   "duplicate_vertex": 0,
+   "duplicate_triangles": 0,
+   "concave": 0,
+   "min_area": 0.00531636830419302,
+   "minimum_edge": 0.26288578741860796,
+   "q_bad": [],
+   "self_quads": []
+  },
+  "02 | 虹膜.R": {
+   "vertices": 625,
+   "quads": 600,
+   "self_intersections": 0,
+   "degenerate": 0,
+   "boundary": 48,
+   "nonmanifold_gt2": 0,
+   "inconsistent": 0,
+   "duplicate_vertex": 0,
+   "duplicate_triangles": 0,
+   "concave": 0,
+   "min_area": 0.31096047163009644,
+   "minimum_edge": 0.26288578741860796,
+   "q_bad": [],
+   "self_quads": []
+  },
+  "02 | 上睫线.L": {
+   "vertices": 382,
+   "quads": 380,
+   "self_intersections": 0,
+   "degenerate": 0,
+   "boundary": 0,
+   "nonmanifold_gt2": 0,
+   "inconsistent": 0,
+   "duplicate_vertex": 0,
+   "duplicate_triangles": 0,
+   "concave": 0,
+   "min_area": 0.006320827640593052,
+   "minimum_edge": 0.09386482082111157,
+   "q_bad": [],
+   "self_quads": []
+  },
+  "02 | 上睫线.R": {
+   "vertices": 382,
+   "quads": 380,
+   "self_intersections": 0,
+   "degenerate": 0,
+   "boundary": 0,
+   "nonmanifold_gt2": 0,
+   "inconsistent": 0,
+   "duplicate_vertex": 0,
+   "duplicate_triangles": 0,
+   "concave": 0,
+   "min_area": 0.0038570743054151535,
+   "minimum_edge": 0.09386482082111157,
+   "q_bad": [],
+   "self_quads": []
+  },
+  "02 | 外眼角.L": {
+   "vertices": 262,
+   "quads": 260,
+   "self_intersections": 0,
+   "degenerate": 0,
+   "boundary": 0,
+   "nonmanifold_gt2": 0,
+   "inconsistent": 0,
+   "duplicate_vertex": 0,
+   "duplicate_triangles": 0,
+   "concave": 0,
+   "min_area": 0.008249180391430855,
+   "minimum_edge": 0.10428032163278772,
+   "q_bad": [],
+   "self_quads": []
+  },
+  "02 | 外眼角.R": {
+   "vertices": 262,
+   "quads": 260,
+   "self_intersections": 0,
+   "degenerate": 0,
+   "boundary": 0,
+   "nonmanifold_gt2": 0,
+   "inconsistent": 0,
+   "duplicate_vertex": 0,
+   "duplicate_triangles": 0,
+   "concave": 0,
+   "min_area": 0.004552735481411219,
+   "minimum_edge": 0.10428032163278772,
+   "q_bad": [],
+   "self_quads": []
+  },
+  "02 | 外睫.L": {
+   "vertices": 262,
+   "quads": 260,
+   "self_intersections": 0,
+   "degenerate": 0,
+   "boundary": 0,
+   "nonmanifold_gt2": 0,
+   "inconsistent": 0,
+   "duplicate_vertex": 0,
+   "duplicate_triangles": 0,
+   "concave": 0,
+   "min_area": 0.0012317613000050187,
+   "minimum_edge": 0.053258083521603966,
+   "q_bad": [],
+   "self_quads": []
+  },
+  "02 | 外睫.R": {
+   "vertices": 262,
+   "quads": 260,
+   "self_intersections": 0,
+   "degenerate": 0,
+   "boundary": 0,
+   "nonmanifold_gt2": 0,
+   "inconsistent": 0,
+   "duplicate_vertex": 0,
+   "duplicate_triangles": 0,
+   "concave": 0,
+   "min_area": 0.003224556799978018,
+   "minimum_edge": 0.053258083521603966,
+   "q_bad": [],
+   "self_quads": []
+  },
+  "02 | 眼睑.L": {
+   "vertices": 262,
+   "quads": 260,
+   "self_intersections": 0,
+   "degenerate": 0,
+   "boundary": 0,
+   "nonmanifold_gt2": 0,
+   "inconsistent": 0,
+   "duplicate_vertex": 0,
+   "duplicate_triangles": 0,
+   "concave": 0,
+   "min_area": 0.0024738681968301535,
+   "minimum_edge": 0.07007958034890797,
+   "q_bad": [],
+   "self_quads": []
+  },
+  "02 | 眼睑.R": {
+   "vertices": 262,
+   "quads": 260,
+   "self_intersections": 0,
+   "degenerate": 0,
+   "boundary": 0,
+   "nonmanifold_gt2": 0,
+   "inconsistent": 0,
+   "duplicate_vertex": 0,
+   "duplicate_triangles": 0,
+   "concave": 0,
+   "min_area": 0.0022437390871345997,
+   "minimum_edge": 0.07007958034890797,
+   "q_bad": [],
+   "self_quads": []
+  },
+  "02 | 眉梢.L": {
+   "vertices": 262,
+   "quads": 260,
+   "self_intersections": 0,
+   "degenerate": 0,
+   "boundary": 0,
+   "nonmanifold_gt2": 0,
+   "inconsistent": 0,
+   "duplicate_vertex": 0,
+   "duplicate_triangles": 0,
+   "concave": 0,
+   "min_area": 0.007469648495316505,
+   "minimum_edge": 0.128112560854025,
+   "q_bad": [],
+   "self_quads": []
+  },
+  "02 | 眉梢.R": {
+   "vertices": 262,
+   "quads": 260,
+   "self_intersections": 0,
+   "degenerate": 0,
+   "boundary": 0,
+   "nonmanifold_gt2": 0,
+   "inconsistent": 0,
+   "duplicate_vertex": 0,
+   "duplicate_triangles": 0,
+   "concave": 0,
+   "min_area": 0.00656464695930481,
+   "minimum_edge": 0.128112560854025,
+   "q_bad": [],
+   "self_quads": []
+  },
+  "02 | 下眼线.L": {
+   "vertices": 262,
+   "quads": 260,
+   "self_intersections": 0,
+   "degenerate": 0,
+   "boundary": 0,
+   "nonmanifold_gt2": 0,
+   "inconsistent": 0,
+   "duplicate_vertex": 0,
+   "duplicate_triangles": 0,
+   "concave": 0,
+   "min_area": 0.0007755967089906335,
+   "minimum_edge": 0.04088327364002691,
+   "q_bad": [],
+   "self_quads": []
+  },
+  "02 | 下眼线.R": {
+   "vertices": 262,
+   "quads": 260,
+   "self_intersections": 0,
+   "degenerate": 0,
+   "boundary": 0,
+   "nonmanifold_gt2": 0,
+   "inconsistent": 0,
+   "duplicate_vertex": 0,
+   "duplicate_triangles": 0,
+   "concave": 0,
+   "min_area": 0.001055604312568903,
+   "minimum_edge": 0.04088327364002691,
+   "q_bad": [],
+   "self_quads": []
+  },
+  "02 | 下睫 1.L": {
+   "vertices": 72,
+   "quads": 70,
+   "self_intersections": 0,
+   "degenerate": 0,
+   "boundary": 0,
+   "nonmanifold_gt2": 0,
+   "inconsistent": 0,
+   "duplicate_vertex": 0,
+   "duplicate_triangles": 0,
+   "concave": 0,
+   "min_area": 0.0011634594993665814,
+   "minimum_edge": 0.05570416093748462,
+   "q_bad": [],
+   "self_quads": []
+  },
+  "02 | 下睫 1.R": {
+   "vertices": 72,
+   "quads": 70,
+   "self_intersections": 0,
+   "degenerate": 0,
+   "boundary": 0,
+   "nonmanifold_gt2": 0,
+   "inconsistent": 0,
+   "duplicate_vertex": 0,
+   "duplicate_triangles": 0,
+   "concave": 0,
+   "min_area": 0.0030463451985269785,
+   "minimum_edge": 0.05570416093748462,
+   "q_bad": [],
+   "self_quads": []
+  },
+  "02 | 下睫 2.L": {
+   "vertices": 72,
+   "quads": 70,
+   "self_intersections": 0,
+   "degenerate": 0,
+   "boundary": 0,
+   "nonmanifold_gt2": 0,
+   "inconsistent": 0,
+   "duplicate_vertex": 0,
+   "duplicate_triangles": 0,
+   "concave": 0,
+   "min_area": 0.0011632663663476706,
+   "minimum_edge": 0.05570327481895726,
+   "q_bad": [],
+   "self_quads": []
+  },
+  "02 | 下睫 2.R": {
+   "vertices": 72,
+   "quads": 70,
+   "self_intersections": 0,
+   "degenerate": 0,
+   "boundary": 0,
+   "nonmanifold_gt2": 0,
+   "inconsistent": 0,
+   "duplicate_vertex": 0,
+   "duplicate_triangles": 0,
+   "concave": 0,
+   "min_area": 0.0030459670815616846,
+   "minimum_edge": 0.05570327481895726,
+   "q_bad": [],
+   "self_quads": []
+  },
+  "02 | 下睫 3.L": {
+   "vertices": 72,
+   "quads": 70,
+   "self_intersections": 0,
+   "degenerate": 0,
+   "boundary": 0,
+   "nonmanifold_gt2": 0,
+   "inconsistent": 0,
+   "duplicate_vertex": 0,
+   "duplicate_triangles": 0,
+   "concave": 0,
+   "min_area": 0.0011633621761575341,
+   "minimum_edge": 0.05570452039664192,
+   "q_bad": [],
+   "self_quads": []
+  },
+  "02 | 下睫 3.R": {
+   "vertices": 72,
+   "quads": 70,
+   "self_intersections": 0,
+   "degenerate": 0,
+   "boundary": 0,
+   "nonmanifold_gt2": 0,
+   "inconsistent": 0,
+   "duplicate_vertex": 0,
+   "duplicate_triangles": 0,
+   "concave": 0,
+   "min_area": 0.003046394092962146,
+   "minimum_edge": 0.05570452039664192,
+   "q_bad": [],
+   "self_quads": []
+  },
+  "02 | 下睫 4.L": {
+   "vertices": 72,
+   "quads": 70,
+   "self_intersections": 0,
+   "degenerate": 0,
+   "boundary": 0,
+   "nonmanifold_gt2": 0,
+   "inconsistent": 0,
+   "duplicate_vertex": 0,
+   "duplicate_triangles": 0,
+   "concave": 0,
+   "min_area": 0.0011636958224698901,
+   "minimum_edge": 0.05571246970282645,
+   "q_bad": [],
+   "self_quads": []
+  },
+  "02 | 下睫 4.R": {
+   "vertices": 72,
+   "quads": 70,
+   "self_intersections": 0,
+   "degenerate": 0,
+   "boundary": 0,
+   "nonmanifold_gt2": 0,
+   "inconsistent": 0,
+   "duplicate_vertex": 0,
+   "duplicate_triangles": 0,
+   "concave": 0,
+   "min_area": 0.003046612720936537,
+   "minimum_edge": 0.05571246970282645,
+   "q_bad": [],
+   "self_quads": []
+  },
+  "01 | 嘴线": {
+   "vertices": 182,
+   "quads": 180,
+   "self_intersections": 0,
+   "degenerate": 0,
+   "boundary": 0,
+   "nonmanifold_gt2": 0,
+   "inconsistent": 0,
+   "duplicate_vertex": 0,
+   "duplicate_triangles": 0,
+   "concave": 0,
+   "min_area": 0.0039116558618843555,
+   "minimum_edge": 0.10214490975584768,
+   "q_bad": [],
+   "self_quads": []
+  },
+  "04 | 分缝 · 后枕发根": {
+   "vertices": 7381,
+   "quads": 7290,
+   "self_intersections": 0,
+   "degenerate": 0,
+   "boundary": 180,
+   "nonmanifold_gt2": 0,
+   "inconsistent": 0,
+   "duplicate_vertex": 0,
+   "duplicate_triangles": 0,
+   "concave": 0,
+   "min_area": 0.0007732389494776726,
+   "minimum_edge": 0.2312422925278428,
+   "q_bad": [],
+   "self_quads": []
+  },
+  "03 | 右额 · 月弧主束": {
+   "vertices": 1102,
+   "quads": 1100,
+   "self_intersections": 0,
+   "degenerate": 0,
+   "boundary": 0,
+   "nonmanifold_gt2": 0,
+   "inconsistent": 0,
+   "duplicate_vertex": 0,
+   "duplicate_triangles": 0,
+   "concave": 0,
+   "min_area": 0.003805203828960657,
+   "minimum_edge": 0.17528904509337076,
+   "q_bad": [],
+   "self_quads": []
+  },
+  "03 | 右额 · 内层分叉": {
+   "vertices": 706,
+   "quads": 704,
+   "self_intersections": 0,
+   "degenerate": 0,
+   "boundary": 0,
+   "nonmanifold_gt2": 0,
+   "inconsistent": 0,
+   "duplicate_vertex": 0,
+   "duplicate_triangles": 0,
+   "concave": 0,
+   "min_area": 0.005929198581725359,
+   "minimum_edge": 0.19733759598733738,
+   "q_bad": [],
+   "self_quads": []
+  },
+  "03 | 右额 · 额角收尖": {
+   "vertices": 362,
+   "quads": 360,
+   "self_intersections": 0,
+   "degenerate": 0,
+   "boundary": 0,
+   "nonmanifold_gt2": 0,
+   "inconsistent": 0,
+   "duplicate_vertex": 0,
+   "duplicate_triangles": 0,
+   "concave": 0,
+   "min_area": 0.017845595255494118,
+   "minimum_edge": 0.2705960151462407,
+   "q_bad": [],
+   "self_quads": []
+  },
+  "03 | 右额 · 轻挑": {
+   "vertices": 506,
+   "quads": 504,
+   "self_intersections": 0,
+   "degenerate": 0,
+   "boundary": 0,
+   "nonmanifold_gt2": 0,
+   "inconsistent": 0,
+   "duplicate_vertex": 0,
+   "duplicate_triangles": 0,
+   "concave": 0,
+   "min_area": 0.007981561124324799,
+   "minimum_edge": 0.18828422981294343,
+   "q_bad": [],
+   "self_quads": []
+  },
+  "03 | 右额 · 短光束": {
+   "vertices": 322,
+   "quads": 320,
+   "self_intersections": 0,
+   "degenerate": 0,
+   "boundary": 0,
+   "nonmanifold_gt2": 0,
+   "inconsistent": 0,
+   "duplicate_vertex": 0,
+   "duplicate_triangles": 0,
+   "concave": 0,
+   "min_area": 0.02666490525007248,
+   "minimum_edge": 0.2830942709314569,
+   "q_bad": [],
+   "self_quads": []
+  },
+  "03 | 右额 · 细须": {
+   "vertices": 262,
+   "quads": 260,
+   "self_intersections": 0,
+   "degenerate": 0,
+   "boundary": 0,
+   "nonmanifold_gt2": 0,
+   "inconsistent": 0,
+   "duplicate_vertex": 0,
+   "duplicate_triangles": 0,
+   "concave": 0,
+   "min_area": 0.014443686231970787,
+   "minimum_edge": 0.20389031927132764,
+   "q_bad": [],
+   "self_quads": []
+  },
+  "03 | 中分 · 扫眉": {
+   "vertices": 626,
+   "quads": 624,
+   "self_intersections": 0,
+   "degenerate": 0,
+   "boundary": 0,
+   "nonmanifold_gt2": 0,
+   "inconsistent": 0,
+   "duplicate_vertex": 0,
+   "duplicate_triangles": 0,
+   "concave": 0,
+   "min_area": 0.005973402876406908,
+   "minimum_edge": 0.19503763408049957,
+   "q_bad": [],
+   "self_quads": []
+  },
+  "03 | 中分 · 右尖": {
+   "vertices": 514,
+   "quads": 512,
+   "self_intersections": 0,
+   "degenerate": 0,
+   "boundary": 0,
+   "nonmanifold_gt2": 0,
+   "inconsistent": 0,
+   "duplicate_vertex": 0,
+   "duplicate_triangles": 0,
+   "concave": 0,
+   "min_area": 0.006698051001876593,
+   "minimum_edge": 0.20214750747103913,
+   "q_bad": [],
+   "self_quads": []
+  },
+  "03 | 中分 · 左尖": {
+   "vertices": 562,
+   "quads": 560,
+   "self_intersections": 0,
+   "degenerate": 0,
+   "boundary": 0,
+   "nonmanifold_gt2": 0,
+   "inconsistent": 0,
+   "duplicate_vertex": 0,
+   "duplicate_triangles": 0,
+   "concave": 0,
+   "min_area": 0.007212319411337376,
+   "minimum_edge": 0.2028348012385746,
+   "q_bad": [],
+   "self_quads": []
+  },
+  "03 | 中分 · 轻翘": {
+   "vertices": 332,
+   "quads": 330,
+   "self_intersections": 0,
+   "degenerate": 0,
+   "boundary": 0,
+   "nonmanifold_gt2": 0,
+   "inconsistent": 0,
+   "duplicate_vertex": 0,
+   "duplicate_triangles": 0,
+   "concave": 0,
+   "min_area": 0.014499041251838207,
+   "minimum_edge": 0.20934291872826158,
+   "q_bad": [],
+   "self_quads": []
+  },
+  "03 | 中分 · 细梢": {
+   "vertices": 222,
+   "quads": 220,
+   "self_intersections": 0,
+   "degenerate": 0,
+   "boundary": 0,
+   "nonmanifold_gt2": 0,
+   "inconsistent": 0,
+   "duplicate_vertex": 0,
+   "duplicate_triangles": 0,
+   "concave": 0,
+   "min_area": 0.013757849112153053,
+   "minimum_edge": 0.20385225026771914,
+   "q_bad": [],
+   "self_quads": []
+  },
+  "03 | 左额 · 外翻主束": {
+   "vertices": 1022,
+   "quads": 1020,
+   "self_intersections": 0,
+   "degenerate": 0,
+   "boundary": 0,
+   "nonmanifold_gt2": 0,
+   "inconsistent": 0,
+   "duplicate_vertex": 0,
+   "duplicate_triangles": 0,
+   "concave": 0,
+   "min_area": 0.004683392122387886,
+   "minimum_edge": 0.2018193570202527,
+   "q_bad": [],
+   "self_quads": []
+  },
+  "03 | 左额 · 掠眼": {
+   "vertices": 690,
+   "quads": 688,
+   "self_intersections": 0,
+   "degenerate": 0,
+   "boundary": 0,
+   "nonmanifold_gt2": 0,
+   "inconsistent": 0,
+   "duplicate_vertex": 0,
+   "duplicate_triangles": 0,
+   "concave": 0,
+   "min_area": 0.004834000486880541,
+   "minimum_edge": 0.1657000909030224,
+   "q_bad": [],
+   "self_quads": []
+  },
+  "03 | 左额 · 颊侧": {
+   "vertices": 546,
+   "quads": 544,
+   "self_intersections": 0,
+   "degenerate": 0,
+   "boundary": 0,
+   "nonmanifold_gt2": 0,
+   "inconsistent": 0,
+   "duplicate_vertex": 0,
+   "duplicate_triangles": 0,
+   "concave": 0,
+   "min_area": 0.008328632451593876,
+   "minimum_edge": 0.20498296369040164,
+   "q_bad": [],
+   "self_quads": []
+  },
+  "03 | 耳前 · 主鬓.L": {
+   "vertices": 674,
+   "quads": 672,
+   "self_intersections": 0,
+   "degenerate": 0,
+   "boundary": 0,
+   "nonmanifold_gt2": 0,
+   "inconsistent": 0,
+   "duplicate_vertex": 0,
+   "duplicate_triangles": 0,
+   "concave": 0,
+   "min_area": 0.00704980781301856,
+   "minimum_edge": 0.20209590559282326,
+   "q_bad": [],
+   "self_quads": []
+  },
+  "03 | 耳前 · 内鬓.L": {
+   "vertices": 278,
+   "quads": 276,
+   "self_intersections": 0,
+   "degenerate": 0,
+   "boundary": 0,
+   "nonmanifold_gt2": 0,
+   "inconsistent": 0,
+   "duplicate_vertex": 0,
+   "duplicate_triangles": 0,
+   "concave": 0,
+   "min_area": 0.006706384010612965,
+   "minimum_edge": 0.15270687575848677,
+   "q_bad": [],
+   "self_quads": []
+  },
+  "03 | 耳前 · 游丝.L": {
+   "vertices": 212,
+   "quads": 210,
+   "self_intersections": 0,
+   "degenerate": 0,
+   "boundary": 0,
+   "nonmanifold_gt2": 0,
+   "inconsistent": 0,
+   "duplicate_vertex": 0,
+   "duplicate_triangles": 0,
+   "concave": 0,
+   "min_area": 0.013559809885919094,
+   "minimum_edge": 0.2145912416419456,
+   "q_bad": [],
+   "self_quads": []
+  },
+  "03 | 耳前 · 主鬓.R": {
+   "vertices": 658,
+   "quads": 656,
+   "self_intersections": 0,
+   "degenerate": 0,
+   "boundary": 0,
+   "nonmanifold_gt2": 0,
+   "inconsistent": 0,
+   "duplicate_vertex": 0,
+   "duplicate_triangles": 0,
+   "concave": 0,
+   "min_area": 0.007067416794598103,
+   "minimum_edge": 0.20238145756281742,
+   "q_bad": [],
+   "self_quads": []
+  },
+  "03 | 耳前 · 内鬓.R": {
+   "vertices": 278,
+   "quads": 276,
+   "self_intersections": 0,
+   "degenerate": 0,
+   "boundary": 0,
+   "nonmanifold_gt2": 0,
+   "inconsistent": 0,
+   "duplicate_vertex": 0,
+   "duplicate_triangles": 0,
+   "concave": 0,
+   "min_area": 0.006039013154804707,
+   "minimum_edge": 0.13995922375166675,
+   "q_bad": [],
+   "self_quads": []
+  },
+  "03 | 耳前 · 游丝.R": {
+   "vertices": 222,
+   "quads": 220,
+   "self_intersections": 0,
+   "degenerate": 0,
+   "boundary": 0,
+   "nonmanifold_gt2": 0,
+   "inconsistent": 0,
+   "duplicate_vertex": 0,
+   "duplicate_triangles": 0,
+   "concave": 0,
+   "min_area": 0.012872688472270966,
+   "minimum_edge": 0.20823932689926664,
+   "q_bad": [],
+   "self_quads": []
+  },
+  "03 | 右 · 侧鬓外翘": {
+   "vertices": 738,
+   "quads": 736,
+   "self_intersections": 0,
+   "degenerate": 0,
+   "boundary": 0,
+   "nonmanifold_gt2": 0,
+   "inconsistent": 0,
+   "duplicate_vertex": 0,
+   "duplicate_triangles": 0,
+   "concave": 0,
+   "min_area": 0.005036675371229649,
+   "minimum_edge": 0.15991534910487448,
+   "q_bad": [],
+   "self_quads": []
+  },
+  "03 | 右 · 细挑": {
+   "vertices": 492,
+   "quads": 490,
+   "self_intersections": 0,
+   "degenerate": 0,
+   "boundary": 0,
+   "nonmanifold_gt2": 0,
+   "inconsistent": 0,
+   "duplicate_vertex": 0,
+   "duplicate_triangles": 0,
+   "concave": 0,
+   "min_area": 0.017259763553738594,
+   "minimum_edge": 0.23140355832068965,
+   "q_bad": [],
+   "self_quads": []
+  },
+  "04 | 额上 · 向左收束": {
+   "vertices": 482,
+   "quads": 480,
+   "self_intersections": 0,
+   "degenerate": 0,
+   "boundary": 0,
+   "nonmanifold_gt2": 0,
+   "inconsistent": 0,
+   "duplicate_vertex": 0,
+   "duplicate_triangles": 0,
+   "concave": 0,
+   "min_area": 0.019711436703801155,
+   "minimum_edge": 0.34057524221218205,
+   "q_bad": [],
+   "self_quads": []
+  },
+  "04 | 左额 · 上绺": {
+   "vertices": 498,
+   "quads": 496,
+   "self_intersections": 0,
+   "degenerate": 0,
+   "boundary": 0,
+   "nonmanifold_gt2": 0,
+   "inconsistent": 0,
+   "duplicate_vertex": 0,
+   "duplicate_triangles": 0,
+   "concave": 0,
+   "min_area": 0.015409906394779682,
+   "minimum_edge": 0.290595463372133,
+   "q_bad": [],
+   "self_quads": []
+  },
+  "04 | 左额 · 中绺": {
+   "vertices": 546,
+   "quads": 544,
+   "self_intersections": 0,
+   "degenerate": 0,
+   "boundary": 0,
+   "nonmanifold_gt2": 0,
+   "inconsistent": 0,
+   "duplicate_vertex": 0,
+   "duplicate_triangles": 0,
+   "concave": 0,
+   "min_area": 0.030759913846850395,
+   "minimum_edge": 0.3954802850868826,
+   "q_bad": [],
+   "self_quads": []
+  },
+  "04 | 左额 · 下绺": {
+   "vertices": 562,
+   "quads": 560,
+   "self_intersections": 0,
+   "degenerate": 0,
+   "boundary": 0,
+   "nonmanifold_gt2": 0,
+   "inconsistent": 0,
+   "duplicate_vertex": 0,
+   "duplicate_triangles": 0,
+   "concave": 0,
+   "min_area": 0.18433569371700287,
+   "minimum_edge": 0.9594150074536777,
+   "q_bad": [],
+   "self_quads": []
+  },
+  "04 | 左耳 · 上掠": {
+   "vertices": 594,
+   "quads": 592,
+   "self_intersections": 0,
+   "degenerate": 0,
+   "boundary": 0,
+   "nonmanifold_gt2": 0,
+   "inconsistent": 0,
+   "duplicate_vertex": 0,
+   "duplicate_triangles": 0,
+   "concave": 0,
+   "min_area": 0.09222482144832611,
+   "minimum_edge": 0.6750138080542823,
+   "q_bad": [],
+   "self_quads": []
+  },
+  "04 | 左耳 · 后掠": {
+   "vertices": 626,
+   "quads": 624,
+   "self_intersections": 0,
+   "degenerate": 0,
+   "boundary": 0,
+   "nonmanifold_gt2": 0,
+   "inconsistent": 0,
+   "duplicate_vertex": 0,
+   "duplicate_triangles": 0,
+   "concave": 0,
+   "min_area": 0.007555632386356592,
+   "minimum_edge": 0.20355774505285032,
+   "q_bad": [],
+   "self_quads": []
+  },
+  "04 | 右顶 · 旋出": {
+   "vertices": 530,
+   "quads": 528,
+   "self_intersections": 0,
+   "degenerate": 0,
+   "boundary": 0,
+   "nonmanifold_gt2": 0,
+   "inconsistent": 0,
+   "duplicate_vertex": 0,
+   "duplicate_triangles": 0,
+   "concave": 0,
+   "min_area": 0.019728073850274086,
+   "minimum_edge": 0.34058412385359876,
+   "q_bad": [],
+   "self_quads": []
+  },
+  "04 | 右顶 · 外鬓": {
+   "vertices": 834,
+   "quads": 832,
+   "self_intersections": 0,
+   "degenerate": 0,
+   "boundary": 0,
+   "nonmanifold_gt2": 0,
+   "inconsistent": 0,
+   "duplicate_vertex": 0,
+   "duplicate_triangles": 0,
+   "concave": 0,
+   "min_area": 0.007357983384281397,
+   "minimum_edge": 0.20470254031553453,
+   "q_bad": [],
+   "self_quads": []
+  },
+  "04 | 右顶 · 收耳": {
+   "vertices": 770,
+   "quads": 768,
+   "self_intersections": 0,
+   "degenerate": 0,
+   "boundary": 0,
+   "nonmanifold_gt2": 0,
+   "inconsistent": 0,
+   "duplicate_vertex": 0,
+   "duplicate_triangles": 0,
+   "concave": 0,
+   "min_area": 0.007360235322266817,
+   "minimum_edge": 0.19251976461374368,
+   "q_bad": [],
+   "self_quads": []
+  },
+  "04 | 右后 · 弧片": {
+   "vertices": 882,
+   "quads": 880,
+   "self_intersections": 0,
+   "degenerate": 0,
+   "boundary": 0,
+   "nonmanifold_gt2": 0,
+   "inconsistent": 0,
+   "duplicate_vertex": 0,
+   "duplicate_triangles": 0,
+   "concave": 0,
+   "min_area": 0.005830635316669941,
+   "minimum_edge": 0.17816209433644017,
+   "q_bad": [],
+   "self_quads": []
+  },
+  "04 | 后枕 · 右": {
+   "vertices": 914,
+   "quads": 912,
+   "self_intersections": 0,
+   "degenerate": 0,
+   "boundary": 0,
+   "nonmanifold_gt2": 0,
+   "inconsistent": 0,
+   "duplicate_vertex": 0,
+   "duplicate_triangles": 0,
+   "concave": 0,
+   "min_area": 0.007003405597060919,
+   "minimum_edge": 0.19207411245525752,
+   "q_bad": [],
+   "self_quads": []
+  },
+  "04 | 后枕 · 中": {
+   "vertices": 866,
+   "quads": 864,
+   "self_intersections": 0,
+   "degenerate": 0,
+   "boundary": 0,
+   "nonmanifold_gt2": 0,
+   "inconsistent": 0,
+   "duplicate_vertex": 0,
+   "duplicate_triangles": 0,
+   "concave": 0,
+   "min_area": 0.0040078661404550076,
+   "minimum_edge": 0.14707463362991882,
+   "q_bad": [],
+   "self_quads": []
+  },
+  "04 | 后枕 · 左": {
+   "vertices": 738,
+   "quads": 736,
+   "self_intersections": 0,
+   "degenerate": 0,
+   "boundary": 0,
+   "nonmanifold_gt2": 0,
+   "inconsistent": 0,
+   "duplicate_vertex": 0,
+   "duplicate_triangles": 0,
+   "concave": 0,
+   "min_area": 0.006309764925390482,
+   "minimum_edge": 0.18861488870974844,
+   "q_bad": [],
+   "self_quads": []
+  },
+  "04 | 左后 · 弧片": {
+   "vertices": 674,
+   "quads": 672,
+   "self_intersections": 0,
+   "degenerate": 0,
+   "boundary": 0,
+   "nonmanifold_gt2": 0,
+   "inconsistent": 0,
+   "duplicate_vertex": 0,
+   "duplicate_triangles": 0,
+   "concave": 0,
+   "min_area": 0.004914058372378349,
+   "minimum_edge": 0.16605193147837716,
+   "q_bad": [],
+   "self_quads": []
+  },
+  "04 | 后颈 · 碎梢 1.R": {
+   "vertices": 142,
+   "quads": 140,
+   "self_intersections": 0,
+   "degenerate": 0,
+   "boundary": 0,
+   "nonmanifold_gt2": 0,
+   "inconsistent": 0,
+   "duplicate_vertex": 0,
+   "duplicate_triangles": 0,
+   "concave": 0,
+   "min_area": 0.009247559122741222,
+   "minimum_edge": 0.1384230815636216,
+   "q_bad": [],
+   "self_quads": []
+  },
+  "04 | 后颈 · 碎梢 2.R": {
+   "vertices": 142,
+   "quads": 140,
+   "self_intersections": 0,
+   "degenerate": 0,
+   "boundary": 0,
+   "nonmanifold_gt2": 0,
+   "inconsistent": 0,
+   "duplicate_vertex": 0,
+   "duplicate_triangles": 0,
+   "concave": 0,
+   "min_area": 0.012575184926390648,
+   "minimum_edge": 0.1734088563145637,
+   "q_bad": [],
+   "self_quads": []
+  },
+  "04 | 后颈 · 碎梢 3.R": {
+   "vertices": 142,
+   "quads": 140,
+   "self_intersections": 0,
+   "degenerate": 0,
+   "boundary": 0,
+   "nonmanifold_gt2": 0,
+   "inconsistent": 0,
+   "duplicate_vertex": 0,
+   "duplicate_triangles": 0,
+   "concave": 0,
+   "min_area": 0.009153439663350582,
+   "minimum_edge": 0.1384145523956733,
+   "q_bad": [],
+   "self_quads": []
+  },
+  "04 | 后颈 · 碎梢 4.R": {
+   "vertices": 142,
+   "quads": 140,
+   "self_intersections": 0,
+   "degenerate": 0,
+   "boundary": 0,
+   "nonmanifold_gt2": 0,
+   "inconsistent": 0,
+   "duplicate_vertex": 0,
+   "duplicate_triangles": 0,
+   "concave": 0,
+   "min_area": 0.01109705213457346,
+   "minimum_edge": 0.16177129338935156,
+   "q_bad": [],
+   "self_quads": []
+  },
+  "04 | 后颈 · 碎梢 1.L": {
+   "vertices": 142,
+   "quads": 140,
+   "self_intersections": 0,
+   "degenerate": 0,
+   "boundary": 0,
+   "nonmanifold_gt2": 0,
+   "inconsistent": 0,
+   "duplicate_vertex": 0,
+   "duplicate_triangles": 0,
+   "concave": 0,
+   "min_area": 0.013291999697685242,
+   "minimum_edge": 0.18704341237970232,
+   "q_bad": [],
+   "self_quads": []
+  },
+  "04 | 后颈 · 碎梢 2.L": {
+   "vertices": 142,
+   "quads": 140,
+   "self_intersections": 0,
+   "degenerate": 0,
+   "boundary": 0,
+   "nonmanifold_gt2": 0,
+   "inconsistent": 0,
+   "duplicate_vertex": 0,
+   "duplicate_triangles": 0,
+   "concave": 0,
+   "min_area": 0.013260963372886181,
+   "minimum_edge": 0.18466542774973124,
+   "q_bad": [],
+   "self_quads": []
+  },
+  "04 | 后颈 · 碎梢 3.L": {
+   "vertices": 142,
+   "quads": 140,
+   "self_intersections": 0,
+   "degenerate": 0,
+   "boundary": 0,
+   "nonmanifold_gt2": 0,
+   "inconsistent": 0,
+   "duplicate_vertex": 0,
+   "duplicate_triangles": 0,
+   "concave": 0,
+   "min_area": 0.014367708005011082,
+   "minimum_edge": 0.2003736009187258,
+   "q_bad": [],
+   "self_quads": []
+  },
+  "04 | 后颈 · 碎梢 4.L": {
+   "vertices": 142,
+   "quads": 140,
+   "self_intersections": 0,
+   "degenerate": 0,
+   "boundary": 0,
+   "nonmanifold_gt2": 0,
+   "inconsistent": 0,
+   "duplicate_vertex": 0,
+   "duplicate_triangles": 0,
+   "concave": 0,
+   "min_area": 0.013358814641833305,
+   "minimum_edge": 0.18630861727949286,
+   "q_bad": [],
+   "self_quads": []
+  },
+  "04 | 发结 · 上翘": {
+   "vertices": 306,
+   "quads": 304,
+   "self_intersections": 0,
+   "degenerate": 0,
+   "boundary": 0,
+   "nonmanifold_gt2": 0,
+   "inconsistent": 0,
+   "duplicate_vertex": 0,
+   "duplicate_triangles": 0,
+   "concave": 0,
+   "min_area": 0.010189453139901161,
+   "minimum_edge": 0.25128309700867013,
+   "q_bad": [],
+   "self_quads": []
+  },
+  "04 | 发结 · 额前": {
+   "vertices": 354,
+   "quads": 352,
+   "self_intersections": 0,
+   "degenerate": 0,
+   "boundary": 0,
+   "nonmanifold_gt2": 0,
+   "inconsistent": 0,
+   "duplicate_vertex": 0,
+   "duplicate_triangles": 0,
+   "concave": 0,
+   "min_area": 0.004923193249851465,
+   "minimum_edge": 0.16868023890868783,
+   "q_bad": [],
+   "self_quads": []
+  },
+  "04 | 发结 · 左尖": {
+   "vertices": 226,
+   "quads": 224,
+   "self_intersections": 0,
+   "degenerate": 0,
+   "boundary": 0,
+   "nonmanifold_gt2": 0,
+   "inconsistent": 0,
+   "duplicate_vertex": 0,
+   "duplicate_triangles": 0,
+   "concave": 0,
+   "min_area": 0.00584439467638731,
+   "minimum_edge": 0.17055311532449438,
+   "q_bad": [],
+   "self_quads": []
+  },
+  "04 | 发结 · 后翘": {
+   "vertices": 370,
+   "quads": 368,
+   "self_intersections": 0,
+   "degenerate": 0,
+   "boundary": 0,
+   "nonmanifold_gt2": 0,
+   "inconsistent": 0,
+   "duplicate_vertex": 0,
+   "duplicate_triangles": 0,
+   "concave": 0,
+   "min_area": 0.010337972082197666,
+   "minimum_edge": 0.23128739295609613,
+   "q_bad": [],
+   "self_quads": []
+  },
+  "04 | 发结 · 右尖": {
+   "vertices": 354,
+   "quads": 352,
+   "self_intersections": 0,
+   "degenerate": 0,
+   "boundary": 0,
+   "nonmanifold_gt2": 0,
+   "inconsistent": 0,
+   "duplicate_vertex": 0,
+   "duplicate_triangles": 0,
+   "concave": 0,
+   "min_area": 0.008830007165670395,
+   "minimum_edge": 0.22201156822680057,
+   "q_bad": [],
+   "self_quads": []
+  },
+  "05 | 01 · 流瀑主束": {
+   "vertices": 1826,
+   "quads": 1824,
+   "self_intersections": 0,
+   "degenerate": 0,
+   "boundary": 0,
+   "nonmanifold_gt2": 0,
+   "inconsistent": 0,
+   "duplicate_vertex": 0,
+   "duplicate_triangles": 0,
+   "concave": 0,
+   "min_area": 0.0018718586070463061,
+   "minimum_edge": 0.12050136327875083,
+   "q_bad": [],
+   "self_quads": []
+  },
+  "05 | 02 · 下弦卷": {
+   "vertices": 1482,
+   "quads": 1480,
+   "self_intersections": 0,
+   "degenerate": 0,
+   "boundary": 0,
+   "nonmanifold_gt2": 0,
+   "inconsistent": 0,
+   "duplicate_vertex": 0,
+   "duplicate_triangles": 0,
+   "concave": 0,
+   "min_area": 0.003281095065176487,
+   "minimum_edge": 0.15067174881013345,
+   "q_bad": [],
+   "self_quads": []
+  },
+  "05 | 03 · 内卷尖": {
+   "vertices": 1026,
+   "quads": 1024,
+   "self_intersections": 0,
+   "degenerate": 0,
+   "boundary": 0,
+   "nonmanifold_gt2": 0,
+   "inconsistent": 0,
+   "duplicate_vertex": 0,
+   "duplicate_triangles": 0,
+   "concave": 0,
+   "min_area": 0.007832445204257965,
+   "minimum_edge": 0.2207937113049387,
+   "q_bad": [],
+   "self_quads": []
+  },
+  "05 | 04 · 内掠": {
+   "vertices": 1010,
+   "quads": 1008,
+   "self_intersections": 0,
+   "degenerate": 0,
+   "boundary": 0,
+   "nonmanifold_gt2": 0,
+   "inconsistent": 0,
+   "duplicate_vertex": 0,
+   "duplicate_triangles": 0,
+   "concave": 0,
+   "min_area": 0.007883504033088684,
+   "minimum_edge": 0.20543342704165593,
+   "q_bad": [],
+   "self_quads": []
+  },
+  "05 | 05 · 肩前细卷": {
+   "vertices": 818,
+   "quads": 816,
+   "self_intersections": 0,
+   "degenerate": 0,
+   "boundary": 0,
+   "nonmanifold_gt2": 0,
+   "inconsistent": 0,
+   "duplicate_vertex": 0,
+   "duplicate_triangles": 0,
+   "concave": 0,
+   "min_area": 0.00625969935208559,
+   "minimum_edge": 0.18771217493234515,
+   "q_bad": [],
+   "self_quads": []
+  },
+  "05 | 06 · 朝光面": {
+   "vertices": 930,
+   "quads": 928,
+   "self_intersections": 0,
+   "degenerate": 0,
+   "boundary": 0,
+   "nonmanifold_gt2": 0,
+   "inconsistent": 0,
+   "duplicate_vertex": 0,
+   "duplicate_triangles": 0,
+   "concave": 0,
+   "min_area": 0.005478591658174992,
+   "minimum_edge": 0.17117599988797277,
+   "q_bad": [],
+   "self_quads": []
+  },
+  "05 | 07 · 高挑": {
+   "vertices": 962,
+   "quads": 960,
+   "self_intersections": 0,
+   "degenerate": 0,
+   "boundary": 0,
+   "nonmanifold_gt2": 0,
+   "inconsistent": 0,
+   "duplicate_vertex": 0,
+   "duplicate_triangles": 0,
+   "concave": 0,
+   "min_area": 0.005456193815916777,
+   "minimum_edge": 0.18041154896222428,
+   "q_bad": [],
+   "self_quads": []
+  },
+  "05 | 08 · 外缘碎发": {
+   "vertices": 452,
+   "quads": 450,
+   "self_intersections": 0,
+   "degenerate": 0,
+   "boundary": 0,
+   "nonmanifold_gt2": 0,
+   "inconsistent": 0,
+   "duplicate_vertex": 0,
+   "duplicate_triangles": 0,
+   "concave": 0,
+   "min_area": 0.01846272312104702,
+   "minimum_edge": 0.25354133939891704,
+   "q_bad": [],
+   "self_quads": []
+  },
+  "05 | 09 · 小回钩": {
+   "vertices": 626,
+   "quads": 624,
+   "self_intersections": 0,
+   "degenerate": 0,
+   "boundary": 0,
+   "nonmanifold_gt2": 0,
+   "inconsistent": 0,
+   "duplicate_vertex": 0,
+   "duplicate_triangles": 0,
+   "concave": 0,
+   "min_area": 0.005559532903134823,
+   "minimum_edge": 0.17406867091786193,
+   "q_bad": [],
+   "self_quads": []
+  },
+  "05 | 10 · 后绺": {
+   "vertices": 994,
+   "quads": 992,
+   "self_intersections": 0,
+   "degenerate": 0,
+   "boundary": 0,
+   "nonmanifold_gt2": 0,
+   "inconsistent": 0,
+   "duplicate_vertex": 0,
+   "duplicate_triangles": 0,
+   "concave": 0,
+   "min_area": 0.008817754685878754,
+   "minimum_edge": 0.22505226629225195,
+   "q_bad": [],
+   "self_quads": []
+  },
+  "05 | 11 · 后绺次梢": {
+   "vertices": 690,
+   "quads": 688,
+   "self_intersections": 0,
+   "degenerate": 0,
+   "boundary": 0,
+   "nonmanifold_gt2": 0,
+   "inconsistent": 0,
+   "duplicate_vertex": 0,
+   "duplicate_triangles": 0,
+   "concave": 0,
+   "min_area": 0.0058005754835903645,
+   "minimum_edge": 0.1778335903514157,
+   "q_bad": [],
+   "self_quads": []
+  },
+  "05 | 11b · 内后翘": {
+   "vertices": 914,
+   "quads": 912,
+   "self_intersections": 0,
+   "degenerate": 0,
+   "boundary": 0,
+   "nonmanifold_gt2": 0,
+   "inconsistent": 0,
+   "duplicate_vertex": 0,
+   "duplicate_triangles": 0,
+   "concave": 0,
+   "min_area": 0.007750964257866144,
+   "minimum_edge": 0.20830794325368518,
+   "q_bad": [],
+   "self_quads": []
+  },
+  "05 | 12 · 后缘飞丝": {
+   "vertices": 332,
+   "quads": 330,
+   "self_intersections": 0,
+   "degenerate": 0,
+   "boundary": 0,
+   "nonmanifold_gt2": 0,
+   "inconsistent": 0,
+   "duplicate_vertex": 0,
+   "duplicate_triangles": 0,
+   "concave": 0,
+   "min_area": 0.02172749675810337,
+   "minimum_edge": 0.2674783952402146,
+   "q_bad": [],
+   "self_quads": []
+  },
+  "05 | 13 · 结上挑丝": {
+   "vertices": 338,
+   "quads": 336,
+   "self_intersections": 0,
+   "degenerate": 0,
+   "boundary": 0,
+   "nonmanifold_gt2": 0,
+   "inconsistent": 0,
+   "duplicate_vertex": 0,
+   "duplicate_triangles": 0,
+   "concave": 0,
+   "min_area": 0.01359640434384346,
+   "minimum_edge": 0.23701615905060278,
+   "q_bad": [],
+   "self_quads": []
+  },
+  "06 | 雪花 · 六枝一体": {
+   "vertices": 1406,
+   "quads": 1404,
+   "self_intersections": 0,
+   "degenerate": 0,
+   "boundary": 0,
+   "nonmanifold_gt2": 0,
+   "inconsistent": 0,
+   "duplicate_vertex": 0,
+   "duplicate_triangles": 0,
+   "concave": 0,
+   "min_area": 0.34383589029312134,
+   "minimum_edge": 0.7052582437822593,
+   "q_bad": [],
+   "self_quads": []
+  },
+  "04 | 扎口 · 结心": {
+   "vertices": 290,
+   "quads": 288,
+   "self_intersections": 0,
+   "degenerate": 0,
+   "boundary": 0,
+   "nonmanifold_gt2": 0,
+   "inconsistent": 0,
+   "duplicate_vertex": 0,
+   "duplicate_triangles": 0,
+   "concave": 0,
+   "min_area": 5.959900856018066,
+   "minimum_edge": 5.802717060858063,
+   "q_bad": [],
+   "self_quads": []
+  },
+  "06 | 发夹 · 根座": {
+   "vertices": 146,
+   "quads": 144,
+   "self_intersections": 0,
+   "degenerate": 0,
+   "boundary": 0,
+   "nonmanifold_gt2": 0,
+   "inconsistent": 0,
+   "duplicate_vertex": 0,
+   "duplicate_triangles": 0,
+   "concave": 0,
+   "min_area": 6.698711395263672,
+   "minimum_edge": 4.636443490548953,
+   "q_bad": [],
+   "self_quads": []
+  }
+ },
+ "cross": {
+  "01 | 头型 · 下颌与头壳 / 01 | 耳廓.L": 106,
+  "01 | 头型 · 下颌与头壳 / 01 | 耳廓.R": 106,
+  "01 | 头型 · 下颌与头壳 / 02 | 上睫线.R": 6,
+  "01 | 头型 · 下颌与头壳 / 02 | 外眼角.L": 12,
+  "01 | 头型 · 下颌与头壳 / 02 | 外眼角.R": 14,
+  "01 | 头型 · 下颌与头壳 / 02 | 眉梢.L": 88,
+  "01 | 头型 · 下颌与头壳 / 02 | 眉梢.R": 88,
+  "01 | 头型 · 下颌与头壳 / 04 | 分缝 · 后枕发根": 689,
+  "01 | 头型 · 下颌与头壳 / 03 | 右额 · 月弧主束": 190,
+  "01 | 头型 · 下颌与头壳 / 03 | 右额 · 内层分叉": 260,
+  "01 | 头型 · 下颌与头壳 / 03 | 右额 · 额角收尖": 50,
+  "01 | 头型 · 下颌与头壳 / 03 | 右额 · 短光束": 30,
+  "01 | 头型 · 下颌与头壳 / 03 | 中分 · 扫眉": 192,
+  "01 | 头型 · 下颌与头壳 / 03 | 中分 · 左尖": 48,
+  "01 | 头型 · 下颌与头壳 / 03 | 左额 · 外翻主束": 175,
+  "01 | 头型 · 下颌与头壳 / 03 | 左额 · 颊侧": 116,
+  "01 | 头型 · 下颌与头壳 / 03 | 耳前 · 主鬓.L": 192,
+  "01 | 头型 · 下颌与头壳 / 03 | 耳前 · 主鬓.R": 136,
+  "01 | 头型 · 下颌与头壳 / 04 | 额上 · 向左收束": 86,
+  "01 | 头型 · 下颌与头壳 / 04 | 左额 · 中绺": 40,
+  "01 | 头型 · 下颌与头壳 / 04 | 左额 · 下绺": 48,
+  "01 | 头型 · 下颌与头壳 / 04 | 左耳 · 上掠": 36,
+  "01 | 耳廓.L / 01 | 对耳轮.L": 139,
+  "01 | 耳廓.R / 01 | 对耳轮.R": 141,
+  "02 | 眼白.L / 02 | 上睫线.L": 87,
+  "02 | 眼白.L / 02 | 外眼角.L": 70,
+  "02 | 眼白.R / 02 | 上睫线.R": 75,
+  "02 | 眼白.R / 02 | 外眼角.R": 75,
+  "02 | 虹膜.L / 02 | 上睫线.L": 22,
+  "02 | 虹膜.R / 02 | 上睫线.R": 21,
+  "02 | 上睫线.L / 02 | 外眼角.L": 92,
+  "02 | 上睫线.L / 02 | 外睫.L": 26,
+  "02 | 上睫线.R / 02 | 外眼角.R": 96,
+  "02 | 上睫线.R / 02 | 外睫.R": 26,
+  "02 | 外眼角.L / 02 | 下睫 3.L": 34,
+  "02 | 外眼角.L / 02 | 下睫 4.L": 42,
+  "02 | 外眼角.R / 02 | 下睫 3.R": 30,
+  "02 | 外眼角.R / 02 | 下睫 4.R": 36,
+  "02 | 下眼线.L / 02 | 下睫 1.L": 62,
+  "02 | 下眼线.L / 02 | 下睫 2.L": 66,
+  "02 | 下眼线.L / 02 | 下睫 3.L": 64,
+  "02 | 下眼线.R / 02 | 下睫 1.R": 62,
+  "02 | 下眼线.R / 02 | 下睫 2.R": 68,
+  "02 | 下眼线.R / 02 | 下睫 3.R": 64,
+  "04 | 分缝 · 后枕发根 / 03 | 右额 · 月弧主束": 276,
+  "04 | 分缝 · 后枕发根 / 03 | 右额 · 内层分叉": 320,
+  "04 | 分缝 · 后枕发根 / 03 | 右额 · 额角收尖": 58,
+  "04 | 分缝 · 后枕发根 / 03 | 右额 · 短光束": 32,
+  "04 | 分缝 · 后枕发根 / 03 | 中分 · 扫眉": 90,
+  "04 | 分缝 · 后枕发根 / 03 | 左额 · 外翻主束": 258,
+  "04 | 分缝 · 后枕发根 / 03 | 左额 · 颊侧": 92,
+  "04 | 分缝 · 后枕发根 / 03 | 耳前 · 主鬓.L": 78,
+  "04 | 分缝 · 后枕发根 / 03 | 耳前 · 主鬓.R": 80,
+  "04 | 分缝 · 后枕发根 / 03 | 右 · 侧鬓外翘": 152,
+  "04 | 分缝 · 后枕发根 / 03 | 右 · 细挑": 60,
+  "04 | 分缝 · 后枕发根 / 04 | 额上 · 向左收束": 262,
+  "04 | 分缝 · 后枕发根 / 04 | 左额 · 上绺": 266,
+  "04 | 分缝 · 后枕发根 / 04 | 左额 · 中绺": 282,
+  "04 | 分缝 · 后枕发根 / 04 | 左额 · 下绺": 282,
+  "04 | 分缝 · 后枕发根 / 04 | 左耳 · 上掠": 262,
+  "04 | 分缝 · 后枕发根 / 04 | 左耳 · 后掠": 284,
+  "04 | 分缝 · 后枕发根 / 04 | 右顶 · 旋出": 346,
+  "04 | 分缝 · 后枕发根 / 04 | 右顶 · 外鬓": 484,
+  "04 | 分缝 · 后枕发根 / 04 | 右顶 · 收耳": 298,
+  "04 | 分缝 · 后枕发根 / 04 | 右后 · 弧片": 330,
+  "04 | 分缝 · 后枕发根 / 04 | 后枕 · 右": 408,
+  "04 | 分缝 · 后枕发根 / 04 | 后枕 · 中": 378,
+  "04 | 分缝 · 后枕发根 / 04 | 后枕 · 左": 330,
+  "04 | 分缝 · 后枕发根 / 04 | 左后 · 弧片": 304,
+  "04 | 分缝 · 后枕发根 / 04 | 后颈 · 碎梢 1.R": 76,
+  "04 | 分缝 · 后枕发根 / 04 | 后颈 · 碎梢 2.R": 82,
+  "04 | 分缝 · 后枕发根 / 04 | 后颈 · 碎梢 3.R": 78,
+  "04 | 分缝 · 后枕发根 / 04 | 后颈 · 碎梢 4.R": 68,
+  "04 | 分缝 · 后枕发根 / 04 | 后颈 · 碎梢 1.L": 78,
+  "04 | 分缝 · 后枕发根 / 04 | 后颈 · 碎梢 2.L": 72,
+  "04 | 分缝 · 后枕发根 / 04 | 后颈 · 碎梢 3.L": 78,
+  "04 | 分缝 · 后枕发根 / 04 | 后颈 · 碎梢 4.L": 84,
+  "04 | 分缝 · 后枕发根 / 04 | 发结 · 上翘": 114,
+  "04 | 分缝 · 后枕发根 / 04 | 发结 · 额前": 100,
+  "04 | 分缝 · 后枕发根 / 04 | 发结 · 左尖": 118,
+  "04 | 分缝 · 后枕发根 / 04 | 发结 · 后翘": 292,
+  "04 | 分缝 · 后枕发根 / 04 | 发结 · 右尖": 104,
+  "04 | 分缝 · 后枕发根 / 05 | 01 · 流瀑主束": 256,
+  "04 | 分缝 · 后枕发根 / 05 | 10 · 后绺": 50,
+  "04 | 分缝 · 后枕发根 / 04 | 扎口 · 结心": 307,
+  "03 | 右额 · 月弧主束 / 03 | 右额 · 内层分叉": 302,
+  "03 | 右额 · 月弧主束 / 03 | 右额 · 额角收尖": 244,
+  "03 | 右额 · 月弧主束 / 03 | 右额 · 轻挑": 154,
+  "03 | 右额 · 月弧主束 / 03 | 右额 · 短光束": 156,
+  "03 | 右额 · 月弧主束 / 03 | 右额 · 细须": 26,
+  "03 | 右额 · 月弧主束 / 03 | 中分 · 扫眉": 156,
+  "03 | 右额 · 月弧主束 / 03 | 中分 · 左尖": 56,
+  "03 | 右额 · 月弧主束 / 03 | 左额 · 外翻主束": 154,
+  "03 | 右额 · 月弧主束 / 03 | 左额 · 掠眼": 58,
+  "03 | 右额 · 月弧主束 / 04 | 额上 · 向左收束": 150,
+  "03 | 右额 · 月弧主束 / 04 | 右顶 · 旋出": 26,
+  "03 | 右额 · 内层分叉 / 03 | 右额 · 额角收尖": 76,
+  "03 | 右额 · 内层分叉 / 03 | 右额 · 细须": 12,
+  "03 | 右额 · 内层分叉 / 03 | 中分 · 扫眉": 56,
+  "03 | 右额 · 内层分叉 / 03 | 左额 · 外翻主束": 62,
+  "03 | 右额 · 内层分叉 / 03 | 耳前 · 主鬓.R": 105,
+  "03 | 右额 · 内层分叉 / 03 | 右 · 侧鬓外翘": 112,
+  "03 | 右额 · 内层分叉 / 04 | 右顶 · 旋出": 58,
+  "03 | 右额 · 额角收尖 / 03 | 右额 · 细须": 24,
+  "03 | 右额 · 轻挑 / 03 | 左额 · 外翻主束": 32,
+  "03 | 右额 · 轻挑 / 03 | 左额 · 掠眼": 36,
+  "03 | 右额 · 轻挑 / 04 | 额上 · 向左收束": 16,
+  "03 | 右额 · 短光束 / 03 | 左额 · 外翻主束": 70,
+  "03 | 右额 · 短光束 / 04 | 额上 · 向左收束": 54,
+  "03 | 右额 · 短光束 / 04 | 右顶 · 旋出": 44,
+  "03 | 中分 · 扫眉 / 03 | 中分 · 右尖": 186,
+  "03 | 中分 · 扫眉 / 03 | 中分 · 左尖": 296,
+  "03 | 中分 · 扫眉 / 03 | 中分 · 轻翘": 40,
+  "03 | 中分 · 扫眉 / 03 | 左额 · 外翻主束": 124,
+  "03 | 中分 · 扫眉 / 03 | 左额 · 掠眼": 82,
+  "03 | 中分 · 扫眉 / 04 | 额上 · 向左收束": 104,
+  "03 | 中分 · 右尖 / 03 | 中分 · 左尖": 146,
+  "03 | 中分 · 左尖 / 03 | 中分 · 轻翘": 44,
+  "03 | 中分 · 左尖 / 03 | 中分 · 细梢": 58,
+  "03 | 中分 · 左尖 / 03 | 左额 · 外翻主束": 37,
+  "03 | 中分 · 左尖 / 03 | 左额 · 掠眼": 152,
+  "03 | 左额 · 外翻主束 / 03 | 左额 · 掠眼": 296,
+  "03 | 左额 · 外翻主束 / 03 | 左额 · 颊侧": 148,
+  "03 | 左额 · 外翻主束 / 03 | 耳前 · 主鬓.L": 22,
+  "03 | 左额 · 外翻主束 / 04 | 额上 · 向左收束": 146,
+  "03 | 左额 · 外翻主束 / 04 | 左额 · 上绺": 48,
+  "03 | 左额 · 外翻主束 / 04 | 右顶 · 旋出": 56,
+  "03 | 左额 · 掠眼 / 04 | 额上 · 向左收束": 55,
+  "03 | 左额 · 颊侧 / 03 | 耳前 · 主鬓.L": 60,
+  "03 | 左额 · 颊侧 / 04 | 左额 · 中绺": 72,
+  "03 | 耳前 · 主鬓.L / 03 | 耳前 · 内鬓.L": 136,
+  "03 | 耳前 · 主鬓.L / 03 | 耳前 · 游丝.L": 40,
+  "03 | 耳前 · 主鬓.L / 04 | 左额 · 下绺": 20,
+  "03 | 耳前 · 内鬓.L / 03 | 耳前 · 游丝.L": 52,
+  "03 | 耳前 · 主鬓.R / 03 | 耳前 · 内鬓.R": 116,
+  "03 | 耳前 · 主鬓.R / 03 | 耳前 · 游丝.R": 34,
+  "03 | 耳前 · 内鬓.R / 03 | 耳前 · 游丝.R": 52,
+  "03 | 右 · 侧鬓外翘 / 04 | 右顶 · 旋出": 176,
+  "03 | 右 · 细挑 / 04 | 右顶 · 外鬓": 70,
+  "04 | 额上 · 向左收束 / 04 | 左额 · 上绺": 118,
+  "04 | 额上 · 向左收束 / 04 | 右顶 · 旋出": 64,
+  "04 | 额上 · 向左收束 / 04 | 发结 · 左尖": 50,
+  "04 | 额上 · 向左收束 / 04 | 扎口 · 结心": 63,
+  "04 | 左额 · 上绺 / 04 | 左额 · 中绺": 156,
+  "04 | 左额 · 上绺 / 04 | 扎口 · 结心": 66,
+  "04 | 左额 · 中绺 / 04 | 左额 · 下绺": 76,
+  "04 | 左额 · 中绺 / 04 | 左耳 · 上掠": 44,
+  "04 | 左额 · 中绺 / 04 | 扎口 · 结心": 55,
+  "04 | 左额 · 下绺 / 04 | 左耳 · 上掠": 158,
+  "04 | 左耳 · 上掠 / 04 | 左耳 · 后掠": 158,
+  "04 | 左耳 · 上掠 / 04 | 扎口 · 结心": 42,
+  "04 | 左耳 · 后掠 / 04 | 左后 · 弧片": 205,
+  "04 | 右顶 · 旋出 / 04 | 右顶 · 外鬓": 266,
+  "04 | 右顶 · 外鬓 / 04 | 右顶 · 收耳": 208,
+  "04 | 后枕 · 右 / 04 | 后颈 · 碎梢 3.R": 32,
+  "04 | 后枕 · 右 / 04 | 后颈 · 碎梢 4.R": 134,
+  "04 | 后枕 · 中 / 04 | 后颈 · 碎梢 1.R": 63,
+  "04 | 后枕 · 中 / 04 | 后颈 · 碎梢 1.L": 112,
+  "04 | 后枕 · 中 / 04 | 后颈 · 碎梢 2.L": 146,
+  "04 | 后枕 · 中 / 04 | 后颈 · 碎梢 3.L": 22,
+  "04 | 后枕 · 左 / 04 | 后颈 · 碎梢 3.L": 85,
+  "04 | 后枕 · 左 / 04 | 后颈 · 碎梢 4.L": 82,
+  "04 | 后颈 · 碎梢 1.R / 04 | 后颈 · 碎梢 2.R": 62,
+  "04 | 后颈 · 碎梢 1.R / 04 | 后颈 · 碎梢 1.L": 82,
+  "04 | 后颈 · 碎梢 2.R / 04 | 后颈 · 碎梢 3.R": 62,
+  "04 | 后颈 · 碎梢 3.R / 04 | 后颈 · 碎梢 4.R": 56,
+  "04 | 后颈 · 碎梢 1.L / 04 | 后颈 · 碎梢 2.L": 76,
+  "04 | 后颈 · 碎梢 2.L / 04 | 后颈 · 碎梢 3.L": 68,
+  "04 | 后颈 · 碎梢 3.L / 04 | 后颈 · 碎梢 4.L": 64,
+  "04 | 发结 · 上翘 / 04 | 发结 · 额前": 62,
+  "04 | 发结 · 上翘 / 04 | 发结 · 左尖": 76,
+  "04 | 发结 · 上翘 / 05 | 01 · 流瀑主束": 81,
+  "04 | 发结 · 上翘 / 05 | 06 · 朝光面": 77,
+  "04 | 发结 · 上翘 / 04 | 扎口 · 结心": 60,
+  "04 | 发结 · 额前 / 04 | 发结 · 左尖": 110,
+  "04 | 发结 · 额前 / 04 | 扎口 · 结心": 62,
+  "04 | 发结 · 左尖 / 04 | 扎口 · 结心": 42,
+  "04 | 发结 · 左尖 / 06 | 发夹 · 根座": 59,
+  "04 | 发结 · 后翘 / 04 | 发结 · 右尖": 112,
+  "04 | 发结 · 后翘 / 05 | 01 · 流瀑主束": 116,
+  "04 | 发结 · 后翘 / 05 | 04 · 内掠": 48,
+  "04 | 发结 · 后翘 / 05 | 07 · 高挑": 51,
+  "04 | 发结 · 后翘 / 05 | 10 · 后绺": 57,
+  "04 | 发结 · 后翘 / 05 | 13 · 结上挑丝": 38,
+  "04 | 发结 · 后翘 / 04 | 扎口 · 结心": 98,
+  "04 | 发结 · 右尖 / 05 | 01 · 流瀑主束": 102,
+  "04 | 发结 · 右尖 / 05 | 02 · 下弦卷": 64,
+  "04 | 发结 · 右尖 / 05 | 03 · 内卷尖": 63,
+  "04 | 发结 · 右尖 / 05 | 07 · 高挑": 53,
+  "04 | 发结 · 右尖 / 05 | 10 · 后绺": 144,
+  "04 | 发结 · 右尖 / 04 | 扎口 · 结心": 48,
+  "05 | 01 · 流瀑主束 / 05 | 02 · 下弦卷": 577,
+  "05 | 01 · 流瀑主束 / 05 | 03 · 内卷尖": 477,
+  "05 | 01 · 流瀑主束 / 05 | 04 · 内掠": 446,
+  "05 | 01 · 流瀑主束 / 05 | 05 · 肩前细卷": 302,
+  "05 | 01 · 流瀑主束 / 05 | 06 · 朝光面": 288,
+  "05 | 01 · 流瀑主束 / 05 | 07 · 高挑": 204,
+  "05 | 01 · 流瀑主束 / 05 | 08 · 外缘碎发": 42,
+  "05 | 01 · 流瀑主束 / 05 | 09 · 小回钩": 130,
+  "05 | 01 · 流瀑主束 / 05 | 10 · 后绺": 347,
+  "05 | 01 · 流瀑主束 / 05 | 11 · 后绺次梢": 119,
+  "05 | 01 · 流瀑主束 / 05 | 11b · 内后翘": 316,
+  "05 | 01 · 流瀑主束 / 05 | 13 · 结上挑丝": 170,
+  "05 | 01 · 流瀑主束 / 04 | 扎口 · 结心": 121,
+  "05 | 02 · 下弦卷 / 05 | 03 · 内卷尖": 518,
+  "05 | 02 · 下弦卷 / 05 | 04 · 内掠": 111,
+  "05 | 02 · 下弦卷 / 05 | 05 · 肩前细卷": 102,
+  "05 | 02 · 下弦卷 / 05 | 09 · 小回钩": 255,
+  "05 | 02 · 下弦卷 / 05 | 10 · 后绺": 411,
+  "05 | 02 · 下弦卷 / 05 | 11 · 后绺次梢": 213,
+  "05 | 02 · 下弦卷 / 05 | 11b · 内后翘": 387,
+  "05 | 02 · 下弦卷 / 05 | 12 · 后缘飞丝": 28,
+  "05 | 03 · 内卷尖 / 05 | 04 · 内掠": 318,
+  "05 | 03 · 内卷尖 / 05 | 05 · 肩前细卷": 250,
+  "05 | 03 · 内卷尖 / 05 | 09 · 小回钩": 179,
+  "05 | 03 · 内卷尖 / 05 | 10 · 后绺": 187,
+  "05 | 03 · 内卷尖 / 05 | 11 · 后绺次梢": 84,
+  "05 | 03 · 内卷尖 / 05 | 11b · 内后翘": 300,
+  "05 | 04 · 内掠 / 05 | 05 · 肩前细卷": 353,
+  "05 | 04 · 内掠 / 05 | 06 · 朝光面": 222,
+  "05 | 04 · 内掠 / 05 | 10 · 后绺": 44,
+  "05 | 04 · 内掠 / 04 | 扎口 · 结心": 60,
+  "05 | 05 · 肩前细卷 / 05 | 06 · 朝光面": 128,
+  "05 | 06 · 朝光面 / 05 | 07 · 高挑": 191,
+  "05 | 06 · 朝光面 / 04 | 扎口 · 结心": 78,
+  "05 | 07 · 高挑 / 05 | 08 · 外缘碎发": 356,
+  "05 | 07 · 高挑 / 04 | 扎口 · 结心": 60,
+  "05 | 09 · 小回钩 / 05 | 11b · 内后翘": 148,
+  "05 | 10 · 后绺 / 05 | 11 · 后绺次梢": 306,
+  "05 | 10 · 后绺 / 05 | 11b · 内后翘": 264,
+  "05 | 10 · 后绺 / 05 | 12 · 后缘飞丝": 40,
+  "05 | 10 · 后绺 / 05 | 13 · 结上挑丝": 74,
+  "05 | 10 · 后绺 / 04 | 扎口 · 结心": 35,
+  "05 | 11 · 后绺次梢 / 05 | 11b · 内后翘": 247,
+  "05 | 11 · 后绺次梢 / 05 | 12 · 后缘飞丝": 100,
+  "06 | 雪花 · 六枝一体 / 06 | 发夹 · 根座": 31,
+  "04 | 扎口 · 结心 / 06 | 发夹 · 根座": 37
+ },
+ "cross_extents": {
+  "01 | 头型 · 下颌与头壳 / 01 | 耳廓.L": [
+   106,
+   [
+    184.42970275878906,
+    -117.8364486694336,
+    285.0
+   ],
+   [
+    218.97235107421875,
+    -37.91596984863281,
+    400.0
+   ]
+  ],
+  "01 | 头型 · 下颌与头壳 / 01 | 耳廓.R": [
+   106,
+   [
+    -220.1785125732422,
+    -116.37403106689453,
+    285.0
+   ],
+   [
+    -185.0,
+    -40.987579345703125,
+    400.0
+   ]
+  ],
+  "01 | 头型 · 下颌与头壳 / 02 | 上睫线.R": [
+   6,
+   [
+    -201.39556884765625,
+    -206.0299530029297,
+    389.0
+   ],
+   [
+    -194.2296142578125,
+    -195.21920776367188,
+    400.0
+   ]
+  ],
+  "01 | 头型 · 下颌与头壳 / 02 | 外眼角.L": [
+   12,
+   [
+    185.8661651611328,
+    -211.74688720703125,
+    389.0
+   ],
+   [
+    209.40220642089844,
+    -178.4833526611328,
+    400.0
+   ]
+  ],
+  "01 | 头型 · 下颌与头壳 / 02 | 外眼角.R": [
+   14,
+   [
+    -207.31983947753906,
+    -213.15272521972656,
+    389.0
+   ],
+   [
+    -187.73304748535156,
+    -179.49945068359375,
+    400.0
+   ]
+  ],
+  "01 | 头型 · 下颌与头壳 / 02 | 眉梢.L": [
+   88,
+   [
+    62.530479431152344,
+    -283.7855529785156,
+    487.0
+   ],
+   [
+    160.51324462890625,
+    -240.8941192626953,
+    515.0
+   ]
+  ],
+  "01 | 头型 · 下颌与头壳 / 02 | 眉梢.R": [
+   88,
+   [
+    -160.4126739501953,
+    -283.7855529785156,
+    487.0
+   ],
+   [
+    -62.47062301635742,
+    -240.33961486816406,
+    515.0
+   ]
+  ],
+  "01 | 头型 · 下颌与头壳 / 04 | 分缝 · 后枕发根": [
+   689,
+   [
+    -226.85777282714844,
+    -257.53985595703125,
+    235.0
+   ],
+   [
+    226.36532592773438,
+    96.9427261352539,
+    660.0
+   ]
+  ],
+  "01 | 头型 · 下颌与头壳 / 03 | 右额 · 月弧主束": [
+   190,
+   [
+    -187.52780151367188,
+    -252.327392578125,
+    540.0
+   ],
+   [
+    63.32288360595703,
+    -134.32009887695312,
+    750.0
+   ]
+  ],
+  "01 | 头型 · 下颌与头壳 / 03 | 右额 · 内层分叉": [
+   260,
+   [
+    -224.2052459716797,
+    -237.45462036132812,
+    470.0
+   ],
+   [
+    3.943643093109131,
+    -104.22014617919922,
+    750.0
+   ]
+  ],
+  "01 | 头型 · 下颌与头壳 / 03 | 右额 · 额角收尖": [
+   50,
+   [
+    -183.6468505859375,
+    -254.8679962158203,
+    487.0
+   ],
+   [
+    -129.2761993408203,
+    -219.92088317871094,
+    571.0
+   ]
+  ],
+  "01 | 头型 · 下颌与头壳 / 03 | 右额 · 短光束": [
+   30,
+   [
+    17.096281051635742,
+    -205.36183166503906,
+    711.0
+   ],
+   [
+    38.44607162475586,
+    -139.00558471679688,
+    750.0
+   ]
+  ],
+  "01 | 头型 · 下颌与头壳 / 03 | 中分 · 扫眉": [
+   192,
+   [
+    -81.25439453125,
+    -289.903564453125,
+    470.0
+   ],
+   [
+    9.729677200317383,
+    -180.66761779785156,
+    730.0
+   ]
+  ],
+  "01 | 头型 · 下颌与头壳 / 03 | 中分 · 左尖": [
+   48,
+   [
+    -7.922185897827148,
+    -290.0,
+    445.0
+   ],
+   [
+    23.72796058654785,
+    -282.5114440917969,
+    515.0
+   ]
+  ],
+  "01 | 头型 · 下颌与头壳 / 03 | 左额 · 外翻主束": [
+   175,
+   [
+    -38.44607162475586,
+    -266.3251037597656,
+    540.0
+   ],
+   [
+    167.2420196533203,
+    -179.0732421875,
+    730.0
+   ]
+  ],
+  "01 | 头型 · 下颌与头壳 / 03 | 左额 · 颊侧": [
+   116,
+   [
+    169.3675079345703,
+    -231.199951171875,
+    445.0
+   ],
+   [
+    209.7206573486328,
+    -165.90243530273438,
+    599.0
+   ]
+  ],
+  "01 | 头型 · 下颌与头壳 / 03 | 耳前 · 主鬓.L": [
+   192,
+   [
+    187.89707946777344,
+    -192.56216430664062,
+    298.0
+   ],
+   [
+    224.2052459716797,
+    -103.03288269042969,
+    557.0
+   ]
+  ],
+  "01 | 头型 · 下颌与头壳 / 03 | 耳前 · 主鬓.R": [
+   136,
+   [
+    -224.49069213867188,
+    -188.57546997070312,
+    365.0
+   ],
+   [
+    -208.04368591308594,
+    -88.1990737915039,
+    557.0
+   ]
+  ],
+  "01 | 头型 · 下颌与头壳 / 04 | 额上 · 向左收束": [
+   86,
+   [
+    -23.428783416748047,
+    -233.63912963867188,
+    683.0
+   ],
+   [
+    50.48749542236328,
+    -176.21334838867188,
+    730.0
+   ]
+  ],
+  "01 | 头型 · 下颌与头壳 / 04 | 左额 · 中绺": [
+   40,
+   [
+    167.2420196533203,
+    -226.43350219726562,
+    540.0
+   ],
+   [
+    189.91110229492188,
+    -198.79356384277344,
+    571.0
+   ]
+  ],
+  "01 | 头型 · 下颌与头壳 / 04 | 左额 · 下绺": [
+   48,
+   [
+    201.2073211669922,
+    -197.31199645996094,
+    487.0
+   ],
+   [
+    215.88983154296875,
+    -157.04852294921875,
+    540.0
+   ]
+  ],
+  "01 | 头型 · 下颌与头壳 / 04 | 左耳 · 上掠": [
+   36,
+   [
+    218.96298217773438,
+    -147.0357666015625,
+    445.0
+   ],
+   [
+    225.2649688720703,
+    -84.8094482421875,
+    459.0
+   ]
+  ],
+  "01 | 耳廓.L / 01 | 对耳轮.L": [
+   139,
+   [
+    212.9860076904297,
+    -64.09107208251953,
+    301.6400146484375
+   ],
+   [
+    258.5042419433594,
+    -28.211015701293945,
+    361.41766357421875
+   ]
+  ],
+  "01 | 耳廓.R / 01 | 对耳轮.R": [
+   141,
+   [
+    -256.05438232421875,
+    -64.09107208251953,
+    301.6400146484375
+   ],
+   [
+    -212.9860076904297,
+    -29.816696166992188,
+    361.41766357421875
+   ]
+  ],
+  "02 | 眼白.L / 02 | 上睫线.L": [
+   87,
+   [
+    114.77522277832031,
+    -258.6553955078125,
+    384.5971374511719
+   ],
+   [
+    191.91848754882812,
+    -210.32928466796875,
+    420.0
+   ]
+  ],
+  "02 | 眼白.L / 02 | 外眼角.L": [
+   70,
+   [
+    183.26168823242188,
+    -215.46311950683594,
+    363.826416015625
+   ],
+   [
+    191.91848754882812,
+    -208.69309997558594,
+    392.47161865234375
+   ]
+  ],
+  "02 | 眼白.R / 02 | 上睫线.R": [
+   75,
+   [
+    -191.91848754882812,
+    -258.6553955078125,
+    384.36065673828125
+   ],
+   [
+    -114.77522277832031,
+    -210.26953125,
+    420.0
+   ]
+  ],
+  "02 | 眼白.R / 02 | 外眼角.R": [
+   75,
+   [
+    -191.91848754882812,
+    -215.95684814453125,
+    366.19390869140625
+   ],
+   [
+    -183.26168823242188,
+    -208.9714813232422,
+    393.77642822265625
+   ]
+  ],
+  "02 | 虹膜.L / 02 | 上睫线.L": [
+   22,
+   [
+    106.48370361328125,
+    -261.34893798828125,
+    416.03961181640625
+   ],
+   [
+    131.30984497070312,
+    -252.6143798828125,
+    418.673095703125
+   ]
+  ],
+  "02 | 虹膜.R / 02 | 上睫线.R": [
+   21,
+   [
+    -131.30984497070312,
+    -261.34893798828125,
+    415.3032531738281
+   ],
+   [
+    -106.48370361328125,
+    -252.5882110595703,
+    418.673095703125
+   ]
+  ],
+  "02 | 上睫线.L / 02 | 外眼角.L": [
+   92,
+   [
+    184.1027374267578,
+    -222.0069122314453,
+    381.43408203125
+   ],
+   [
+    207.14027404785156,
+    -188.31224060058594,
+    395.47332763671875
+   ]
+  ],
+  "02 | 上睫线.L / 02 | 外睫.L": [
+   26,
+   [
+    194.00584411621094,
+    -217.701904296875,
+    398.3866271972656
+   ],
+   [
+    198.50534057617188,
+    -211.19517517089844,
+    404.6358337402344
+   ]
+  ],
+  "02 | 上睫线.R / 02 | 外眼角.R": [
+   96,
+   [
+    -207.14027404785156,
+    -218.96775817871094,
+    381.43408203125
+   ],
+   [
+    -184.1027374267578,
+    -188.24566650390625,
+    398.9169006347656
+   ]
+  ],
+  "02 | 上睫线.R / 02 | 外睫.R": [
+   26,
+   [
+    -198.50534057617188,
+    -217.701904296875,
+    398.3866271972656
+   ],
+   [
+    -194.00584411621094,
+    -211.19517517089844,
+    404.6358337402344
+   ]
+  ],
+  "02 | 外眼角.L / 02 | 下睫 3.L": [
+   34,
+   [
+    159.12213134765625,
+    -227.0052947998047,
+    337.77044677734375
+   ],
+   [
+    162.5859375,
+    -225.01409912109375,
+    340.075927734375
+   ]
+  ],
+  "02 | 外眼角.L / 02 | 下睫 4.L": [
+   42,
+   [
+    165.0731201171875,
+    -223.85446166992188,
+    340.3392333984375
+   ],
+   [
+    168.84764099121094,
+    -221.79144287109375,
+    343.6408996582031
+   ]
+  ],
+  "02 | 外眼角.R / 02 | 下睫 3.R": [
+   30,
+   [
+    -162.7189483642578,
+    -227.1371307373047,
+    337.8236083984375
+   ],
+   [
+    -159.12213134765625,
+    -225.01409912109375,
+    340.075927734375
+   ]
+  ],
+  "02 | 外眼角.R / 02 | 下睫 4.R": [
+   36,
+   [
+    -168.84764099121094,
+    -224.10523986816406,
+    340.4385681152344
+   ],
+   [
+    -165.0731201171875,
+    -221.79144287109375,
+    343.6408996582031
+   ]
+  ],
+  "02 | 下眼线.L / 02 | 下睫 1.L": [
+   62,
+   [
+    142.7372589111328,
+    -235.15472412109375,
+    334.1101379394531
+   ],
+   [
+    149.27334594726562,
+    -231.26026916503906,
+    336.00616455078125
+   ]
+  ],
+  "02 | 下眼线.L / 02 | 下睫 2.L": [
+   66,
+   [
+    148.91197204589844,
+    -231.88934326171875,
+    334.9867248535156
+   ],
+   [
+    155.35159301757812,
+    -228.01248168945312,
+    337.6926574707031
+   ]
+  ],
+  "02 | 下眼线.L / 02 | 下睫 3.L": [
+   64,
+   [
+    157.8889923095703,
+    -227.0325469970703,
+    337.36260986328125
+   ],
+   [
+    164.19676208496094,
+    -223.42172241210938,
+    339.8643493652344
+   ]
+  ],
+  "02 | 下眼线.R / 02 | 下睫 1.R": [
+   62,
+   [
+    -149.27334594726562,
+    -235.15472412109375,
+    334.1101379394531
+   ],
+   [
+    -142.7372589111328,
+    -231.26026916503906,
+    336.2859191894531
+   ]
+  ],
+  "02 | 下眼线.R / 02 | 下睫 2.R": [
+   68,
+   [
+    -155.35159301757812,
+    -231.88934326171875,
+    335.1171875
+   ],
+   [
+    -148.91197204589844,
+    -228.01248168945312,
+    337.6926574707031
+   ]
+  ],
+  "02 | 下眼线.R / 02 | 下睫 3.R": [
+   64,
+   [
+    -164.19676208496094,
+    -227.0325469970703,
+    337.36260986328125
+   ],
+   [
+    -157.8889923095703,
+    -223.45489501953125,
+    340.1236572265625
+   ]
+  ],
+  "04 | 分缝 · 后枕发根 / 03 | 右额 · 月弧主束": [
+   276,
+   [
+    -190.2575225830078,
+    -261.95831298828125,
+    564.0867919921875
+   ],
+   [
+    59.403160095214844,
+    -186.64674377441406,
+    764.0198974609375
+   ]
+  ],
+  "04 | 分缝 · 后枕发根 / 03 | 右额 · 内层分叉": [
+   320,
+   [
+    -279.1500549316406,
+    -250.271484375,
+    467.367919921875
+   ],
+   [
+    -19.048768997192383,
+    -106.53005981445312,
+    770.7454833984375
+   ]
+  ],
+  "04 | 分缝 · 后枕发根 / 03 | 右额 · 额角收尖": [
+   58,
+   [
+    -128.943359375,
+    -259.85321044921875,
+    621.4615478515625
+   ],
+   [
+    -70.40701293945312,
+    -239.2793731689453,
+    687.7710571289062
+   ]
+  ],
+  "04 | 分缝 · 后枕发根 / 03 | 右额 · 短光束": [
+   32,
+   [
+    0.9802188873291016,
+    -211.85842895507812,
+    744.6237182617188
+   ],
+   [
+    29.883499145507812,
+    -200.64163208007812,
+    765.2332153320312
+   ]
+  ],
+  "04 | 分缝 · 后枕发根 / 03 | 中分 · 扫眉": [
+   90,
+   [
+    -65.61810302734375,
+    -263.1798400878906,
+    652.5875244140625
+   ],
+   [
+    15.151922225952148,
+    -215.5321502685547,
+    737.9992065429688
+   ]
+  ],
+  "04 | 分缝 · 后枕发根 / 03 | 左额 · 外翻主束": [
+   258,
+   [
+    -27.052488327026367,
+    -264.0791320800781,
+    559.7494506835938
+   ],
+   [
+    196.12478637695312,
+    -198.3678436279297,
+    765.2332153320312
+   ]
+  ],
+  "04 | 分缝 · 后枕发根 / 03 | 左额 · 颊侧": [
+   92,
+   [
+    154.29019165039062,
+    -223.310546875,
+    493.9218444824219
+   ],
+   [
+    239.1858673095703,
+    -167.7661895751953,
+    571.110595703125
+   ]
+  ],
+  "04 | 分缝 · 后枕发根 / 03 | 耳前 · 主鬓.L": [
+   78,
+   [
+    174.2456512451172,
+    -181.26063537597656,
+    439.0260925292969
+   ],
+   [
+    252.44381713867188,
+    -115.99616241455078,
+    507.427001953125
+   ]
+  ],
+  "04 | 分缝 · 后枕发根 / 03 | 耳前 · 主鬓.R": [
+   80,
+   [
+    -241.7613983154297,
+    -166.5052490234375,
+    447.5165710449219
+   ],
+   [
+    -186.68077087402344,
+    -103.79844665527344,
+    530.8104858398438
+   ]
+  ],
+  "04 | 分缝 · 后枕发根 / 03 | 右 · 侧鬓外翘": [
+   152,
+   [
+    -274.1821594238281,
+    -183.1925048828125,
+    589.1069946289062
+   ],
+   [
+    -129.04483032226562,
+    -117.68489837646484,
+    784.2324829101562
+   ]
+  ],
+  "04 | 分缝 · 后枕发根 / 03 | 右 · 细挑": [
+   60,
+   [
+    -280.9532470703125,
+    -65.0961685180664,
+    739.4238891601562
+   ],
+   [
+    -193.74253845214844,
+    -32.25681686401367,
+    831.183837890625
+   ]
+  ],
+  "04 | 分缝 · 后枕发根 / 04 | 额上 · 向左收束": [
+   262,
+   [
+    -18.694744110107422,
+    -249.18125915527344,
+    682.5953369140625
+   ],
+   [
+    196.59779357910156,
+    -23.311176300048828,
+    822.1758422851562
+   ]
+  ],
+  "04 | 分缝 · 后枕发根 / 04 | 左额 · 上绺": [
+   266,
+   [
+    127.5921401977539,
+    -250.74671936035156,
+    601.6005859375
+   ],
+   [
+    238.73876953125,
+    2.9859631061553955,
+    799.4691162109375
+   ]
+  ],
+  "04 | 分缝 · 后枕发根 / 04 | 左额 · 中绺": [
+   282,
+   [
+    157.5506134033203,
+    -221.8875274658203,
+    545.8807373046875
+   ],
+   [
+    275.9609680175781,
+    24.08985137939453,
+    783.3726196289062
+   ]
+  ],
+  "04 | 分缝 · 后枕发根 / 04 | 左额 · 下绺": [
+   282,
+   [
+    182.9563751220703,
+    -190.52723693847656,
+    484.648193359375
+   ],
+   [
+    300.3697204589844,
+    64.6292953491211,
+    750.2137451171875
+   ]
+  ],
+  "04 | 分缝 · 后枕发根 / 04 | 左耳 · 上掠": [
+   262,
+   [
+    207.2449493408203,
+    -120.50768280029297,
+    445.9763488769531
+   ],
+   [
+    315.7105407714844,
+    104.79559326171875,
+    742.5765380859375
+   ]
+  ],
+  "04 | 分缝 · 后枕发根 / 04 | 左耳 · 后掠": [
+   284,
+   [
+    212.49365234375,
+    -1.2288042306900024,
+    341.3166809082031
+   ],
+   [
+    315.7105407714844,
+    149.57220458984375,
+    724.054443359375
+   ]
+  ],
+  "04 | 分缝 · 后枕发根 / 04 | 右顶 · 旋出": [
+   346,
+   [
+    -283.6373291015625,
+    -210.69964599609375,
+    658.9410400390625
+   ],
+   [
+    23.052902221679688,
+    -88.22140502929688,
+    836.9638061523438
+   ]
+  ],
+  "04 | 分缝 · 后枕发根 / 04 | 右顶 · 外鬓": [
+   484,
+   [
+    -329.9515380859375,
+    -173.10032653808594,
+    427.500732421875
+   ],
+   [
+    34.16572952270508,
+    -4.506636619567871,
+    862.7329711914062
+   ]
+  ],
+  "04 | 分缝 · 后枕发根 / 04 | 右顶 · 收耳": [
+   298,
+   [
+    -329.9515380859375,
+    -52.05904006958008,
+    382.1124267578125
+   ],
+   [
+    -156.05996704101562,
+    72.38227081298828,
+    853.9868774414062
+   ]
+  ],
+  "04 | 分缝 · 后枕发根 / 04 | 右后 · 弧片": [
+   330,
+   [
+    -301.50537109375,
+    67.3037109375,
+    278.0421142578125
+   ],
+   [
+    -130.0498504638672,
+    238.498291015625,
+    835.281005859375
+   ]
+  ],
+  "04 | 分缝 · 后枕发根 / 04 | 后枕 · 右": [
+   408,
+   [
+    -211.37884521484375,
+    90.45436096191406,
+    244.98500061035156
+   ],
+   [
+    -8.97777271270752,
+    314.7074279785156,
+    830.6629028320312
+   ]
+  ],
+  "04 | 分缝 · 后枕发根 / 04 | 后枕 · 中": [
+   378,
+   [
+    -36.3761100769043,
+    88.76065063476562,
+    241.9090576171875
+   ],
+   [
+    67.67254638671875,
+    294.2663879394531,
+    798.4638671875
+   ]
+  ],
+  "04 | 分缝 · 后枕发根 / 04 | 后枕 · 左": [
+   330,
+   [
+    51.94215393066406,
+    109.53455352783203,
+    249.64373779296875
+   ],
+   [
+    205.8061065673828,
+    271.8375244140625,
+    723.1503295898438
+   ]
+  ],
+  "04 | 分缝 · 后枕发根 / 04 | 左后 · 弧片": [
+   304,
+   [
+    170.04869079589844,
+    79.47267150878906,
+    299.8645935058594
+   ],
+   [
+    294.4407958984375,
+    215.63497924804688,
+    748.3075561523438
+   ]
+  ],
+  "04 | 分缝 · 后枕发根 / 04 | 后颈 · 碎梢 1.R": [
+   76,
+   [
+    -19.374914169311523,
+    83.20893859863281,
+    242.34039306640625
+   ],
+   [
+    13.599177360534668,
+    183.44529724121094,
+    292.9180908203125
+   ]
+  ],
+  "04 | 分缝 · 后枕发根 / 04 | 后颈 · 碎梢 2.R": [
+   82,
+   [
+    -44.100467681884766,
+    90.1481704711914,
+    240.923583984375
+   ],
+   [
+    -3.1471898555755615,
+    185.2939910888672,
+    293.4086608886719
+   ]
+  ],
+  "04 | 分缝 · 后枕发根 / 04 | 后颈 · 碎梢 3.R": [
+   78,
+   [
+    -62.182193756103516,
+    89.11682891845703,
+    240.56597900390625
+   ],
+   [
+    -24.521419525146484,
+    188.16419982910156,
+    282.31390380859375
+   ]
+  ],
+  "04 | 分缝 · 后枕发根 / 04 | 后颈 · 碎梢 4.R": [
+   68,
+   [
+    -90.250732421875,
+    95.82495880126953,
+    244.5030059814453
+   ],
+   [
+    -42.217594146728516,
+    163.81715393066406,
+    274.30108642578125
+   ]
+  ],
+  "04 | 分缝 · 后枕发根 / 04 | 后颈 · 碎梢 1.L": [
+   78,
+   [
+    -2.562397003173828,
+    88.8050537109375,
+    241.9090576171875
+   ],
+   [
+    36.148170471191406,
+    184.0945587158203,
+    286.11065673828125
+   ]
+  ],
+  "04 | 分缝 · 后枕发根 / 04 | 后颈 · 碎梢 2.L": [
+   72,
+   [
+    13.218111038208008,
+    88.76065063476562,
+    241.9090576171875
+   ],
+   [
+    59.38668441772461,
+    161.53262329101562,
+    270.03375244140625
+   ]
+  ],
+  "04 | 分缝 · 后枕发根 / 04 | 后颈 · 碎梢 3.L": [
+   78,
+   [
+    29.862783432006836,
+    89.69358825683594,
+    242.93341064453125
+   ],
+   [
+    88.61614227294922,
+    176.00201416015625,
+    284.53070068359375
+   ]
+  ],
+  "04 | 分缝 · 后枕发根 / 04 | 后颈 · 碎梢 4.L": [
+   84,
+   [
+    45.80126190185547,
+    92.28474426269531,
+    245.1186065673828
+   ],
+   [
+    118.0960464477539,
+    161.92872619628906,
+    294.9042053222656
+   ]
+  ],
+  "04 | 分缝 · 后枕发根 / 04 | 发结 · 上翘": [
+   114,
+   [
+    103.21017456054688,
+    -23.142017364501953,
+    806.4757690429688
+   ],
+   [
+    162.00595092773438,
+    28.738170623779297,
+    835.679443359375
+   ]
+  ],
+  "04 | 分缝 · 后枕发根 / 04 | 发结 · 额前": [
+   100,
+   [
+    100.76399993896484,
+    -70.16829681396484,
+    805.1620483398438
+   ],
+   [
+    156.38758850097656,
+    4.5049238204956055,
+    835.6898803710938
+   ]
+  ],
+  "04 | 分缝 · 后枕发根 / 04 | 发结 · 左尖": [
+   118,
+   [
+    123.34302520751953,
+    -73.45120239257812,
+    787.2110595703125
+   ],
+   [
+    163.79244995117188,
+    10.2512845993042,
+    831.1250610351562
+   ]
+  ],
+  "04 | 分缝 · 后枕发根 / 04 | 发结 · 后翘": [
+   292,
+   [
+    -12.887635231018066,
+    55.451332092285156,
+    763.2705078125
+   ],
+   [
+    174.5421600341797,
+    210.2978973388672,
+    842.8206176757812
+   ]
+  ],
+  "04 | 分缝 · 后枕发根 / 04 | 发结 · 右尖": [
+   104,
+   [
+    101.20093536376953,
+    55.130245208740234,
+    804.5006713867188
+   ],
+   [
+    139.2529754638672,
+    98.8814926147461,
+    832.9234008789062
+   ]
+  ],
+  "04 | 分缝 · 后枕发根 / 05 | 01 · 流瀑主束": [
+   256,
+   [
+    87.92343139648438,
+    6.385562896728516,
+    784.0690307617188
+   ],
+   [
+    172.99281311035156,
+    121.89694213867188,
+    843.1395874023438
+   ]
+  ],
+  "04 | 分缝 · 后枕发根 / 05 | 10 · 后绺": [
+   50,
+   [
+    155.46881103515625,
+    71.5954360961914,
+    767.6932373046875
+   ],
+   [
+    191.89511108398438,
+    98.60662841796875,
+    799.5839233398438
+   ]
+  ],
+  "04 | 分缝 · 后枕发根 / 04 | 扎口 · 结心": [
+   307,
+   [
+    89.44241333007812,
+    -64.77854919433594,
+    776.1339111328125
+   ],
+   [
+    194.54246520996094,
+    121.89694213867188,
+    843.1395874023438
+   ]
+  ],
+  "03 | 右额 · 月弧主束 / 03 | 右额 · 内层分叉": [
+   302,
+   [
+    -287.193115234375,
+    -255.92623901367188,
+    400.1253967285156
+   ],
+   [
+    -17.880870819091797,
+    -171.94119262695312,
+    773.8284301757812
+   ]
+  ],
+  "03 | 右额 · 月弧主束 / 03 | 右额 · 额角收尖": [
+   244,
+   [
+    -237.83270263671875,
+    -306.9698486328125,
+    396.5489501953125
+   ],
+   [
+    -71.71419525146484,
+    -194.27000427246094,
+    668.0842895507812
+   ]
+  ],
+  "03 | 右额 · 月弧主束 / 03 | 右额 · 轻挑": [
+   154,
+   [
+    -225.42413330078125,
+    -331.92987060546875,
+    542.9805908203125
+   ],
+   [
+    -40.62767028808594,
+    -275.4745178222656,
+    784.00341796875
+   ]
+  ],
+  "03 | 右额 · 月弧主束 / 03 | 右额 · 短光束": [
+   156,
+   [
+    -92.86229705810547,
+    -263.8516540527344,
+    714.8856811523438
+   ],
+   [
+    44.0,
+    -164.6984405517578,
+    796.8056030273438
+   ]
+  ],
+  "03 | 右额 · 月弧主束 / 03 | 右额 · 细须": [
+   26,
+   [
+    -141.40927124023438,
+    -296.219970703125,
+    612.651611328125
+   ],
+   [
+    -106.1119384765625,
+    -267.32855224609375,
+    634.2755126953125
+   ]
+  ],
+  "03 | 右额 · 月弧主束 / 03 | 中分 · 扫眉": [
+   156,
+   [
+    -103.85086822509766,
+    -302.19866943359375,
+    659.5884399414062
+   ],
+   [
+    18.016075134277344,
+    -189.70982360839844,
+    756.2052612304688
+   ]
+  ],
+  "03 | 右额 · 月弧主束 / 03 | 中分 · 左尖": [
+   56,
+   [
+    -39.06964874267578,
+    -282.57916259765625,
+    715.1965942382812
+   ],
+   [
+    20.14652442932129,
+    -258.9908752441406,
+    771.9493408203125
+   ]
+  ],
+  "03 | 右额 · 月弧主束 / 03 | 左额 · 外翻主束": [
+   154,
+   [
+    -31.185380935668945,
+    -270.0174255371094,
+    701.8444213867188
+   ],
+   [
+    56.875274658203125,
+    -187.03506469726562,
+    780.2408447265625
+   ]
+  ],
+  "03 | 右额 · 月弧主束 / 03 | 左额 · 掠眼": [
+   58,
+   [
+    -9.68785285949707,
+    -275.2484436035156,
+    705.0208740234375
+   ],
+   [
+    40.85451889038086,
+    -230.99232482910156,
+    764.9061279296875
+   ]
+  ],
+  "03 | 右额 · 月弧主束 / 04 | 额上 · 向左收束": [
+   150,
+   [
+    -22.70782470703125,
+    -262.18353271484375,
+    700.4613037109375
+   ],
+   [
+    61.17647933959961,
+    -168.07127380371094,
+    772.45166015625
+   ]
+  ],
+  "03 | 右额 · 月弧主束 / 04 | 右顶 · 旋出": [
+   26,
+   [
+    -3.942377805709839,
+    -208.0720977783203,
+    732.6962890625
+   ],
+   [
+    33.540618896484375,
+    -177.04641723632812,
+    750.181884765625
+   ]
+  ],
+  "03 | 右额 · 内层分叉 / 03 | 右额 · 额角收尖": [
+   76,
+   [
+    -185.13096618652344,
+    -256.01483154296875,
+    619.6911010742188
+   ],
+   [
+    -69.2030258178711,
+    -231.28399658203125,
+    716.5951538085938
+   ]
+  ],
+  "03 | 右额 · 内层分叉 / 03 | 右额 · 细须": [
+   12,
+   [
+    -159.4252471923828,
+    -253.34327697753906,
+    641.7222900390625
+   ],
+   [
+    -123.13377380371094,
+    -244.87387084960938,
+    666.782958984375
+   ]
+  ],
+  "03 | 右额 · 内层分叉 / 03 | 中分 · 扫眉": [
+   56,
+   [
+    -36.8424186706543,
+    -225.14910888671875,
+    689.1995239257812
+   ],
+   [
+    10.885114669799805,
+    -184.8446502685547,
+    742.0369262695312
+   ]
+  ],
+  "03 | 右额 · 内层分叉 / 03 | 左额 · 外翻主束": [
+   62,
+   [
+    -44.60171127319336,
+    -222.7764892578125,
+    697.6983642578125
+   ],
+   [
+    3.077376127243042,
+    -184.48544311523438,
+    762.900634765625
+   ]
+  ],
+  "03 | 右额 · 内层分叉 / 03 | 耳前 · 主鬓.R": [
+   105,
+   [
+    -265.0880432128906,
+    -179.20407104492188,
+    401.83538818359375
+   ],
+   [
+    -194.37742614746094,
+    -121.30526733398438,
+    563.7556762695312
+   ]
+  ],
+  "03 | 右额 · 内层分叉 / 03 | 右 · 侧鬓外翘": [
+   112,
+   [
+    -311.73724365234375,
+    -204.63143920898438,
+    513.3099975585938
+   ],
+   [
+    -217.68052673339844,
+    -114.34880828857422,
+    684.50830078125
+   ]
+  ],
+  "03 | 右额 · 内层分叉 / 04 | 右顶 · 旋出": [
+   58,
+   [
+    -105.14337921142578,
+    -216.74765014648438,
+    730.1408081054688
+   ],
+   [
+    1.3848227262496948,
+    -175.14883422851562,
+    773.6996459960938
+   ]
+  ],
+  "03 | 右额 · 额角收尖 / 03 | 右额 · 细须": [
+   24,
+   [
+    -129.32008361816406,
+    -297.5671691894531,
+    601.8412475585938
+   ],
+   [
+    -102.26282501220703,
+    -285.6890869140625,
+    621.5408935546875
+   ]
+  ],
+  "03 | 右额 · 轻挑 / 03 | 左额 · 外翻主束": [
+   32,
+   [
+    -7.443028450012207,
+    -257.2733459472656,
+    747.5628662109375
+   ],
+   [
+    8.851205825805664,
+    -242.68338012695312,
+    762.4580078125
+   ]
+  ],
+  "03 | 右额 · 轻挑 / 03 | 左额 · 掠眼": [
+   36,
+   [
+    -7.14362096786499,
+    -257.2733459472656,
+    742.7239990234375
+   ],
+   [
+    13.456706047058105,
+    -237.31570434570312,
+    762.4580078125
+   ]
+  ],
+  "03 | 右额 · 轻挑 / 04 | 额上 · 向左收束": [
+   16,
+   [
+    2.7243845462799072,
+    -244.95379638671875,
+    742.7239990234375
+   ],
+   [
+    16.902097702026367,
+    -237.31570434570312,
+    754.5519409179688
+   ]
+  ],
+  "03 | 右额 · 短光束 / 03 | 左额 · 外翻主束": [
+   70,
+   [
+    -6.933187007904053,
+    -234.81781005859375,
+    735.0592651367188
+   ],
+   [
+    27.048381805419922,
+    -188.82998657226562,
+    780.19970703125
+   ]
+  ],
+  "03 | 右额 · 短光束 / 04 | 额上 · 向左收束": [
+   54,
+   [
+    -0.5630354881286621,
+    -226.1823272705078,
+    723.0316772460938
+   ],
+   [
+    34.9400634765625,
+    -171.21044921875,
+    772.2725830078125
+   ]
+  ],
+  "03 | 右额 · 短光束 / 04 | 右顶 · 旋出": [
+   44,
+   [
+    5.199742794036865,
+    -213.8671112060547,
+    729.8491821289062
+   ],
+   [
+    31.98554039001465,
+    -169.76556396484375,
+    765.1653442382812
+   ]
+  ],
+  "03 | 中分 · 扫眉 / 03 | 中分 · 右尖": [
+   186,
+   [
+    -103.08457946777344,
+    -364.4884948730469,
+    397.3289794921875
+   ],
+   [
+    -25.36186981201172,
+    -281.1045837402344,
+    632.6309204101562
+   ]
+  ],
+  "03 | 中分 · 扫眉 / 03 | 中分 · 左尖": [
+   296,
+   [
+    -68.11139678955078,
+    -383.0652160644531,
+    380.45062255859375
+   ],
+   [
+    22.478105545043945,
+    -259.09332275390625,
+    749.03369140625
+   ]
+  ],
+  "03 | 中分 · 扫眉 / 03 | 中分 · 轻翘": [
+   40,
+   [
+    -64.58236694335938,
+    -357.9590148925781,
+    643.3969116210938
+   ],
+   [
+    -15.989644050598145,
+    -332.3416748046875,
+    705.7732543945312
+   ]
+  ],
+  "03 | 中分 · 扫眉 / 03 | 左额 · 外翻主束": [
+   124,
+   [
+    -31.100732803344727,
+    -275.54461669921875,
+    703.551025390625
+   ],
+   [
+    9.763060569763184,
+    -180.80215454101562,
+    748.6782836914062
+   ]
+  ],
+  "03 | 中分 · 扫眉 / 03 | 左额 · 掠眼": [
+   82,
+   [
+    -15.469005584716797,
+    -324.00152587890625,
+    673.2827758789062
+   ],
+   [
+    10.47633171081543,
+    -235.51622009277344,
+    746.8390502929688
+   ]
+  ],
+  "03 | 中分 · 扫眉 / 04 | 额上 · 向左收束": [
+   104,
+   [
+    -25.009872436523438,
+    -248.89459228515625,
+    696.4896240234375
+   ],
+   [
+    9.763060569763184,
+    -192.28048706054688,
+    744.98046875
+   ]
+  ],
+  "03 | 中分 · 右尖 / 03 | 中分 · 左尖": [
+   146,
+   [
+    -75.83085632324219,
+    -354.0328063964844,
+    536.0514526367188
+   ],
+   [
+    -20.970346450805664,
+    -270.2487487792969,
+    699.6121215820312
+   ]
+  ],
+  "03 | 中分 · 左尖 / 03 | 中分 · 轻翘": [
+   44,
+   [
+    -48.526344299316406,
+    -373.07110595703125,
+    615.421630859375
+   ],
+   [
+    -32.05247116088867,
+    -352.8642272949219,
+    690.3359375
+   ]
+  ],
+  "03 | 中分 · 左尖 / 03 | 中分 · 细梢": [
+   58,
+   [
+    -2.2055468559265137,
+    -378.7607421875,
+    486.6071472167969
+   ],
+   [
+    38.51874542236328,
+    -358.7421569824219,
+    568.6428833007812
+   ]
+  ],
+  "03 | 中分 · 左尖 / 03 | 左额 · 外翻主束": [
+   37,
+   [
+    -6.843413829803467,
+    -286.32354736328125,
+    722.8638305664062
+   ],
+   [
+    15.083965301513672,
+    -257.75128173828125,
+    754.6031494140625
+   ]
+  ],
+  "03 | 中分 · 左尖 / 03 | 左额 · 掠眼": [
+   152,
+   [
+    -6.867318153381348,
+    -353.28460693359375,
+    549.0437622070312
+   ],
+   [
+    54.5554313659668,
+    -258.2544860839844,
+    751.9136962890625
+   ]
+  ],
+  "03 | 左额 · 外翻主束 / 03 | 左额 · 掠眼": [
+   296,
+   [
+    -5.312856674194336,
+    -360.6138610839844,
+    410.8185729980469
+   ],
+   [
+    234.4657440185547,
+    -238.6038360595703,
+    750.335693359375
+   ]
+  ],
+  "03 | 左额 · 外翻主束 / 03 | 左额 · 颊侧": [
+   148,
+   [
+    171.61199951171875,
+    -257.4051513671875,
+    400.03851318359375
+   ],
+   [
+    266.20489501953125,
+    -168.4740447998047,
+    551.0599365234375
+   ]
+  ],
+  "03 | 左额 · 外翻主束 / 03 | 耳前 · 主鬓.L": [
+   22,
+   [
+    221.9197540283203,
+    -199.3516845703125,
+    429.0113830566406
+   ],
+   [
+    259.9819641113281,
+    -168.4740447998047,
+    455.2475280761719
+   ]
+  ],
+  "03 | 左额 · 外翻主束 / 04 | 额上 · 向左收束": [
+   146,
+   [
+    -19.739482879638672,
+    -256.00335693359375,
+    686.6281127929688
+   ],
+   [
+    135.08929443359375,
+    -188.46961975097656,
+    779.2368774414062
+   ]
+  ],
+  "03 | 左额 · 外翻主束 / 04 | 左额 · 上绺": [
+   48,
+   [
+    147.56202697753906,
+    -243.74107360839844,
+    617.7324829101562
+   ],
+   [
+    202.22561645507812,
+    -217.8892364501953,
+    658.5607299804688
+   ]
+  ],
+  "03 | 左额 · 外翻主束 / 04 | 右顶 · 旋出": [
+   56,
+   [
+    -23.811838150024414,
+    -221.5333709716797,
+    728.8327026367188
+   ],
+   [
+    28.6702880859375,
+    -185.13897705078125,
+    770.2019653320312
+   ]
+  ],
+  "03 | 左额 · 掠眼 / 04 | 额上 · 向左收束": [
+   55,
+   [
+    4.690074920654297,
+    -263.14398193359375,
+    699.212646484375
+   ],
+   [
+    41.2292366027832,
+    -227.56988525390625,
+    756.11181640625
+   ]
+  ],
+  "03 | 左额 · 颊侧 / 03 | 耳前 · 主鬓.L": [
+   60,
+   [
+    205.90097045898438,
+    -188.4403076171875,
+    411.0235290527344
+   ],
+   [
+    254.399169921875,
+    -163.0682830810547,
+    496.0037841796875
+   ]
+  ],
+  "03 | 左额 · 颊侧 / 04 | 左额 · 中绺": [
+   72,
+   [
+    175.8576202392578,
+    -225.2295684814453,
+    537.5668334960938
+   ],
+   [
+    224.1040496826172,
+    -185.2609405517578,
+    576.3276977539062
+   ]
+  ],
+  "03 | 耳前 · 主鬓.L / 03 | 耳前 · 内鬓.L": [
+   136,
+   [
+    178.95657348632812,
+    -161.09498596191406,
+    210.30029296875
+   ],
+   [
+    241.63516235351562,
+    -104.73491668701172,
+    370.5256042480469
+   ]
+  ],
+  "03 | 耳前 · 主鬓.L / 03 | 耳前 · 游丝.L": [
+   40,
+   [
+    234.27505493164062,
+    -130.05966186523438,
+    285.7464904785156
+   ],
+   [
+    248.75894165039062,
+    -110.45256042480469,
+    341.47021484375
+   ]
+  ],
+  "03 | 耳前 · 主鬓.L / 04 | 左额 · 下绺": [
+   20,
+   [
+    211.4236602783203,
+    -170.04063415527344,
+    489.6352233886719
+   ],
+   [
+    230.49530029296875,
+    -150.84152221679688,
+    517.4757080078125
+   ]
+  ],
+  "03 | 耳前 · 内鬓.L / 03 | 耳前 · 游丝.L": [
+   52,
+   [
+    218.16085815429688,
+    -127.69037628173828,
+    311.57080078125
+   ],
+   [
+    239.8377227783203,
+    -111.83035278320312,
+    363.6478271484375
+   ]
+  ],
+  "03 | 耳前 · 主鬓.R / 03 | 耳前 · 内鬓.R": [
+   116,
+   [
+    -235.61512756347656,
+    -161.2217559814453,
+    221.2846221923828
+   ],
+   [
+    -194.14877319335938,
+    -106.54348754882812,
+    369.41424560546875
+   ]
+  ],
+  "03 | 耳前 · 主鬓.R / 03 | 耳前 · 游丝.R": [
+   34,
+   [
+    -253.50732421875,
+    -128.09356689453125,
+    255.81407165527344
+   ],
+   [
+    -238.6805877685547,
+    -112.86980438232422,
+    294.9641418457031
+   ]
+  ],
+  "03 | 耳前 · 内鬓.R / 03 | 耳前 · 游丝.R": [
+   52,
+   [
+    -239.1658935546875,
+    -127.68258666992188,
+    307.9817810058594
+   ],
+   [
+    -219.8389129638672,
+    -111.19583129882812,
+    365.1221008300781
+   ]
+  ],
+  "03 | 右 · 侧鬓外翘 / 04 | 右顶 · 旋出": [
+   176,
+   [
+    -255.69851684570312,
+    -186.28765869140625,
+    676.681884765625
+   ],
+   [
+    -100.04461669921875,
+    -126.57034301757812,
+    773.7908935546875
+   ]
+  ],
+  "03 | 右 · 细挑 / 04 | 右顶 · 外鬓": [
+   70,
+   [
+    -296.14569091796875,
+    -61.35481262207031,
+    725.8295288085938
+   ],
+   [
+    -224.8376922607422,
+    -31.376995086669922,
+    809.57080078125
+   ]
+  ],
+  "04 | 额上 · 向左收束 / 04 | 左额 · 上绺": [
+   118,
+   [
+    154.4354705810547,
+    -164.87245178222656,
+    716.6546630859375
+   ],
+   [
+    191.31765747070312,
+    -2.479640007019043,
+    804.6819458007812
+   ]
+  ],
+  "04 | 额上 · 向左收束 / 04 | 右顶 · 旋出": [
+   64,
+   [
+    -8.081034660339355,
+    -221.53677368164062,
+    721.196044921875
+   ],
+   [
+    34.702911376953125,
+    -160.9857940673828,
+    791.2659301757812
+   ]
+  ],
+  "04 | 额上 · 向左收束 / 04 | 发结 · 左尖": [
+   50,
+   [
+    141.0125732421875,
+    -74.63886260986328,
+    784.6569213867188
+   ],
+   [
+    178.88711547851562,
+    -25.35744285583496,
+    817.3495483398438
+   ]
+  ],
+  "04 | 额上 · 向左收束 / 04 | 扎口 · 结心": [
+   63,
+   [
+    118.34382629394531,
+    -74.63886260986328,
+    768.97998046875
+   ],
+   [
+    178.88711547851562,
+    -1.8563289642333984,
+    817.3495483398438
+   ]
+  ],
+  "04 | 左额 · 上绺 / 04 | 左额 · 中绺": [
+   156,
+   [
+    157.4022216796875,
+    -144.82095336914062,
+    677.9178466796875
+   ],
+   [
+    234.04994201660156,
+    27.24477195739746,
+    785.4451293945312
+   ]
+  ],
+  "04 | 左额 · 上绺 / 04 | 扎口 · 结心": [
+   66,
+   [
+    161.52108764648438,
+    -55.05301284790039,
+    771.14208984375
+   ],
+   [
+    196.9451904296875,
+    18.282793045043945,
+    793.932861328125
+   ]
+  ],
+  "04 | 左额 · 中绺 / 04 | 左额 · 下绺": [
+   76,
+   [
+    251.88134765625,
+    -122.01673889160156,
+    614.7086181640625
+   ],
+   [
+    273.3236083984375,
+    -34.887081146240234,
+    695.2340087890625
+   ]
+  ],
+  "04 | 左额 · 中绺 / 04 | 左耳 · 上掠": [
+   44,
+   [
+    155.14837646484375,
+    23.818058013916016,
+    763.8403930664062
+   ],
+   [
+    177.4278564453125,
+    42.26924133300781,
+    775.5110473632812
+   ]
+  ],
+  "04 | 左额 · 中绺 / 04 | 扎口 · 结心": [
+   55,
+   [
+    157.72132873535156,
+    -13.485332489013672,
+    765.1929931640625
+   ],
+   [
+    191.92823791503906,
+    42.26924133300781,
+    782.2573852539062
+   ]
+  ],
+  "04 | 左额 · 下绺 / 04 | 左耳 · 上掠": [
+   158,
+   [
+    164.71421813964844,
+    10.385811805725098,
+    656.754150390625
+   ],
+   [
+    285.5515441894531,
+    58.98529052734375,
+    761.3289184570312
+   ]
+  ],
+  "04 | 左耳 · 上掠 / 04 | 左耳 · 后掠": [
+   158,
+   [
+    197.52333068847656,
+    18.499446868896484,
+    531.5078735351562
+   ],
+   [
+    318.5464782714844,
+    94.7676773071289,
+    738.7999877929688
+   ]
+  ],
+  "04 | 左耳 · 上掠 / 04 | 扎口 · 结心": [
+   42,
+   [
+    150.98565673828125,
+    32.70299530029297,
+    760.3577880859375
+   ],
+   [
+    168.94309997558594,
+    56.182647705078125,
+    774.2340087890625
+   ]
+  ],
+  "04 | 左耳 · 后掠 / 04 | 左后 · 弧片": [
+   205,
+   [
+    160.88221740722656,
+    60.257225036621094,
+    510.9036865234375
+   ],
+   [
+    295.978515625,
+    144.92022705078125,
+    746.3883666992188
+   ]
+  ],
+  "04 | 右顶 · 旋出 / 04 | 右顶 · 外鬓": [
+   266,
+   [
+    -271.8750915527344,
+    -180.58480834960938,
+    664.4313354492188
+   ],
+   [
+    17.02934455871582,
+    -77.71994018554688,
+    827.533203125
+   ]
+  ],
+  "04 | 右顶 · 外鬓 / 04 | 右顶 · 收耳": [
+   208,
+   [
+    -352.1475830078125,
+    -42.18998336791992,
+    510.85546875
+   ],
+   [
+    -176.36376953125,
+    -5.637085914611816,
+    822.7606811523438
+   ]
+  ],
+  "04 | 后枕 · 右 / 04 | 后颈 · 碎梢 3.R": [
+   32,
+   [
+    -58.47193145751953,
+    109.5614242553711,
+    244.54495239257812
+   ],
+   [
+    -51.6695671081543,
+    154.82040405273438,
+    265.3111572265625
+   ]
+  ],
+  "04 | 后枕 · 右 / 04 | 后颈 · 碎梢 4.R": [
+   134,
+   [
+    -83.8886947631836,
+    94.51769256591797,
+    237.99252319335938
+   ],
+   [
+    -51.6695671081543,
+    192.6892547607422,
+    305.8700866699219
+   ]
+  ],
+  "04 | 后枕 · 中 / 04 | 后颈 · 碎梢 1.R": [
+   63,
+   [
+    -2.6553499698638916,
+    130.3917236328125,
+    253.1270294189453
+   ],
+   [
+    26.831138610839844,
+    192.843017578125,
+    326.275390625
+   ]
+  ],
+  "04 | 后枕 · 中 / 04 | 后颈 · 碎梢 1.L": [
+   112,
+   [
+    8.418367385864258,
+    79.99659729003906,
+    233.79420471191406
+   ],
+   [
+    50.18199157714844,
+    187.945068359375,
+    316.52227783203125
+   ]
+  ],
+  "04 | 后枕 · 中 / 04 | 后颈 · 碎梢 2.L": [
+   146,
+   [
+    13.55677604675293,
+    79.67241668701172,
+    233.5999755859375
+   ],
+   [
+    62.935020446777344,
+    185.60350036621094,
+    305.3394775390625
+   ]
+  ],
+  "04 | 后枕 · 中 / 04 | 后颈 · 碎梢 3.L": [
+   22,
+   [
+    33.758583068847656,
+    113.70203399658203,
+    247.6195831298828
+   ],
+   [
+    47.7711296081543,
+    140.64979553222656,
+    263.3289794921875
+   ]
+  ],
+  "04 | 后枕 · 左 / 04 | 后颈 · 碎梢 3.L": [
+   85,
+   [
+    59.97100067138672,
+    108.0040054321289,
+    248.25030517578125
+   ],
+   [
+    106.66035461425781,
+    177.172119140625,
+    309.73590087890625
+   ]
+  ],
+  "04 | 后枕 · 左 / 04 | 后颈 · 碎梢 4.L": [
+   82,
+   [
+    61.729312896728516,
+    119.25570678710938,
+    250.70094299316406
+   ],
+   [
+    120.34933471679688,
+    153.09046936035156,
+    296.954833984375
+   ]
+  ],
+  "04 | 后颈 · 碎梢 1.R / 04 | 后颈 · 碎梢 2.R": [
+   62,
+   [
+    -15.659385681152344,
+    105.4797592163086,
+    241.54205322265625
+   ],
+   [
+    -2.1743457317352295,
+    166.1898956298828,
+    298.5833740234375
+   ]
+  ],
+  "04 | 后颈 · 碎梢 1.R / 04 | 后颈 · 碎梢 1.L": [
+   82,
+   [
+    -4.370050430297852,
+    85.95146179199219,
+    232.0207977294922
+   ],
+   [
+    17.56419563293457,
+    174.73431396484375,
+    297.295654296875
+   ]
+  ],
+  "04 | 后颈 · 碎梢 2.R / 04 | 后颈 · 碎梢 3.R": [
+   62,
+   [
+    -34.86237335205078,
+    110.64960479736328,
+    238.30419921875
+   ],
+   [
+    -25.987733840942383,
+    166.6454620361328,
+    294.12371826171875
+   ]
+  ],
+  "04 | 后颈 · 碎梢 3.R / 04 | 后颈 · 碎梢 4.R": [
+   56,
+   [
+    -55.5496711730957,
+    114.9383316040039,
+    241.5572509765625
+   ],
+   [
+    -48.40938949584961,
+    166.25392150878906,
+    289.5386657714844
+   ]
+  ],
+  "04 | 后颈 · 碎梢 1.L / 04 | 后颈 · 碎梢 2.L": [
+   76,
+   [
+    10.59656047821045,
+    92.02779388427734,
+    238.18309020996094
+   ],
+   [
+    40.45970153808594,
+    166.74493408203125,
+    290.8009033203125
+   ]
+  ],
+  "04 | 后颈 · 碎梢 2.L / 04 | 后颈 · 碎梢 3.L": [
+   68,
+   [
+    27.9749755859375,
+    98.23775482177734,
+    241.95870971679688
+   ],
+   [
+    65.00456237792969,
+    162.27386474609375,
+    285.34381103515625
+   ]
+  ],
+  "04 | 后颈 · 碎梢 3.L / 04 | 后颈 · 碎梢 4.L": [
+   64,
+   [
+    47.844818115234375,
+    107.46309661865234,
+    245.69908142089844
+   ],
+   [
+    89.43682861328125,
+    149.01893615722656,
+    288.7490539550781
+   ]
+  ],
+  "04 | 发结 · 上翘 / 04 | 发结 · 额前": [
+   62,
+   [
+    115.7429428100586,
+    -19.39797592163086,
+    805.791748046875
+   ],
+   [
+    161.3631134033203,
+    -3.840963840484619,
+    869.97705078125
+   ]
+  ],
+  "04 | 发结 · 上翘 / 04 | 发结 · 左尖": [
+   76,
+   [
+    121.43183135986328,
+    -19.062496185302734,
+    803.48876953125
+   ],
+   [
+    161.3631134033203,
+    3.360247850418091,
+    859.0108642578125
+   ]
+  ],
+  "04 | 发结 · 上翘 / 05 | 01 · 流瀑主束": [
+   81,
+   [
+    103.17877197265625,
+    3.35648775100708,
+    813.8713989257812
+   ],
+   [
+    164.77081298828125,
+    45.927101135253906,
+    909.3639526367188
+   ]
+  ],
+  "04 | 发结 · 上翘 / 05 | 06 · 朝光面": [
+   77,
+   [
+    113.50308990478516,
+    -3.918938398361206,
+    816.0508422851562
+   ],
+   [
+    164.77081298828125,
+    43.76493835449219,
+    905.3504638671875
+   ]
+  ],
+  "04 | 发结 · 上翘 / 04 | 扎口 · 结心": [
+   60,
+   [
+    96.46263885498047,
+    -19.39797592163086,
+    834.64892578125
+   ],
+   [
+    157.0147705078125,
+    43.76493835449219,
+    905.3504638671875
+   ]
+  ],
+  "04 | 发结 · 额前 / 04 | 发结 · 左尖": [
+   110,
+   [
+    118.2635498046875,
+    -49.80841827392578,
+    806.5074462890625
+   ],
+   [
+    164.87875366210938,
+    -4.10011100769043,
+    855.28369140625
+   ]
+  ],
+  "04 | 发结 · 额前 / 04 | 扎口 · 结心": [
+   62,
+   [
+    106.83429718017578,
+    -69.603759765625,
+    812.4413452148438
+   ],
+   [
+    145.3918914794922,
+    -12.925518989562988,
+    883.5084838867188
+   ]
+  ],
+  "04 | 发结 · 左尖 / 04 | 扎口 · 结心": [
+   42,
+   [
+    151.0531768798828,
+    -68.28837585449219,
+    791.2482299804688
+   ],
+   [
+    183.08848571777344,
+    -39.28557586669922,
+    816.5306396484375
+   ]
+  ],
+  "04 | 发结 · 左尖 / 06 | 发夹 · 根座": [
+   59,
+   [
+    168.5382537841797,
+    -58.29036331176758,
+    804.9091796875
+   ],
+   [
+    186.4058074951172,
+    -19.140518188476562,
+    842.2430419921875
+   ]
+  ],
+  "04 | 发结 · 后翘 / 04 | 发结 · 右尖": [
+   112,
+   [
+    100.6069564819336,
+    66.36433410644531,
+    801.28076171875
+   ],
+   [
+    171.03109741210938,
+    129.78390502929688,
+    860.3382568359375
+   ]
+  ],
+  "04 | 发结 · 后翘 / 05 | 01 · 流瀑主束": [
+   116,
+   [
+    91.07693481445312,
+    58.16318893432617,
+    780.1319580078125
+   ],
+   [
+    183.28147888183594,
+    145.4068145751953,
+    872.073486328125
+   ]
+  ],
+  "04 | 发结 · 后翘 / 05 | 04 · 内掠": [
+   48,
+   [
+    156.46670532226562,
+    58.16318893432617,
+    789.0
+   ],
+   [
+    183.28147888183594,
+    99.64508819580078,
+    832.7025146484375
+   ]
+  ],
+  "04 | 发结 · 后翘 / 05 | 07 · 高挑": [
+   51,
+   [
+    106.35694885253906,
+    68.21571350097656,
+    826.7781982421875
+   ],
+   [
+    159.09202575683594,
+    116.90693664550781,
+    867.2794189453125
+   ]
+  ],
+  "04 | 发结 · 后翘 / 05 | 10 · 后绺": [
+   57,
+   [
+    152.5900421142578,
+    58.16318893432617,
+    776.3513793945312
+   ],
+   [
+    183.28147888183594,
+    112.17024993896484,
+    821.1310424804688
+   ]
+  ],
+  "04 | 发结 · 后翘 / 05 | 13 · 结上挑丝": [
+   38,
+   [
+    118.5335464477539,
+    117.44728088378906,
+    819.839111328125
+   ],
+   [
+    146.92117309570312,
+    145.4068145751953,
+    852.7548217773438
+   ]
+  ],
+  "04 | 发结 · 后翘 / 04 | 扎口 · 结心": [
+   98,
+   [
+    100.6069564819336,
+    58.16318893432617,
+    776.3513793945312
+   ],
+   [
+    183.28147888183594,
+    117.16729736328125,
+    860.3382568359375
+   ]
+  ],
+  "04 | 发结 · 右尖 / 05 | 01 · 流瀑主束": [
+   102,
+   [
+    101.58977508544922,
+    55.7897834777832,
+    806.342041015625
+   ],
+   [
+    223.62088012695312,
+    173.20738220214844,
+    844.5655517578125
+   ]
+  ],
+  "04 | 发结 · 右尖 / 05 | 02 · 下弦卷": [
+   64,
+   [
+    167.00514221191406,
+    114.18721771240234,
+    817.7328491210938
+   ],
+   [
+    217.47625732421875,
+    171.95184326171875,
+    857.81787109375
+   ]
+  ],
+  "04 | 发结 · 右尖 / 05 | 03 · 内卷尖": [
+   63,
+   [
+    205.08053588867188,
+    142.0642547607422,
+    763.7689819335938
+   ],
+   [
+    235.3240966796875,
+    196.248291015625,
+    836.080078125
+   ]
+  ],
+  "04 | 发结 · 右尖 / 05 | 07 · 高挑": [
+   53,
+   [
+    115.4350357055664,
+    70.00579071044922,
+    830.2655639648438
+   ],
+   [
+    167.36497497558594,
+    111.19683837890625,
+    859.3516845703125
+   ]
+  ],
+  "04 | 发结 · 右尖 / 05 | 10 · 后绺": [
+   144,
+   [
+    161.65097045898438,
+    102.32538604736328,
+    791.7705078125
+   ],
+   [
+    234.9327850341797,
+    199.12234497070312,
+    854.0951538085938
+   ]
+  ],
+  "04 | 发结 · 右尖 / 04 | 扎口 · 结心": [
+   48,
+   [
+    122.6336441040039,
+    83.19007873535156,
+    817.4514770507812
+   ],
+   [
+    161.73377990722656,
+    114.843994140625,
+    854.163330078125
+   ]
+  ],
+  "05 | 01 · 流瀑主束 / 05 | 02 · 下弦卷": [
+   577,
+   [
+    156.77711486816406,
+    65.22701263427734,
+    96.53937530517578
+   ],
+   [
+    431.4052734375,
+    324.62640380859375,
+    859.1546630859375
+   ]
+  ],
+  "05 | 01 · 流瀑主束 / 05 | 03 · 内卷尖": [
+   477,
+   [
+    211.78492736816406,
+    80.30341339111328,
+    184.3658905029297
+   ],
+   [
+    451.79290771484375,
+    285.91668701171875,
+    847.0374145507812
+   ]
+  ],
+  "05 | 01 · 流瀑主束 / 05 | 04 · 内掠": [
+   446,
+   [
+    160.31898498535156,
+    33.04096603393555,
+    311.3608093261719
+   ],
+   [
+    476.049560546875,
+    187.52676391601562,
+    846.7431640625
+   ]
+  ],
+  "05 | 01 · 流瀑主束 / 05 | 05 · 肩前细卷": [
+   302,
+   [
+    338.1174621582031,
+    105.3817138671875,
+    268.1127014160156
+   ],
+   [
+    467.9226379394531,
+    176.88229370117188,
+    727.5966186523438
+   ]
+  ],
+  "05 | 01 · 流瀑主束 / 05 | 06 · 朝光面": [
+   288,
+   [
+    122.34078216552734,
+    6.483460903167725,
+    640.2379760742188
+   ],
+   [
+    462.1075744628906,
+    148.50770568847656,
+    942.6177368164062
+   ]
+  ],
+  "05 | 01 · 流瀑主束 / 05 | 07 · 高挑": [
+   204,
+   [
+    126.35188293457031,
+    37.13550567626953,
+    641.8189697265625
+   ],
+   [
+    490.1564025878906,
+    241.95372009277344,
+    972.243408203125
+   ]
+  ],
+  "05 | 01 · 流瀑主束 / 05 | 08 · 外缘碎发": [
+   42,
+   [
+    478.76416015625,
+    184.041015625,
+    647.7656860351562
+   ],
+   [
+    488.71600341796875,
+    239.82981872558594,
+    733.5758666992188
+   ]
+  ],
+  "05 | 01 · 流瀑主束 / 05 | 09 · 小回钩": [
+   130,
+   [
+    344.1454772949219,
+    195.4884033203125,
+    206.57481384277344
+   ],
+   [
+    448.07879638671875,
+    260.0259704589844,
+    327.1006164550781
+   ]
+  ],
+  "05 | 01 · 流瀑主束 / 05 | 10 · 后绺": [
+   347,
+   [
+    153.80113220214844,
+    56.10260772705078,
+    484.4454040527344
+   ],
+   [
+    441.8833312988281,
+    328.6872863769531,
+    880.9020385742188
+   ]
+  ],
+  "05 | 01 · 流瀑主束 / 05 | 11 · 后绺次梢": [
+   119,
+   [
+    266.0693054199219,
+    202.51162719726562,
+    652.2753295898438
+   ],
+   [
+    381.946044921875,
+    315.7015380859375,
+    822.1432495117188
+   ]
+  ],
+  "05 | 01 · 流瀑主束 / 05 | 11b · 内后翘": [
+   316,
+   [
+    312.64251708984375,
+    180.02667236328125,
+    235.4907684326172
+   ],
+   [
+    409.717041015625,
+    321.86492919921875,
+    770.2979736328125
+   ]
+  ],
+  "05 | 01 · 流瀑主束 / 05 | 13 · 结上挑丝": [
+   170,
+   [
+    112.44849395751953,
+    117.41085052490234,
+    813.4590454101562
+   ],
+   [
+    306.5469665527344,
+    259.8923034667969,
+    908.758056640625
+   ]
+  ],
+  "05 | 01 · 流瀑主束 / 04 | 扎口 · 结心": [
+   121,
+   [
+    93.73336791992188,
+    6.465085029602051,
+    789.5728149414062
+   ],
+   [
+    228.154541015625,
+    122.80350494384766,
+    904.14501953125
+   ]
+  ],
+  "05 | 02 · 下弦卷 / 05 | 03 · 内卷尖": [
+   518,
+   [
+    212.32672119140625,
+    96.78202819824219,
+    126.20539093017578
+   ],
+   [
+    447.7638244628906,
+    262.3483581542969,
+    841.5494384765625
+   ]
+  ],
+  "05 | 02 · 下弦卷 / 05 | 04 · 内掠": [
+   111,
+   [
+    182.06292724609375,
+    84.2836685180664,
+    712.3385620117188
+   ],
+   [
+    314.0289611816406,
+    142.61976623535156,
+    834.5674438476562
+   ]
+  ],
+  "05 | 02 · 下弦卷 / 05 | 05 · 肩前细卷": [
+   102,
+   [
+    338.8973693847656,
+    135.21725463867188,
+    280.1850891113281
+   ],
+   [
+    424.7491760253906,
+    181.51849365234375,
+    449.5025939941406
+   ]
+  ],
+  "05 | 02 · 下弦卷 / 05 | 09 · 小回钩": [
+   255,
+   [
+    349.69195556640625,
+    181.35926818847656,
+    187.0368194580078
+   ],
+   [
+    447.31402587890625,
+    295.0245666503906,
+    513.132568359375
+   ]
+  ],
+  "05 | 02 · 下弦卷 / 05 | 10 · 后绺": [
+   411,
+   [
+    156.09336853027344,
+    84.2836685180664,
+    425.16510009765625
+   ],
+   [
+    426.2099609375,
+    324.781005859375,
+    849.0289306640625
+   ]
+  ],
+  "05 | 02 · 下弦卷 / 05 | 11 · 后绺次梢": [
+   213,
+   [
+    235.64608764648438,
+    211.7876434326172,
+    538.8579711914062
+   ],
+   [
+    387.44097900390625,
+    328.861572265625,
+    810.9277954101562
+   ]
+  ],
+  "05 | 02 · 下弦卷 / 05 | 11b · 内后翘": [
+   387,
+   [
+    275.7569274902344,
+    172.7911376953125,
+    213.08265686035156
+   ],
+   [
+    400.30169677734375,
+    328.861572265625,
+    762.0484008789062
+   ]
+  ],
+  "05 | 02 · 下弦卷 / 05 | 12 · 后缘飞丝": [
+   28,
+   [
+    287.3963317871094,
+    286.92779541015625,
+    694.0709228515625
+   ],
+   [
+    334.1886291503906,
+    302.730712890625,
+    730.8587646484375
+   ]
+  ],
+  "05 | 03 · 内卷尖 / 05 | 04 · 内掠": [
+   318,
+   [
+    223.58737182617188,
+    96.29100799560547,
+    382.7349853515625
+   ],
+   [
+    451.86895751953125,
+    181.12696838378906,
+    820.7875366210938
+   ]
+  ],
+  "05 | 03 · 内卷尖 / 05 | 05 · 肩前细卷": [
+   250,
+   [
+    332.296142578125,
+    138.33055114746094,
+    291.29376220703125
+   ],
+   [
+    451.86895751953125,
+    181.12696838378906,
+    693.435791015625
+   ]
+  ],
+  "05 | 03 · 内卷尖 / 05 | 09 · 小回钩": [
+   179,
+   [
+    342.7572021484375,
+    177.5325469970703,
+    238.19810485839844
+   ],
+   [
+    455.6240234375,
+    260.8770446777344,
+    508.5101013183594
+   ]
+  ],
+  "05 | 03 · 内卷尖 / 05 | 10 · 后绺": [
+   187,
+   [
+    207.5252685546875,
+    120.12845611572266,
+    656.4014892578125
+   ],
+   [
+    393.4639587402344,
+    263.7334289550781,
+    846.48388671875
+   ]
+  ],
+  "05 | 03 · 内卷尖 / 05 | 11 · 后绺次梢": [
+   84,
+   [
+    257.8126525878906,
+    214.82986450195312,
+    696.7171020507812
+   ],
+   [
+    361.169921875,
+    263.3790588378906,
+    806.43408203125
+   ]
+  ],
+  "05 | 03 · 内卷尖 / 05 | 11b · 内后翘": [
+   300,
+   [
+    274.0258483886719,
+    170.7529296875,
+    169.7567901611328
+   ],
+   [
+    407.140869140625,
+    263.5667724609375,
+    762.71923828125
+   ]
+  ],
+  "05 | 04 · 内掠 / 05 | 05 · 肩前细卷": [
+   353,
+   [
+    257.15728759765625,
+    66.5098876953125,
+    151.7814178466797
+   ],
+   [
+    457.2504577636719,
+    178.50389099121094,
+    667.6409301757812
+   ]
+  ],
+  "05 | 04 · 内掠 / 05 | 06 · 朝光面": [
+   222,
+   [
+    341.8978271484375,
+    75.71597290039062,
+    419.72705078125
+   ],
+   [
+    490.99444580078125,
+    150.56134033203125,
+    777.7841796875
+   ]
+  ],
+  "05 | 04 · 内掠 / 05 | 10 · 后绺": [
+   44,
+   [
+    164.10484313964844,
+    65.57656860351562,
+    779.5559692382812
+   ],
+   [
+    210.54139709472656,
+    106.4380874633789,
+    818.431884765625
+   ]
+  ],
+  "05 | 04 · 内掠 / 04 | 扎口 · 结心": [
+   60,
+   [
+    164.03466796875,
+    25.43552017211914,
+    779.5559692382812
+   ],
+   [
+    213.91574096679688,
+    91.62406158447266,
+    836.73095703125
+   ]
+  ],
+  "05 | 05 · 肩前细卷 / 05 | 06 · 朝光面": [
+   128,
+   [
+    383.35479736328125,
+    95.13106536865234,
+    496.1843566894531
+   ],
+   [
+    462.9273681640625,
+    147.48019409179688,
+    707.9617919921875
+   ]
+  ],
+  "05 | 06 · 朝光面 / 05 | 07 · 高挑": [
+   191,
+   [
+    125.7343978881836,
+    37.41947555541992,
+    745.3080444335938
+   ],
+   [
+    436.4225158691406,
+    143.21359252929688,
+    935.0008544921875
+   ]
+  ],
+  "05 | 06 · 朝光面 / 04 | 扎口 · 结心": [
+   78,
+   [
+    129.5048065185547,
+    -17.205493927001953,
+    837.2755737304688
+   ],
+   [
+    215.9763641357422,
+    90.68024444580078,
+    901.5302734375
+   ]
+  ],
+  "05 | 07 · 高挑 / 05 | 08 · 外缘碎发": [
+   356,
+   [
+    346.0240173339844,
+    166.06826782226562,
+    368.32281494140625
+   ],
+   [
+    545.6627807617188,
+    275.9957580566406,
+    854.7681884765625
+   ]
+  ],
+  "05 | 07 · 高挑 / 04 | 扎口 · 结心": [
+   60,
+   [
+    114.3783187866211,
+    43.1098747253418,
+    833.6183471679688
+   ],
+   [
+    171.4525146484375,
+    103.59088897705078,
+    895.383544921875
+   ]
+  ],
+  "05 | 09 · 小回钩 / 05 | 11b · 内后翘": [
+   148,
+   [
+    347.9087829589844,
+    194.77523803710938,
+    234.9139862060547
+   ],
+   [
+    408.4716796875,
+    280.5893249511719,
+    460.9928894042969
+   ]
+  ],
+  "05 | 10 · 后绺 / 05 | 11 · 后绺次梢": [
+   306,
+   [
+    265.84771728515625,
+    240.62705993652344,
+    346.3101806640625
+   ],
+   [
+    352.5390930175781,
+    371.44659423828125,
+    776.1723022460938
+   ]
+  ],
+  "05 | 10 · 后绺 / 05 | 11b · 内后翘": [
+   264,
+   [
+    296.17291259765625,
+    224.102294921875,
+    353.4227600097656
+   ],
+   [
+    402.6014709472656,
+    352.611572265625,
+    738.4379272460938
+   ]
+  ],
+  "05 | 10 · 后绺 / 05 | 12 · 后缘飞丝": [
+   40,
+   [
+    292.318359375,
+    275.70196533203125,
+    677.2664184570312
+   ],
+   [
+    315.39617919921875,
+    329.98760986328125,
+    720.877197265625
+   ]
+  ],
+  "05 | 10 · 后绺 / 05 | 13 · 结上挑丝": [
+   74,
+   [
+    219.77061462402344,
+    216.31494140625,
+    831.3082275390625
+   ],
+   [
+    313.38665771484375,
+    278.35552978515625,
+    872.7710571289062
+   ]
+  ],
+  "05 | 10 · 后绺 / 04 | 扎口 · 结心": [
+   35,
+   [
+    155.2420196533203,
+    68.7679443359375,
+    783.7863159179688
+   ],
+   [
+    186.8038787841797,
+    102.42527770996094,
+    812.990966796875
+   ]
+  ],
+  "05 | 11 · 后绺次梢 / 05 | 11b · 内后翘": [
+   247,
+   [
+    290.4305419921875,
+    238.2642822265625,
+    403.1571044921875
+   ],
+   [
+    365.6934509277344,
+    352.2396545410156,
+    778.02587890625
+   ]
+  ],
+  "05 | 11 · 后绺次梢 / 05 | 12 · 后缘飞丝": [
+   100,
+   [
+    282.4541015625,
+    288.7947998046875,
+    553.3196411132812
+   ],
+   [
+    295.2708435058594,
+    350.874755859375,
+    698.7330322265625
+   ]
+  ],
+  "06 | 雪花 · 六枝一体 / 06 | 发夹 · 根座": [
+   31,
+   [
+    210.91543579101562,
+    -130.7544708251953,
+    841.7127075195312
+   ],
+   [
+    239.62083435058594,
+    -115.1771469116211,
+    868.7130126953125
+   ]
+  ],
+  "04 | 扎口 · 结心 / 06 | 发夹 · 根座": [
+   37,
+   [
+    188.01873779296875,
+    -99.65876007080078,
+    822.4880981445312
+   ],
+   [
+    225.50784301757812,
+    -82.34123992919922,
+    855.8837280273438
+   ]
+  ]
+ }
+}

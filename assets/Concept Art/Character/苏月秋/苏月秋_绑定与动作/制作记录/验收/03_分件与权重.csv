@@ -1,0 +1,129 @@
+﻿ID,分件名,顶点,四边面,UV层,原顶点组,1骨顶点,2骨顶点,3骨顶点,4骨顶点,权重和最大偏差,修形数,变形骨数,变形骨
+1,01 | 头型 · 耳与面部,8822,8776,2,2,8822,0,0,0,0.0,0,1,head
+2,02 | 上睫与眼尾.L,758,695,2,2,758,0,0,0,0.0,0,1,head
+3,02 | 眼白.L,1073,1008,2,0,1073,0,0,0,0.0,0,1,head
+4,02 | 榛绿虹膜.L,617,588,2,0,617,0,0,0,0.0,0,1,eye.L
+5,02 | 细眉.L,170,168,2,0,170,0,0,0,0.0,0,1,head
+6,02 | 双眼皮.L,134,132,2,0,134,0,0,0,0.0,0,1,head
+7,02 | 下眼缘.L,140,138,2,0,140,0,0,0,0.0,0,1,head
+8,02 | 上睫与眼尾.R,750,679,2,2,750,0,0,0,0.0,0,1,head
+9,02 | 眼白.R,1073,1008,2,0,1073,0,0,0,0.0,0,1,head
+10,02 | 榛绿虹膜.R,617,588,2,0,617,0,0,0,0.0,0,1,eye.R
+11,02 | 细眉.R,170,168,2,0,170,0,0,0,0.0,0,1,head
+12,02 | 双眼皮.R,134,132,2,0,134,0,0,0,0.0,0,1,head
+13,02 | 下眼缘.R,140,138,2,0,140,0,0,0,0.0,0,1,head
+14,02 | 上齿,401,357,1,2,401,0,0,0,0.0,0,1,head
+15,02 | 舌面,188,164,1,2,188,0,0,0,0.0,0,1,head
+16,02 | 微笑唇线,248,246,2,0,248,0,0,0,0.0,0,1,head
+17,03 | 后发与右翘梢,8746,8681,2,3,8746,0,0,0,0.0,0,1,head
+18,03 | 分缝刘海与颊发,6162,6121,2,2,6162,0,0,0,0.0,0,1,head
+19,03 | 长鬓发.L,3941,3924,2,2,379,2704,858,0,3.4458935260772705e-08,0,7,head / lock.01.L / lock.02.L / lock.03.L / lock.04.L / lock.05.L / lock.06.L
+20,03 | 长鬓发.R,3933,3916,2,2,379,2660,894,0,3.3993273973464966e-08,1,7,head / lock.01.R / lock.02.R / lock.03.R / lock.04.R / lock.05.R / lock.06.R
+21,03 | 小辫 · 外卷.L,2142,2121,2,2,1463,679,0,0,2.9802322387695312e-08,0,2,head / tuft.01.L
+22,03 | 小辫 · 贴耳卷.L,1017,1005,2,2,414,603,0,0,2.9802322387695312e-08,0,2,head / tuft.02.L
+23,03 | 小辫 · 飞翘.L,253,244,2,2,73,180,0,0,2.9802322387695312e-08,0,2,head / tuft.03.L
+24,03 | 右侧分缝.R,570,568,2,2,570,0,0,0,0.0,0,1,head
+25,03 | 小辫扎口.L,338,336,1,0,338,0,0,0,0.0,0,1,head
+26,03 | 绕绳 1.L,224,224,1,0,224,0,0,0,0.0,0,1,head
+27,03 | 绕绳 2.L,224,224,1,0,224,0,0,0,0.0,0,1,head
+28,04 | 奶油兔 · 圆脸.L,398,396,1,0,398,0,0,0,0.0,0,1,head
+29,04 | 奶油兔 · 内耳.L,398,396,1,0,398,0,0,0,0.0,0,1,head
+30,04 | 奶油兔 · 外耳.L,398,396,1,0,398,0,0,0,0.0,0,1,head
+31,04 | 发夹弹簧片.L,114,112,1,0,114,0,0,0,0.0,0,1,head
+32,04 | 奶油兔 · 圆脸.R,398,396,1,0,398,0,0,0,0.0,0,1,head
+33,04 | 奶油兔 · 外耳.R,398,396,1,0,398,0,0,0,0.0,0,1,head
+34,04 | 奶油兔 · 内耳.R,398,396,1,0,398,0,0,0,0.0,0,1,head
+35,04 | 发夹弹簧片.R,114,112,1,0,114,0,0,0,0.0,0,1,head
+36,03 | 后发 · 中缝左缘,250,248,2,0,250,0,0,0,0.0,0,1,head
+37,03 | 后发 · 中缝右缘,250,248,2,0,250,0,0,0,0.0,0,1,head
+38,03 | 后发 · 外轮廓.R,250,248,2,0,250,0,0,0,0.0,0,1,head
+39,03 | 后发 · 内层回卷.R,250,248,2,0,250,0,0,0,0.0,0,1,head
+40,03 | 耳后碎发.R,250,248,2,0,250,0,0,0,0.0,0,1,head
+41,03 | 后发 · 外轮廓.L,250,248,2,0,250,0,0,0,0.0,0,1,head
+42,03 | 后发 · 内层回卷.L,250,248,2,0,250,0,0,0,0.0,0,1,head
+43,03 | 耳后碎发.L,250,248,2,0,250,0,0,0,0.0,0,1,head
+44,03 | 飞丝 · 右侧弧线.R,250,248,2,0,250,0,0,0,0.0,0,1,head
+45,03 | 飞丝 · 小辫上缘.L,250,248,2,0,250,0,0,0,0.0,0,1,head
+46,03 | 小辫 · 上分束.L,250,248,2,0,250,0,0,0,0.0,0,1,head
+47,03 | 小辫 · 下分束.L,250,248,2,0,250,0,0,0,0.0,0,1,head
+48,03 | 刘海 · 中心左弯,250,248,2,0,250,0,0,0,0.0,0,1,head
+49,03 | 刘海 · 中心右弯,250,248,2,0,250,0,0,0,0.0,0,1,head
+50,03 | 刘海 · 斜分.L,250,248,2,0,250,0,0,0,0.0,0,1,head
+51,06 | V领背心 · 肩背补全,4692,4556,1,0,1532,1682,1090,388,4.470348358154297e-08,8,7,chest / hips / spine / upper_chest / vest.lift.L / vest.lift.R / vest.mid
+52,06 | 象牙白衬衣 · 领下,740,672,1,1,740,0,0,0,0.0,0,1,upper_chest
+53,06 | 衬衣门襟,175,144,1,0,175,0,0,0,0.0,0,1,upper_chest
+54,06 | 罗纹V领.L,224,186,1,0,224,0,0,0,0.0,0,1,upper_chest
+55,06 | 罗纹V领.R,224,186,1,0,224,0,0,0,0.0,0,1,upper_chest
+56,06 | 衬衫扣 1,62,60,1,0,62,0,0,0,0.0,0,1,upper_chest
+57,06 | 衬衫扣 2,62,60,1,0,62,0,0,0,0.0,0,1,upper_chest
+58,06 | 衬衫扣 3,62,60,1,0,62,0,0,0,0.0,0,1,upper_chest
+59,06 | 衬衫翻领,381,337,1,2,381,0,0,0,0.0,0,1,upper_chest
+60,06 | 衬衫下摆.L,180,152,1,0,180,0,0,0,0.0,1,1,shirt.tail.L
+61,06 | 衬衫下摆.R,180,152,1,0,180,0,0,0,0.0,1,1,shirt.tail.R
+62,06 | 蝴蝶结 · 双翼,875,873,1,2,875,0,0,0,0.0,0,1,upper_chest
+63,06 | 蝴蝶结 · 垂带.L,267,265,1,2,131,136,0,0,2.9802322387695312e-08,0,2,ribbon.L / upper_chest
+64,06 | 蝴蝶结 · 垂带.R,256,254,1,2,127,129,0,0,2.9802322387695312e-08,0,2,ribbon.R / upper_chest
+65,06 | 蝴蝶结 · 束芯,119,102,1,1,119,0,0,0,0.0,0,1,upper_chest
+66,01 | 颈部 · 埋入下颌,561,540,1,0,361,80,120,0,2.9802322387695312e-08,0,3,head / neck / upper_chest
+67,09 | 手与腕.L,2334,2322,1,2,921,741,418,254,4.470348358154297e-08,1,17,forearm.roll.L / hand.L / index.01.L / index.02.L / index.03.L / middle.01.L / middle.02.L / middle.03.L / pinky.01.L / pinky.02.L / pinky.03.L / ring.01.L / ring.02.L / ring.03.L / thumb.01.L / thumb.02.L / thumb.03.L
+68,09 | 手与腕.R,2334,2322,1,2,921,741,418,254,4.470348358154297e-08,1,17,forearm.roll.R / hand.R / index.01.R / index.02.R / index.03.R / middle.01.R / middle.02.R / middle.03.R / pinky.01.R / pinky.02.R / pinky.03.R / ring.01.R / ring.02.R / ring.03.R / thumb.01.R / thumb.02.R / thumb.03.R
+69,07 | 橄榄百褶裙,1460,1313,1,2,14,59,21,1366,4.470348358154297e-08,12,80,skirt.Back.01 / skirt.Back.02 / skirt.Back.03 / skirt.Back.04 / skirt.Back.05 / skirt.Back1.L.01 / skirt.Back1.L.02 / skirt.Back1.L.03 / skirt.Back1.L.04 / skirt.Back1.L.05 / skirt.Back1.R.01 / skirt.Back1.R.02 / skirt.Back1.R.03 / skirt.Back1.R.04 / skirt.Back1.R.05 / skirt.Back2.L.01 / skirt.Back2.L.02 / skirt.Back2.L.03 / skirt.Back2.L.04 / skirt.Back2.L.05 / skirt.Back2.R.01 / skirt.Back2.R.02 / skirt.Back2.R.03 / skirt.Back2.R.04 / skirt.Back2.R.05 / skirt.Back3.L.01 / skirt.Back3.L.02 / skirt.Back3.L.03 / skirt.Back3.L.04 / skirt.Back3.L.05 / skirt.Back3.R.01 / skirt.Back3.R.02 / skirt.Back3.R.03 / skirt.Back3.R.04 / skirt.Back3.R.05 / skirt.Front.01 / skirt.Front.02 / skirt.Front.03 / skirt.Front.04 / skirt.Front.05 / skirt.Front1.L.01 / skirt.Front1.L.02 / skirt.Front1.L.03 / skirt.Front1.L.04 / skirt.Front1.L.05 / skirt.Front1.R.01 / skirt.Front1.R.02 / skirt.Front1.R.03 / skirt.Front1.R.04 / skirt.Front1.R.05 / skirt.Front2.L.01 / skirt.Front2.L.02 / skirt.Front2.L.03 / skirt.Front2.L.04 / skirt.Front2.L.05 / skirt.Front2.R.01 / skirt.Front2.R.02 / skirt.Front2.R.03 / skirt.Front2.R.04 / skirt.Front2.R.05 / skirt.Front3.L.01 / skirt.Front3.L.02 / skirt.Front3.L.03 / skirt.Front3.L.04 / skirt.Front3.L.05 / skirt.Front3.R.01 / skirt.Front3.R.02 / skirt.Front3.R.03 / skirt.Front3.R.04 / skirt.Front3.R.05 / skirt.Side.L.01 / skirt.Side.L.02 / skirt.Side.L.03 / skirt.Side.L.04 / skirt.Side.L.05 / skirt.Side.R.01 / skirt.Side.R.02 / skirt.Side.R.03 / skirt.Side.R.04 / skirt.Side.R.05
+70,07 | 腰腿 · 连续网格,935,907,1,2,195,726,14,0,2.9802322387695312e-08,0,7,hips / knee.fold.L / knee.fold.R / shin.L / shin.R / thigh.L / thigh.R
+71,08 | 短袜.R,898,867,1,2,415,483,0,0,2.9802322387695312e-08,0,3,foot.R / shin.R / toe.R
+72,08 | 短袜.L,898,867,1,2,415,483,0,0,2.9802322387695312e-08,0,3,foot.L / shin.L / toe.L
+73,08 | 乐福鞋.R,2110,2108,1,2,1652,458,0,0,2.9802322387695312e-08,0,2,foot.R / toe.R
+74,08 | 乐福鞋.L,2110,2108,1,2,1652,458,0,0,2.9802322387695312e-08,0,2,foot.L / toe.L
+75,05 | 针织开衫 · 袖与口袋,19717,19519,1,2,729,8513,3143,7332,4.470348358154297e-08,20,62,chest / clavicle.L / clavicle.R / forearm.L / forearm.R / forearm.roll.L / forearm.roll.R / hand.L / hand.R / hem.Back.01 / hem.Back.02 / hem.Back.03 / hem.Back.04 / hem.Back1.L.01 / hem.Back1.L.02 / hem.Back1.L.03 / hem.Back1.L.04 / hem.Back1.R.01 / hem.Back1.R.02 / hem.Back1.R.03 / hem.Back1.R.04 / hem.Back2.L.01 / hem.Back2.L.02 / hem.Back2.L.03 / hem.Back2.L.04 / hem.Back2.R.01 / hem.Back2.R.02 / hem.Back2.R.03 / hem.Back2.R.04 / hem.Front.01 / hem.Front.02 / hem.Front.03 / hem.Front.04 / hem.Front1.L.01 / hem.Front1.L.02 / hem.Front1.L.03 / hem.Front1.L.04 / hem.Front1.R.01 / hem.Front1.R.02 / hem.Front1.R.03 / hem.Front1.R.04 / hem.Front2.L.01 / hem.Front2.L.02 / hem.Front2.L.03 / hem.Front2.L.04 / hem.Front2.R.01 / hem.Front2.R.02 / hem.Front2.R.03 / hem.Front2.R.04 / hem.Side.L.01 / hem.Side.L.02 / hem.Side.L.03 / hem.Side.L.04 / hem.Side.R.01 / hem.Side.R.02 / hem.Side.R.03 / hem.Side.R.04 / sleeve.fold.L / sleeve.fold.R / upper_arm.L / upper_arm.R / upper_chest
+76,05 | 绒毛翻领,8516,8273,1,2,5675,1393,1448,0,4.470348358154297e-08,8,5,chest / hem.Front.01 / hem.Front1.L.01 / hem.Front1.R.01 / upper_chest
+77,05 | 青果扣 1,146,144,1,0,0,0,0,146,2.2351741790771484e-08,14,4,hem.Front1.R.03 / hem.Front1.R.04 / hem.Front2.R.03 / hem.Front2.R.04
+78,05 | 青果扣 2,146,144,1,0,0,0,0,146,1.210719347000122e-08,14,4,hem.Front.02 / hem.Front.03 / hem.Front1.R.02 / hem.Front1.R.03
+79,05 | 青果扣 3,146,144,1,0,0,0,0,146,2.2351741790771484e-08,14,4,hem.Front.01 / hem.Front.02 / hem.Front1.R.01 / hem.Front1.R.02
+80,05 | 青果扣 4,146,144,1,0,0,0,146,0,7.450580596923828e-09,14,3,chest / hem.Front.01 / hem.Front1.R.01
+81,05 | 锁眼线 1,108,108,1,0,0,0,0,108,2.2351741790771484e-08,13,4,hem.Front1.L.03 / hem.Front1.L.04 / hem.Front2.L.03 / hem.Front2.L.04
+82,05 | 锁眼线 2,108,108,1,0,0,0,0,108,3.3527612686157227e-08,14,4,hem.Front.01 / hem.Front.02 / hem.Front1.L.01 / hem.Front1.L.02
+83,05 | 锁眼线 3,108,108,1,0,0,0,108,0,7.450580596923828e-09,9,3,chest / hem.Front.01 / hem.Front1.L.01
+84,05 | 锁眼线 4,108,108,1,0,0,0,0,108,2.2351741790771484e-08,12,4,hem.Front.01 / hem.Front.02 / hem.Front1.R.01 / hem.Front1.R.02
+85,试背 · 10 | 主仓 · 弧顶与背垫,2530,2528,1,0,2530,0,0,0,0.0,0,1,bag.body
+86,试背 · 10 | 前袋 · 独立布层,1002,1000,1,0,1002,0,0,0,0.0,0,1,bag.body
+87,试背 · 10 | 前袋滚边,672,672,1,0,672,0,0,0,0.0,0,1,bag.body
+88,试背 · 10 | 前袋拉链,342,340,1,0,342,0,0,0,0.0,0,1,bag.body
+89,试背 · 10 | 前袋链牙,274,272,1,0,274,0,0,0,0.0,0,1,bag.body
+90,试背 · 10 | 拉头底座 1,114,112,1,0,114,0,0,0,0.0,0,1,bag.body
+91,试背 · 10 | 银色拉片 1,238,236,1,0,238,0,0,0,0.0,0,1,bag.body
+92,试背 · 10 | 拉片环 1,120,120,1,0,120,0,0,0,0.0,0,1,bag.body
+93,试背 · 10 | 侧插袋.R,930,928,1,0,930,0,0,0,0.0,0,1,bag.body
+94,试背 · 10 | 插袋包边.R,264,264,1,0,264,0,0,0,0.0,0,1,bag.body
+95,试背 · 10 | 侧插袋.L,930,928,1,0,930,0,0,0,0.0,0,1,bag.body
+96,试背 · 10 | 插袋包边.L,264,264,1,0,264,0,0,0,0.0,0,1,bag.body
+97,试背 · 10 | 侧袋 · 木尺,312,310,1,0,312,0,0,0,0.0,0,1,bag.body
+98,试背 · 10 | 主仓齿带,1550,1548,1,0,1550,0,0,0,0.0,0,1,bag.body
+99,试背 · 10 | 织带滚边.R,1034,1032,1,0,1034,0,0,0,0.0,0,1,bag.body
+100,试背 · 10 | 织带滚边.L,1034,1032,1,0,1034,0,0,0,0.0,0,1,bag.body
+101,试背 · 10 | 主仓链牙,1034,1032,1,0,1034,0,0,0,0.0,0,1,bag.body
+102,试背 · 12 | 趴趴兔 · 躯干与前爪,6884,6882,1,4,6884,0,0,0,0.0,1,1,bag.top
+103,试背 · 12 | 趴趴兔 · 垂耳与脸,6221,6219,1,4,6221,0,0,0,0.0,1,1,bag.top
+104,试背 · 12 | 趴趴兔 · 后爪,342,340,1,4,342,0,0,0,0.0,1,1,bag.top
+105,试背 · 12 | 咖啡眼珠.R,98,96,1,0,98,0,0,0,0.0,1,1,bag.top
+106,试背 · 12 | 咖啡眼珠.L,98,96,1,0,98,0,0,0,0.0,1,1,bag.top
+107,试背 · 12 | 橙色小鼻子,98,96,1,0,98,0,0,0,0.0,1,1,bag.top
+108,试背 · 13 | 白绒团子与兔耳,10673,10671,1,4,10673,0,0,0,0.0,1,1,bag.charm
+109,试背 · 10 | 拉头底座 2,114,112,1,0,114,0,0,0,0.0,0,1,bag.body
+110,试背 · 10 | 银色拉片 2,238,236,1,0,238,0,0,0,0.0,0,1,bag.body
+111,试背 · 10 | 拉片环 2,120,120,1,0,120,0,0,0,0.0,0,1,bag.body
+112,试背 · 13 | 链节 01,160,160,1,0,160,0,0,0,0.0,1,1,bag.bunny
+113,试背 · 13 | 链节 02,160,160,1,0,160,0,0,0,0.0,1,1,bag.bunny
+114,试背 · 13 | 链节 03,160,160,1,0,160,0,0,0,0.0,1,1,bag.bunny
+115,试背 · 13 | 链节 04,160,160,1,0,160,0,0,0,0.0,1,1,bag.bunny
+116,试背 · 13 | 链节 05,160,160,1,0,160,0,0,0,0.0,1,1,bag.bunny
+117,试背 · 13 | 链节 06,160,160,1,0,160,0,0,0,0.0,1,1,bag.bunny
+118,试背 · 13 | 链节 07,160,160,1,0,160,0,0,0,0.0,1,1,bag.bunny
+119,试背 · 13 | 穿绳环,96,96,1,0,96,0,0,0,0.0,1,1,bag.bunny
+128,试背 · 11 | 提手,442,440,1,0,442,0,0,0,0.0,0,1,bag.body
+129,试背 · 11 | 贴肩衬带.L,994,992,1,0,386,608,0,0,2.9802322387695312e-08,0,20,bag.body / bag.buckle.L / bag.shoulder.01.L / bag.shoulder.02.L / bag.shoulder.03.L / bag.shoulder.04.L / bag.shoulder.05.L / bag.shoulder.06.L / bag.shoulder.07.L / bag.shoulder.08.L / bag.shoulder.09.L / bag.shoulder.10.L / bag.shoulder.11.L / bag.shoulder.12.L / bag.shoulder.13.L / bag.shoulder.14.L / bag.shoulder.15.L / bag.shoulder.16.L / bag.shoulder.17.L / bag.shoulder.18.L
+130,试背 · 11 | 腋下调节织带.L,754,752,1,0,322,432,0,0,2.9802322387695312e-08,0,15,bag.body / bag.buckle.L / bag.under.01.L / bag.under.02.L / bag.under.03.L / bag.under.04.L / bag.under.05.L / bag.under.06.L / bag.under.07.L / bag.under.08.L / bag.under.09.L / bag.under.10.L / bag.under.11.L / bag.under.12.L / bag.under.13.L
+131,试背 · 11 | 胸前调节扣.L,156,156,1,0,156,0,0,0,0.0,0,1,bag.buckle.L
+132,试背 · 11 | 胸前调节扣.L · 横档,50,48,1,0,50,0,0,0,0.0,0,1,bag.buckle.L
+133,试背 · 11 | 贴肩衬带.R,994,992,1,0,386,608,0,0,2.9802322387695312e-08,0,20,bag.body / bag.buckle.R / bag.shoulder.01.R / bag.shoulder.02.R / bag.shoulder.03.R / bag.shoulder.04.R / bag.shoulder.05.R / bag.shoulder.06.R / bag.shoulder.07.R / bag.shoulder.08.R / bag.shoulder.09.R / bag.shoulder.10.R / bag.shoulder.11.R / bag.shoulder.12.R / bag.shoulder.13.R / bag.shoulder.14.R / bag.shoulder.15.R / bag.shoulder.16.R / bag.shoulder.17.R / bag.shoulder.18.R
+134,试背 · 11 | 腋下调节织带.R,754,752,1,0,322,432,0,0,2.9802322387695312e-08,0,15,bag.body / bag.buckle.R / bag.under.01.R / bag.under.02.R / bag.under.03.R / bag.under.04.R / bag.under.05.R / bag.under.06.R / bag.under.07.R / bag.under.08.R / bag.under.09.R / bag.under.10.R / bag.under.11.R / bag.under.12.R / bag.under.13.R
+135,试背 · 11 | 胸前调节扣.R,156,156,1,0,156,0,0,0,0.0,0,1,bag.buckle.R
+136,试背 · 11 | 胸前调节扣.R · 横档,50,48,1,0,50,0,0,0,0.0,0,1,bag.buckle.R

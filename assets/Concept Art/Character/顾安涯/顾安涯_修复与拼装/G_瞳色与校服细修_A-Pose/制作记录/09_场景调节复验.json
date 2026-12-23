@@ -1,0 +1,71 @@
+{
+ "sha256": "3baf4337278ce446b2375fa4e986f186a99d7c13c6c0fe178b24ba65afebba67",
+ "drivers": 13,
+ "engine": "CYCLES",
+ "properties": {
+  "原画光色": {
+   "default": 1.0,
+   "drivers": 1,
+   "maxRGB": 0.29019612073898315,
+   "mae": 0.010225653648376465,
+   "changedPixels": 256657,
+   "view": "blazer"
+  },
+  "窗下暖影": {
+   "default": 0.647,
+   "drivers": 6,
+   "maxRGB": 0.2039216160774231,
+   "mae": 0.045902177691459656,
+   "changedPixels": 600130,
+   "view": "direct"
+  },
+  "瞳底紫光": {
+   "default": 1.0,
+   "drivers": 1,
+   "maxRGB": 0.4274510145187378,
+   "mae": 0.0006585917435586452,
+   "changedPixels": 10631,
+   "view": "iris"
+  },
+  "瞳面映光": {
+   "default": 1.0,
+   "drivers": 1,
+   "maxRGB": 0.7764706611633301,
+   "mae": 0.0009965720819309354,
+   "changedPixels": 11201,
+   "view": "iris"
+  },
+  "发内挑染": {
+   "default": 1.0,
+   "drivers": 1,
+   "maxRGB": 0.45098045468330383,
+   "mae": 0.03372161462903023,
+   "changedPixels": 335581,
+   "view": "lock"
+  },
+  "皮鞋反光": {
+   "default": 1.0,
+   "drivers": 1,
+   "maxRGB": 0.5882353782653809,
+   "mae": 0.00709975091740489,
+   "changedPixels": 110557,
+   "view": "pair"
+  },
+  "鞋口遮光": {
+   "default": 1.0,
+   "drivers": 1,
+   "maxRGB": 0.07450979948043823,
+   "mae": 0.00019141111988574266,
+   "changedPixels": 12894,
+   "view": "pair"
+  },
+  "褶面明暗": {
+   "default": 1.0,
+   "drivers": 1,
+   "maxRGB": 0.11764708161354065,
+   "mae": 0.009327947162091732,
+   "changedPixels": 154617,
+   "view": "elbow"
+  }
+ }
+}

@@ -1,0 +1,3176 @@
+{
+ "blender": "5.3.1",
+ "file": "顾安涯_校服_A-Pose.blend",
+ "sha256": "f049170c8d3c9a046e1f406182b2fe1d89475fe0f31ba7c2516e1498845f1d5e",
+ "meshes": 94,
+ "cameras": 12,
+ "defaultCamera": "取景 · 01 正面",
+ "materials": 24,
+ "textures": {
+  "A_面部与颈部.png": {
+   "x": 2048,
+   "y": 2048,
+   "packedMatches": true,
+   "sha256": "379f2460746bb9556c4f5857217b15dea4f1510f146e4161814a958e04e3458f"
+  },
+  "B_眉眼与表情.png": {
+   "x": 2048,
+   "y": 2048,
+   "packedMatches": true,
+   "sha256": "0d12075e4eee64bfa7a4413036434b8188e3324623b97564a229c3e121923b76"
+  },
+  "C_发色.png": {
+   "x": 4096,
+   "y": 4096,
+   "packedMatches": true,
+   "sha256": "8e3ae044b58c992b3b4a380847ad9be900c7e875efd33f3af25bd05b395a6540"
+  },
+  "D_制服上装.png": {
+   "x": 4096,
+   "y": 4096,
+   "packedMatches": true,
+   "sha256": "702b582cde61dcddbc98fc3d9398ff90dbabe676297f91a040b06625d690f403"
+  },
+  "E_百褶裙.png": {
+   "x": 2048,
+   "y": 2048,
+   "packedMatches": true,
+   "sha256": "a2f8a63de20a0f3f0be647245599f34388d8a1100aee13d76f3473b35bd71abd"
+  },
+  "F_手足与短袜.png": {
+   "x": 4096,
+   "y": 4096,
+   "packedMatches": true,
+   "sha256": "a6361a9ea382039317c1650de7134876380cdd35cf71e8eb940b537568621159"
+  },
+  "G_皮鞋.png": {
+   "x": 2048,
+   "y": 2048,
+   "packedMatches": true,
+   "sha256": "fc3d7e2a9cece01380dade851e491a4d65cb8be455e3d63ec68e8d551a95c68d"
+  },
+  "H_校徽与配件.png": {
+   "x": 2048,
+   "y": 2048,
+   "packedMatches": true,
+   "sha256": "6178da079852855c5237f7258da8b4da592bfbce1876871e7c5063467a019bbe"
+  },
+  "I_面部光影.png": {
+   "x": 1536,
+   "y": 1536,
+   "packedMatches": true,
+   "sha256": "ea5e6f43552bb8f3a9233d73cb696aed11621a465f52d130eaf17a4e19752dc2"
+  },
+  "J_顺发笔触.png": {
+   "x": 512,
+   "y": 1024,
+   "packedMatches": true,
+   "sha256": "a949ada17d5ef50c24b18726edb52125319347d4b56d5eea53495f8d2c21da89"
+  },
+  "K_虹膜下光.png": {
+   "x": 768,
+   "y": 768,
+   "packedMatches": true,
+   "sha256": "e481a7efde9558056ec5466ce551add6d92740e2524efbae3c46fa869e48755b"
+  }
+ },
+ "objects": {
+  "01 头型与颈部": {
+   "vertices": 16420,
+   "edges": 32836,
+   "quads": 16418,
+   "uvSets": [
+    "UVMap",
+    "Face_SDF"
+   ],
+   "base": "A_面部与颈部.png",
+   "kind": "face",
+   "openEdges": 0,
+   "wireEdges": 0,
+   "multiEdges": 0,
+   "reversedEdges": 0,
+   "pinches": 0,
+   "seams": 1139,
+   "nonconvex": 0,
+   "selectionGroups": [
+    "颈部",
+    "口周",
+    "右眼白",
+    "右耳附近",
+    "左眼白",
+    "左耳附近"
+   ],
+   "boundaries": [],
+   "connected": 1,
+   "volume_ml": 5577.9458586,
+   "edge_lengths_mm": [
+    0.014975,
+    1.39923,
+    16.09222
+   ],
+   "maxShapeRatio": 39.8
+  },
+  "02 腰腿与短袜": {
+   "vertices": 11614,
+   "edges": 23224,
+   "quads": 11612,
+   "uvSets": [
+    "UVMap"
+   ],
+   "base": "F_手足与短袜.png",
+   "kind": "legs",
+   "openEdges": 0,
+   "wireEdges": 0,
+   "multiEdges": 0,
+   "reversedEdges": 0,
+   "pinches": 0,
+   "seams": 754,
+   "nonconvex": 0,
+   "selectionGroups": [
+    "左短袜",
+    "左腿",
+    "右短袜",
+    "右腿"
+   ],
+   "boundaries": [],
+   "connected": 1,
+   "volume_ml": 17953.3411053,
+   "edge_lengths_mm": [
+    0.224361,
+    5.088121,
+    45.261988
+   ],
+   "maxShapeRatio": 16.0
+  },
+  "03 手.L": {
+   "vertices": 13950,
+   "edges": 27896,
+   "quads": 13948,
+   "uvSets": [
+    "UVMap"
+   ],
+   "base": "F_手足与短袜.png",
+   "kind": "hands",
+   "openEdges": 0,
+   "wireEdges": 0,
+   "multiEdges": 0,
+   "reversedEdges": 0,
+   "pinches": 0,
+   "seams": 903,
+   "nonconvex": 0,
+   "selectionGroups": [
+    "拇指",
+    "食指",
+    "中指",
+    "无名指",
+    "小指"
+   ],
+   "boundaries": [],
+   "connected": 1,
+   "volume_ml": 203.9326834,
+   "edge_lengths_mm": [
+    0.013961,
+    1.059686,
+    12.522492
+   ],
+   "maxShapeRatio": 26.3
+  },
+  "03 手.R": {
+   "vertices": 13950,
+   "edges": 27896,
+   "quads": 13948,
+   "uvSets": [
+    "UVMap"
+   ],
+   "base": "F_手足与短袜.png",
+   "kind": "hands",
+   "openEdges": 0,
+   "wireEdges": 0,
+   "multiEdges": 0,
+   "reversedEdges": 0,
+   "pinches": 0,
+   "seams": 903,
+   "nonconvex": 0,
+   "selectionGroups": [
+    "拇指",
+    "食指",
+    "中指",
+    "无名指",
+    "小指"
+   ],
+   "boundaries": [],
+   "connected": 1,
+   "volume_ml": 203.9387193,
+   "edge_lengths_mm": [
+    0.013961,
+    1.059686,
+    12.522492
+   ],
+   "maxShapeRatio": 26.3
+  },
+  "04 暗银戒 · 左手小指": {
+   "vertices": 748,
+   "edges": 1496,
+   "quads": 748,
+   "uvSets": [
+    "UVMap"
+   ],
+   "base": "H_校徽与配件.png",
+   "kind": "silver",
+   "openEdges": 0,
+   "wireEdges": 0,
+   "multiEdges": 0,
+   "reversedEdges": 0,
+   "pinches": 0,
+   "seams": 61,
+   "nonconvex": 0,
+   "selectionGroups": [],
+   "boundaries": [],
+   "connected": 1,
+   "volume_ml": 0.1376404,
+   "edge_lengths_mm": [
+    0.115151,
+    0.778927,
+    2.37877
+   ],
+   "maxShapeRatio": 8.9
+  },
+  "05 西装与衬衫领": {
+   "vertices": 22728,
+   "edges": 45303,
+   "quads": 22573,
+   "uvSets": [
+    "UVMap"
+   ],
+   "base": "D_制服上装.png",
+   "kind": "coat",
+   "openEdges": 314,
+   "wireEdges": 0,
+   "multiEdges": 0,
+   "reversedEdges": 0,
+   "pinches": 0,
+   "seams": 2159,
+   "nonconvex": 0,
+   "selectionGroups": [
+    "后开衩",
+    "领口",
+    "左袖口",
+    "左衣袋附近",
+    "右袖口",
+    "右衣袋附近"
+   ],
+   "boundaries": [
+    148,
+    78,
+    44,
+    44
+   ],
+   "connected": 1,
+   "edge_lengths_mm": [
+    0.05039,
+    3.603492,
+    49.207242
+   ],
+   "maxShapeRatio": 63.1
+  },
+  "06 百褶裙 · 18 道": {
+   "vertices": 6552,
+   "edges": 12852,
+   "quads": 6300,
+   "uvSets": [
+    "UVMap"
+   ],
+   "base": "E_百褶裙.png",
+   "kind": "skirt",
+   "openEdges": 504,
+   "wireEdges": 0,
+   "multiEdges": 0,
+   "reversedEdges": 0,
+   "pinches": 0,
+   "seams": 50,
+   "nonconvex": 0,
+   "selectionGroups": [
+    "裙腰",
+    "裙摆折边",
+    "褶 01",
+    "褶 02",
+    "褶 03",
+    "褶 04",
+    "褶 05",
+    "褶 06",
+    "褶 07",
+    "褶 08",
+    "褶 09",
+    "褶 10",
+    "褶 11",
+    "褶 12",
+    "褶 13",
+    "褶 14",
+    "褶 15",
+    "褶 16",
+    "褶 17",
+    "褶 18"
+   ],
+   "boundaries": [
+    252,
+    252
+   ],
+   "connected": 1,
+   "edge_lengths_mm": [
+    0.231338,
+    7.157444,
+    24.084286
+   ],
+   "maxShapeRatio": 56.9
+  },
+  "07 衬衣袖口.L": {
+   "vertices": 912,
+   "edges": 1824,
+   "quads": 912,
+   "uvSets": [
+    "UVMap"
+   ],
+   "base": "H_校徽与配件.png",
+   "kind": "ivory",
+   "openEdges": 0,
+   "wireEdges": 0,
+   "multiEdges": 0,
+   "reversedEdges": 0,
+   "pinches": 0,
+   "seams": 67,
+   "nonconvex": 0,
+   "selectionGroups": [],
+   "boundaries": [],
+   "connected": 1,
+   "volume_ml": 9.346913,
+   "edge_lengths_mm": [
+    0.194855,
+    3.420998,
+    11.081304
+   ],
+   "maxShapeRatio": 17.1
+  },
+  "07 衬衣袖口.R": {
+   "vertices": 912,
+   "edges": 1824,
+   "quads": 912,
+   "uvSets": [
+    "UVMap"
+   ],
+   "base": "H_校徽与配件.png",
+   "kind": "ivory",
+   "openEdges": 0,
+   "wireEdges": 0,
+   "multiEdges": 0,
+   "reversedEdges": 0,
+   "pinches": 0,
+   "seams": 67,
+   "nonconvex": 0,
+   "selectionGroups": [],
+   "boundaries": [],
+   "connected": 1,
+   "volume_ml": 9.346913,
+   "edge_lengths_mm": [
+    0.194855,
+    3.420998,
+    11.081304
+   ],
+   "maxShapeRatio": 17.1
+  },
+  "08 衬衫瓷扣 1": {
+   "vertices": 394,
+   "edges": 784,
+   "quads": 392,
+   "uvSets": [
+    "UVMap"
+   ],
+   "base": "H_校徽与配件.png",
+   "kind": "porcelain",
+   "openEdges": 0,
+   "wireEdges": 0,
+   "multiEdges": 0,
+   "reversedEdges": 0,
+   "pinches": 0,
+   "seams": 69,
+   "nonconvex": 0,
+   "selectionGroups": [],
+   "boundaries": [],
+   "connected": 1,
+   "volume_ml": 0.0734015,
+   "edge_lengths_mm": [
+    0.126463,
+    0.707671,
+    1.725294
+   ],
+   "maxShapeRatio": 6.7
+  },
+  "08 衬衫瓷扣 2": {
+   "vertices": 394,
+   "edges": 784,
+   "quads": 392,
+   "uvSets": [
+    "UVMap"
+   ],
+   "base": "H_校徽与配件.png",
+   "kind": "porcelain",
+   "openEdges": 0,
+   "wireEdges": 0,
+   "multiEdges": 0,
+   "reversedEdges": 0,
+   "pinches": 0,
+   "seams": 69,
+   "nonconvex": 0,
+   "selectionGroups": [],
+   "boundaries": [],
+   "connected": 1,
+   "volume_ml": 0.0781022,
+   "edge_lengths_mm": [
+    0.126413,
+    0.721822,
+    1.727121
+   ],
+   "maxShapeRatio": 6.8
+  },
+  "08 黄铜校扣 1": {
+   "vertices": 394,
+   "edges": 784,
+   "quads": 392,
+   "uvSets": [
+    "UVMap"
+   ],
+   "base": "H_校徽与配件.png",
+   "kind": "brass",
+   "openEdges": 0,
+   "wireEdges": 0,
+   "multiEdges": 0,
+   "reversedEdges": 0,
+   "pinches": 0,
+   "seams": 69,
+   "nonconvex": 0,
+   "selectionGroups": [],
+   "boundaries": [],
+   "connected": 1,
+   "volume_ml": 0.829345,
+   "edge_lengths_mm": [
+    0.283688,
+    1.547308,
+    3.846972
+   ],
+   "maxShapeRatio": 6.7
+  },
+  "08 黄铜校扣 2": {
+   "vertices": 394,
+   "edges": 784,
+   "quads": 392,
+   "uvSets": [
+    "UVMap"
+   ],
+   "base": "H_校徽与配件.png",
+   "kind": "brass",
+   "openEdges": 0,
+   "wireEdges": 0,
+   "multiEdges": 0,
+   "reversedEdges": 0,
+   "pinches": 0,
+   "seams": 69,
+   "nonconvex": 0,
+   "selectionGroups": [],
+   "boundaries": [],
+   "connected": 1,
+   "volume_ml": 0.8494128,
+   "edge_lengths_mm": [
+    0.28385,
+    1.584541,
+    3.857476
+   ],
+   "maxShapeRatio": 6.7
+  },
+  "09 袖扣 1.L": {
+   "vertices": 394,
+   "edges": 784,
+   "quads": 392,
+   "uvSets": [
+    "UVMap"
+   ],
+   "base": "H_校徽与配件.png",
+   "kind": "brass",
+   "openEdges": 0,
+   "wireEdges": 0,
+   "multiEdges": 0,
+   "reversedEdges": 0,
+   "pinches": 0,
+   "seams": 69,
+   "nonconvex": 0,
+   "selectionGroups": [],
+   "boundaries": [],
+   "connected": 1,
+   "volume_ml": 0.5667921,
+   "edge_lengths_mm": [
+    0.225653,
+    1.195011,
+    3.078819
+   ],
+   "maxShapeRatio": 7.4
+  },
+  "09 袖扣 1.R": {
+   "vertices": 394,
+   "edges": 784,
+   "quads": 392,
+   "uvSets": [
+    "UVMap"
+   ],
+   "base": "H_校徽与配件.png",
+   "kind": "brass",
+   "openEdges": 0,
+   "wireEdges": 0,
+   "multiEdges": 0,
+   "reversedEdges": 0,
+   "pinches": 0,
+   "seams": 69,
+   "nonconvex": 0,
+   "selectionGroups": [],
+   "boundaries": [],
+   "connected": 1,
+   "volume_ml": 0.5667746,
+   "edge_lengths_mm": [
+    0.225653,
+    1.195026,
+    3.078816
+   ],
+   "maxShapeRatio": 7.4
+  },
+  "09 袖扣 2.L": {
+   "vertices": 394,
+   "edges": 784,
+   "quads": 392,
+   "uvSets": [
+    "UVMap"
+   ],
+   "base": "H_校徽与配件.png",
+   "kind": "brass",
+   "openEdges": 0,
+   "wireEdges": 0,
+   "multiEdges": 0,
+   "reversedEdges": 0,
+   "pinches": 0,
+   "seams": 69,
+   "nonconvex": 0,
+   "selectionGroups": [],
+   "boundaries": [],
+   "connected": 1,
+   "volume_ml": 0.560013,
+   "edge_lengths_mm": [
+    0.226703,
+    1.191112,
+    3.061515
+   ],
+   "maxShapeRatio": 7.4
+  },
+  "09 袖扣 2.R": {
+   "vertices": 394,
+   "edges": 784,
+   "quads": 392,
+   "uvSets": [
+    "UVMap"
+   ],
+   "base": "H_校徽与配件.png",
+   "kind": "brass",
+   "openEdges": 0,
+   "wireEdges": 0,
+   "multiEdges": 0,
+   "reversedEdges": 0,
+   "pinches": 0,
+   "seams": 69,
+   "nonconvex": 0,
+   "selectionGroups": [],
+   "boundaries": [],
+   "connected": 1,
+   "volume_ml": 0.5600013,
+   "edge_lengths_mm": [
+    0.226671,
+    1.191102,
+    3.061528
+   ],
+   "maxShapeRatio": 7.4
+  },
+  "10 左胸袋": {
+   "vertices": 651,
+   "edges": 1258,
+   "quads": 608,
+   "uvSets": [
+    "UVMap",
+    "纹样"
+   ],
+   "base": "H_校徽与配件.png",
+   "kind": "pocket",
+   "openEdges": 84,
+   "wireEdges": 0,
+   "multiEdges": 0,
+   "reversedEdges": 0,
+   "pinches": 0,
+   "seams": 0,
+   "nonconvex": 0,
+   "selectionGroups": [],
+   "boundaries": [
+    84
+   ],
+   "connected": 1,
+   "edge_lengths_mm": [
+    0.292404,
+    1.987507,
+    7.458392
+   ],
+   "maxShapeRatio": 25.5
+  },
+  "10 麦穗盾徽": {
+   "vertices": 651,
+   "edges": 1258,
+   "quads": 608,
+   "uvSets": [
+    "UVMap",
+    "纹样"
+   ],
+   "base": "H_校徽与配件.png",
+   "kind": "crest",
+   "openEdges": 84,
+   "wireEdges": 0,
+   "multiEdges": 0,
+   "reversedEdges": 0,
+   "pinches": 0,
+   "seams": 0,
+   "nonconvex": 0,
+   "selectionGroups": [],
+   "boundaries": [
+    84
+   ],
+   "connected": 1,
+   "edge_lengths_mm": [
+    0.234788,
+    1.423925,
+    4.623255
+   ],
+   "maxShapeRatio": 15.8
+  },
+  "11 乐福鞋.L": {
+   "vertices": 4559,
+   "edges": 9068,
+   "quads": 4510,
+   "uvSets": [
+    "UVMap"
+   ],
+   "base": "G_皮鞋.png",
+   "kind": "loafer",
+   "openEdges": 96,
+   "wireEdges": 0,
+   "multiEdges": 0,
+   "reversedEdges": 0,
+   "pinches": 0,
+   "seams": 372,
+   "nonconvex": 0,
+   "selectionGroups": [],
+   "boundaries": [
+    96
+   ],
+   "connected": 1,
+   "edge_lengths_mm": [
+    0.16395,
+    4.453919,
+    19.502767
+   ],
+   "maxShapeRatio": 39.1
+  },
+  "11 乐福鞋.R": {
+   "vertices": 4559,
+   "edges": 9068,
+   "quads": 4510,
+   "uvSets": [
+    "UVMap"
+   ],
+   "base": "G_皮鞋.png",
+   "kind": "loafer",
+   "openEdges": 96,
+   "wireEdges": 0,
+   "multiEdges": 0,
+   "reversedEdges": 0,
+   "pinches": 0,
+   "seams": 372,
+   "nonconvex": 0,
+   "selectionGroups": [],
+   "boundaries": [
+    96
+   ],
+   "connected": 1,
+   "edge_lengths_mm": [
+    0.16395,
+    4.453919,
+    19.502767
+   ],
+   "maxShapeRatio": 39.1
+  },
+  "12 叠跟.L": {
+   "vertices": 674,
+   "edges": 1344,
+   "quads": 672,
+   "uvSets": [
+    "UVMap"
+   ],
+   "base": "G_皮鞋.png",
+   "kind": "heel",
+   "openEdges": 0,
+   "wireEdges": 0,
+   "multiEdges": 0,
+   "reversedEdges": 0,
+   "pinches": 0,
+   "seams": 109,
+   "nonconvex": 0,
+   "selectionGroups": [],
+   "boundaries": [],
+   "connected": 1,
+   "volume_ml": 116.2993835,
+   "edge_lengths_mm": [
+    0.666148,
+    3.547389,
+    35.559096
+   ],
+   "maxShapeRatio": 12.1
+  },
+  "12 叠跟.R": {
+   "vertices": 674,
+   "edges": 1344,
+   "quads": 672,
+   "uvSets": [
+    "UVMap"
+   ],
+   "base": "G_皮鞋.png",
+   "kind": "heel",
+   "openEdges": 0,
+   "wireEdges": 0,
+   "multiEdges": 0,
+   "reversedEdges": 0,
+   "pinches": 0,
+   "seams": 109,
+   "nonconvex": 0,
+   "selectionGroups": [],
+   "boundaries": [],
+   "connected": 1,
+   "volume_ml": 116.3008525,
+   "edge_lengths_mm": [
+    0.666148,
+    3.547389,
+    35.559096
+   ],
+   "maxShapeRatio": 12.1
+  },
+  "13 鞋面横带.L": {
+   "vertices": 731,
+   "edges": 1402,
+   "quads": 672,
+   "uvSets": [
+    "UVMap"
+   ],
+   "base": "G_皮鞋.png",
+   "kind": "strap",
+   "openEdges": 116,
+   "wireEdges": 0,
+   "multiEdges": 0,
+   "reversedEdges": 0,
+   "pinches": 0,
+   "seams": 0,
+   "nonconvex": 0,
+   "selectionGroups": [],
+   "boundaries": [
+    116
+   ],
+   "connected": 1,
+   "edge_lengths_mm": [
+    0.545171,
+    1.88574,
+    6.576553
+   ],
+   "maxShapeRatio": 8.2
+  },
+  "13 鞋面横带.R": {
+   "vertices": 731,
+   "edges": 1402,
+   "quads": 672,
+   "uvSets": [
+    "UVMap"
+   ],
+   "base": "G_皮鞋.png",
+   "kind": "strap",
+   "openEdges": 116,
+   "wireEdges": 0,
+   "multiEdges": 0,
+   "reversedEdges": 0,
+   "pinches": 0,
+   "seams": 0,
+   "nonconvex": 0,
+   "selectionGroups": [],
+   "boundaries": [
+    116
+   ],
+   "connected": 1,
+   "edge_lengths_mm": [
+    0.545171,
+    1.88574,
+    6.576553
+   ],
+   "maxShapeRatio": 8.2
+  },
+  "15 微笑": {
+   "vertices": 460,
+   "edges": 823,
+   "quads": 364,
+   "uvSets": [
+    "UVMap"
+   ],
+   "base": "B_眉眼与表情.png",
+   "kind": "smile",
+   "openEdges": 190,
+   "wireEdges": 0,
+   "multiEdges": 0,
+   "reversedEdges": 0,
+   "pinches": 0,
+   "seams": 0,
+   "nonconvex": 0,
+   "selectionGroups": [],
+   "boundaries": [
+    190
+   ],
+   "connected": 1,
+   "edge_lengths_mm": [
+    0.041582,
+    0.369411,
+    0.922763
+   ],
+   "maxShapeRatio": 11.4
+  },
+  "15 鼻尖": {
+   "vertices": 95,
+   "edges": 166,
+   "quads": 72,
+   "uvSets": [
+    "UVMap"
+   ],
+   "base": "B_眉眼与表情.png",
+   "kind": "nose",
+   "openEdges": 44,
+   "wireEdges": 0,
+   "multiEdges": 0,
+   "reversedEdges": 0,
+   "pinches": 0,
+   "seams": 0,
+   "nonconvex": 0,
+   "selectionGroups": [],
+   "boundaries": [
+    44
+   ],
+   "connected": 1,
+   "edge_lengths_mm": [
+    0.029356,
+    0.260163,
+    0.450015
+   ],
+   "maxShapeRatio": 15.3
+  },
+  "16 虹膜.L": {
+   "vertices": 880,
+   "edges": 1698,
+   "quads": 819,
+   "uvSets": [
+    "UV0",
+    "draw"
+   ],
+   "base": "B_眉眼与表情.png",
+   "kind": "iris",
+   "openEdges": 120,
+   "wireEdges": 0,
+   "multiEdges": 0,
+   "reversedEdges": 0,
+   "pinches": 0,
+   "seams": 0,
+   "nonconvex": 0,
+   "selectionGroups": [],
+   "boundaries": [
+    120
+   ],
+   "connected": 1,
+   "edge_lengths_mm": [
+    0.069419,
+    0.870925,
+    1.129338
+   ],
+   "maxShapeRatio": 15.5
+  },
+  "16 虹膜.R": {
+   "vertices": 880,
+   "edges": 1698,
+   "quads": 819,
+   "uvSets": [
+    "UV0",
+    "draw"
+   ],
+   "base": "B_眉眼与表情.png",
+   "kind": "iris",
+   "openEdges": 120,
+   "wireEdges": 0,
+   "multiEdges": 0,
+   "reversedEdges": 0,
+   "pinches": 0,
+   "seams": 0,
+   "nonconvex": 0,
+   "selectionGroups": [],
+   "boundaries": [
+    120
+   ],
+   "connected": 1,
+   "edge_lengths_mm": [
+    0.069423,
+    0.870973,
+    1.129242
+   ],
+   "maxShapeRatio": 15.5
+  },
+  "17 上眼线.L": {
+   "vertices": 960,
+   "edges": 1814,
+   "quads": 855,
+   "uvSets": [
+    "UVMap"
+   ],
+   "base": "B_眉眼与表情.png",
+   "kind": "lash",
+   "openEdges": 208,
+   "wireEdges": 0,
+   "multiEdges": 0,
+   "reversedEdges": 0,
+   "pinches": 0,
+   "seams": 0,
+   "nonconvex": 0,
+   "selectionGroups": [],
+   "boundaries": [
+    208
+   ],
+   "connected": 1,
+   "edge_lengths_mm": [
+    0.013899,
+    0.671357,
+    1.843797
+   ],
+   "maxShapeRatio": 80.3
+  },
+  "17 上眼线.R": {
+   "vertices": 960,
+   "edges": 1814,
+   "quads": 855,
+   "uvSets": [
+    "UVMap"
+   ],
+   "base": "B_眉眼与表情.png",
+   "kind": "lash",
+   "openEdges": 208,
+   "wireEdges": 0,
+   "multiEdges": 0,
+   "reversedEdges": 0,
+   "pinches": 0,
+   "seams": 0,
+   "nonconvex": 0,
+   "selectionGroups": [],
+   "boundaries": [
+    208
+   ],
+   "connected": 1,
+   "edge_lengths_mm": [
+    0.013895,
+    0.67194,
+    1.843842
+   ],
+   "maxShapeRatio": 80.4
+  },
+  "17 上睑褶.L": {
+   "vertices": 168,
+   "edges": 290,
+   "quads": 123,
+   "uvSets": [
+    "UVMap"
+   ],
+   "base": "B_眉眼与表情.png",
+   "kind": "lid",
+   "openEdges": 88,
+   "wireEdges": 0,
+   "multiEdges": 0,
+   "reversedEdges": 0,
+   "pinches": 0,
+   "seams": 0,
+   "nonconvex": 0,
+   "selectionGroups": [],
+   "boundaries": [
+    88
+   ],
+   "connected": 1,
+   "edge_lengths_mm": [
+    0.025021,
+    0.609814,
+    1.263391
+   ],
+   "maxShapeRatio": 49.5
+  },
+  "17 上睑褶.R": {
+   "vertices": 168,
+   "edges": 290,
+   "quads": 123,
+   "uvSets": [
+    "UVMap"
+   ],
+   "base": "B_眉眼与表情.png",
+   "kind": "lid",
+   "openEdges": 88,
+   "wireEdges": 0,
+   "multiEdges": 0,
+   "reversedEdges": 0,
+   "pinches": 0,
+   "seams": 0,
+   "nonconvex": 0,
+   "selectionGroups": [],
+   "boundaries": [
+    88
+   ],
+   "connected": 1,
+   "edge_lengths_mm": [
+    0.024999,
+    0.609791,
+    1.260446
+   ],
+   "maxShapeRatio": 49.5
+  },
+  "17 眼尾.L": {
+   "vertices": 231,
+   "edges": 422,
+   "quads": 192,
+   "uvSets": [
+    "UVMap"
+   ],
+   "base": "B_眉眼与表情.png",
+   "kind": "lash",
+   "openEdges": 76,
+   "wireEdges": 0,
+   "multiEdges": 0,
+   "reversedEdges": 0,
+   "pinches": 0,
+   "seams": 0,
+   "nonconvex": 0,
+   "selectionGroups": [],
+   "boundaries": [
+    76
+   ],
+   "connected": 1,
+   "edge_lengths_mm": [
+    0.013698,
+    0.35004,
+    0.922379
+   ],
+   "maxShapeRatio": 27.1
+  },
+  "17 眼尾.R": {
+   "vertices": 231,
+   "edges": 422,
+   "quads": 192,
+   "uvSets": [
+    "UVMap"
+   ],
+   "base": "B_眉眼与表情.png",
+   "kind": "lash",
+   "openEdges": 76,
+   "wireEdges": 0,
+   "multiEdges": 0,
+   "reversedEdges": 0,
+   "pinches": 0,
+   "seams": 0,
+   "nonconvex": 0,
+   "selectionGroups": [],
+   "boundaries": [
+    76
+   ],
+   "connected": 1,
+   "edge_lengths_mm": [
+    0.013698,
+    0.350052,
+    0.922427
+   ],
+   "maxShapeRatio": 27.1
+  },
+  "17 睫羽.L": {
+   "vertices": 140,
+   "edges": 253,
+   "quads": 114,
+   "uvSets": [
+    "UVMap"
+   ],
+   "base": "B_眉眼与表情.png",
+   "kind": "lash",
+   "openEdges": 50,
+   "wireEdges": 0,
+   "multiEdges": 0,
+   "reversedEdges": 0,
+   "pinches": 0,
+   "seams": 0,
+   "nonconvex": 0,
+   "selectionGroups": [],
+   "boundaries": [
+    50
+   ],
+   "connected": 1,
+   "edge_lengths_mm": [
+    0.008696,
+    0.431673,
+    0.553174
+   ],
+   "maxShapeRatio": 58.4
+  },
+  "17 睫羽.R": {
+   "vertices": 140,
+   "edges": 253,
+   "quads": 114,
+   "uvSets": [
+    "UVMap"
+   ],
+   "base": "B_眉眼与表情.png",
+   "kind": "lash",
+   "openEdges": 50,
+   "wireEdges": 0,
+   "multiEdges": 0,
+   "reversedEdges": 0,
+   "pinches": 0,
+   "seams": 0,
+   "nonconvex": 0,
+   "selectionGroups": [],
+   "boundaries": [
+    50
+   ],
+   "connected": 1,
+   "edge_lengths_mm": [
+    0.008751,
+    0.433239,
+    0.552711
+   ],
+   "maxShapeRatio": 58.0
+  },
+  "18 下眼线.L": {
+   "vertices": 228,
+   "edges": 395,
+   "quads": 168,
+   "uvSets": [
+    "UVMap"
+   ],
+   "base": "B_眉眼与表情.png",
+   "kind": "tear",
+   "openEdges": 118,
+   "wireEdges": 0,
+   "multiEdges": 0,
+   "reversedEdges": 0,
+   "pinches": 0,
+   "seams": 0,
+   "nonconvex": 0,
+   "selectionGroups": [],
+   "boundaries": [
+    118
+   ],
+   "connected": 1,
+   "edge_lengths_mm": [
+    0.033022,
+    0.536774,
+    1.410747
+   ],
+   "maxShapeRatio": 24.6
+  },
+  "18 下眼线.R": {
+   "vertices": 228,
+   "edges": 395,
+   "quads": 168,
+   "uvSets": [
+    "UVMap"
+   ],
+   "base": "B_眉眼与表情.png",
+   "kind": "tear",
+   "openEdges": 118,
+   "wireEdges": 0,
+   "multiEdges": 0,
+   "reversedEdges": 0,
+   "pinches": 0,
+   "seams": 0,
+   "nonconvex": 0,
+   "selectionGroups": [],
+   "boundaries": [
+    118
+   ],
+   "connected": 1,
+   "edge_lengths_mm": [
+    0.033015,
+    0.536771,
+    1.410747
+   ],
+   "maxShapeRatio": 24.6
+  },
+  "18 下睫 1.L": {
+   "vertices": 40,
+   "edges": 66,
+   "quads": 27,
+   "uvSets": [
+    "UVMap"
+   ],
+   "base": "B_眉眼与表情.png",
+   "kind": "smalllash",
+   "openEdges": 24,
+   "wireEdges": 0,
+   "multiEdges": 0,
+   "reversedEdges": 0,
+   "pinches": 0,
+   "seams": 0,
+   "nonconvex": 0,
+   "selectionGroups": [],
+   "boundaries": [
+    24
+   ],
+   "connected": 1,
+   "edge_lengths_mm": [
+    0.022273,
+    0.229841,
+    0.499021
+   ],
+   "maxShapeRatio": 7.6
+  },
+  "18 下睫 1.R": {
+   "vertices": 40,
+   "edges": 66,
+   "quads": 27,
+   "uvSets": [
+    "UVMap"
+   ],
+   "base": "B_眉眼与表情.png",
+   "kind": "smalllash",
+   "openEdges": 24,
+   "wireEdges": 0,
+   "multiEdges": 0,
+   "reversedEdges": 0,
+   "pinches": 0,
+   "seams": 0,
+   "nonconvex": 0,
+   "selectionGroups": [],
+   "boundaries": [
+    24
+   ],
+   "connected": 1,
+   "edge_lengths_mm": [
+    0.022274,
+    0.229841,
+    0.498961
+   ],
+   "maxShapeRatio": 7.6
+  },
+  "18 下睫 2.L": {
+   "vertices": 40,
+   "edges": 66,
+   "quads": 27,
+   "uvSets": [
+    "UVMap"
+   ],
+   "base": "B_眉眼与表情.png",
+   "kind": "smalllash",
+   "openEdges": 24,
+   "wireEdges": 0,
+   "multiEdges": 0,
+   "reversedEdges": 0,
+   "pinches": 0,
+   "seams": 0,
+   "nonconvex": 0,
+   "selectionGroups": [],
+   "boundaries": [
+    24
+   ],
+   "connected": 1,
+   "edge_lengths_mm": [
+    0.021818,
+    0.313859,
+    0.496254
+   ],
+   "maxShapeRatio": 16.5
+  },
+  "18 下睫 2.R": {
+   "vertices": 40,
+   "edges": 66,
+   "quads": 27,
+   "uvSets": [
+    "UVMap"
+   ],
+   "base": "B_眉眼与表情.png",
+   "kind": "smalllash",
+   "openEdges": 24,
+   "wireEdges": 0,
+   "multiEdges": 0,
+   "reversedEdges": 0,
+   "pinches": 0,
+   "seams": 0,
+   "nonconvex": 0,
+   "selectionGroups": [],
+   "boundaries": [
+    24
+   ],
+   "connected": 1,
+   "edge_lengths_mm": [
+    0.021818,
+    0.313861,
+    0.49627
+   ],
+   "maxShapeRatio": 16.5
+  },
+  "18 下睫 3.L": {
+   "vertices": 40,
+   "edges": 66,
+   "quads": 27,
+   "uvSets": [
+    "UVMap"
+   ],
+   "base": "B_眉眼与表情.png",
+   "kind": "smalllash",
+   "openEdges": 24,
+   "wireEdges": 0,
+   "multiEdges": 0,
+   "reversedEdges": 0,
+   "pinches": 0,
+   "seams": 0,
+   "nonconvex": 0,
+   "selectionGroups": [],
+   "boundaries": [
+    24
+   ],
+   "connected": 1,
+   "edge_lengths_mm": [
+    0.02194,
+    0.290557,
+    0.530789
+   ],
+   "maxShapeRatio": 15.4
+  },
+  "18 下睫 3.R": {
+   "vertices": 40,
+   "edges": 66,
+   "quads": 27,
+   "uvSets": [
+    "UVMap"
+   ],
+   "base": "B_眉眼与表情.png",
+   "kind": "smalllash",
+   "openEdges": 24,
+   "wireEdges": 0,
+   "multiEdges": 0,
+   "reversedEdges": 0,
+   "pinches": 0,
+   "seams": 0,
+   "nonconvex": 0,
+   "selectionGroups": [],
+   "boundaries": [
+    24
+   ],
+   "connected": 1,
+   "edge_lengths_mm": [
+    0.02194,
+    0.290554,
+    0.530789
+   ],
+   "maxShapeRatio": 15.4
+  },
+  "18 下睫 4.L": {
+   "vertices": 40,
+   "edges": 66,
+   "quads": 27,
+   "uvSets": [
+    "UVMap"
+   ],
+   "base": "B_眉眼与表情.png",
+   "kind": "smalllash",
+   "openEdges": 24,
+   "wireEdges": 0,
+   "multiEdges": 0,
+   "reversedEdges": 0,
+   "pinches": 0,
+   "seams": 0,
+   "nonconvex": 0,
+   "selectionGroups": [],
+   "boundaries": [
+    24
+   ],
+   "connected": 1,
+   "edge_lengths_mm": [
+    0.021679,
+    0.233962,
+    0.559366
+   ],
+   "maxShapeRatio": 9.6
+  },
+  "18 下睫 4.R": {
+   "vertices": 40,
+   "edges": 66,
+   "quads": 27,
+   "uvSets": [
+    "UVMap"
+   ],
+   "base": "B_眉眼与表情.png",
+   "kind": "smalllash",
+   "openEdges": 24,
+   "wireEdges": 0,
+   "multiEdges": 0,
+   "reversedEdges": 0,
+   "pinches": 0,
+   "seams": 0,
+   "nonconvex": 0,
+   "selectionGroups": [],
+   "boundaries": [
+    24
+   ],
+   "connected": 1,
+   "edge_lengths_mm": [
+    0.021679,
+    0.233961,
+    0.559369
+   ],
+   "maxShapeRatio": 9.6
+  },
+  "19 眉.L": {
+   "vertices": 357,
+   "edges": 656,
+   "quads": 300,
+   "uvSets": [
+    "UVMap"
+   ],
+   "base": "B_眉眼与表情.png",
+   "kind": "brow",
+   "openEdges": 112,
+   "wireEdges": 0,
+   "multiEdges": 0,
+   "reversedEdges": 0,
+   "pinches": 0,
+   "seams": 0,
+   "nonconvex": 0,
+   "selectionGroups": [],
+   "boundaries": [
+    112
+   ],
+   "connected": 1,
+   "edge_lengths_mm": [
+    0.015836,
+    0.502785,
+    2.669779
+   ],
+   "maxShapeRatio": 168.6
+  },
+  "19 眉.R": {
+   "vertices": 357,
+   "edges": 656,
+   "quads": 300,
+   "uvSets": [
+    "UVMap"
+   ],
+   "base": "B_眉眼与表情.png",
+   "kind": "brow",
+   "openEdges": 112,
+   "wireEdges": 0,
+   "multiEdges": 0,
+   "reversedEdges": 0,
+   "pinches": 0,
+   "seams": 0,
+   "nonconvex": 0,
+   "selectionGroups": [],
+   "boundaries": [
+    112
+   ],
+   "connected": 1,
+   "edge_lengths_mm": [
+    0.015837,
+    0.502604,
+    2.678699
+   ],
+   "maxShapeRatio": 169.1
+  },
+  "20 贴头发底": {
+   "vertices": 3138,
+   "edges": 6272,
+   "quads": 3136,
+   "uvSets": [
+    "UVMap",
+    "矩形"
+   ],
+   "base": "C_发色.png",
+   "kind": "hair",
+   "openEdges": 0,
+   "wireEdges": 0,
+   "multiEdges": 0,
+   "reversedEdges": 0,
+   "pinches": 0,
+   "seams": 257,
+   "nonconvex": 0,
+   "selectionGroups": [
+    "前发际",
+    "头顶",
+    "后发际"
+   ],
+   "boundaries": [],
+   "connected": 1,
+   "volume_ml": 81.1551927,
+   "edge_lengths_mm": [
+    0.556484,
+    7.593016,
+    16.473
+   ],
+   "maxShapeRatio": 16.4
+  },
+  "21 后发 00": {
+   "vertices": 2578,
+   "edges": 5152,
+   "quads": 2576,
+   "uvSets": [
+    "UVMap",
+    "矩形"
+   ],
+   "base": "C_发色.png",
+   "kind": "hair",
+   "openEdges": 0,
+   "wireEdges": 0,
+   "multiEdges": 0,
+   "reversedEdges": 0,
+   "pinches": 0,
+   "seams": 147,
+   "nonconvex": 0,
+   "selectionGroups": [
+    "发根",
+    "中段",
+    "发梢"
+   ],
+   "flowRegion": 1,
+   "longitudinal": 91,
+   "circumference": 28,
+   "boundaries": [],
+   "connected": 1,
+   "volume_ml": 604.6536606,
+   "edge_lengths_mm": [
+    0.023369,
+    5.754975,
+    15.546161
+   ],
+   "maxShapeRatio": 30.4
+  },
+  "21 后发 01.L": {
+   "vertices": 2114,
+   "edges": 4224,
+   "quads": 2112,
+   "uvSets": [
+    "UVMap",
+    "矩形"
+   ],
+   "base": "C_发色.png",
+   "kind": "hair",
+   "openEdges": 0,
+   "wireEdges": 0,
+   "multiEdges": 0,
+   "reversedEdges": 0,
+   "pinches": 0,
+   "seams": 135,
+   "nonconvex": 0,
+   "selectionGroups": [
+    "发根",
+    "中段",
+    "发梢"
+   ],
+   "flowRegion": 2,
+   "longitudinal": 87,
+   "circumference": 24,
+   "boundaries": [],
+   "connected": 1,
+   "volume_ml": 230.9645218,
+   "edge_lengths_mm": [
+    0.047864,
+    4.818756,
+    14.818412
+   ],
+   "maxShapeRatio": 22.6
+  },
+  "21 后发 01.R": {
+   "vertices": 2258,
+   "edges": 4512,
+   "quads": 2256,
+   "uvSets": [
+    "UVMap",
+    "矩形"
+   ],
+   "base": "C_发色.png",
+   "kind": "hair",
+   "openEdges": 0,
+   "wireEdges": 0,
+   "multiEdges": 0,
+   "reversedEdges": 0,
+   "pinches": 0,
+   "seams": 141,
+   "nonconvex": 0,
+   "selectionGroups": [
+    "发根",
+    "中段",
+    "发梢"
+   ],
+   "flowRegion": 0,
+   "longitudinal": 93,
+   "circumference": 24,
+   "boundaries": [],
+   "connected": 1,
+   "volume_ml": 256.8156194,
+   "edge_lengths_mm": [
+    0.025996,
+    4.786101,
+    13.928386
+   ],
+   "maxShapeRatio": 22.9
+  },
+  "21 后发 02.L": {
+   "vertices": 2330,
+   "edges": 4656,
+   "quads": 2328,
+   "uvSets": [
+    "UVMap",
+    "矩形"
+   ],
+   "base": "C_发色.png",
+   "kind": "hair",
+   "openEdges": 0,
+   "wireEdges": 0,
+   "multiEdges": 0,
+   "reversedEdges": 0,
+   "pinches": 0,
+   "seams": 144,
+   "nonconvex": 0,
+   "selectionGroups": [
+    "发根",
+    "中段",
+    "发梢"
+   ],
+   "flowRegion": 3,
+   "longitudinal": 96,
+   "circumference": 24,
+   "boundaries": [],
+   "connected": 1,
+   "volume_ml": 322.2333794,
+   "edge_lengths_mm": [
+    0.034676,
+    5.028193,
+    14.51997
+   ],
+   "maxShapeRatio": 23.2
+  },
+  "21 后发 02.R": {
+   "vertices": 2210,
+   "edges": 4416,
+   "quads": 2208,
+   "uvSets": [
+    "UVMap",
+    "矩形"
+   ],
+   "base": "C_发色.png",
+   "kind": "hair",
+   "openEdges": 0,
+   "wireEdges": 0,
+   "multiEdges": 0,
+   "reversedEdges": 0,
+   "pinches": 0,
+   "seams": 139,
+   "nonconvex": 0,
+   "selectionGroups": [
+    "发根",
+    "中段",
+    "发梢"
+   ],
+   "flowRegion": -1,
+   "longitudinal": 91,
+   "circumference": 24,
+   "boundaries": [],
+   "connected": 1,
+   "volume_ml": 242.8003112,
+   "edge_lengths_mm": [
+    0.036624,
+    4.812788,
+    14.395508
+   ],
+   "maxShapeRatio": 21.6
+  },
+  "21 后发 03.L": {
+   "vertices": 2606,
+   "edges": 5208,
+   "quads": 2604,
+   "uvSets": [
+    "UVMap",
+    "矩形"
+   ],
+   "base": "C_发色.png",
+   "kind": "hair",
+   "openEdges": 0,
+   "wireEdges": 0,
+   "multiEdges": 0,
+   "reversedEdges": 0,
+   "pinches": 0,
+   "seams": 148,
+   "nonconvex": 0,
+   "selectionGroups": [
+    "发根",
+    "中段",
+    "发梢"
+   ],
+   "flowRegion": 4,
+   "longitudinal": 92,
+   "circumference": 28,
+   "boundaries": [],
+   "connected": 1,
+   "volume_ml": 254.1423464,
+   "edge_lengths_mm": [
+    0.033522,
+    4.172278,
+    14.426371
+   ],
+   "maxShapeRatio": 23.5
+  },
+  "21 后发 03.R": {
+   "vertices": 2634,
+   "edges": 5264,
+   "quads": 2632,
+   "uvSets": [
+    "UVMap",
+    "矩形"
+   ],
+   "base": "C_发色.png",
+   "kind": "hair",
+   "openEdges": 0,
+   "wireEdges": 0,
+   "multiEdges": 0,
+   "reversedEdges": 0,
+   "pinches": 0,
+   "seams": 149,
+   "nonconvex": 0,
+   "selectionGroups": [
+    "发根",
+    "中段",
+    "发梢"
+   ],
+   "flowRegion": -2,
+   "longitudinal": 93,
+   "circumference": 28,
+   "boundaries": [],
+   "connected": 1,
+   "volume_ml": 341.3282832,
+   "edge_lengths_mm": [
+    0.021322,
+    4.675413,
+    14.580793
+   ],
+   "maxShapeRatio": 22.1
+  },
+  "21 后发 04.L": {
+   "vertices": 2378,
+   "edges": 4752,
+   "quads": 2376,
+   "uvSets": [
+    "UVMap",
+    "矩形"
+   ],
+   "base": "C_发色.png",
+   "kind": "hair",
+   "openEdges": 0,
+   "wireEdges": 0,
+   "multiEdges": 0,
+   "reversedEdges": 0,
+   "pinches": 0,
+   "seams": 146,
+   "nonconvex": 0,
+   "selectionGroups": [
+    "发根",
+    "中段",
+    "发梢"
+   ],
+   "flowRegion": 5,
+   "longitudinal": 98,
+   "circumference": 24,
+   "boundaries": [],
+   "connected": 1,
+   "volume_ml": 243.0272614,
+   "edge_lengths_mm": [
+    0.023636,
+    4.80246,
+    15.168549
+   ],
+   "maxShapeRatio": 24.9
+  },
+  "21 后发 04.R": {
+   "vertices": 2306,
+   "edges": 4608,
+   "quads": 2304,
+   "uvSets": [
+    "UVMap",
+    "矩形"
+   ],
+   "base": "C_发色.png",
+   "kind": "hair",
+   "openEdges": 0,
+   "wireEdges": 0,
+   "multiEdges": 0,
+   "reversedEdges": 0,
+   "pinches": 0,
+   "seams": 143,
+   "nonconvex": 0,
+   "selectionGroups": [
+    "发根",
+    "中段",
+    "发梢"
+   ],
+   "flowRegion": -3,
+   "longitudinal": 95,
+   "circumference": 24,
+   "boundaries": [],
+   "connected": 1,
+   "volume_ml": 188.9496584,
+   "edge_lengths_mm": [
+    0.030173,
+    4.262433,
+    14.210167
+   ],
+   "maxShapeRatio": 22.9
+  },
+  "21 后发 05.L": {
+   "vertices": 2234,
+   "edges": 4464,
+   "quads": 2232,
+   "uvSets": [
+    "UVMap",
+    "矩形"
+   ],
+   "base": "C_发色.png",
+   "kind": "hair",
+   "openEdges": 0,
+   "wireEdges": 0,
+   "multiEdges": 0,
+   "reversedEdges": 0,
+   "pinches": 0,
+   "seams": 140,
+   "nonconvex": 0,
+   "selectionGroups": [
+    "发根",
+    "中段",
+    "发梢"
+   ],
+   "flowRegion": 6,
+   "longitudinal": 92,
+   "circumference": 24,
+   "boundaries": [],
+   "connected": 1,
+   "volume_ml": 176.9804506,
+   "edge_lengths_mm": [
+    0.022636,
+    4.815123,
+    14.868421
+   ],
+   "maxShapeRatio": 22.9
+  },
+  "21 后发 05.R": {
+   "vertices": 2306,
+   "edges": 4608,
+   "quads": 2304,
+   "uvSets": [
+    "UVMap",
+    "矩形"
+   ],
+   "base": "C_发色.png",
+   "kind": "hair",
+   "openEdges": 0,
+   "wireEdges": 0,
+   "multiEdges": 0,
+   "reversedEdges": 0,
+   "pinches": 0,
+   "seams": 143,
+   "nonconvex": 0,
+   "selectionGroups": [
+    "发根",
+    "中段",
+    "发梢"
+   ],
+   "flowRegion": -4,
+   "longitudinal": 95,
+   "circumference": 24,
+   "boundaries": [],
+   "connected": 1,
+   "volume_ml": 204.0606983,
+   "edge_lengths_mm": [
+    0.019579,
+    4.565933,
+    13.955677
+   ],
+   "maxShapeRatio": 24.0
+  },
+  "21 后发 06.L": {
+   "vertices": 1842,
+   "edges": 3680,
+   "quads": 1840,
+   "uvSets": [
+    "UVMap",
+    "矩形"
+   ],
+   "base": "C_发色.png",
+   "kind": "hair",
+   "openEdges": 0,
+   "wireEdges": 0,
+   "multiEdges": 0,
+   "reversedEdges": 0,
+   "pinches": 0,
+   "seams": 131,
+   "nonconvex": 0,
+   "selectionGroups": [
+    "发根",
+    "中段",
+    "发梢"
+   ],
+   "flowRegion": 7,
+   "longitudinal": 91,
+   "circumference": 20,
+   "boundaries": [],
+   "connected": 1,
+   "volume_ml": 114.1206768,
+   "edge_lengths_mm": [
+    0.046844,
+    4.254497,
+    13.274148
+   ],
+   "maxShapeRatio": 23.0
+  },
+  "21 后发 06.R": {
+   "vertices": 1802,
+   "edges": 3600,
+   "quads": 1800,
+   "uvSets": [
+    "UVMap",
+    "矩形"
+   ],
+   "base": "C_发色.png",
+   "kind": "hair",
+   "openEdges": 0,
+   "wireEdges": 0,
+   "multiEdges": 0,
+   "reversedEdges": 0,
+   "pinches": 0,
+   "seams": 129,
+   "nonconvex": 0,
+   "selectionGroups": [
+    "发根",
+    "中段",
+    "发梢"
+   ],
+   "flowRegion": -5,
+   "longitudinal": 89,
+   "circumference": 20,
+   "boundaries": [],
+   "connected": 1,
+   "volume_ml": 114.9131049,
+   "edge_lengths_mm": [
+    0.053647,
+    4.037831,
+    13.708126
+   ],
+   "maxShapeRatio": 21.1
+  },
+  "22 刘海 01": {
+   "vertices": 882,
+   "edges": 1760,
+   "quads": 880,
+   "uvSets": [
+    "UVMap",
+    "矩形"
+   ],
+   "base": "C_发色.png",
+   "kind": "hair",
+   "openEdges": 0,
+   "wireEdges": 0,
+   "multiEdges": 0,
+   "reversedEdges": 0,
+   "pinches": 0,
+   "seams": 86,
+   "nonconvex": 0,
+   "selectionGroups": [
+    "发根",
+    "中段",
+    "发梢"
+   ],
+   "flowRegion": 21,
+   "longitudinal": 54,
+   "circumference": 16,
+   "boundaries": [],
+   "connected": 1,
+   "volume_ml": 4.9367379,
+   "edge_lengths_mm": [
+    0.034579,
+    2.480356,
+    5.141105
+   ],
+   "maxShapeRatio": 13.7
+  },
+  "22 刘海 01 · 分梢A": {
+   "vertices": 698,
+   "edges": 1392,
+   "quads": 696,
+   "uvSets": [
+    "UVMap",
+    "矩形"
+   ],
+   "base": "C_发色.png",
+   "kind": "hair",
+   "openEdges": 0,
+   "wireEdges": 0,
+   "multiEdges": 0,
+   "reversedEdges": 0,
+   "pinches": 0,
+   "seams": 81,
+   "nonconvex": 0,
+   "selectionGroups": [
+    "发根",
+    "中段",
+    "发梢"
+   ],
+   "flowRegion": 21,
+   "longitudinal": 57,
+   "circumference": 12,
+   "boundaries": [],
+   "connected": 1,
+   "volume_ml": 1.1591834,
+   "edge_lengths_mm": [
+    0.052653,
+    1.663702,
+    4.94912
+   ],
+   "maxShapeRatio": 23.1
+  },
+  "22 刘海 02": {
+   "vertices": 994,
+   "edges": 1984,
+   "quads": 992,
+   "uvSets": [
+    "UVMap",
+    "矩形"
+   ],
+   "base": "C_发色.png",
+   "kind": "hair",
+   "openEdges": 0,
+   "wireEdges": 0,
+   "multiEdges": 0,
+   "reversedEdges": 0,
+   "pinches": 0,
+   "seams": 93,
+   "nonconvex": 0,
+   "selectionGroups": [
+    "发根",
+    "中段",
+    "发梢"
+   ],
+   "flowRegion": 22,
+   "longitudinal": 61,
+   "circumference": 16,
+   "boundaries": [],
+   "connected": 1,
+   "volume_ml": 11.3425923,
+   "edge_lengths_mm": [
+    0.032744,
+    2.628674,
+    5.580832
+   ],
+   "maxShapeRatio": 17.3
+  },
+  "22 刘海 02 · 分梢A": {
+   "vertices": 734,
+   "edges": 1464,
+   "quads": 732,
+   "uvSets": [
+    "UVMap",
+    "矩形"
+   ],
+   "base": "C_发色.png",
+   "kind": "hair",
+   "openEdges": 0,
+   "wireEdges": 0,
+   "multiEdges": 0,
+   "reversedEdges": 0,
+   "pinches": 0,
+   "seams": 84,
+   "nonconvex": 0,
+   "selectionGroups": [
+    "发根",
+    "中段",
+    "发梢"
+   ],
+   "flowRegion": 22,
+   "longitudinal": 60,
+   "circumference": 12,
+   "boundaries": [],
+   "connected": 1,
+   "volume_ml": 1.4530966,
+   "edge_lengths_mm": [
+    0.062568,
+    1.692657,
+    5.107816
+   ],
+   "maxShapeRatio": 22.8
+  },
+  "22 刘海 03": {
+   "vertices": 914,
+   "edges": 1824,
+   "quads": 912,
+   "uvSets": [
+    "UVMap",
+    "矩形"
+   ],
+   "base": "C_发色.png",
+   "kind": "hair",
+   "openEdges": 0,
+   "wireEdges": 0,
+   "multiEdges": 0,
+   "reversedEdges": 0,
+   "pinches": 0,
+   "seams": 88,
+   "nonconvex": 0,
+   "selectionGroups": [
+    "发根",
+    "中段",
+    "发梢"
+   ],
+   "flowRegion": 23,
+   "longitudinal": 56,
+   "circumference": 16,
+   "boundaries": [],
+   "connected": 1,
+   "volume_ml": 10.66086,
+   "edge_lengths_mm": [
+    0.040727,
+    2.711066,
+    5.131372
+   ],
+   "maxShapeRatio": 19.1
+  },
+  "22 刘海 04": {
+   "vertices": 1202,
+   "edges": 2400,
+   "quads": 1200,
+   "uvSets": [
+    "UVMap",
+    "矩形"
+   ],
+   "base": "C_发色.png",
+   "kind": "hair",
+   "openEdges": 0,
+   "wireEdges": 0,
+   "multiEdges": 0,
+   "reversedEdges": 0,
+   "pinches": 0,
+   "seams": 99,
+   "nonconvex": 0,
+   "selectionGroups": [
+    "发根",
+    "中段",
+    "发梢"
+   ],
+   "flowRegion": 24,
+   "longitudinal": 59,
+   "circumference": 20,
+   "boundaries": [],
+   "connected": 1,
+   "volume_ml": 18.0283742,
+   "edge_lengths_mm": [
+    0.037371,
+    2.675108,
+    5.880417
+   ],
+   "maxShapeRatio": 17.5
+  },
+  "22 刘海 04 · 分梢A": {
+   "vertices": 746,
+   "edges": 1488,
+   "quads": 744,
+   "uvSets": [
+    "UVMap",
+    "矩形"
+   ],
+   "base": "C_发色.png",
+   "kind": "hair",
+   "openEdges": 0,
+   "wireEdges": 0,
+   "multiEdges": 0,
+   "reversedEdges": 0,
+   "pinches": 0,
+   "seams": 85,
+   "nonconvex": 0,
+   "selectionGroups": [
+    "发根",
+    "中段",
+    "发梢"
+   ],
+   "flowRegion": 24,
+   "longitudinal": 61,
+   "circumference": 12,
+   "boundaries": [],
+   "connected": 1,
+   "volume_ml": 1.7929045,
+   "edge_lengths_mm": [
+    0.089617,
+    1.774571,
+    5.147462
+   ],
+   "maxShapeRatio": 22.4
+  },
+  "22 刘海 04 · 分梢B": {
+   "vertices": 770,
+   "edges": 1536,
+   "quads": 768,
+   "uvSets": [
+    "UVMap",
+    "矩形"
+   ],
+   "base": "C_发色.png",
+   "kind": "hair",
+   "openEdges": 0,
+   "wireEdges": 0,
+   "multiEdges": 0,
+   "reversedEdges": 0,
+   "pinches": 0,
+   "seams": 87,
+   "nonconvex": 0,
+   "selectionGroups": [
+    "发根",
+    "中段",
+    "发梢"
+   ],
+   "flowRegion": 24,
+   "longitudinal": 63,
+   "circumference": 12,
+   "boundaries": [],
+   "connected": 1,
+   "volume_ml": 1.4053764,
+   "edge_lengths_mm": [
+    0.07651,
+    1.627752,
+    4.751022
+   ],
+   "maxShapeRatio": 21.9
+  },
+  "22 刘海 05": {
+   "vertices": 978,
+   "edges": 1952,
+   "quads": 976,
+   "uvSets": [
+    "UVMap",
+    "矩形"
+   ],
+   "base": "C_发色.png",
+   "kind": "hair",
+   "openEdges": 0,
+   "wireEdges": 0,
+   "multiEdges": 0,
+   "reversedEdges": 0,
+   "pinches": 0,
+   "seams": 92,
+   "nonconvex": 0,
+   "selectionGroups": [
+    "发根",
+    "中段",
+    "发梢"
+   ],
+   "flowRegion": 25,
+   "longitudinal": 60,
+   "circumference": 16,
+   "boundaries": [],
+   "connected": 1,
+   "volume_ml": 12.4129767,
+   "edge_lengths_mm": [
+    0.029443,
+    2.711482,
+    5.916549
+   ],
+   "maxShapeRatio": 15.2
+  },
+  "22 刘海 06": {
+   "vertices": 882,
+   "edges": 1760,
+   "quads": 880,
+   "uvSets": [
+    "UVMap",
+    "矩形"
+   ],
+   "base": "C_发色.png",
+   "kind": "hair",
+   "openEdges": 0,
+   "wireEdges": 0,
+   "multiEdges": 0,
+   "reversedEdges": 0,
+   "pinches": 0,
+   "seams": 86,
+   "nonconvex": 0,
+   "selectionGroups": [
+    "发根",
+    "中段",
+    "发梢"
+   ],
+   "flowRegion": 26,
+   "longitudinal": 54,
+   "circumference": 16,
+   "boundaries": [],
+   "connected": 1,
+   "volume_ml": 4.5294371,
+   "edge_lengths_mm": [
+    0.03812,
+    1.950054,
+    5.137411
+   ],
+   "maxShapeRatio": 19.8
+  },
+  "22 刘海 06 · 分梢A": {
+   "vertices": 698,
+   "edges": 1392,
+   "quads": 696,
+   "uvSets": [
+    "UVMap",
+    "矩形"
+   ],
+   "base": "C_发色.png",
+   "kind": "hair",
+   "openEdges": 0,
+   "wireEdges": 0,
+   "multiEdges": 0,
+   "reversedEdges": 0,
+   "pinches": 0,
+   "seams": 81,
+   "nonconvex": 0,
+   "selectionGroups": [
+    "发根",
+    "中段",
+    "发梢"
+   ],
+   "flowRegion": 26,
+   "longitudinal": 57,
+   "circumference": 12,
+   "boundaries": [],
+   "connected": 1,
+   "volume_ml": 0.8870919,
+   "edge_lengths_mm": [
+    0.050713,
+    1.445933,
+    4.917877
+   ],
+   "maxShapeRatio": 22.8
+  },
+  "22 刘海 07": {
+   "vertices": 850,
+   "edges": 1696,
+   "quads": 848,
+   "uvSets": [
+    "UVMap",
+    "矩形"
+   ],
+   "base": "C_发色.png",
+   "kind": "hair",
+   "openEdges": 0,
+   "wireEdges": 0,
+   "multiEdges": 0,
+   "reversedEdges": 0,
+   "pinches": 0,
+   "seams": 84,
+   "nonconvex": 0,
+   "selectionGroups": [
+    "发根",
+    "中段",
+    "发梢"
+   ],
+   "flowRegion": 27,
+   "longitudinal": 52,
+   "circumference": 16,
+   "boundaries": [],
+   "connected": 1,
+   "volume_ml": 6.4126723,
+   "edge_lengths_mm": [
+    0.046476,
+    2.695879,
+    5.47409
+   ],
+   "maxShapeRatio": 15.3
+  },
+  "22 贴脸弧.L": {
+   "vertices": 1462,
+   "edges": 2920,
+   "quads": 1460,
+   "uvSets": [
+    "UVMap",
+    "矩形"
+   ],
+   "base": "C_发色.png",
+   "kind": "hair",
+   "openEdges": 0,
+   "wireEdges": 0,
+   "multiEdges": 0,
+   "reversedEdges": 0,
+   "pinches": 0,
+   "seams": 112,
+   "nonconvex": 0,
+   "selectionGroups": [
+    "发根",
+    "中段",
+    "发梢"
+   ],
+   "flowRegion": 28,
+   "longitudinal": 72,
+   "circumference": 20,
+   "boundaries": [],
+   "connected": 1,
+   "volume_ml": 33.5615244,
+   "edge_lengths_mm": [
+    0.029068,
+    3.007896,
+    11.371187
+   ],
+   "maxShapeRatio": 20.0
+  },
+  "22 贴脸弧.R": {
+   "vertices": 1442,
+   "edges": 2880,
+   "quads": 1440,
+   "uvSets": [
+    "UVMap",
+    "矩形"
+   ],
+   "base": "C_发色.png",
+   "kind": "hair",
+   "openEdges": 0,
+   "wireEdges": 0,
+   "multiEdges": 0,
+   "reversedEdges": 0,
+   "pinches": 0,
+   "seams": 111,
+   "nonconvex": 0,
+   "selectionGroups": [
+    "发根",
+    "中段",
+    "发梢"
+   ],
+   "flowRegion": 20,
+   "longitudinal": 71,
+   "circumference": 20,
+   "boundaries": [],
+   "connected": 1,
+   "volume_ml": 33.0903176,
+   "edge_lengths_mm": [
+    0.040925,
+    3.033337,
+    11.372649
+   ],
+   "maxShapeRatio": 19.3
+  },
+  "23 耳前长束.L": {
+   "vertices": 1970,
+   "edges": 3936,
+   "quads": 1968,
+   "uvSets": [
+    "UVMap",
+    "矩形"
+   ],
+   "base": "C_发色.png",
+   "kind": "hair",
+   "openEdges": 0,
+   "wireEdges": 0,
+   "multiEdges": 0,
+   "reversedEdges": 0,
+   "pinches": 0,
+   "seams": 129,
+   "nonconvex": 0,
+   "selectionGroups": [
+    "发根",
+    "中段",
+    "发梢"
+   ],
+   "flowRegion": 8,
+   "longitudinal": 81,
+   "circumference": 24,
+   "boundaries": [],
+   "connected": 1,
+   "volume_ml": 108.1548008,
+   "edge_lengths_mm": [
+    0.042435,
+    3.103986,
+    12.513642
+   ],
+   "maxShapeRatio": 28.6
+  },
+  "23 耳前长束.R": {
+   "vertices": 2018,
+   "edges": 4032,
+   "quads": 2016,
+   "uvSets": [
+    "UVMap",
+    "矩形"
+   ],
+   "base": "C_发色.png",
+   "kind": "hair",
+   "openEdges": 0,
+   "wireEdges": 0,
+   "multiEdges": 0,
+   "reversedEdges": 0,
+   "pinches": 0,
+   "seams": 131,
+   "nonconvex": 0,
+   "selectionGroups": [
+    "发根",
+    "中段",
+    "发梢"
+   ],
+   "flowRegion": -6,
+   "longitudinal": 83,
+   "circumference": 24,
+   "boundaries": [],
+   "connected": 1,
+   "volume_ml": 108.9827436,
+   "edge_lengths_mm": [
+    0.043241,
+    3.178774,
+    12.624767
+   ],
+   "maxShapeRatio": 28.2
+  },
+  "24 鬓角.L": {
+   "vertices": 738,
+   "edges": 1472,
+   "quads": 736,
+   "uvSets": [
+    "UVMap",
+    "矩形"
+   ],
+   "base": "C_发色.png",
+   "kind": "hair",
+   "openEdges": 0,
+   "wireEdges": 0,
+   "multiEdges": 0,
+   "reversedEdges": 0,
+   "pinches": 0,
+   "seams": 77,
+   "nonconvex": 0,
+   "selectionGroups": [
+    "发根",
+    "中段",
+    "发梢"
+   ],
+   "flowRegion": 31,
+   "longitudinal": 45,
+   "circumference": 16,
+   "boundaries": [],
+   "connected": 1,
+   "volume_ml": 4.462715,
+   "edge_lengths_mm": [
+    0.054377,
+    2.050515,
+    3.685906
+   ],
+   "maxShapeRatio": 23.1
+  },
+  "24 鬓角.R": {
+   "vertices": 738,
+   "edges": 1472,
+   "quads": 736,
+   "uvSets": [
+    "UVMap",
+    "矩形"
+   ],
+   "base": "C_发色.png",
+   "kind": "hair",
+   "openEdges": 0,
+   "wireEdges": 0,
+   "multiEdges": 0,
+   "reversedEdges": 0,
+   "pinches": 0,
+   "seams": 77,
+   "nonconvex": 0,
+   "selectionGroups": [
+    "发根",
+    "中段",
+    "发梢"
+   ],
+   "flowRegion": 30,
+   "longitudinal": 45,
+   "circumference": 16,
+   "boundaries": [],
+   "connected": 1,
+   "volume_ml": 4.4629888,
+   "edge_lengths_mm": [
+    0.054649,
+    2.051902,
+    3.562825
+   ],
+   "maxShapeRatio": 22.8
+  },
+  "25 外弧细束.L": {
+   "vertices": 1046,
+   "edges": 2088,
+   "quads": 1044,
+   "uvSets": [
+    "UVMap",
+    "矩形"
+   ],
+   "base": "C_发色.png",
+   "kind": "hair",
+   "openEdges": 0,
+   "wireEdges": 0,
+   "multiEdges": 0,
+   "reversedEdges": 0,
+   "pinches": 0,
+   "seams": 110,
+   "nonconvex": 0,
+   "selectionGroups": [
+    "发根",
+    "中段",
+    "发梢"
+   ],
+   "flowRegion": 7,
+   "longitudinal": 86,
+   "circumference": 12,
+   "boundaries": [],
+   "connected": 1,
+   "volume_ml": 34.3906331,
+   "edge_lengths_mm": [
+    0.069988,
+    3.95167,
+    13.581164
+   ],
+   "maxShapeRatio": 23.7
+  },
+  "25 外弧细束.R": {
+   "vertices": 1058,
+   "edges": 2112,
+   "quads": 1056,
+   "uvSets": [
+    "UVMap",
+    "矩形"
+   ],
+   "base": "C_发色.png",
+   "kind": "hair",
+   "openEdges": 0,
+   "wireEdges": 0,
+   "multiEdges": 0,
+   "reversedEdges": 0,
+   "pinches": 0,
+   "seams": 111,
+   "nonconvex": 0,
+   "selectionGroups": [
+    "发根",
+    "中段",
+    "发梢"
+   ],
+   "flowRegion": -5,
+   "longitudinal": 87,
+   "circumference": 12,
+   "boundaries": [],
+   "connected": 1,
+   "volume_ml": 33.7097072,
+   "edge_lengths_mm": [
+    0.080988,
+    4.31289,
+    14.067086
+   ],
+   "maxShapeRatio": 17.7
+  },
+  "26 耳前细束.L": {
+   "vertices": 998,
+   "edges": 1992,
+   "quads": 996,
+   "uvSets": [
+    "UVMap",
+    "矩形"
+   ],
+   "base": "C_发色.png",
+   "kind": "hair",
+   "openEdges": 0,
+   "wireEdges": 0,
+   "multiEdges": 0,
+   "reversedEdges": 0,
+   "pinches": 0,
+   "seams": 106,
+   "nonconvex": 0,
+   "selectionGroups": [
+    "发根",
+    "中段",
+    "发梢"
+   ],
+   "flowRegion": 8,
+   "longitudinal": 82,
+   "circumference": 12,
+   "boundaries": [],
+   "connected": 1,
+   "volume_ml": 12.0943714,
+   "edge_lengths_mm": [
+    0.097111,
+    3.615619,
+    13.890155
+   ],
+   "maxShapeRatio": 21.3
+  },
+  "26 耳前细束.R": {
+   "vertices": 998,
+   "edges": 1992,
+   "quads": 996,
+   "uvSets": [
+    "UVMap",
+    "矩形"
+   ],
+   "base": "C_发色.png",
+   "kind": "hair",
+   "openEdges": 0,
+   "wireEdges": 0,
+   "multiEdges": 0,
+   "reversedEdges": 0,
+   "pinches": 0,
+   "seams": 106,
+   "nonconvex": 0,
+   "selectionGroups": [
+    "发根",
+    "中段",
+    "发梢"
+   ],
+   "flowRegion": -6,
+   "longitudinal": 82,
+   "circumference": 12,
+   "boundaries": [],
+   "connected": 1,
+   "volume_ml": 11.7382207,
+   "edge_lengths_mm": [
+    0.096884,
+    3.899203,
+    12.340247
+   ],
+   "maxShapeRatio": 23.0
+  },
+  "27 中束偏右": {
+   "vertices": 1262,
+   "edges": 2520,
+   "quads": 1260,
+   "uvSets": [
+    "UVMap",
+    "矩形"
+   ],
+   "base": "C_发色.png",
+   "kind": "hair",
+   "openEdges": 0,
+   "wireEdges": 0,
+   "multiEdges": 0,
+   "reversedEdges": 0,
+   "pinches": 0,
+   "seams": 128,
+   "nonconvex": 0,
+   "selectionGroups": [
+    "发根",
+    "中段",
+    "发梢"
+   ],
+   "flowRegion": 1,
+   "longitudinal": 104,
+   "circumference": 12,
+   "boundaries": [],
+   "connected": 1,
+   "volume_ml": 38.3085957,
+   "edge_lengths_mm": [
+    0.024466,
+    4.758312,
+    13.626332
+   ],
+   "maxShapeRatio": 24.2
+  },
+  "27 右侧分梢": {
+   "vertices": 1034,
+   "edges": 2064,
+   "quads": 1032,
+   "uvSets": [
+    "UVMap",
+    "矩形"
+   ],
+   "base": "C_发色.png",
+   "kind": "hair",
+   "openEdges": 0,
+   "wireEdges": 0,
+   "multiEdges": 0,
+   "reversedEdges": 0,
+   "pinches": 0,
+   "seams": 109,
+   "nonconvex": 0,
+   "selectionGroups": [
+    "发根",
+    "中段",
+    "发梢"
+   ],
+   "flowRegion": -3,
+   "longitudinal": 85,
+   "circumference": 12,
+   "boundaries": [],
+   "connected": 1,
+   "volume_ml": 21.1598216,
+   "edge_lengths_mm": [
+    0.050025,
+    4.544731,
+    14.252622
+   ],
+   "maxShapeRatio": 23.1
+  },
+  "27 右侧小束": {
+   "vertices": 1190,
+   "edges": 2376,
+   "quads": 1188,
+   "uvSets": [
+    "UVMap",
+    "矩形"
+   ],
+   "base": "C_发色.png",
+   "kind": "hair",
+   "openEdges": 0,
+   "wireEdges": 0,
+   "multiEdges": 0,
+   "reversedEdges": 0,
+   "pinches": 0,
+   "seams": 122,
+   "nonconvex": 0,
+   "selectionGroups": [
+    "发根",
+    "中段",
+    "发梢"
+   ],
+   "flowRegion": -1,
+   "longitudinal": 98,
+   "circumference": 12,
+   "boundaries": [],
+   "connected": 1,
+   "volume_ml": 11.4074503,
+   "edge_lengths_mm": [
+    0.064737,
+    3.996677,
+    12.213302
+   ],
+   "maxShapeRatio": 21.2
+  },
+  "27 左侧内梢": {
+   "vertices": 1298,
+   "edges": 2592,
+   "quads": 1296,
+   "uvSets": [
+    "UVMap",
+    "矩形"
+   ],
+   "base": "C_发色.png",
+   "kind": "hair",
+   "openEdges": 0,
+   "wireEdges": 0,
+   "multiEdges": 0,
+   "reversedEdges": 0,
+   "pinches": 0,
+   "seams": 131,
+   "nonconvex": 0,
+   "selectionGroups": [
+    "发根",
+    "中段",
+    "发梢"
+   ],
+   "flowRegion": 4,
+   "longitudinal": 107,
+   "circumference": 12,
+   "boundaries": [],
+   "connected": 1,
+   "volume_ml": 21.9437237,
+   "edge_lengths_mm": [
+    0.043899,
+    3.72205,
+    14.223827
+   ],
+   "maxShapeRatio": 23.5
+  },
+  "27 左侧外梢": {
+   "vertices": 1178,
+   "edges": 2352,
+   "quads": 1176,
+   "uvSets": [
+    "UVMap",
+    "矩形"
+   ],
+   "base": "C_发色.png",
+   "kind": "hair",
+   "openEdges": 0,
+   "wireEdges": 0,
+   "multiEdges": 0,
+   "reversedEdges": 0,
+   "pinches": 0,
+   "seams": 121,
+   "nonconvex": 0,
+   "selectionGroups": [
+    "发根",
+    "中段",
+    "发梢"
+   ],
+   "flowRegion": 6,
+   "longitudinal": 97,
+   "circumference": 12,
+   "boundaries": [],
+   "connected": 1,
+   "volume_ml": 21.8100703,
+   "edge_lengths_mm": [
+    0.04224,
+    3.911219,
+    13.456369
+   ],
+   "maxShapeRatio": 23.8
+  },
+  "28 枕下内层.L": {
+   "vertices": 1402,
+   "edges": 2800,
+   "quads": 1400,
+   "uvSets": [
+    "UVMap",
+    "矩形"
+   ],
+   "base": "C_发色.png",
+   "kind": "hair",
+   "openEdges": 0,
+   "wireEdges": 0,
+   "multiEdges": 0,
+   "reversedEdges": 0,
+   "pinches": 0,
+   "seams": 109,
+   "nonconvex": 0,
+   "selectionGroups": [
+    "发根",
+    "中段",
+    "发梢"
+   ],
+   "flowRegion": 2,
+   "longitudinal": 69,
+   "circumference": 20,
+   "boundaries": [],
+   "connected": 1,
+   "volume_ml": 140.9462427,
+   "edge_lengths_mm": [
+    0.021929,
+    6.271075,
+    14.670186
+   ],
+   "maxShapeRatio": 23.0
+  },
+  "28 枕下内层.R": {
+   "vertices": 1422,
+   "edges": 2840,
+   "quads": 1420,
+   "uvSets": [
+    "UVMap",
+    "矩形"
+   ],
+   "base": "C_发色.png",
+   "kind": "hair",
+   "openEdges": 0,
+   "wireEdges": 0,
+   "multiEdges": 0,
+   "reversedEdges": 0,
+   "pinches": 0,
+   "seams": 110,
+   "nonconvex": 0,
+   "selectionGroups": [
+    "发根",
+    "中段",
+    "发梢"
+   ],
+   "flowRegion": 0,
+   "longitudinal": 70,
+   "circumference": 20,
+   "boundaries": [],
+   "connected": 1,
+   "volume_ml": 145.5007073,
+   "edge_lengths_mm": [
+    0.022334,
+    6.277835,
+    13.431544
+   ],
+   "maxShapeRatio": 19.2
+  },
+  "28 耳后内层.L": {
+   "vertices": 1218,
+   "edges": 2432,
+   "quads": 1216,
+   "uvSets": [
+    "UVMap",
+    "矩形"
+   ],
+   "base": "C_发色.png",
+   "kind": "hair",
+   "openEdges": 0,
+   "wireEdges": 0,
+   "multiEdges": 0,
+   "reversedEdges": 0,
+   "pinches": 0,
+   "seams": 107,
+   "nonconvex": 0,
+   "selectionGroups": [
+    "发根",
+    "中段",
+    "发梢"
+   ],
+   "flowRegion": 6,
+   "longitudinal": 75,
+   "circumference": 16,
+   "boundaries": [],
+   "connected": 1,
+   "volume_ml": 112.2950582,
+   "edge_lengths_mm": [
+    0.036862,
+    5.354622,
+    13.989661
+   ],
+   "maxShapeRatio": 23.8
+  },
+  "28 耳后内层.R": {
+   "vertices": 1298,
+   "edges": 2592,
+   "quads": 1296,
+   "uvSets": [
+    "UVMap",
+    "矩形"
+   ],
+   "base": "C_发色.png",
+   "kind": "hair",
+   "openEdges": 0,
+   "wireEdges": 0,
+   "multiEdges": 0,
+   "reversedEdges": 0,
+   "pinches": 0,
+   "seams": 112,
+   "nonconvex": 0,
+   "selectionGroups": [
+    "发根",
+    "中段",
+    "发梢"
+   ],
+   "flowRegion": -4,
+   "longitudinal": 80,
+   "circumference": 16,
+   "boundaries": [],
+   "connected": 1,
+   "volume_ml": 111.4424777,
+   "edge_lengths_mm": [
+    0.036155,
+    5.40184,
+    13.965301
+   ],
+   "maxShapeRatio": 23.7
+  }
+ },
+ "faceType": {
+  "4": 175989
+ },
+ "uv": {
+  "A_面部与颈部": {
+   "quads": 16418,
+   "overlapPairs": 0,
+   "folded": 0,
+   "min": 0.00390625,
+   "max": 0.99609375,
+   "coverage": 0.6164787306195207
+  },
+  "B_眉眼与表情": {
+   "quads": 5794,
+   "overlapPairs": 0,
+   "folded": 0,
+   "min": 0.00390625,
+   "max": 0.99609375,
+   "coverage": 0.4986682733271122
+  },
+  "C_发色": {
+   "quads": 66764,
+   "overlapPairs": 0,
+   "folded": 0,
+   "min": 0.002685546875,
+   "max": 0.997314453125,
+   "coverage": 0.6170741166283685
+  },
+  "D_制服上装": {
+   "quads": 22573,
+   "overlapPairs": 0,
+   "folded": 0,
+   "min": 0.002685546875,
+   "max": 0.997314453125,
+   "coverage": 0.5534565547263315
+  },
+  "E_百褶裙": {
+   "quads": 6300,
+   "overlapPairs": 0,
+   "folded": 0,
+   "min": 0.00390625,
+   "max": 0.99609375,
+   "coverage": 0.9311962127685547
+  },
+  "F_手足与短袜": {
+   "quads": 39508,
+   "overlapPairs": 0,
+   "folded": 0,
+   "min": 0.002685546875,
+   "max": 0.995849609375,
+   "coverage": 0.5212251408201507
+  },
+  "G_皮鞋": {
+   "quads": 11708,
+   "overlapPairs": 0,
+   "folded": 0,
+   "min": 0.00390625,
+   "max": 0.99609375,
+   "coverage": 0.6341617620586772
+  },
+  "H_校徽与配件": {
+   "quads": 6924,
+   "overlapPairs": 0,
+   "folded": 0,
+   "min": 0.00390625,
+   "max": 0.99609375,
+   "coverage": 0.8590838873903555
+  }
+ },
+ "boundsM": [
+  [
+   -0.4264155328273773,
+   -0.14145080745220184,
+   0.0
+  ],
+  [
+   0.4264155328273773,
+   0.14597222208976746,
+   1.6514060497283936
+  ]
+ ],
+ "heightM": 1.6514060497283936,
+ "duplicateCoordinates": 0,
+ "duplicateTriangles": 0,
+ "zeroAreaTriangles": 0,
+ "minTriangleArea_mm2": 0.00010502163786441088,
+ "blenderContacts": [],
+ "total": {
+  "vertices": 177825,
+  "edges": 353668,
+  "quads": 175989,
+  "openEdges": 3380,
+  "pinches": 0,
+  "multiEdges": 0,
+  "wireEdges": 0,
+  "reversedEdges": 0,
+  "nonconvex": 0,
+  "boundaries": 36,
+  "objectsWithBoundaries": 32,
+  "nativeHair": 44
+ },
+ "meshlibContactsActual": 0,
+ "meshlibContactsAlternative": 0,
+ "tripoUnchanged": {
+  "顾安涯头部高模.zip": true,
+  "顾安涯头部（四边面）.zip": true,
+  "顾安涯身体高模.zip": true,
+  "顾安涯身体（四边面）（戒指部分请对照原设定图参考图生成存在部分错误）.zip": true
+ }
+}

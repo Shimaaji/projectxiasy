@@ -1,0 +1,22 @@
+{
+ "name": "06_手腿与鞋袜_BaseColor.psd",
+ "sha256": "d74938d288a732d702798fd73564519ad850474bccdfea0560f9f8b3265d24fa",
+ "rgb_sha": "157a692e5f54b3c6981f9892229bc297b245cbc9988164e782f9362586e3b225",
+ "size": 2048,
+ "depth": 8,
+ "profile": "sRGB",
+ "groups": 8,
+ "passes": 28,
+ "detail_layers": 36,
+ "split_light_pairs": 8,
+ "guides_off": 2,
+ "guide_difference": 0,
+ "reassembled_difference": 0,
+ "preview_difference": 0,
+ "psdpreview_difference": 0,
+ "switch_layers": [
+  "指甲与甲面光点"
+ ],
+ "changed_pixels": 7965,
+ "largest_rgb_delta": 50
+}

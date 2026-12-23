@@ -1,0 +1,35 @@
+[
+ {
+  "filename": "林雪歌_A-Pose_绑定母版.blend",
+  "sha256": "c1d6d997681a9a038ab62e556cc91ff047d0662e480e05352511090456cf3ede",
+  "scene": "01 · 林雪歌 · 校服",
+  "frame": 1,
+  "maps": 9,
+  "external_maps_available": false,
+  "max_pixel_delta": 0.0,
+  "avg_pixel_delta": 0.0,
+  "pixelwise_equal": true
+ },
+ {
+  "filename": "林雪歌_放松站姿.blend",
+  "sha256": "1178806b3d38137fb84a99089855fe521cc886bf4fe1d92548da024a67f1f564",
+  "scene": "02 · 描边预览",
+  "frame": 1,
+  "maps": 9,
+  "external_maps_available": false,
+  "max_pixel_delta": 0.0,
+  "avg_pixel_delta": 0.0,
+  "pixelwise_equal": true
+ },
+ {
+  "filename": "林雪歌_动作检查.blend",
+  "sha256": "5d28d80fc43efba7bb328369be80ba85a028f2d97c1c77cc3d93ba16cb527cec",
+  "scene": "02 · 描边预览",
+  "frame": 541,
+  "maps": 9,
+  "external_maps_available": false,
+  "max_pixel_delta": 0.0,
+  "avg_pixel_delta": 0.0,
+  "pixelwise_equal": true
+ }
+]

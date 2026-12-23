@@ -1,0 +1,186 @@
+{
+ "fbx": {
+  "name": "林雪歌_基础校服_四边面.fbx",
+  "sha256": "9b38297d7dd668e94ecfe406b763b3464c099ec46f4c80b1996609a946a930dd",
+  "meshes": 85,
+  "faces": 89475,
+  "quads": 89475,
+  "triangles": 178950,
+  "min_uv_layers": 1,
+  "max_uv_layers": 4,
+  "points": 90779,
+  "images": [
+   [
+    "01_脸与颈_BaseColor.png",
+    [
+     2048,
+     2048
+    ],
+    true
+   ],
+   [
+    "02_眼睛与眉睫_BaseColor.png",
+    [
+     2048,
+     2048
+    ],
+    true
+   ],
+   [
+    "03_发型与雪花_BaseColor.png",
+    [
+     4096,
+     4096
+    ],
+    true
+   ],
+   [
+    "04_高马尾_BaseColor.png",
+    [
+     2048,
+     2048
+    ],
+    true
+   ],
+   [
+    "05_校服_BaseColor.png",
+    [
+     4096,
+     4096
+    ],
+    true
+   ],
+   [
+    "06_手腿与鞋袜_BaseColor.png",
+    [
+     2048,
+     2048
+    ],
+    true
+   ]
+  ],
+  "bounds_m": [
+   [
+    -0.43311256170272827,
+    -0.165013684741692,
+    -1.447884322134712e-08
+   ],
+   [
+    0.43311256170272827,
+    0.1599293694433059,
+    1.653705249681182
+   ]
+  ]
+ },
+ "glb": {
+  "name": "林雪歌_基础校服_静态预览.glb",
+  "sha256": "d9e1eaa01c330785d4a161bbd07deb2ea853c4322824568ded7277deb7e68f3c",
+  "meshes": 85,
+  "faces": 178950,
+  "quads": 0,
+  "triangles": 178950,
+  "min_uv_layers": 1,
+  "max_uv_layers": 4,
+  "points": 90779,
+  "images": [
+   [
+    "01_脸与颈_BaseColor",
+    [
+     2048,
+     2048
+    ],
+    true
+   ],
+   [
+    "02_眼睛与眉睫_BaseColor",
+    [
+     2048,
+     2048
+    ],
+    true
+   ],
+   [
+    "03_发型与雪花_BaseColor",
+    [
+     4096,
+     4096
+    ],
+    true
+   ],
+   [
+    "04_高马尾_BaseColor",
+    [
+     2048,
+     2048
+    ],
+    true
+   ],
+   [
+    "05_校服_BaseColor",
+    [
+     4096,
+     4096
+    ],
+    true
+   ],
+   [
+    "06_手腿与鞋袜_BaseColor",
+    [
+     2048,
+     2048
+    ],
+    true
+   ]
+  ],
+  "bounds_m": [
+   [
+    -0.43311256170272827,
+    -0.16501392424106598,
+    0.0
+   ],
+   [
+    0.43311256170272827,
+    0.15992917120456696,
+    1.6537052392959595
+   ]
+  ]
+ },
+ "embedded": {
+  "name": "林雪歌_基础校服_静态预览.glb",
+  "materials": 6,
+  "meshes": 85,
+  "triangles": 178950,
+  "maps": [
+   [
+    "01_脸与颈_BaseColor",
+    546161,
+    "eae9f7767385fcac03a794d57b96deb0f75849fcb5f9f04847f4a90bde1f6000"
+   ],
+   [
+    "02_眼睛与眉睫_BaseColor",
+    769483,
+    "df467290e048dc30654fafe4a8a98db6eaacc0ae548584e8f1c188261189ca12"
+   ],
+   [
+    "03_发型与雪花_BaseColor",
+    3807804,
+    "9c525a49bd33e70430c2d9edf660ecbf6d3de36b30a4fa8fe812edcd44a2f7fa"
+   ],
+   [
+    "04_高马尾_BaseColor",
+    1001967,
+    "58d8b1f2ab9cdd468bdacbd42869fcb3b94a74e4b5cd5e9c450e352ef6e31886"
+   ],
+   [
+    "06_手腿与鞋袜_BaseColor",
+    1030772,
+    "157a692e5f54b3c6981f9892229bc297b245cbc9988164e782f9362586e3b225"
+   ],
+   [
+    "05_校服_BaseColor",
+    6221708,
+    "d8b3674d249665f67dce028bf47be4b0bbf21f4e2c5d9ca4c9c05c9d69d6ca92"
+   ]
+  ]
+ }
+}

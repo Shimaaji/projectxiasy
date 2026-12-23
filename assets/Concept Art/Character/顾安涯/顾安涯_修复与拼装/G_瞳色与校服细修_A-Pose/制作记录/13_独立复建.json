@@ -1,0 +1,44 @@
+{
+ "sha256": "3baf4337278ce446b2375fa4e986f186a99d7c13c6c0fe178b24ba65afebba67",
+ "decoder": "F12 single-file copy. Default front, RGBA, same Blender/CPU and resolution.",
+ "arrayCount": {
+  "coordinates": 115,
+  "faceLoops": 115,
+  "triangulation": 115,
+  "UV": 172,
+  "attributes": 629,
+  "textures": 17,
+  "meshmeta": 115,
+  "artifacts": 2
+ },
+ "cached": {
+  "rebuiltBlend": "0c03a825494f61c64806154632d37284f2797647df9b4472dbbd72149d07bfe1",
+  "actualRGBA": "2a01296ebc0b5c2e4b737237332b58390b54a25e7ef1eb77b576a02a16dd871a",
+  "changedChannels": 0,
+  "difference": {
+   "coordinates": [],
+   "faceLoops": [],
+   "triangulation": [],
+   "UV": [],
+   "attributes": [],
+   "textures": [],
+   "meshmeta": [],
+   "artifacts": []
+  }
+ },
+ "regenerated": {
+  "rebuiltBlend": "97ed3a5a9389e0d99ad5c7b1691ec2a2d168e2afae567a90cfcf494a228355c6",
+  "actualRGBA": "2a01296ebc0b5c2e4b737237332b58390b54a25e7ef1eb77b576a02a16dd871a",
+  "changedChannels": 0,
+  "difference": {
+   "coordinates": [],
+   "faceLoops": [],
+   "triangulation": [],
+   "UV": [],
+   "attributes": [],
+   "textures": [],
+   "meshmeta": [],
+   "artifacts": []
+  }
+ }
+}

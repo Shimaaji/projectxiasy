@@ -1,0 +1,1075 @@
+{
+ "raw": {
+  "files": 8,
+  "inputs": {
+   "头部": {
+    "points": 26006,
+    "triangles": 3925,
+    "quads": 23424,
+    "direct_pair_quads": 318,
+    "intact_quads": 17711,
+    "after": 44051,
+    "original_self_hits": 1056
+   },
+   "身体": {
+    "points": 25616,
+    "triangles": 4373,
+    "quads": 23109,
+    "direct_pair_quads": 445,
+    "intact_quads": 17096,
+    "after": 45176,
+    "original_self_hits": 1796
+   }
+  },
+  "quad_before_clean": {
+   "vertices": 90407,
+   "quads": 89227,
+   "self_intersections": 4180,
+   "degenerate": 126,
+   "boundary": 2528,
+   "nonmanifold_gt2": 168,
+   "inconsistent": 22,
+   "duplicate_vertex": 27,
+   "duplicate_triangles": 0,
+   "concave": 123,
+   "duplicate_quads_all_objects": 0
+  }
+ },
+ "main": {
+  "file": "林雪歌_四边面精修.blend",
+  "sha256": "4a60f74937bdb9c7cb6f2b308bad7e1d180958da24a75bbb33bd6d98b6956c0c",
+  "blender": "5.3.1",
+  "mesh_objects": 85,
+  "render_triangles": 178950,
+  "topology": {
+   "vertices": 90779,
+   "quads": 89475,
+   "self_intersections": 0,
+   "degenerate": 0,
+   "boundary": 2356,
+   "nonmanifold_gt2": 0,
+   "inconsistent": 0,
+   "duplicate_vertex": 0,
+   "duplicate_triangles": 0,
+   "concave": 0,
+   "duplicate_quads_all_objects": 0
+  },
+  "registry": {
+   "marked_seams": 8304,
+   "nonmanifold_vertices": 0,
+   "loose_points": 0,
+   "unused_edges": 0,
+   "branching_boundaries": 0
+  },
+  "bounds_m": [
+   [
+    -0.43311256170272827,
+    -0.16501392424106598,
+    0.0
+   ],
+   [
+    0.43311256170272827,
+    0.15992917120456696,
+    1.6537052392959595
+   ]
+  ],
+  "components": {
+   "components": 85,
+   "closed": 57,
+   "negative": 0,
+   "cycles": 40,
+   "wedge": 0,
+   "both_cuts": 0,
+   "slender": 0
+  },
+  "retained_ids": {
+   "head": {
+    "ids": 20050,
+    "occurrences": 20173,
+    "Faces": 20575,
+    "edit_types": {
+     "2": 18316,
+     "0": 14402,
+     "1": 22,
+     "3": 563
+    }
+   },
+   "body": {
+    "ids": 16415,
+    "occurrences": 16421,
+    "Faces": 16792,
+    "edit_types": {
+     "2": 16045,
+     "1": 5,
+     "0": 11324,
+     "3": 554
+    }
+   }
+  },
+  "coincidence_test": {
+   "equal_positions_across_objects": 88,
+   "extra_vertices_at_joints": 106,
+   "coplanar": 0,
+   "near_2deg_002mm": 0,
+   "broad_5deg_005mm": 84
+  },
+  "contacts": {
+   "object_pairs": 120,
+   "bvh_pairs": 14853,
+   "contact_traces": 14852,
+   "nonprojected": [
+    [
+     "04 | 发结 · 立梢",
+     "04 | 发结 · 飞翘",
+     1
+    ]
+   ],
+   "endpoint_distance_max_mm": 0.0008171020579267227,
+   "grouping": {
+    "眼眶与眼部叠层": 24,
+    "唇线贴合": 1,
+    "颈部与衣领": 3,
+    "发根与发片交接": 39,
+    "马尾卷束交接": 13,
+    "发饰固定位置": 3,
+    "领口、前襟与饰带": 9,
+    "外套扣饰与口袋": 4,
+    "袖口与手腕": 2,
+    "披肩与蝴蝶结": 2,
+    "短袜进入鞋口": 4,
+    "鞋面与鞋底附件": 16
+   }
+  },
+  "guide_count": 6,
+  "trials": [
+   {
+    "name": "引导 | 扎口 · 结心",
+    "points": [
+     18,
+     18,
+     18,
+     18
+    ],
+    "probes": [
+     {
+      "rail": 0,
+      "moved": 7,
+      "max_mm": 1.499999
+     },
+     {
+      "rail": 1,
+      "moved": 7,
+      "max_mm": 1.500003
+     },
+     {
+      "rail": 2,
+      "moved": 7,
+      "max_mm": 1.500003
+     },
+     {
+      "rail": 3,
+      "moved": 7,
+      "max_mm": 1.500003
+     }
+    ],
+    "restored": 0.0
+   },
+   {
+    "name": "引导 | 下弦 · 长梢",
+    "points": [
+     58,
+     58,
+     58,
+     58
+    ],
+    "probes": [
+     {
+      "rail": 0,
+      "moved": 9,
+      "max_mm": 1.499996
+     },
+     {
+      "rail": 1,
+      "moved": 9,
+      "max_mm": 1.499996
+     },
+     {
+      "rail": 2,
+      "moved": 9,
+      "max_mm": 1.499996
+     },
+     {
+      "rail": 3,
+      "moved": 9,
+      "max_mm": 1.499996
+     }
+    ],
+    "restored": 0.0
+   },
+   {
+    "name": "引导 | 前卷 · 向外",
+    "points": [
+     50,
+     50,
+     50,
+     50
+    ],
+    "probes": [
+     {
+      "rail": 0,
+      "moved": 9,
+      "max_mm": 1.499996
+     },
+     {
+      "rail": 1,
+      "moved": 9,
+      "max_mm": 1.499996
+     },
+     {
+      "rail": 2,
+      "moved": 9,
+      "max_mm": 1.499996
+     },
+     {
+      "rail": 3,
+      "moved": 9,
+      "max_mm": 1.499996
+     }
+    ],
+    "restored": 0.0
+   },
+   {
+    "name": "引导 | 后卷 · 远梢",
+    "points": [
+     49,
+     49,
+     49,
+     49
+    ],
+    "probes": [
+     {
+      "rail": 0,
+      "moved": 9,
+      "max_mm": 1.499996
+     },
+     {
+      "rail": 1,
+      "moved": 9,
+      "max_mm": 1.499996
+     },
+     {
+      "rail": 2,
+      "moved": 9,
+      "max_mm": 1.499996
+     },
+     {
+      "rail": 3,
+      "moved": 9,
+      "max_mm": 1.499996
+     }
+    ],
+    "restored": 0.0
+   },
+   {
+    "name": "引导 | 向内 · 收尖",
+    "points": [
+     53,
+     53,
+     53,
+     53
+    ],
+    "probes": [
+     {
+      "rail": 0,
+      "moved": 9,
+      "max_mm": 1.500003
+     },
+     {
+      "rail": 1,
+      "moved": 9,
+      "max_mm": 1.499996
+     },
+     {
+      "rail": 2,
+      "moved": 9,
+      "max_mm": 1.499996
+     },
+     {
+      "rail": 3,
+      "moved": 9,
+      "max_mm": 1.499996
+     }
+    ],
+    "restored": 0.0
+   },
+   {
+    "name": "引导 | 里卷 · 轻钩",
+    "points": [
+     42,
+     42,
+     42,
+     42
+    ],
+    "probes": [
+     {
+      "rail": 0,
+      "moved": 7,
+      "max_mm": 1.499996
+     },
+     {
+      "rail": 1,
+      "moved": 7,
+      "max_mm": 1.499996
+     },
+     {
+      "rail": 2,
+      "moved": 7,
+      "max_mm": 1.499996
+     },
+     {
+      "rail": 3,
+      "moved": 7,
+      "max_mm": 1.499996
+     }
+    ],
+    "restored": 0.0
+   }
+  ],
+  "outline": {
+   "objects_shared": 94,
+   "controller": "描边 · 仅在场景 02 生效",
+   "source_faces": 0,
+   "active_faces": 79239,
+   "only_in_scene_02": true,
+   "colors": true
+  },
+  "packed": {
+   "01_脸与颈_BaseColor.png": {
+    "dimensions": [
+     2048,
+     2048
+    ],
+    "colorspace": "sRGB",
+    "packed_bytes": 546161,
+    "sha256": "eae9f7767385fcac03a794d57b96deb0f75849fcb5f9f04847f4a90bde1f6000",
+    "equal_to_png": true
+   },
+   "02_眼睛与眉睫_BaseColor.png": {
+    "dimensions": [
+     2048,
+     2048
+    ],
+    "colorspace": "sRGB",
+    "packed_bytes": 769483,
+    "sha256": "df467290e048dc30654fafe4a8a98db6eaacc0ae548584e8f1c188261189ca12",
+    "equal_to_png": true
+   },
+   "03_发型与雪花_BaseColor.png": {
+    "dimensions": [
+     4096,
+     4096
+    ],
+    "colorspace": "sRGB",
+    "packed_bytes": 3807804,
+    "sha256": "9c525a49bd33e70430c2d9edf660ecbf6d3de36b30a4fa8fe812edcd44a2f7fa",
+    "equal_to_png": true
+   },
+   "04_高马尾_BaseColor.png": {
+    "dimensions": [
+     2048,
+     2048
+    ],
+    "colorspace": "sRGB",
+    "packed_bytes": 1001967,
+    "sha256": "58d8b1f2ab9cdd468bdacbd42869fcb3b94a74e4b5cd5e9c450e352ef6e31886",
+    "equal_to_png": true
+   },
+   "05_校服_BaseColor.png": {
+    "dimensions": [
+     4096,
+     4096
+    ],
+    "colorspace": "sRGB",
+    "packed_bytes": 6221708,
+    "sha256": "d8b3674d249665f67dce028bf47be4b0bbf21f4e2c5d9ca4c9c05c9d69d6ca92",
+    "equal_to_png": true
+   },
+   "06_手腿与鞋袜_BaseColor.png": {
+    "dimensions": [
+     2048,
+     2048
+    ],
+    "colorspace": "sRGB",
+    "packed_bytes": 1030772,
+    "sha256": "157a692e5f54b3c6981f9892229bc297b245cbc9988164e782f9362586e3b225",
+    "equal_to_png": true
+   },
+   "07_面部方向阴影_SDF.png": {
+    "dimensions": [
+     1024,
+     1024
+    ],
+    "colorspace": "Non-Color",
+    "packed_bytes": 318531,
+    "sha256": "a2d12d6522ed4726c54de59510eac1da963f52ddac28a57c383701b37725dee7",
+    "equal_to_png": true
+   }
+  },
+  "isolated_test": {
+   "external_files": 0,
+   "scenes": [
+    {
+     "scene": "01 · 林雪歌 · 校服",
+     "engine": "BLENDER_EEVEE",
+     "camera": "预览 · 全身",
+     "ok": true
+    },
+    {
+     "scene": "02 · 描边预览",
+     "engine": "BLENDER_EEVEE",
+     "camera": "预览 · 全身",
+     "ok": true
+    }
+   ],
+   "controllers": 6
+  }
+ },
+ "alt": {
+  "file": "林雪歌_原马尾精修对照.blend",
+  "sha256": "b54cdfe39ca7477e096f8c5b2edc1199d624315caacf294f7df9365fe397d4be",
+  "blender": "5.3.1",
+  "mesh_objects": 80,
+  "render_triangles": 172904,
+  "topology": {
+   "vertices": 87721,
+   "quads": 86452,
+   "self_intersections": 0,
+   "degenerate": 0,
+   "boundary": 2304,
+   "nonmanifold_gt2": 0,
+   "inconsistent": 0,
+   "duplicate_vertex": 0,
+   "duplicate_triangles": 0,
+   "concave": 0,
+   "duplicate_quads_all_objects": 0
+  },
+  "registry": {
+   "marked_seams": 8143,
+   "nonmanifold_vertices": 0,
+   "loose_points": 0,
+   "unused_edges": 0,
+   "branching_boundaries": 0
+  },
+  "bounds_m": [
+   [
+    -0.43311256170272827,
+    -0.16501392424106598,
+    0.0
+   ],
+   [
+    0.43311256170272827,
+    0.15992917120456696,
+    1.6537052392959595
+   ]
+  ],
+  "components": {
+   "components": 80,
+   "closed": 52,
+   "negative": 0,
+   "cycles": 39,
+   "wedge": 0,
+   "both_cuts": 0,
+   "slender": 0
+  },
+  "retained_ids": {
+   "head": {
+    "ids": 21165,
+    "occurrences": 21288,
+    "Faces": 21754,
+    "edit_types": {
+     "2": 19353,
+     "0": 15214,
+     "1": 22,
+     "3": 563
+    }
+   },
+   "body": {
+    "ids": 16415,
+    "occurrences": 16421,
+    "Faces": 16792,
+    "edit_types": {
+     "2": 16045,
+     "1": 5,
+     "0": 11324,
+     "3": 554
+    }
+   }
+  },
+  "coincidence_test": {
+   "equal_positions_across_objects": 88,
+   "extra_vertices_at_joints": 106,
+   "coplanar": 0,
+   "near_2deg_002mm": 0,
+   "broad_5deg_005mm": 84
+  },
+  "contacts": {
+   "object_pairs": 107,
+   "bvh_pairs": 12350,
+   "contact_traces": 12349,
+   "nonprojected": [
+    [
+     "04 | 发结 · 立梢",
+     "04 | 发结 · 飞翘",
+     1
+    ]
+   ],
+   "endpoint_distance_max_mm": 0.0008171020579267227,
+   "grouping": {
+    "眼眶与眼部叠层": 24,
+    "唇线贴合": 1,
+    "颈部与衣领": 3,
+    "发根与发片交接": 39,
+    "发饰固定位置": 3,
+    "领口、前襟与饰带": 9,
+    "外套扣饰与口袋": 4,
+    "袖口与手腕": 2,
+    "披肩与蝴蝶结": 2,
+    "短袜进入鞋口": 4,
+    "鞋面与鞋底附件": 16
+   }
+  },
+  "guide_count": 1,
+  "trials": [
+   {
+    "name": "引导 | 扎口 · 结心",
+    "points": [
+     18,
+     18,
+     18,
+     18
+    ],
+    "probes": [
+     {
+      "rail": 0,
+      "moved": 7,
+      "max_mm": 1.499999
+     },
+     {
+      "rail": 1,
+      "moved": 7,
+      "max_mm": 1.500003
+     },
+     {
+      "rail": 2,
+      "moved": 7,
+      "max_mm": 1.500003
+     },
+     {
+      "rail": 3,
+      "moved": 7,
+      "max_mm": 1.500003
+     }
+    ],
+    "restored": 0.0
+   }
+  ],
+  "outline": {
+   "objects_shared": 84,
+   "controller": "描边 · 仅在场景 02 生效",
+   "source_faces": 0,
+   "active_faces": 76216,
+   "only_in_scene_02": true,
+   "colors": true
+  },
+  "packed": {
+   "01_脸与颈_BaseColor.png": {
+    "dimensions": [
+     2048,
+     2048
+    ],
+    "colorspace": "sRGB",
+    "packed_bytes": 546161,
+    "sha256": "eae9f7767385fcac03a794d57b96deb0f75849fcb5f9f04847f4a90bde1f6000",
+    "equal_to_png": true
+   },
+   "02_眼睛与眉睫_BaseColor.png": {
+    "dimensions": [
+     2048,
+     2048
+    ],
+    "colorspace": "sRGB",
+    "packed_bytes": 769483,
+    "sha256": "df467290e048dc30654fafe4a8a98db6eaacc0ae548584e8f1c188261189ca12",
+    "equal_to_png": true
+   },
+   "03_发型与雪花_BaseColor.png": {
+    "dimensions": [
+     4096,
+     4096
+    ],
+    "colorspace": "sRGB",
+    "packed_bytes": 3807804,
+    "sha256": "9c525a49bd33e70430c2d9edf660ecbf6d3de36b30a4fa8fe812edcd44a2f7fa",
+    "equal_to_png": true
+   },
+   "04B_原马尾对照_BaseColor.png": {
+    "dimensions": [
+     2048,
+     2048
+    ],
+    "colorspace": "sRGB",
+    "packed_bytes": 916757,
+    "sha256": "14acb813361392aecee5f0c3de4c8a5d8224fa3c17b3a5970b853297a74e8838",
+    "equal_to_png": true
+   },
+   "05_校服_BaseColor.png": {
+    "dimensions": [
+     4096,
+     4096
+    ],
+    "colorspace": "sRGB",
+    "packed_bytes": 6221708,
+    "sha256": "d8b3674d249665f67dce028bf47be4b0bbf21f4e2c5d9ca4c9c05c9d69d6ca92",
+    "equal_to_png": true
+   },
+   "06_手腿与鞋袜_BaseColor.png": {
+    "dimensions": [
+     2048,
+     2048
+    ],
+    "colorspace": "sRGB",
+    "packed_bytes": 1030772,
+    "sha256": "157a692e5f54b3c6981f9892229bc297b245cbc9988164e782f9362586e3b225",
+    "equal_to_png": true
+   },
+   "07_面部方向阴影_SDF.png": {
+    "dimensions": [
+     1024,
+     1024
+    ],
+    "colorspace": "Non-Color",
+    "packed_bytes": 318531,
+    "sha256": "a2d12d6522ed4726c54de59510eac1da963f52ddac28a57c383701b37725dee7",
+    "equal_to_png": true
+   }
+  },
+  "isolated_test": {
+   "external_files": 0,
+   "scenes": [
+    {
+     "scene": "01 · 林雪歌 · 校服 / 原马尾",
+     "engine": "BLENDER_EEVEE",
+     "camera": "预览 · 全身",
+     "ok": true
+    },
+    {
+     "scene": "02 · 描边预览",
+     "engine": "BLENDER_EEVEE",
+     "camera": "预览 · 全身",
+     "ok": true
+    }
+   ],
+   "controllers": 1
+  }
+ },
+ "silhouette": {
+  "头部 / 补充四边面": {
+   "mean_outer_iou": 0.9648835367699033,
+   "front_outer_iou": 0.9832597561310521,
+   "views": 37
+  },
+  "头部 / 高模": {
+   "mean_outer_iou": 0.8766814476832221,
+   "front_outer_iou": 0.9247660525371011,
+   "views": 37
+  },
+  "身体 / 补充四边面": {
+   "mean_outer_iou": 0.9779706627801954,
+   "front_outer_iou": 0.9804716043085687,
+   "views": 37
+  },
+  "身体 / 高模": {
+   "mean_outer_iou": 0.9029973719246185,
+   "front_outer_iou": 0.9502398629354655,
+   "views": 37
+  },
+  "头部 / 三视图": {
+   "正面": 0.9449942728376451,
+   "侧面": 0.854477297221311,
+   "背面": 0.8859647617658583
+  },
+  "全身 / 三视图": {
+   "正面": 0.8773733743489781,
+   "侧面": 0.7424340160189217,
+   "背面": 0.9019974859386899
+  }
+ },
+ "uv": {
+  "Face": {
+   "name": "01_脸与颈",
+   "path": "01_脸与颈_BaseColor.png",
+   "res": 2048,
+   "quads": 3753,
+   "parts": 3,
+   "charts": 23,
+   "coverage_fraction": 0.5705429140912004,
+   "range": [
+    0.0029492645990103483,
+    0.996973991394043
+   ],
+   "overlap": 0,
+   "wrong_winding": 0,
+   "boundary_lines": 1188,
+   "interior_lines": 6912,
+   "texels": 2393057,
+   "smallest_triangle_uv_area_px2": 0.013647425919771194,
+   "below_one_average_texel_triangles": 15
+  },
+  "Eye": {
+   "name": "02_眼睛与眉睫",
+   "path": "02_眼睛与眉睫_BaseColor.png",
+   "res": 2048,
+   "quads": 7064,
+   "parts": 22,
+   "charts": 58,
+   "coverage_fraction": 0.6525240441432104,
+   "range": [
+    0.0029296875,
+    0.9970669150352478
+   ],
+   "overlap": 0,
+   "wrong_winding": 0,
+   "boundary_lines": 1708,
+   "interior_lines": 13274,
+   "texels": 2741451,
+   "smallest_triangle_uv_area_px2": 0.17892030999064445,
+   "below_one_average_texel_triangles": 60
+  },
+  "Hair": {
+   "name": "03_发型与雪花",
+   "path": "03_发型与雪花_BaseColor.png",
+   "res": 4096,
+   "quads": 26101,
+   "parts": 25,
+   "charts": 87,
+   "coverage_fraction": 0.5042786687240807,
+   "range": [
+    0.0026953560300171375,
+    0.997314453125
+   ],
+   "overlap": 0,
+   "wrong_winding": 0,
+   "boundary_lines": 5826,
+   "interior_lines": 49289,
+   "texels": 8464090,
+   "smallest_triangle_uv_area_px2": 0.004541490226984024,
+   "below_one_average_texel_triangles": 1748
+  },
+  "Pony": {
+   "name": "04_高马尾",
+   "path": "04_高马尾_BaseColor.png",
+   "res": 2048,
+   "quads": 10743,
+   "parts": 6,
+   "charts": 28,
+   "coverage_fraction": 0.5538971988085166,
+   "range": [
+    0.003022772027179599,
+    0.9969991445541382
+   ],
+   "overlap": 0,
+   "wrong_winding": 0,
+   "boundary_lines": 2006,
+   "interior_lines": 20483,
+   "texels": 2325491,
+   "smallest_triangle_uv_area_px2": 0.02004003245383501,
+   "below_one_average_texel_triangles": 414
+  },
+  "Cloth": {
+   "name": "05_校服",
+   "path": "05_校服_BaseColor.png",
+   "res": 4096,
+   "quads": 25631,
+   "parts": 14,
+   "charts": 48,
+   "coverage_fraction": 0.5782322834754149,
+   "range": [
+    0.00271261902526021,
+    0.9973083734512329
+   ],
+   "overlap": 0,
+   "wrong_winding": 0,
+   "boundary_lines": 4030,
+   "interior_lines": 49247,
+   "texels": 9703496,
+   "smallest_triangle_uv_area_px2": 0.015517517924308777,
+   "below_one_average_texel_triangles": 2029
+  },
+  "Lower": {
+   "name": "06_手腿与鞋袜",
+   "path": "06_手腿与鞋袜_BaseColor.png",
+   "res": 2048,
+   "quads": 16183,
+   "parts": 15,
+   "charts": 63,
+   "coverage_fraction": 0.7463760662838931,
+   "range": [
+    0.0029569428879767656,
+    0.9970703125
+   ],
+   "overlap": 0,
+   "wrong_winding": 0,
+   "boundary_lines": 4206,
+   "interior_lines": 30263,
+   "texels": 3137206,
+   "smallest_triangle_uv_area_px2": 0.49260934442281723,
+   "below_one_average_texel_triangles": 75
+  },
+  "Extra": {
+   "name": "04B_原马尾对照",
+   "path": "04B_原马尾对照_BaseColor.png",
+   "res": 2048,
+   "quads": 7720,
+   "parts": 1,
+   "charts": 22,
+   "coverage_fraction": 0.45083107729505056,
+   "range": [
+    0.0029584188014268875,
+    0.997000515460968
+   ],
+   "overlap": 0,
+   "wrong_winding": 0,
+   "boundary_lines": 1632,
+   "interior_lines": 14624,
+   "texels": 1890977,
+   "smallest_triangle_uv_area_px2": 0.02105508465319872,
+   "below_one_average_texel_triangles": 457
+  }
+ },
+ "pose": {
+  "mesh": "05 | 前卷 · 向外",
+  "guide": "引导 | 前卷 · 向外",
+  "delta_tip_mm": [
+   3,
+   -4,
+   12
+  ],
+  "changed_points": 80,
+  "moved_vertices": 401,
+  "moved_mm_max": 12.999968528747559,
+  "unchanged_other_meshes": 84,
+  "off_error_mm": 0.0,
+  "rest_error_mm": 0.0,
+  "half_linear_max_error_mm": 0.00011920928955078125,
+  "same_uv": true,
+  "same_quads": true,
+  "new_contacts": [],
+  "self_pairs": 0,
+  "concave": 0
+ },
+ "exports": {
+  "fbx": {
+   "file": "林雪歌_基础校服_四边面.fbx",
+   "sha256": "9b38297d7dd668e94ecfe406b763b3464c099ec46f4c80b1996609a946a930dd",
+   "meshes": 85,
+   "faces": 89475,
+   "quads": 89475,
+   "triangles": 178950,
+   "max_distance_mm": 0.0002696228713797755,
+   "max_uv_delta": 0.0,
+   "images": 6
+  },
+  "glb": {
+   "file": "林雪歌_基础校服_静态预览.glb",
+   "sha256": "d9e1eaa01c330785d4a161bbd07deb2ea853c4322824568ded7277deb7e68f3c",
+   "meshes": 85,
+   "faces": 178950,
+   "quads": 0,
+   "triangles": 178950,
+   "max_distance_mm": 0.0,
+   "max_uv_delta": 2.9802322387695312e-08,
+   "images": 6
+  }
+ },
+ "movie": {
+  "width": 2304,
+  "height": 1440,
+  "frames": 360,
+  "fps": 24,
+  "seconds": 15.0
+ },
+ "browser": {
+  "file": "林雪歌_审模.html",
+  "sha256": "48060c80f26a3a819de640e745405e3c2c9c209b8f6ebf85ab7c0658995feed2",
+  "edge_version": "159.0.4402.55",
+  "click_return": 6,
+  "pixel_checks": [
+   {
+    "name": "10 | 湖青外套 · 翻领与双袖",
+    "atlas": "05_校服_BaseColor.png",
+    "uv": [
+     0.7963219443153114,
+     0.44804380286598544
+    ],
+    "face": 2407,
+    "x": [
+     -0.04308897972379687,
+     -0.15213815160394842,
+     0.835286797199317
+    ],
+    "ref": "#90D4CB",
+    "px": "3261 , 2260",
+    "original_pixel": "#90D4CB"
+   },
+   {
+    "name": "03 | 中分 · 扫眉",
+    "atlas": "03_发型与雪花_BaseColor.png",
+    "uv": [
+     0.612280783865527,
+     0.3482450660464271
+    ],
+    "face": 1258,
+    "x": [
+     0.03916132246376811,
+     -0.1412331088975024,
+     1.432
+    ],
+    "ref": "#CCD2C6",
+    "px": "2507 , 2669",
+    "original_pixel": "#CCD2C6"
+   },
+   {
+    "name": "05 | 结顶与外掠",
+    "atlas": "04_高马尾_BaseColor.png",
+    "uv": [
+     0.10399064593607685,
+     0.19303349692621796
+    ],
+    "face": 1059,
+    "x": [
+     0.17992236872709688,
+     -0.021918199868057223,
+     1.4149527047125985
+    ],
+    "ref": "#99CACC",
+    "px": "212 , 1652",
+    "original_pixel": "#99CACC"
+   },
+   {
+    "name": "直出 | 头部与发型",
+    "atlas": "林雪歌头部（四边面）_basecolor.jpg",
+    "uv": [
+     0.0038047123569974056,
+     0.7034864929294151
+    ],
+    "face": 17912,
+    "x": [
+     0.1800465654957379,
+     -0.022056134353611243,
+     1.414965683769306
+    ],
+    "ref": "#ADDFDC",
+    "px": "15 , 1214",
+    "original_pixel": "#ADDFDC"
+   },
+   {
+    "name": "11 | 蝴蝶结.R",
+    "atlas": "05_校服_BaseColor.png",
+    "uv": [
+     0.9303530466350709,
+     0.6826982656327555
+    ],
+    "face": 792,
+    "x": [
+     -0.011334800305923893,
+     -0.1210338569526809,
+     1.2047527106461868
+    ],
+    "ref": "#92B05B",
+    "px": "3810 , 1299",
+    "original_pixel": "#92B05B"
+   },
+   {
+    "name": "07 | 手掌与五指.L",
+    "atlas": "06_手腿与鞋袜_BaseColor.png",
+    "uv": [
+     0.9574770673198199,
+     0.3991635056166733
+    ],
+    "face": 529,
+    "x": [
+     0.3719902799327539,
+     -0.014335560791571698,
+     0.8074154639187108
+    ],
+    "ref": "#FED3B2",
+    "px": "1960 , 1230",
+    "original_pixel": "#FED3B2"
+   },
+   {
+    "name": "08 | 双腿与短袜",
+    "atlas": "06_手腿与鞋袜_BaseColor.png",
+    "uv": [
+     0.827086276419241,
+     0.6839504052407859
+    ],
+    "face": 2423,
+    "x": [
+     0.1179548945723608,
+     -0.01363439030806436,
+     0.18661975971821787
+    ],
+    "ref": "#FBF7E7",
+    "px": "1693 , 647",
+    "original_pixel": "#FBF7E7"
+   },
+   {
+    "name": "02 | 虹膜.R",
+    "atlas": "02_眼睛与眉睫_BaseColor.png",
+    "uv": [
+     0.2835532851697664,
+     0.7587296113010922
+    ],
+    "face": 168,
+    "x": [
+     -0.051406407038324234,
+     -0.11172784522651315,
+     1.4137669054246378
+    ],
+    "ref": "#7DA7A0",
+    "px": "580 , 494",
+    "original_pixel": "#7DA7A0"
+   }
+  ],
+  "checked_contacts": [
+   {
+    "version": "A",
+    "pairs": 120,
+    "triangle_pairs": 14853,
+    "outside": 0
+   },
+   {
+    "version": "B",
+    "pairs": 107,
+    "triangle_pairs": 12350,
+    "outside": 0
+   }
+  ],
+  "browser_widths": [
+   1920,
+   1366,
+   1120,
+   1040,
+   930,
+   901,
+   800,
+   685,
+   596,
+   430,
+   390,
+   360,
+   320
+  ],
+  "external_requests": []
+ }
+}

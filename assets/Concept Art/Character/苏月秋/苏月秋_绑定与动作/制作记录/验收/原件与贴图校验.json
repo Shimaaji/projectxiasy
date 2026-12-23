@@ -1,0 +1,50 @@
+{
+ "source": [
+  {
+   "file": "林雪歌_A-Pose_绑定母版.blend",
+   "sha256_before": "c1d6d997681a9a038ab62e556cc91ff047d0662e480e05352511090456cf3ede",
+   "sha256_after": "c1d6d997681a9a038ab62e556cc91ff047d0662e480e05352511090456cf3ede"
+  },
+  {
+   "file": "林雪歌_动作检查.blend",
+   "sha256_before": "5d28d80fc43efba7bb328369be80ba85a028f2d97c1c77cc3d93ba16cb527cec",
+   "sha256_after": "5d28d80fc43efba7bb328369be80ba85a028f2d97c1c77cc3d93ba16cb527cec"
+  },
+  {
+   "file": "林雪歌_放松站姿.blend",
+   "sha256_before": "1178806b3d38137fb84a99089855fe521cc886bf4fe1d92548da024a67f1f564",
+   "sha256_after": "1178806b3d38137fb84a99089855fe521cc886bf4fe1d92548da024a67f1f564"
+  },
+  {
+   "file": "夏拾言_I_服装物理_A-Pose.blend",
+   "sha256_before": "a80c7433230a1b59c81d4434b8798b6cb4e659d5ceaad3d8bd44b3a442bc2ef8",
+   "sha256_after": "a80c7433230a1b59c81d4434b8798b6cb4e659d5ceaad3d8bd44b3a442bc2ef8"
+  },
+  {
+   "file": "夏拾言_I_服装物理_站姿.blend",
+   "sha256_before": "670b75437bc8c143c72ceaae812ec8941fc711213eb3a958c45dffdfd29f0959",
+   "sha256_after": "670b75437bc8c143c72ceaae812ec8941fc711213eb3a958c45dffdfd29f0959"
+  },
+  {
+   "file": "夏拾言_I_服装物理_走跑坐.blend",
+   "sha256_before": "2e0377134f6a0ba0fbb7521c7dc78fbc8f4af9b2ff3c8b85562e16b65e99e325",
+   "sha256_after": "2e0377134f6a0ba0fbb7521c7dc78fbc8f4af9b2ff3c8b85562e16b65e99e325"
+  },
+  {
+   "file": "苏月秋_四边面修复.blend",
+   "sha256_before": "26938b0c2111d99b8c620110f7af35963b80a8ad9c154bdb738f7ee0f9dd7940",
+   "sha256_after": "26938b0c2111d99b8c620110f7af35963b80a8ad9c154bdb738f7ee0f9dd7940"
+  }
+ ],
+ "packed_and_external": {
+  "01_脸与颈_BaseColor.png": "a704f7a283bb246af60dea94a6543869118dd9505d0798c1124068a9343aa41e",
+  "02_眼睛与兔夹_BaseColor.png": "08e979a6b1a595ff8c5303c3c8fa6849e4325b1fe9c79448218c865e47041a3c",
+  "03_奶茶金头发_BaseColor.png": "f5d67751e54fe8c934f8a9d61d65800438b8eeeb4f9c24616c7c0c02302978b0",
+  "04_校服与针织开衫_BaseColor.png": "ba599a0a1bb321f69617e0cfa233177fa40ef8237023e699e8556575210baa7a",
+  "05_手腿与鞋袜_BaseColor.png": "874fc02f183bd7d77ba70e2890c50c44a0dc252e54c8385fd1c57610a7aad0c8",
+  "06_书包与兔子_BaseColor.png": "15b2987baa9115e1b5d67e26073bb71f3e1a2775edc697a974e6df83898c9573",
+  "07_画夹_BaseColor.png": "bb50e0b9a5ea327510611589c1b138de4e7cb323cd99caf1db37db3b08dbf013",
+  "08_水彩盒_BaseColor.png": "04b6b1285cd3cd46522e62bb75f85972905034c067df9d8f034e93ecbcc3a8a8",
+  "09_面部方向阴影_SDF.png": "110b5e23438818bff10d6e2158519f9b9ba93c60aaac739a0c40f82bad7eb797"
+ }
+}

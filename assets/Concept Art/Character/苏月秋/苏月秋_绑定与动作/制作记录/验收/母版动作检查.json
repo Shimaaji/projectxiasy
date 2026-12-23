@@ -1,0 +1,52 @@
+{
+ "main": {
+  "count": 112,
+  "off_hit": 58,
+  "on_hit": 0,
+  "min_gap": [
+   0.561946,
+   "spine俯仰8.R",
+   "腋下织带与开衫"
+  ]
+ },
+ "combo": {
+  "count": 96,
+  "off_hit": 73,
+  "on_hit": 0,
+  "min_gap": [
+   1.042026,
+   "点头致意.L 1",
+   "肩带与开衫"
+  ]
+ },
+ "range": {
+  "count": 96,
+  "off_hit": 74,
+  "on_hit": 0,
+  "min_gap": [
+   0.542095,
+   "后撤.L 23",
+   "腿与裙"
+  ]
+ },
+ "plus": {
+  "count": 30,
+  "off_hit": 29,
+  "on_hit": 0,
+  "min_gap": [
+   0.786478,
+   "upper_chest.R侧倾12.0",
+   "肩带与开衫"
+  ]
+ },
+ "sweep": {
+  "count": 1040,
+  "off_hit": null,
+  "on_hit": 0,
+  "min_gap": [
+   0.542095,
+   "thigh.L X 23°",
+   "腿与裙"
+  ]
+ }
+}

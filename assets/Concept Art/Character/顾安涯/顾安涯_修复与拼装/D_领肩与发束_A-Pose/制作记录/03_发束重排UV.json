@@ -1,0 +1,10 @@
+{
+ "texture": "C_发色",
+ "size": 4096,
+ "islands": 156,
+ "quads": 71172,
+ "texelCoverage": 0.5784,
+ "overlaps": 0,
+ "folds": 0,
+ "gutter_each_px": 11
+}

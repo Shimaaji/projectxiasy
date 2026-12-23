@@ -1,0 +1,342 @@
+{
+ "blender": "5.3.1",
+ "hairmesh": "1.2.0",
+ "commit": "f7187ded5911e88e58cceef23958bd1a70fa4d74",
+ "file": "顾安涯_F_发束引导.hairmesh",
+ "import_stats": {
+  "groups": 58,
+  "curves": 374,
+  "head": true,
+  "operator": [
+   "FINISHED"
+  ]
+ },
+ "automatic_scale": 0.001,
+ "curves": 374,
+ "anchors": 19004,
+ "walls": 374,
+ "rebuilt": 51,
+ "quads": 53402,
+ "nonquads": 0,
+ "assembly_test_including_inner_layer_and_body": 101,
+ "intersections": [],
+ "detail": [
+  {
+   "name": "21 后发 00 mesh",
+   "faces": 1560,
+   "quads": 1560,
+   "vertices": 1562
+  },
+  {
+   "name": "21 后发 01.L mesh",
+   "faces": 1599,
+   "quads": 1599,
+   "vertices": 1601
+  },
+  {
+   "name": "21 后发 01.R mesh",
+   "faces": 1630,
+   "quads": 1630,
+   "vertices": 1632
+  },
+  {
+   "name": "21 后发 02.L mesh",
+   "faces": 1671,
+   "quads": 1671,
+   "vertices": 1673
+  },
+  {
+   "name": "21 后发 02.R mesh",
+   "faces": 1630,
+   "quads": 1630,
+   "vertices": 1632
+  },
+  {
+   "name": "21 后发 03.L mesh",
+   "faces": 1655,
+   "quads": 1655,
+   "vertices": 1657
+  },
+  {
+   "name": "21 后发 03.R mesh",
+   "faces": 1655,
+   "quads": 1655,
+   "vertices": 1657
+  },
+  {
+   "name": "21 后发 04.L mesh",
+   "faces": 1759,
+   "quads": 1759,
+   "vertices": 1761
+  },
+  {
+   "name": "21 后发 04.R mesh",
+   "faces": 1663,
+   "quads": 1663,
+   "vertices": 1665
+  },
+  {
+   "name": "21 后发 05.L mesh",
+   "faces": 1687,
+   "quads": 1687,
+   "vertices": 1689
+  },
+  {
+   "name": "21 后发 05.R mesh",
+   "faces": 1687,
+   "quads": 1687,
+   "vertices": 1689
+  },
+  {
+   "name": "21 后发 06.L mesh",
+   "faces": 1607,
+   "quads": 1607,
+   "vertices": 1609
+  },
+  {
+   "name": "21 后发 06.R mesh",
+   "faces": 1623,
+   "quads": 1623,
+   "vertices": 1625
+  },
+  {
+   "name": "22 刘海 01 mesh",
+   "faces": 615,
+   "quads": 615,
+   "vertices": 617
+  },
+  {
+   "name": "22 刘海 01 · 分梢A mesh",
+   "faces": 466,
+   "quads": 466,
+   "vertices": 468
+  },
+  {
+   "name": "22 刘海 02 mesh",
+   "faces": 631,
+   "quads": 631,
+   "vertices": 633
+  },
+  {
+   "name": "22 刘海 02 · 分梢A mesh",
+   "faces": 442,
+   "quads": 442,
+   "vertices": 444
+  },
+  {
+   "name": "22 刘海 03 mesh",
+   "faces": 616,
+   "quads": 616,
+   "vertices": 618
+  },
+  {
+   "name": "22 刘海 04 mesh",
+   "faces": 640,
+   "quads": 640,
+   "vertices": 642
+  },
+  {
+   "name": "22 刘海 04 · 分梢A mesh",
+   "faces": 466,
+   "quads": 466,
+   "vertices": 468
+  },
+  {
+   "name": "22 刘海 04 · 分梢B mesh",
+   "faces": 478,
+   "quads": 478,
+   "vertices": 480
+  },
+  {
+   "name": "22 刘海 05 mesh",
+   "faces": 624,
+   "quads": 624,
+   "vertices": 626
+  },
+  {
+   "name": "22 刘海 06 mesh",
+   "faces": 600,
+   "quads": 600,
+   "vertices": 602
+  },
+  {
+   "name": "22 刘海 06 · 分梢A mesh",
+   "faces": 430,
+   "quads": 430,
+   "vertices": 432
+  },
+  {
+   "name": "22 刘海 07 mesh",
+   "faces": 599,
+   "quads": 599,
+   "vertices": 601
+  },
+  {
+   "name": "22 眉梢细缕.L mesh",
+   "faces": 280,
+   "quads": 280,
+   "vertices": 282
+  },
+  {
+   "name": "22 眉梢细缕.R mesh",
+   "faces": 238,
+   "quads": 238,
+   "vertices": 240
+  },
+  {
+   "name": "22 贴脸弧.L mesh",
+   "faces": 544,
+   "quads": 544,
+   "vertices": 546
+  },
+  {
+   "name": "22 贴脸弧.R mesh",
+   "faces": 543,
+   "quads": 543,
+   "vertices": 545
+  },
+  {
+   "name": "23 耳前长束.L mesh",
+   "faces": 1886,
+   "quads": 1886,
+   "vertices": 1888
+  },
+  {
+   "name": "23 耳前长束.R mesh",
+   "faces": 1874,
+   "quads": 1874,
+   "vertices": 1876
+  },
+  {
+   "name": "24 鬓角.L mesh",
+   "faces": 432,
+   "quads": 432,
+   "vertices": 434
+  },
+  {
+   "name": "24 鬓角.R mesh",
+   "faces": 439,
+   "quads": 439,
+   "vertices": 441
+  },
+  {
+   "name": "25 外弧细束.L mesh",
+   "faces": 1462,
+   "quads": 1462,
+   "vertices": 1464
+  },
+  {
+   "name": "25 外弧细束.R mesh",
+   "faces": 1468,
+   "quads": 1468,
+   "vertices": 1470
+  },
+  {
+   "name": "25 风丝.L mesh",
+   "faces": 388,
+   "quads": 388,
+   "vertices": 390
+  },
+  {
+   "name": "25 风丝.R mesh",
+   "faces": 418,
+   "quads": 418,
+   "vertices": 420
+  },
+  {
+   "name": "26 拂肩外丝.L mesh",
+   "faces": 598,
+   "quads": 598,
+   "vertices": 600
+  },
+  {
+   "name": "26 拂肩外丝.R mesh",
+   "faces": 640,
+   "quads": 640,
+   "vertices": 642
+  },
+  {
+   "name": "26 掠肩短梢.R mesh",
+   "faces": 502,
+   "quads": 502,
+   "vertices": 504
+  },
+  {
+   "name": "26 耳前细束.L mesh",
+   "faces": 676,
+   "quads": 676,
+   "vertices": 678
+  },
+  {
+   "name": "26 耳前细束.R mesh",
+   "faces": 664,
+   "quads": 664,
+   "vertices": 666
+  },
+  {
+   "name": "27 中束偏右 mesh",
+   "faces": 1366,
+   "quads": 1366,
+   "vertices": 1368
+  },
+  {
+   "name": "27 右侧分梢 mesh",
+   "faces": 1420,
+   "quads": 1420,
+   "vertices": 1422
+  },
+  {
+   "name": "27 右侧小束 mesh",
+   "faces": 1420,
+   "quads": 1420,
+   "vertices": 1422
+  },
+  {
+   "name": "27 左侧内梢 mesh",
+   "faces": 1438,
+   "quads": 1438,
+   "vertices": 1440
+  },
+  {
+   "name": "27 左侧外梢 mesh",
+   "faces": 1504,
+   "quads": 1504,
+   "vertices": 1506
+  },
+  {
+   "name": "28 枕下内层.L mesh",
+   "faces": 1263,
+   "quads": 1263,
+   "vertices": 1265
+  },
+  {
+   "name": "28 枕下内层.R mesh",
+   "faces": 1222,
+   "quads": 1222,
+   "vertices": 1224
+  },
+  {
+   "name": "28 耳后内层.L mesh",
+   "faces": 1326,
+   "quads": 1326,
+   "vertices": 1328
+  },
+  {
+   "name": "28 耳后内层.R mesh",
+   "faces": 1358,
+   "quads": 1358,
+   "vertices": 1360
+  }
+ ],
+ "sha256": "310cae7838616a3d5bed509e6ee181bde7ae1f1f44cac165abb74452533b93db",
+ "origin": "057235d4c7f97ee525c3792b33c44e21a6ee4e7becd3ca3439e6379905b345cd",
+ "categories": {
+  "顾安涯 · 后发": 13,
+  "顾安涯 · 前脸刘海": 18,
+  "顾安涯 · 中分长束": 2,
+  "顾安涯 · 外发": 4,
+  "顾安涯 · 耳下细发": 5,
+  "顾安涯 · 发尾细缕": 5,
+  "顾安涯 · 内层长发": 4
+ }
+}

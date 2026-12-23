@@ -1,0 +1,512 @@
+{
+ "28 枕下内层.R": {
+  "length": 491.84906270420464,
+  "kind": "fall",
+  "zone": "内层长发",
+  "side": -1,
+  "stripe": 2,
+  "high_id": 0,
+  "guide": true,
+  "atlas": "C_发色"
+ },
+ "28 枕下内层.L": {
+  "length": 503.68065774216643,
+  "kind": "fall",
+  "zone": "内层长发",
+  "side": 1,
+  "stripe": 2,
+  "high_id": 2,
+  "guide": true,
+  "atlas": "C_发色"
+ },
+ "28 耳后内层.L": {
+  "length": 532.6913997640611,
+  "kind": "fall",
+  "zone": "内层长发",
+  "side": 1,
+  "stripe": 5,
+  "high_id": 6,
+  "guide": true,
+  "atlas": "C_发色"
+ },
+ "28 耳后内层.R": {
+  "length": 549.4054682600457,
+  "kind": "fall",
+  "zone": "内层长发",
+  "side": -1,
+  "stripe": 5,
+  "high_id": -4,
+  "guide": true,
+  "atlas": "C_发色"
+ },
+ "27 中束偏右": {
+  "length": 624.5839179774608,
+  "kind": "wisp",
+  "zone": "发尾细缕",
+  "side": 1,
+  "stripe": 6,
+  "high_id": 1,
+  "guide": true,
+  "atlas": "C_发色"
+ },
+ "21 后发 00": {
+  "length": 620.7392040815068,
+  "kind": "fall",
+  "zone": "后发",
+  "side": 1,
+  "stripe": 0,
+  "high_id": 1,
+  "guide": true,
+  "atlas": "C_发色"
+ },
+ "21 后发 01.L": {
+  "length": 628.7329512717077,
+  "kind": "fall",
+  "zone": "后发",
+  "side": 1,
+  "stripe": 1,
+  "high_id": 2,
+  "guide": true,
+  "atlas": "C_发色"
+ },
+ "21 后发 02.L": {
+  "length": 655.0401193689205,
+  "kind": "fall",
+  "zone": "后发",
+  "side": 1,
+  "stripe": 2,
+  "high_id": 3,
+  "guide": true,
+  "atlas": "C_发色"
+ },
+ "27 左侧内梢": {
+  "length": 642.5360921184342,
+  "kind": "wisp",
+  "zone": "发尾细缕",
+  "side": 1,
+  "stripe": 9,
+  "high_id": 4,
+  "guide": true,
+  "atlas": "C_发色"
+ },
+ "21 后发 03.L": {
+  "length": 644.6598644081129,
+  "kind": "fall",
+  "zone": "后发",
+  "side": 1,
+  "stripe": 3,
+  "high_id": 4,
+  "guide": true,
+  "atlas": "C_发色"
+ },
+ "21 后发 04.L": {
+  "length": 674.9033696953657,
+  "kind": "fall",
+  "zone": "后发",
+  "side": 1,
+  "stripe": 4,
+  "high_id": 5,
+  "guide": true,
+  "atlas": "C_发色"
+ },
+ "27 左侧外梢": {
+  "length": 680.725175024816,
+  "kind": "wisp",
+  "zone": "发尾细缕",
+  "side": 1,
+  "stripe": 11,
+  "high_id": 6,
+  "guide": true,
+  "atlas": "C_发色"
+ },
+ "21 后发 05.L": {
+  "length": 662.2662728734276,
+  "kind": "fall",
+  "zone": "后发",
+  "side": 1,
+  "stripe": 5,
+  "high_id": 6,
+  "guide": true,
+  "atlas": "C_发色"
+ },
+ "25 外弧细束.L": {
+  "length": 655.3887700596916,
+  "kind": "wisp",
+  "zone": "外发",
+  "side": 1,
+  "stripe": 9,
+  "high_id": 7,
+  "guide": true,
+  "atlas": "C_发色"
+ },
+ "21 后发 06.L": {
+  "length": 629.5400462788243,
+  "kind": "fall",
+  "zone": "后发",
+  "side": 1,
+  "stripe": 6,
+  "high_id": 7,
+  "guide": true,
+  "atlas": "C_发色"
+ },
+ "26 耳前细束.L": {
+  "length": 383.1020479212113,
+  "kind": "sidefine",
+  "zone": "长鬓发",
+  "side": 1,
+  "stripe": 10,
+  "high_id": 8,
+  "guide": true,
+  "atlas": "C_发色"
+ },
+ "23 耳前长束.L": {
+  "length": 397.59758453920585,
+  "kind": "sidelock",
+  "zone": "长鬓发",
+  "side": 1,
+  "stripe": 7,
+  "high_id": 8,
+  "guide": true,
+  "atlas": "C_发色"
+ },
+ "21 后发 01.R": {
+  "length": 644.1281244812137,
+  "kind": "fall",
+  "zone": "后发",
+  "side": -1,
+  "stripe": 1,
+  "high_id": 0,
+  "guide": true,
+  "atlas": "C_发色"
+ },
+ "27 右侧小束": {
+  "length": 639.3835959523275,
+  "kind": "wisp",
+  "zone": "发尾细缕",
+  "side": -1,
+  "stripe": 8,
+  "high_id": -1,
+  "guide": true,
+  "atlas": "C_发色"
+ },
+ "21 后发 02.R": {
+  "length": 633.6493737352436,
+  "kind": "fall",
+  "zone": "后发",
+  "side": -1,
+  "stripe": 2,
+  "high_id": -1,
+  "guide": true,
+  "atlas": "C_发色"
+ },
+ "21 后发 03.R": {
+  "length": 653.2353327172831,
+  "kind": "fall",
+  "zone": "后发",
+  "side": -1,
+  "stripe": 3,
+  "high_id": -2,
+  "guide": true,
+  "atlas": "C_发色"
+ },
+ "27 右侧分梢": {
+  "length": 625.4928190999741,
+  "kind": "wisp",
+  "zone": "发尾细缕",
+  "side": -1,
+  "stripe": 10,
+  "high_id": -3,
+  "guide": true,
+  "atlas": "C_发色"
+ },
+ "21 后发 04.R": {
+  "length": 651.1869617115062,
+  "kind": "fall",
+  "zone": "后发",
+  "side": -1,
+  "stripe": 4,
+  "high_id": -3,
+  "guide": true,
+  "atlas": "C_发色"
+ },
+ "21 后发 05.R": {
+  "length": 667.499092288723,
+  "kind": "fall",
+  "zone": "后发",
+  "side": -1,
+  "stripe": 5,
+  "high_id": -4,
+  "guide": true,
+  "atlas": "C_发色"
+ },
+ "25 外弧细束.R": {
+  "length": 656.0831181375765,
+  "kind": "wisp",
+  "zone": "外发",
+  "side": -1,
+  "stripe": 9,
+  "high_id": -5,
+  "guide": true,
+  "atlas": "C_发色"
+ },
+ "21 后发 06.R": {
+  "length": 640.3071593313201,
+  "kind": "fall",
+  "zone": "后发",
+  "side": -1,
+  "stripe": 6,
+  "high_id": -5,
+  "guide": true,
+  "atlas": "C_发色"
+ },
+ "26 耳前细束.R": {
+  "length": 389.96306432996994,
+  "kind": "sidefine",
+  "zone": "长鬓发",
+  "side": -1,
+  "stripe": 10,
+  "high_id": -6,
+  "guide": true,
+  "atlas": "C_发色"
+ },
+ "23 耳前长束.R": {
+  "length": 394.9720416930988,
+  "kind": "sidelock",
+  "zone": "长鬓发",
+  "side": -1,
+  "stripe": 7,
+  "high_id": -6,
+  "guide": true,
+  "atlas": "C_发色"
+ },
+ "24 鬓角.L": {
+  "length": 105.7160810154974,
+  "kind": "temple",
+  "zone": "鬓发",
+  "side": 1,
+  "stripe": 3,
+  "high_id": 31,
+  "guide": true,
+  "atlas": "C_发色"
+ },
+ "24 鬓角.R": {
+  "length": 107.72075682842747,
+  "kind": "temple",
+  "zone": "鬓发",
+  "side": -1,
+  "stripe": 3,
+  "high_id": 30,
+  "guide": true,
+  "atlas": "C_发色"
+ },
+ "22 贴脸弧.R": {
+  "length": 152.62038188718122,
+  "kind": "temple",
+  "zone": "鬓发",
+  "side": -1,
+  "stripe": 0,
+  "high_id": 20,
+  "guide": true,
+  "atlas": "C_发色"
+ },
+ "22 刘海 01 · 分梢A": {
+  "length": 113.71601709779165,
+  "kind": "bang",
+  "zone": "刘海",
+  "side": -1,
+  "stripe": 4,
+  "high_id": 21,
+  "guide": true,
+  "atlas": "C_发色"
+ },
+ "22 刘海 01": {
+  "length": 112.05086440115764,
+  "kind": "bang",
+  "zone": "刘海",
+  "side": -1,
+  "stripe": 1,
+  "high_id": 21,
+  "guide": true,
+  "atlas": "C_发色"
+ },
+ "22 刘海 02 · 分梢A": {
+  "length": 111.10240554321474,
+  "kind": "bang",
+  "zone": "刘海",
+  "side": -1,
+  "stripe": 5,
+  "high_id": 22,
+  "guide": true,
+  "atlas": "C_发色"
+ },
+ "22 刘海 02": {
+  "length": 116.08408964897426,
+  "kind": "bang",
+  "zone": "刘海",
+  "side": -1,
+  "stripe": 2,
+  "high_id": 22,
+  "guide": true,
+  "atlas": "C_发色"
+ },
+ "22 刘海 03": {
+  "length": 112.57924549715746,
+  "kind": "bang",
+  "zone": "刘海",
+  "side": -1,
+  "stripe": 3,
+  "high_id": 23,
+  "guide": true,
+  "atlas": "C_发色"
+ },
+ "22 刘海 04 · 分梢A": {
+  "length": 113.34630848365869,
+  "kind": "bang",
+  "zone": "刘海",
+  "side": 0,
+  "stripe": 7,
+  "high_id": 24,
+  "guide": true,
+  "atlas": "C_发色"
+ },
+ "22 刘海 04 · 分梢B": {
+  "length": 115.42646577979517,
+  "kind": "bang",
+  "zone": "刘海",
+  "side": 0,
+  "stripe": 7,
+  "high_id": 24,
+  "guide": true,
+  "atlas": "C_发色"
+ },
+ "22 刘海 04": {
+  "length": 113.46458345871265,
+  "kind": "bang",
+  "zone": "刘海",
+  "side": 0,
+  "stripe": 4,
+  "high_id": 24,
+  "guide": true,
+  "atlas": "C_发色"
+ },
+ "22 刘海 05": {
+  "length": 111.29013793021305,
+  "kind": "bang",
+  "zone": "刘海",
+  "side": 1,
+  "stripe": 5,
+  "high_id": 25,
+  "guide": true,
+  "atlas": "C_发色"
+ },
+ "22 刘海 06 · 分梢A": {
+  "length": 106.78537122808451,
+  "kind": "bang",
+  "zone": "刘海",
+  "side": 1,
+  "stripe": 9,
+  "high_id": 26,
+  "guide": true,
+  "atlas": "C_发色"
+ },
+ "22 刘海 06": {
+  "length": 110.50268013592066,
+  "kind": "bang",
+  "zone": "刘海",
+  "side": 1,
+  "stripe": 6,
+  "high_id": 26,
+  "guide": true,
+  "atlas": "C_发色"
+ },
+ "22 刘海 07": {
+  "length": 109.52111327574526,
+  "kind": "bang",
+  "zone": "刘海",
+  "side": 1,
+  "stripe": 7,
+  "high_id": 27,
+  "guide": true,
+  "atlas": "C_发色"
+ },
+ "22 贴脸弧.L": {
+  "length": 152.76003304367504,
+  "kind": "temple",
+  "zone": "鬓发",
+  "side": 1,
+  "stripe": 8,
+  "high_id": 28,
+  "guide": true,
+  "atlas": "C_发色"
+ },
+ "26 拂肩外丝.R": {
+  "length": 296.5001270734066,
+  "kind": "sidefine",
+  "zone": "长鬓发",
+  "side": -1,
+  "stripe": 8,
+  "guide": true,
+  "high_id": -6,
+  "atlas": "C_发色"
+ },
+ "26 拂肩外丝.L": {
+  "length": 278.7550646616134,
+  "kind": "sidefine",
+  "zone": "长鬓发",
+  "side": 1,
+  "stripe": 8.4,
+  "guide": true,
+  "high_id": 8,
+  "atlas": "C_发色"
+ },
+ "26 掠肩短梢.R": {
+  "length": 245.2042544892389,
+  "kind": "sidefine",
+  "zone": "长鬓发",
+  "side": -1,
+  "stripe": 8.9,
+  "guide": true,
+  "high_id": -6,
+  "atlas": "C_发色"
+ },
+ "22 眉梢细缕.L": {
+  "length": 93.26064880906848,
+  "kind": "accent",
+  "zone": "刘海",
+  "side": 1,
+  "stripe": 10.3,
+  "guide": true,
+  "high_id": 25,
+  "atlas": "C_发色"
+ },
+ "22 眉梢细缕.R": {
+  "length": 85.42969462345172,
+  "kind": "accent",
+  "zone": "刘海",
+  "side": -1,
+  "stripe": 9.85,
+  "guide": true,
+  "high_id": 22,
+  "atlas": "C_发色"
+ },
+ "25 风丝.R": {
+  "length": 191.05331354102017,
+  "kind": "wisp",
+  "zone": "外发",
+  "side": -1,
+  "stripe": 12.3,
+  "guide": true,
+  "high_id": -5,
+  "atlas": "C_发色"
+ },
+ "25 风丝.L": {
+  "length": 175.633748938756,
+  "kind": "wisp",
+  "zone": "外发",
+  "side": 1,
+  "stripe": 13.1,
+  "guide": true,
+  "high_id": 7,
+  "atlas": "C_发色"
+ }
+}

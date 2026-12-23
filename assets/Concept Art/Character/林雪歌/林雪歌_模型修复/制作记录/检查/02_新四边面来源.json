@@ -1,0 +1,538 @@
+{
+ "j00": {
+  "source_points": 9298,
+  "start_triangles": 1342,
+  "start_quads": 8462,
+  "paired": 132,
+  "intact": 6536,
+  "final": 15392
+ },
+ "j01": {
+  "source_points": 5102,
+  "start_triangles": 484,
+  "start_quads": 4828,
+  "paired": 54,
+  "intact": 3876,
+  "final": 7703
+ },
+ "j02": {
+  "source_points": 1783,
+  "start_triangles": 415,
+  "start_quads": 1561,
+  "paired": 34,
+  "intact": 1097,
+  "final": 3539
+ },
+ "j03": {
+  "source_points": 1278,
+  "start_triangles": 346,
+  "start_quads": 1105,
+  "paired": 33,
+  "intact": 559,
+  "final": 2991
+ },
+ "j04": {
+  "source_points": 851,
+  "start_triangles": 116,
+  "start_quads": 790,
+  "paired": 10,
+  "intact": 585,
+  "final": 1449
+ },
+ "j05": {
+  "source_points": 845,
+  "start_triangles": 116,
+  "start_quads": 783,
+  "paired": 9,
+  "intact": 603,
+  "final": 1411
+ },
+ "j06": {
+  "source_points": 562,
+  "start_triangles": 124,
+  "start_quads": 493,
+  "paired": 2,
+  "intact": 307,
+  "final": 1186
+ },
+ "j07": {
+  "source_points": 562,
+  "start_triangles": 129,
+  "start_quads": 492,
+  "paired": 4,
+  "intact": 301,
+  "final": 1220
+ },
+ "j08": {
+  "source_points": 542,
+  "start_triangles": 52,
+  "start_quads": 513,
+  "paired": 2,
+  "intact": 404,
+  "final": 834
+ },
+ "j09": {
+  "source_points": 458,
+  "start_triangles": 34,
+  "start_quads": 439,
+  "paired": 2,
+  "intact": 384,
+  "final": 634
+ },
+ "j10": {
+  "source_points": 362,
+  "start_triangles": 44,
+  "start_quads": 330,
+  "paired": 4,
+  "intact": 245,
+  "final": 583
+ },
+ "j11": {
+  "source_points": 320,
+  "start_triangles": 28,
+  "start_quads": 304,
+  "paired": 0,
+  "intact": 264,
+  "final": 458
+ },
+ "j12": {
+  "source_points": 305,
+  "start_triangles": 18,
+  "start_quads": 294,
+  "paired": 0,
+  "intact": 278,
+  "final": 380
+ },
+ "j13": {
+  "source_points": 271,
+  "start_triangles": 36,
+  "start_quads": 251,
+  "paired": 2,
+  "intact": 218,
+  "final": 416
+ },
+ "j14": {
+  "source_points": 254,
+  "start_triangles": 52,
+  "start_quads": 225,
+  "paired": 2,
+  "intact": 162,
+  "final": 480
+ },
+ "j15": {
+  "source_points": 248,
+  "start_triangles": 20,
+  "start_quads": 192,
+  "paired": 2,
+  "intact": 168,
+  "final": 286
+ },
+ "j16": {
+  "source_points": 246,
+  "start_triangles": 0,
+  "start_quads": 200,
+  "paired": 0,
+  "intact": 200,
+  "final": 200
+ },
+ "j17": {
+  "source_points": 244,
+  "start_triangles": 68,
+  "start_quads": 205,
+  "paired": 6,
+  "intact": 135,
+  "final": 507
+ },
+ "j18": {
+  "source_points": 240,
+  "start_triangles": 25,
+  "start_quads": 223,
+  "paired": 2,
+  "intact": 195,
+  "final": 346
+ },
+ "j19": {
+  "source_points": 205,
+  "start_triangles": 33,
+  "start_quads": 185,
+  "paired": 2,
+  "intact": 147,
+  "final": 344
+ },
+ "j20": {
+  "source_points": 149,
+  "start_triangles": 44,
+  "start_quads": 125,
+  "paired": 2,
+  "intact": 94,
+  "final": 310
+ },
+ "j21": {
+  "source_points": 143,
+  "start_triangles": 10,
+  "start_quads": 133,
+  "paired": 0,
+  "intact": 97,
+  "final": 215
+ },
+ "j22": {
+  "source_points": 143,
+  "start_triangles": 10,
+  "start_quads": 133,
+  "paired": 0,
+  "intact": 112,
+  "final": 200
+ },
+ "j23": {
+  "source_points": 139,
+  "start_triangles": 24,
+  "start_quads": 125,
+  "paired": 0,
+  "intact": 82,
+  "final": 264
+ },
+ "j24": {
+  "source_points": 137,
+  "start_triangles": 30,
+  "start_quads": 120,
+  "paired": 0,
+  "intact": 68,
+  "final": 300
+ },
+ "j25": {
+  "source_points": 110,
+  "start_triangles": 8,
+  "start_quads": 104,
+  "paired": 0,
+  "intact": 88,
+  "final": 158
+ },
+ "j26": {
+  "source_points": 89,
+  "start_triangles": 26,
+  "start_quads": 73,
+  "paired": 0,
+  "intact": 35,
+  "final": 219
+ },
+ "j27": {
+  "source_points": 81,
+  "start_triangles": 20,
+  "start_quads": 60,
+  "paired": 0,
+  "intact": 40,
+  "final": 160
+ },
+ "j28": {
+  "source_points": 81,
+  "start_triangles": 20,
+  "start_quads": 60,
+  "paired": 0,
+  "intact": 40,
+  "final": 160
+ },
+ "j29": {
+  "source_points": 70,
+  "start_triangles": 4,
+  "start_quads": 43,
+  "paired": 0,
+  "intact": 39,
+  "final": 63
+ },
+ "j30": {
+  "source_points": 70,
+  "start_triangles": 4,
+  "start_quads": 43,
+  "paired": 0,
+  "intact": 39,
+  "final": 63
+ },
+ "j31": {
+  "source_points": 62,
+  "start_triangles": 20,
+  "start_quads": 45,
+  "paired": 2,
+  "intact": 24,
+  "final": 140
+ },
+ "j32": {
+  "source_points": 59,
+  "start_triangles": 12,
+  "start_quads": 46,
+  "paired": 2,
+  "intact": 31,
+  "final": 97
+ },
+ "j33": {
+  "source_points": 58,
+  "start_triangles": 27,
+  "start_quads": 40,
+  "paired": 8,
+  "intact": 16,
+  "final": 129
+ },
+ "j34": {
+  "source_points": 56,
+  "start_triangles": 2,
+  "start_quads": 26,
+  "paired": 0,
+  "intact": 24,
+  "final": 36
+ },
+ "j35": {
+  "source_points": 56,
+  "start_triangles": 2,
+  "start_quads": 26,
+  "paired": 0,
+  "intact": 24,
+  "final": 36
+ },
+ "j36": {
+  "source_points": 55,
+  "start_triangles": 13,
+  "start_quads": 42,
+  "paired": 0,
+  "intact": 25,
+  "final": 110
+ },
+ "j37": {
+  "source_points": 53,
+  "start_triangles": 13,
+  "start_quads": 40,
+  "paired": 0,
+  "intact": 23,
+  "final": 108
+ },
+ "j38": {
+  "source_points": 53,
+  "start_triangles": 13,
+  "start_quads": 40,
+  "paired": 0,
+  "intact": 23,
+  "final": 108
+ },
+ "j39": {
+  "source_points": 52,
+  "start_triangles": 13,
+  "start_quads": 39,
+  "paired": 1,
+  "intact": 22,
+  "final": 101
+ },
+ "j40": {
+  "source_points": 52,
+  "start_triangles": 13,
+  "start_quads": 39,
+  "paired": 1,
+  "intact": 23,
+  "final": 104
+ },
+ "j41": {
+  "source_points": 52,
+  "start_triangles": 13,
+  "start_quads": 39,
+  "paired": 0,
+  "intact": 24,
+  "final": 107
+ },
+ "j42": {
+  "source_points": 49,
+  "start_triangles": 10,
+  "start_quads": 38,
+  "paired": 0,
+  "intact": 24,
+  "final": 90
+ },
+ "j43": {
+  "source_points": 49,
+  "start_triangles": 10,
+  "start_quads": 38,
+  "paired": 0,
+  "intact": 24,
+  "final": 90
+ },
+ "j44": {
+  "source_points": 47,
+  "start_triangles": 27,
+  "start_quads": 31,
+  "paired": 0,
+  "intact": 6,
+  "final": 157
+ },
+ "j45": {
+  "source_points": 28,
+  "start_triangles": 26,
+  "start_quads": 0,
+  "paired": 0,
+  "intact": 0,
+  "final": 78
+ },
+ "j46": {
+  "source_points": 28,
+  "start_triangles": 26,
+  "start_quads": 0,
+  "paired": 0,
+  "intact": 0,
+  "final": 78
+ },
+ "j47": {
+  "source_points": 5,
+  "start_triangles": 1,
+  "start_quads": 1,
+  "paired": 0,
+  "intact": 0,
+  "final": 5
+ },
+ "j48": {
+  "source_points": 4,
+  "start_triangles": 2,
+  "start_quads": 0,
+  "paired": 0,
+  "intact": 0,
+  "final": 6
+ },
+ "k00": {
+  "source_points": 8802,
+  "start_triangles": 1685,
+  "start_quads": 7880,
+  "paired": 180,
+  "intact": 5689,
+  "final": 16165
+ },
+ "k01": {
+  "source_points": 3384,
+  "start_triangles": 189,
+  "start_quads": 3170,
+  "paired": 9,
+  "intact": 2666,
+  "final": 4523
+ },
+ "k02": {
+  "source_points": 2398,
+  "start_triangles": 336,
+  "start_quads": 2205,
+  "paired": 61,
+  "intact": 1744,
+  "final": 3739
+ },
+ "k03": {
+  "source_points": 1910,
+  "start_triangles": 500,
+  "start_quads": 1658,
+  "paired": 54,
+  "intact": 1089,
+  "final": 4015
+ },
+ "k04": {
+  "source_points": 1907,
+  "start_triangles": 485,
+  "start_quads": 1663,
+  "paired": 56,
+  "intact": 1118,
+  "final": 3909
+ },
+ "k05": {
+  "source_points": 1850,
+  "start_triangles": 308,
+  "start_quads": 1690,
+  "paired": 19,
+  "intact": 1209,
+  "final": 3412
+ },
+ "k06": {
+  "source_points": 1850,
+  "start_triangles": 299,
+  "start_quads": 1693,
+  "paired": 17,
+  "intact": 1223,
+  "final": 3372
+ },
+ "k07": {
+  "source_points": 931,
+  "start_triangles": 160,
+  "start_quads": 851,
+  "paired": 17,
+  "intact": 650,
+  "final": 1615
+ },
+ "k08": {
+  "source_points": 630,
+  "start_triangles": 148,
+  "start_quads": 554,
+  "paired": 16,
+  "intact": 371,
+  "final": 1266
+ },
+ "k09": {
+  "source_points": 610,
+  "start_triangles": 130,
+  "start_quads": 543,
+  "paired": 14,
+  "intact": 372,
+  "final": 1185
+ },
+ "k10": {
+  "source_points": 389,
+  "start_triangles": 39,
+  "start_quads": 347,
+  "paired": 0,
+  "intact": 288,
+  "final": 570
+ },
+ "k11": {
+  "source_points": 233,
+  "start_triangles": 10,
+  "start_quads": 216,
+  "paired": 1,
+  "intact": 200,
+  "final": 270
+ },
+ "k12": {
+  "source_points": 233,
+  "start_triangles": 10,
+  "start_quads": 216,
+  "paired": 1,
+  "intact": 200,
+  "final": 270
+ },
+ "k13": {
+  "source_points": 149,
+  "start_triangles": 8,
+  "start_quads": 143,
+  "paired": 0,
+  "intact": 106,
+  "final": 221
+ },
+ "k14": {
+  "source_points": 143,
+  "start_triangles": 8,
+  "start_quads": 137,
+  "paired": 0,
+  "intact": 104,
+  "final": 209
+ },
+ "k15": {
+  "source_points": 97,
+  "start_triangles": 28,
+  "start_quads": 72,
+  "paired": 0,
+  "intact": 35,
+  "final": 215
+ },
+ "k16": {
+  "source_points": 96,
+  "start_triangles": 28,
+  "start_quads": 71,
+  "paired": 0,
+  "intact": 32,
+  "final": 214
+ },
+ "k17": {
+  "source_points": 4,
+  "start_triangles": 2,
+  "start_quads": 0,
+  "paired": 0,
+  "intact": 0,
+  "final": 6
+ }
+}

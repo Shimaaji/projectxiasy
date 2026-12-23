@@ -1,0 +1,34 @@
+{
+  "blender": "5.3.1",
+  "file": "夏拾言_原发型_仅补后颈.blend",
+  "objects": 43,
+  "nape_count": 19,
+  "tp_hair": {
+    "vertices": 25797,
+    "faces": 28740,
+    "s": 0.28640579625335133,
+    "max_dev_m_after_centering": 1.330807560669489e-07,
+    "uv0_error_max": 0.0,
+    "same_faces": true,
+    "uv_layers": [
+      "Attribute"
+    ]
+  },
+  "tp_head": {
+    "vertices": 24873,
+    "faces": 25550,
+    "s": 0.25194202826181805,
+    "max_dev_m_after_centering": 1.405352735218523e-07,
+    "uv0_error_max": 0.0,
+    "same_faces": true,
+    "uv_layers": [
+      "Attribute"
+    ]
+  },
+  "packed": [
+    "Tripo19_Head.png",
+    "Tripo20_Hair.png",
+    "XSY_Occiput.png"
+  ],
+  "missing": []
+}

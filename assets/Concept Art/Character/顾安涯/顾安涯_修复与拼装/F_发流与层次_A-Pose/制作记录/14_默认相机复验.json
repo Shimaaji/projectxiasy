@@ -1,0 +1,17 @@
+{
+ "model": "顾安涯_F_校服_A-Pose.blend",
+ "sha256": "057235d4c7f97ee525c3792b33c44e21a6ee4e7becd3ca3439e6379905b345cd",
+ "camera": "取景 · 01 正面",
+ "packed": 15,
+ "referenceDisabled": true,
+ "renderer": "CYCLES",
+ "samples": 16,
+ "resolution": [
+  1882,
+  3344
+ ],
+ "renderComparison": "full-size decoded rgba vs 01 front, no external textures",
+ "sha256RGBA": "b4059976ae5417e6809d4cad9645b02aa46c8a57eb88abea287fbd034a72d20c",
+ "maxDelta": 0.0,
+ "channelDifferences": 0
+}

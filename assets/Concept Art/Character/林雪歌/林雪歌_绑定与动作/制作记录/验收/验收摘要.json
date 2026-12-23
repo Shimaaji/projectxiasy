@@ -1,0 +1,205 @@
+{
+ "source_files_unchanged": 15,
+ "blender": "5.3.1",
+ "sha256": {
+  "林雪歌_A-Pose_绑定母版.blend": "c1d6d997681a9a038ab62e556cc91ff047d0662e480e05352511090456cf3ede",
+  "林雪歌_放松站姿.blend": "1178806b3d38137fb84a99089855fe521cc886bf4fe1d92548da024a67f1f564",
+  "林雪歌_动作检查.blend": "5d28d80fc43efba7bb328369be80ba85a028f2d97c1c77cc3d93ba16cb527cec"
+ },
+ "geometry": {
+  "vertices": 105425,
+  "quads": 104095,
+  "additional_quads": 14620,
+  "matched_original_objects": 85,
+  "matched_selection_groups": 159,
+  "matched_uv_layers": 163,
+  "neutral_vertex_error_mm": 0.0004905558307655156,
+  "bind_drift_mm": 0.0002669197856448591
+ },
+ "prop_sources": {
+  "cam": {
+   "name": "tripo_4165be69_412b_4c99_ae23_c60bd36d5155",
+   "v": 24718,
+   "polygon": 26993,
+   "tri": 47761,
+   "types": {
+    "3": 6225,
+    "4": 20768
+   },
+   "bounds": [
+    [
+     -0.14167100191116333,
+     -0.26892998814582825,
+     -0.0
+    ],
+    [
+     0.14167100191116333,
+     0.26892998814582825,
+     1.0
+    ]
+   ],
+   "uv": 1,
+   "self": 10473
+  },
+  "id": {
+   "name": "tripo_20c76858_a8e2_41d0_b59f_dc6c09a982f8",
+   "v": 19837,
+   "polygon": 22781,
+   "tri": 39932,
+   "types": {
+    "3": 5630,
+    "4": 17151
+   },
+   "bounds": [
+    [
+     -0.035905998200178146,
+     -0.09941399842500687,
+     -0.0
+    ],
+    [
+     0.035905998200178146,
+     0.09941399842500687,
+     1.0
+    ]
+   ],
+   "uv": 1,
+   "self": 1887
+  },
+  "high": {
+   "name": "tripo_node_e2a05a57-f74f-470d-89fa-7df0156ae477",
+   "v": 3279210,
+   "polygon": 4998182,
+   "tri": 4998182,
+   "types": {
+    "3": 4998182
+   },
+   "bounds": [
+    [
+     -0.10668999701738358,
+     -0.2660900056362152,
+     -0.5000159740447998
+    ],
+    [
+     0.10685300081968307,
+     0.2660900056362152,
+     0.4999839961528778
+    ]
+   ],
+   "uv": 1
+  }
+ },
+ "prop_uv": {
+  "cam": {
+   "filled": 0.8023769855499268,
+   "uv_overlap": 0,
+   "paints": [
+    "bottom",
+    "leather",
+    "brass",
+    "case_top",
+    "barrel",
+    "grip",
+    "blk",
+    "gold",
+    "groove",
+    "darkgold",
+    "rubber",
+    "glass",
+    "dial0",
+    "dialtop0",
+    "dial1",
+    "dialtop1",
+    "shoe",
+    "trim",
+    "finder",
+    "range",
+    "led",
+    "monitor",
+    "screen",
+    "eyepiece",
+    "lug",
+    "strap",
+    "strap_end",
+    "rivet"
+   ],
+   "shape": 2048,
+   "px_per_mm": 5.056267842918813
+  },
+  "id": {
+   "filled": 0.8147687911987305,
+   "uv_overlap": 0,
+   "paints": [
+    "card_back",
+    "card_front",
+    "card_edge",
+    "hole",
+    "tab",
+    "lug",
+    "lace",
+    "lace_end"
+   ],
+   "shape": 2048,
+   "px_per_mm": 9.521510277516104
+  }
+ },
+ "binding": {
+  "bones": 407,
+  "deform": 335,
+  "influences": {
+   "1": 69313,
+   "2": 18718,
+   "3": 6545,
+   "4": 10849
+  },
+  "normalization_error": 4.470348358154297e-08,
+  "unused_bones": []
+ },
+ "samples_by_action": {
+  "show": 1240,
+  "walk_rm": 65,
+  "run_rm": 45,
+  "sit": 365,
+  "walk": 129,
+  "run": 89,
+  "idle": 181,
+  "greet": 385,
+  "review": 625
+ },
+ "samples": 3124,
+ "show_sample_frames": [
+  1,
+  620.5,
+  0.5
+ ],
+ "source_contact_pairs": 120,
+ "rest_pairs": 119,
+ "union_pairs": 120,
+ "new_contact_pairs": 0,
+ "self_intersections_excluding_shared_vertices": 0,
+ "visible_stool_samples": 549,
+ "stool_pairs": 0,
+ "skirt_to_seat_min_vertical_mm": 0.65035,
+ "gap_frame": [
+  "sit",
+  51.25
+ ],
+ "ribbon_limit_mm": [
+  52.4224,
+  40.0873
+ ],
+ "cuff_digit_weight_peaks": [
+  0.0,
+  0.002381186233833432
+ ],
+ "min_sole_z_mm": -0.00078,
+ "peak_loaded_slip_mm": 0.0005459150415845215,
+ "grip_sample_count": 17,
+ "digit_count": 130,
+ "grip_range_mm": [
+  0.5480805039405823,
+  0.5521936416625977
+ ],
+ "manual_controls": 58,
+ "distinct_controls": 56,
+ "tested_new_contacts": 0
+}

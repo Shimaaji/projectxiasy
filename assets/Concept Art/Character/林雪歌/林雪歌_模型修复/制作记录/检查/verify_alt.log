@@ -1,0 +1,11 @@
+00:01.094  blend            | Read blend: "D:\Gemini WorkSpace\project\New GAME\assets\Concept Art\Character\林雪歌\林雪歌_模型修复\对照版本\林雪歌_原马尾精修对照.blend"
+Packed images 7 missing file count 0
+CONTACTS 107 {'vertices': 87721, 'quads': 86452, 'self_intersections': 0, 'degenerate': 0, 'boundary': 2304, 'nonmanifold_gt2': 0, 'inconsistent': 0, 'duplicate_vertex': 0, 'duplicate_triangles': 0, 'concave': 0, 'duplicate_quads_all_objects': 0}
+No cuts ['02 | 双眼皮.L', '02 | 平眉.L', '02 | 双眼皮.R', '02 | 平眉.R', '01 | 唇内侧', '09 | 百褶裙 · 内外层']
+Rest 0 different diagonal 0
+引导 | 扎口 · 结心 probe {'rail': 0, 'moved': 7, 'max_mm': 1.499999} restored 0.0
+Verification 0 NM points, 0 branching boundary, 8143 seams. Preview only {'objects_shared': 84, 'controller': '描边 · 仅在场景 02 生效', 'source_faces': 0, 'active_faces': 76216, 'only_in_scene_02': True, 'colors': True}
+File OK alt
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

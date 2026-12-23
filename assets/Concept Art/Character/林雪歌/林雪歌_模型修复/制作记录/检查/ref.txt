@@ -1,0 +1,87 @@
+人工智能+能工智人-主干5.3.blend
+BLENDER_EEVEE
+('地面', 4, (['UVMap'], [], ['UVMap', 'sharp_face', 'position']))
+('Cylinder', 96, (['UVMap'], ['Material.004'], ['UVMap', 'position']))
+('Plane.001', 4, (['UVMap'], ['Material.005'], ['UVMap', 'sharp_face', 'position']))
+('tripo_part_41.002', 232, (['UVMap', '矩形'], ['头发'], ['custom_normal', 'UVMap', '矩形', 'position']))
+('tripo_part_63', 60, ([], ['material.004'], ['position', 'material_index', 'sharp_face', 'custom_normal', 'sharp_edge']))
+('眉毛', 174, ([], ['material.004'], ['custom_normal', 'position']))
+('tripo_part_4.002', 1224, ([], ['发卡.001'], ['custom_normal', 'sharp_face', 'position']))
+('tripo_part_3.002', 1247, ([], ['material.001'], ['custom_normal', 'sharp_face', 'position']))
+('睫毛.001', 371, (['UV0', '矩形', 'draw', '高光'], ['睫毛'], ['Color', 'SmoothNor', '属性', 'custom_normal', 'smoothnormalWS', 'UV0', '矩形', 'draw', '高光', 'uv_seam', 'position']))
+('睫毛-上眼线.001', 32, (['UV0', '矩形', 'draw'], ['M_actor_laevat_brow_01.001'], ['Color', 'SmoothNor', '属性', 'custom_normal', 'smoothnormalWS', 'UV0', '矩形', 'draw', 'position']))
+('眼睛影子', 14, (['UVMap'], ['眼部阴影'], ['UVMap', 'position']))
+('眼睛', 81, (['UV0', 'draw'], ['眼睛'], ['UV0', 'draw', 'sharp_face', 'position']))
+('头部', 1727, (['UVMap'], ['脸', '皮肤描边', 'body_skin'], ['Color', 'SmoothNor', '属性', 'custom_normal', 'smoothnormalWS', 'UVMap', 'sharp_edge', 'uv_seam', 'material_index', 'position']))
+('嘴唇线.001', 20, (['UV0'], ['嘴唇线'], ['Color', 'SmoothNor', '属性', 'custom_normal', 'smoothnormalWS', 'UV0', 'position']))
+('睫毛改变', 196, (['高光', '矩形'], ['睫毛'], ['Color', 'SmoothNor', '属性', 'custom_normal', 'smoothnormalWS', '高光', '矩形', 'position']))
+('鼻尖', 9, (['UV0', 'UVMap'], ['笔尖'], ['Color', 'SmoothNor', '属性', 'custom_normal', 'smoothnormalWS', 'UV0', 'UVMap', 'position']))
+('e65304d3_e48e_433a_b3c1_8709f64c0ccd', 44907, (['UVMap'], ['e65304d3_e48e_433a_b3c1_8709f64c0ccd'], ['custom_normal', 'UVMap', 'sharp_face', 'position']))
+('Sphere', 482, (['UVMap'], ['Material.003'], ['UVMap', 'position']))
+('身体.001', 3849, (['UVMap'], ['身体材质', '皮肤描边'], ['custom_normal', 'UVMap', 'position']))
+('上衣.001', 4960, (['UVMap', '程序化贴图'], ['上衣', '上衣描边'], ['custom_normal', 'UVMap', '程序化贴图', 'position']))
+('裤子', 13919, (['UVMap'], ['裤子', '裤子描边'], ['custom_normal', 'UVMap', 'position']))
+('cs_half_circle', 17, ([], [], ['position']))
+('cs_circle_squashed', 32, (['UVMap'], [], ['position', 'UVMap']))
+('cs_user_c_shoulder.l', 16, ([], [], ['sharp_face', 'position']))
+body_skin | 22 nodes | [('GROUP', '', '', '', 'Shader Model')]
+e65304d3_e48e_433a_b3c1_8709f64c0ccd | 3 nodes | [('TEX_IMAGE', '', '', '电风扇_basecolor.jpg', '')]
+M_actor_laevat_brow_01.001 | 53 nodes | [('TEX_IMAGE', '', '', '', ''), ('GROUP', '', '', '', 'Arknights: Endfield_PBRToonBaseBrow.002'), ('GROUP', '', '', '', 'Arknights: Endfield_PBRToonBaseBrow.002'), ('UVMAP', '矩形', '', '', ''), ('TEX_IMAGE', '', '', '', ''), ('GROUP', '', '', '', '基础视差')]
+material.001 | 2 nodes | []
+Material.003 | 3 nodes | []
+material.004 | 2 nodes | []
+Material.004 | 2 nodes | []
+Material.005 | 11 nodes | [('GROUP', '', '', '', '五角星SDF'), ('UVMAP', 'UVMap', '', '', '')]
+上衣 | 18 nodes | [('UVMAP', '程序化贴图', '', '', ''), ('GROUP', '', '', '', '切线空间到世界空间'), ('GROUP', '', '', '', 'LINN-Super Shader')]
+上衣描边 | 2 nodes | []
+发卡.001 | 2 nodes | []
+嘴唇线 | 4 nodes | [('UVMAP', 'UV0', '', '', '')]
+头发 | 41 nodes | [('GROUP', '', '', '', 'LINN-二次元头发'), ('UVMAP', '矩形', '', '', ''), ('ATTRIBUTE', '', '径向法线', '', ''), ('ATTRIBUTE', '', '脸部亮部', '', ''), ('ATTRIBUTE', '', '狼尾', '', ''), ('UVMAP', '矩形', '', '', ''), ('ATTRIBUTE', '', '完全狼尾区域', '', '')]
+皮肤描边 | 3 nodes | []
+眼睛 | 350 nodes | [('UVMAP', 'UV0', '', '', ''), ('GROUP', '', '', '', '基础视差'), ('UVMAP', 'UV0', '', '', ''), ('UVMAP', 'UV0', '', '', ''), ('GROUP', '', '', '', '基础视差'), ('UVMAP', 'UV0', '', '', ''), ('UVMAP', '', '', '', ''), ('GROUP', '', '', '', '瓣状SDF'), ('GROUP', '', '', '', '极坐标'), ('GROUP', '', '', '', '极坐标'), ('GROUP', '', '', '', '极坐标'), ('GROUP', '', '', '', '极坐标'), ('GROUP', '', '', '', '基础视差'), ('UVMAP', 'UV0', '', '', ''), ('GROUP', '', '', '', '基础视差'), ('UVMAP', 'UV0', '', '', ''), ('GROUP', '', '', '', '基础视差'), ('UVMAP', 'UV0', '', '', ''), ('GROUP', '', '', '', '切线空间到世界空间.002'), ('TEX_IMAGE', '', '', '彩色栅格', ''), ('GROUP', '', '', '', '五角星SDF')]
+眼部阴影 | 16 nodes | [('UVMAP', 'UVMap', '', '', ''), ('TEX_IMAGE', '', '', '眼部睫毛阴影', '')]
+睫毛 | 32 nodes | [('GROUP', '', '', '', 'Kayjiya-Kay-base.002'), ('GROUP', '', '', '', '切线空间到世界空间.002'), ('GROUP', '', '', '', '法线混合.002'), ('UVMAP', '矩形', '', '', ''), ('UVMAP', '高光', '', '', ''), ('UVMAP', '矩形', '', '', ''), ('ATTRIBUTE', '', '变亮', '', '')]
+笔尖 | 2 nodes | []
+脸 | 74 nodes | [('ATTRIBUTE', '', '原始位置', '', ''), ('TEX_IMAGE', '', '', '刘海阴影.png', ''), ('UVMAP', 'UVMap', '', '', ''), ('TEX_IMAGE', '', '', 'FaceShadowSDF.png', ''), ('TEX_IMAGE', '', '', 'FaceShadowSDF.png', ''), ('UVMAP', 'UVMap', '', '', ''), ('UVMAP', 'UVMap', '', '', ''), ('TEX_IMAGE', '', '', 'FaceColor.png', ''), ('GROUP', '', '', '', 'LINN-Super Shader'), ('TEX_IMAGE', '', '', '眼影', '')]
+裤子 | 14 nodes | [('TEX_IMAGE', '', '', '衣服UV贴图_basecolor.jpg', ''), ('UVMAP', 'UVMap', '', '', ''), ('GROUP', '', '', '', 'LINN-Super Shader'), ('GROUP', '', '', '', 'LINN-程序化编织布料')]
+裤子描边 | 2 nodes | []
+身体材质 | 8 nodes | [('TEX_IMAGE', '', '', '身体UV贴图_basecolor.jpg', ''), ('GROUP', '', '', '', 'LINN-Super Shader')]
+Arknights: Endfield_PBRToonBaseBrow.002 | 13 nodes | [('GROUP', '', '', '', 'calculateAngel.002'), ('ATTRIBUTE', '', 'LightDirection', '', ''), ('ATTRIBUTE', '', 'headRight', '', ''), ('ATTRIBUTE', '', 'headUp', '', ''), ('ATTRIBUTE', '', 'headForward', '', '')]
+calculateAngel.002 | 30 nodes | []
+Eevee Filter Graph | 2 nodes | []
+Geometry Nodes | 11 nodes | []
+Kayjiya-Kay-base | 10 nodes | []
+Kayjiya-Kay-base.002 | 10 nodes | []
+LINN-LINN-二次元头发 | 144 nodes | [('GROUP', '', '', '', '切线空间到世界空间'), ('GROUP', '', '', '', 'Kayjiya-Kay-base'), ('GROUP', '', '', '', '法线混合'), ('GROUP', '', '', '', 'Kayjiya-Kay-base'), ('GROUP', '', '', '', '法线混合'), ('UVMAP', '矩形', '', '', ''), ('ATTRIBUTE', '', '径向法线', '', ''), ('ATTRIBUTE', '', '高光面积', '', ''), ('ATTRIBUTE', '', '径向法线', '', ''), ('ATTRIBUTE', '', '脸部亮部', '', ''), ('ATTRIBUTE', '', '径向法线', '', '')]
+LINN-Super Shader | 7 nodes | [('GROUP', '', '', '', 'LINN-简易二次元皮肤材质'), ('GROUP', '', '', '', 'LINN-简易二次元衣服'), ('GROUP', '', '', '', 'LINN-二次元头发')]
+LINN-二次元头发 | 149 nodes | [('GROUP', '', '', '', '切线空间到世界空间'), ('GROUP', '', '', '', 'Kayjiya-Kay-base'), ('GROUP', '', '', '', '法线混合'), ('GROUP', '', '', '', 'Kayjiya-Kay-base'), ('GROUP', '', '', '', '法线混合'), ('UVMAP', '矩形', '', '', ''), ('ATTRIBUTE', '', '径向法线', '', ''), ('ATTRIBUTE', '', '高光面积', '', ''), ('ATTRIBUTE', '', '径向法线', '', ''), ('ATTRIBUTE', '', '脸部亮部', '', ''), ('ATTRIBUTE', '', '径向法线', '', '')]
+LINN-程序化编织布料 | 19 nodes | [('GROUP', '', '', '', '布料断点'), ('GROUP', '', '', '', '布料断点'), ('GROUP', '', '', '', '切线空间到世界空间')]
+LINN-简易二次元皮肤材质 | 27 nodes | [('GROUP', '', '', '', 'Shader Model')]
+LINN-简易二次元衣服 | 21 nodes | [('GROUP', '', '', '', 'Shader Model')]
+Scene Compositor.001 | 11 nodes | [('GROUP', '', '', '', 'Chromatic Aberration')]
+Shader Model | 17 nodes | [('GROUP', '', '', '', '矢量比较'), ('GROUP', '', '', '', '矢量比较')]
+TBN向量 | 14 nodes | [('GROUP', '', '', '', '世界切向'), ('GROUP', '', '', '', '世界法向')]
+TBN向量.002 | 14 nodes | [('GROUP', '', '', '', '世界切向.002'), ('GROUP', '', '', '', '世界法向.002')]
+世界切向 | 7 nodes | []
+世界切向.002 | 7 nodes | []
+世界切向.003 | 7 nodes | []
+世界法向 | 7 nodes | []
+世界法向.002 | 7 nodes | []
+世界法向.003 | 7 nodes | []
+世界空间到切线空间 | 8 nodes | [('GROUP', '', '', '', 'TBN向量.002')]
+五角星SDF | 46 nodes | []
+切线空间到世界空间 | 15 nodes | [('GROUP', '', '', '', 'TBN向量')]
+切线空间到世界空间.002 | 15 nodes | [('GROUP', '', '', '', 'TBN向量.002')]
+基础视差 | 9 nodes | [('GROUP', '', '', '', '世界空间到切线空间')]
+头发数据 | 15 nodes | []
+布料断点 | 50 nodes | []
+平滑法线 | 10 nodes | []
+数据传递 | 4 nodes | []
+极坐标 | 16 nodes | []
+法线混合 | 106 nodes | []
+法线混合.002 | 106 nodes | []
+瓣状SDF | 13 nodes | [('GROUP', '', '', '', '极坐标')]
+眼睛控制器 | 2 nodes | []
+矢量比较 | 8 nodes | []
+Chromatic Aberration | 48 nodes | []
+Smooth by Angle | 14 nodes | []

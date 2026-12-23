@@ -1,0 +1,931 @@
+{
+ "objects": {
+  "01 | 头型与双耳": {
+   "components": 1,
+   "closed": 0,
+   "negative": [],
+   "cycles": [
+    28,
+    29,
+    35,
+    36
+   ],
+   "min_span_mm": 16.195185016840696,
+   "wedge": [],
+   "both_cuts": [],
+   "slender": 0
+  },
+  "02 | 眼白.L": {
+   "components": 1,
+   "closed": 0,
+   "negative": [],
+   "cycles": [
+    64
+   ],
+   "min_span_mm": 54.977243766188614,
+   "wedge": [],
+   "both_cuts": [],
+   "slender": 0
+  },
+  "02 | 虹膜.L": {
+   "components": 1,
+   "closed": 0,
+   "negative": [],
+   "cycles": [
+    56
+   ],
+   "min_span_mm": 35.907387733459636,
+   "wedge": [],
+   "both_cuts": [],
+   "slender": 0
+  },
+  "02 | 上睫线.L": {
+   "components": 1,
+   "closed": 1,
+   "negative": [],
+   "cycles": [],
+   "min_span_mm": null,
+   "wedge": [],
+   "both_cuts": [],
+   "slender": 0
+  },
+  "02 | 外眼角.L": {
+   "components": 1,
+   "closed": 1,
+   "negative": [],
+   "cycles": [],
+   "min_span_mm": null,
+   "wedge": [],
+   "both_cuts": [],
+   "slender": 0
+  },
+  "02 | 外睫.L": {
+   "components": 1,
+   "closed": 1,
+   "negative": [],
+   "cycles": [],
+   "min_span_mm": null,
+   "wedge": [],
+   "both_cuts": [],
+   "slender": 0
+  },
+  "02 | 双眼皮.L": {
+   "components": 1,
+   "closed": 1,
+   "negative": [],
+   "cycles": [],
+   "min_span_mm": null,
+   "wedge": [],
+   "both_cuts": [],
+   "slender": 0
+  },
+  "02 | 平眉.L": {
+   "components": 1,
+   "closed": 1,
+   "negative": [],
+   "cycles": [],
+   "min_span_mm": null,
+   "wedge": [],
+   "both_cuts": [],
+   "slender": 0
+  },
+  "02 | 下眼线.L": {
+   "components": 1,
+   "closed": 1,
+   "negative": [],
+   "cycles": [],
+   "min_span_mm": null,
+   "wedge": [],
+   "both_cuts": [],
+   "slender": 0
+  },
+  "02 | 下睫 1.L": {
+   "components": 1,
+   "closed": 1,
+   "negative": [],
+   "cycles": [],
+   "min_span_mm": null,
+   "wedge": [],
+   "both_cuts": [],
+   "slender": 0
+  },
+  "02 | 下睫 2.L": {
+   "components": 1,
+   "closed": 1,
+   "negative": [],
+   "cycles": [],
+   "min_span_mm": null,
+   "wedge": [],
+   "both_cuts": [],
+   "slender": 0
+  },
+  "02 | 下睫 3.L": {
+   "components": 1,
+   "closed": 1,
+   "negative": [],
+   "cycles": [],
+   "min_span_mm": null,
+   "wedge": [],
+   "both_cuts": [],
+   "slender": 0
+  },
+  "02 | 眼白.R": {
+   "components": 1,
+   "closed": 0,
+   "negative": [],
+   "cycles": [
+    64
+   ],
+   "min_span_mm": 54.97724562883377,
+   "wedge": [],
+   "both_cuts": [],
+   "slender": 0
+  },
+  "02 | 虹膜.R": {
+   "components": 1,
+   "closed": 0,
+   "negative": [],
+   "cycles": [
+    56
+   ],
+   "min_span_mm": 35.907387733459636,
+   "wedge": [],
+   "both_cuts": [],
+   "slender": 0
+  },
+  "02 | 上睫线.R": {
+   "components": 1,
+   "closed": 1,
+   "negative": [],
+   "cycles": [],
+   "min_span_mm": null,
+   "wedge": [],
+   "both_cuts": [],
+   "slender": 0
+  },
+  "02 | 外眼角.R": {
+   "components": 1,
+   "closed": 1,
+   "negative": [],
+   "cycles": [],
+   "min_span_mm": null,
+   "wedge": [],
+   "both_cuts": [],
+   "slender": 0
+  },
+  "02 | 外睫.R": {
+   "components": 1,
+   "closed": 1,
+   "negative": [],
+   "cycles": [],
+   "min_span_mm": null,
+   "wedge": [],
+   "both_cuts": [],
+   "slender": 0
+  },
+  "02 | 双眼皮.R": {
+   "components": 1,
+   "closed": 1,
+   "negative": [],
+   "cycles": [],
+   "min_span_mm": null,
+   "wedge": [],
+   "both_cuts": [],
+   "slender": 0
+  },
+  "02 | 平眉.R": {
+   "components": 1,
+   "closed": 1,
+   "negative": [],
+   "cycles": [],
+   "min_span_mm": null,
+   "wedge": [],
+   "both_cuts": [],
+   "slender": 0
+  },
+  "02 | 下眼线.R": {
+   "components": 1,
+   "closed": 1,
+   "negative": [],
+   "cycles": [],
+   "min_span_mm": null,
+   "wedge": [],
+   "both_cuts": [],
+   "slender": 0
+  },
+  "02 | 下睫 1.R": {
+   "components": 1,
+   "closed": 1,
+   "negative": [],
+   "cycles": [],
+   "min_span_mm": null,
+   "wedge": [],
+   "both_cuts": [],
+   "slender": 0
+  },
+  "02 | 下睫 2.R": {
+   "components": 1,
+   "closed": 1,
+   "negative": [],
+   "cycles": [],
+   "min_span_mm": null,
+   "wedge": [],
+   "both_cuts": [],
+   "slender": 0
+  },
+  "02 | 下睫 3.R": {
+   "components": 1,
+   "closed": 1,
+   "negative": [],
+   "cycles": [],
+   "min_span_mm": null,
+   "wedge": [],
+   "both_cuts": [],
+   "slender": 0
+  },
+  "01 | 唇内侧": {
+   "components": 1,
+   "closed": 0,
+   "negative": [],
+   "cycles": [
+    78
+   ],
+   "min_span_mm": 19.845539703965187,
+   "wedge": [],
+   "both_cuts": [],
+   "slender": 0
+  },
+  "01 | 唇线": {
+   "components": 1,
+   "closed": 1,
+   "negative": [],
+   "cycles": [],
+   "min_span_mm": null,
+   "wedge": [],
+   "both_cuts": [],
+   "slender": 0
+  },
+  "04 | 发壳 · 后枕与分缝": {
+   "components": 1,
+   "closed": 0,
+   "negative": [],
+   "cycles": [
+    54,
+    324
+   ],
+   "min_span_mm": 46.96576949208975,
+   "wedge": [],
+   "both_cuts": [],
+   "slender": 0
+  },
+  "03 | 右额 · 外鬓侧翘": {
+   "components": 1,
+   "closed": 0,
+   "negative": [],
+   "cycles": [
+    32
+   ],
+   "min_span_mm": 15.655279159545888,
+   "wedge": [],
+   "both_cuts": [],
+   "slender": 0
+  },
+  "03 | 右额 · 月弧片": {
+   "components": 1,
+   "closed": 0,
+   "negative": [],
+   "cycles": [
+    74
+   ],
+   "min_span_mm": 143.915057182312,
+   "wedge": [],
+   "both_cuts": [],
+   "slender": 0
+  },
+  "03 | 左额 · 外翻与颊侧": {
+   "components": 1,
+   "closed": 0,
+   "negative": [],
+   "cycles": [
+    64
+   ],
+   "min_span_mm": 49.08884584438055,
+   "wedge": [],
+   "both_cuts": [],
+   "slender": 0
+  },
+  "03 | 中分 · 扫眉": {
+   "components": 1,
+   "closed": 0,
+   "negative": [],
+   "cycles": [
+    68
+   ],
+   "min_span_mm": 48.663377761841005,
+   "wedge": [],
+   "both_cuts": [],
+   "slender": 0
+  },
+  "03 | 右额 · 内鬓": {
+   "components": 1,
+   "closed": 0,
+   "negative": [],
+   "cycles": [
+    48
+   ],
+   "min_span_mm": 55.646296590566635,
+   "wedge": [],
+   "both_cuts": [],
+   "slender": 0
+  },
+  "03 | 右额 · 收尖": {
+   "components": 1,
+   "closed": 0,
+   "negative": [],
+   "cycles": [
+    36
+   ],
+   "min_span_mm": 124.1661310195923,
+   "wedge": [],
+   "both_cuts": [],
+   "slender": 0
+  },
+  "03 | 耳前 · 主鬓.L": {
+   "components": 1,
+   "closed": 1,
+   "negative": [],
+   "cycles": [],
+   "min_span_mm": null,
+   "wedge": [],
+   "both_cuts": [],
+   "slender": 0
+  },
+  "03 | 耳前 · 主鬓.R": {
+   "components": 1,
+   "closed": 1,
+   "negative": [],
+   "cycles": [],
+   "min_span_mm": null,
+   "wedge": [],
+   "both_cuts": [],
+   "slender": 0
+  },
+  "04 | 右顶 · 后掠": {
+   "components": 1,
+   "closed": 1,
+   "negative": [],
+   "cycles": [],
+   "min_span_mm": null,
+   "wedge": [],
+   "both_cuts": [],
+   "slender": 0
+  },
+  "03 | 中分 · 飞翘": {
+   "components": 1,
+   "closed": 1,
+   "negative": [],
+   "cycles": [],
+   "min_span_mm": null,
+   "wedge": [],
+   "both_cuts": [],
+   "slender": 0
+  },
+  "04 | 右顶 · 外须": {
+   "components": 1,
+   "closed": 1,
+   "negative": [],
+   "cycles": [],
+   "min_span_mm": null,
+   "wedge": [],
+   "both_cuts": [],
+   "slender": 0
+  },
+  "04 | 发结 · 后掠": {
+   "components": 1,
+   "closed": 1,
+   "negative": [],
+   "cycles": [],
+   "min_span_mm": null,
+   "wedge": [],
+   "both_cuts": [],
+   "slender": 0
+  },
+  "03 | 右眉 · 轻挑": {
+   "components": 1,
+   "closed": 0,
+   "negative": [],
+   "cycles": [
+    18
+   ],
+   "min_span_mm": 8.110523223876932,
+   "wedge": [],
+   "both_cuts": [],
+   "slender": 0
+  },
+  "04 | 发结 · 内收": {
+   "components": 1,
+   "closed": 1,
+   "negative": [],
+   "cycles": [],
+   "min_span_mm": null,
+   "wedge": [],
+   "both_cuts": [],
+   "slender": 0
+  },
+  "04 | 发结 · 上翘": {
+   "components": 1,
+   "closed": 1,
+   "negative": [],
+   "cycles": [],
+   "min_span_mm": null,
+   "wedge": [],
+   "both_cuts": [],
+   "slender": 0
+  },
+  "04 | 发结 · 左翘": {
+   "components": 1,
+   "closed": 1,
+   "negative": [],
+   "cycles": [],
+   "min_span_mm": null,
+   "wedge": [],
+   "both_cuts": [],
+   "slender": 0
+  },
+  "04 | 发根 · 碎发": {
+   "components": 1,
+   "closed": 1,
+   "negative": [],
+   "cycles": [],
+   "min_span_mm": null,
+   "wedge": [],
+   "both_cuts": [],
+   "slender": 0
+  },
+  "04 | 发结 · 立梢": {
+   "components": 1,
+   "closed": 1,
+   "negative": [],
+   "cycles": [],
+   "min_span_mm": null,
+   "wedge": [],
+   "both_cuts": [],
+   "slender": 0
+  },
+  "04 | 发结 · 飞翘": {
+   "components": 1,
+   "closed": 1,
+   "negative": [],
+   "cycles": [],
+   "min_span_mm": null,
+   "wedge": [],
+   "both_cuts": [],
+   "slender": 0
+  },
+  "03 | 耳前 · 内鬓.L": {
+   "components": 1,
+   "closed": 0,
+   "negative": [],
+   "cycles": [
+    10
+   ],
+   "min_span_mm": 3.9609670639038095,
+   "wedge": [],
+   "both_cuts": [],
+   "slender": 0
+  },
+  "03 | 耳前 · 内鬓.R": {
+   "components": 1,
+   "closed": 0,
+   "negative": [],
+   "cycles": [
+    8
+   ],
+   "min_span_mm": 3.9609670639038095,
+   "wedge": [],
+   "both_cuts": [],
+   "slender": 0
+  },
+  "06 | 雪花 · 六枝一体": {
+   "components": 1,
+   "closed": 1,
+   "negative": [],
+   "cycles": [],
+   "min_span_mm": null,
+   "wedge": [],
+   "both_cuts": [],
+   "slender": 0
+  },
+  "04 | 扎口 · 结心": {
+   "components": 1,
+   "closed": 1,
+   "negative": [],
+   "cycles": [],
+   "min_span_mm": null,
+   "wedge": [],
+   "both_cuts": [],
+   "slender": 0
+  },
+  "06 | 雪花 · 夹脚": {
+   "components": 1,
+   "closed": 1,
+   "negative": [],
+   "cycles": [],
+   "min_span_mm": null,
+   "wedge": [],
+   "both_cuts": [],
+   "slender": 0
+  },
+  "10 | 湖青外套 · 翻领与双袖": {
+   "components": 1,
+   "closed": 0,
+   "negative": [],
+   "cycles": [
+    22,
+    22,
+    29,
+    55
+   ],
+   "min_span_mm": 18.51880783215165,
+   "wedge": [],
+   "both_cuts": [],
+   "slender": 0
+  },
+  "12 | 披肩 · 兜帽与内衬": {
+   "components": 1,
+   "closed": 0,
+   "negative": [],
+   "cycles": [
+    112
+   ],
+   "min_span_mm": 289.5212471485138,
+   "wedge": [],
+   "both_cuts": [],
+   "slender": 0
+  },
+  "09 | 百褶裙 · 内外层": {
+   "components": 1,
+   "closed": 0,
+   "negative": [],
+   "cycles": [
+    136,
+    138
+   ],
+   "min_span_mm": 298.445388674736,
+   "wedge": [],
+   "both_cuts": [],
+   "slender": 0
+  },
+  "08 | 双腿与短袜": {
+   "components": 1,
+   "closed": 0,
+   "negative": [],
+   "cycles": [
+    33,
+    33
+   ],
+   "min_span_mm": 96.42975032329561,
+   "wedge": [],
+   "both_cuts": [],
+   "slender": 0
+  },
+  "11 | 衬衫领尖": {
+   "components": 1,
+   "closed": 1,
+   "negative": [],
+   "cycles": [],
+   "min_span_mm": null,
+   "wedge": [],
+   "both_cuts": [],
+   "slender": 0
+  },
+  "11 | 领带与结": {
+   "components": 1,
+   "closed": 0,
+   "negative": [],
+   "cycles": [
+    48
+   ],
+   "min_span_mm": 163.56146335601804,
+   "wedge": [],
+   "both_cuts": [],
+   "slender": 0
+  },
+  "11 | 蝴蝶结.L": {
+   "components": 1,
+   "closed": 1,
+   "negative": [],
+   "cycles": [],
+   "min_span_mm": null,
+   "wedge": [],
+   "both_cuts": [],
+   "slender": 0
+  },
+  "11 | 蝴蝶结.R": {
+   "components": 1,
+   "closed": 1,
+   "negative": [],
+   "cycles": [],
+   "min_span_mm": null,
+   "wedge": [],
+   "both_cuts": [],
+   "slender": 0
+  },
+  "11 | 象牙扣与挂环": {
+   "components": 1,
+   "closed": 1,
+   "negative": [],
+   "cycles": [],
+   "min_span_mm": null,
+   "wedge": [],
+   "both_cuts": [],
+   "slender": 0
+  },
+  "10 | 嵌线口袋.L": {
+   "components": 1,
+   "closed": 1,
+   "negative": [],
+   "cycles": [],
+   "min_span_mm": null,
+   "wedge": [],
+   "both_cuts": [],
+   "slender": 0
+  },
+  "10 | 嵌线口袋.R": {
+   "components": 1,
+   "closed": 1,
+   "negative": [],
+   "cycles": [],
+   "min_span_mm": null,
+   "wedge": [],
+   "both_cuts": [],
+   "slender": 0
+  },
+  "10 | 黄铜扣 · 上": {
+   "components": 1,
+   "closed": 0,
+   "negative": [],
+   "cycles": [
+    22
+   ],
+   "min_span_mm": 19.12558078765871,
+   "wedge": [],
+   "both_cuts": [],
+   "slender": 0
+  },
+  "10 | 黄铜扣 · 下": {
+   "components": 1,
+   "closed": 0,
+   "negative": [],
+   "cycles": [
+    22
+   ],
+   "min_span_mm": 18.466047942638397,
+   "wedge": [],
+   "both_cuts": [],
+   "slender": 0
+  },
+  "07 | 手掌与五指.L": {
+   "components": 1,
+   "closed": 0,
+   "negative": [],
+   "cycles": [
+    48
+   ],
+   "min_span_mm": 40.55251460522413,
+   "wedge": [],
+   "both_cuts": [],
+   "slender": 0
+  },
+  "07 | 手掌与五指.R": {
+   "components": 1,
+   "closed": 0,
+   "negative": [],
+   "cycles": [
+    48
+   ],
+   "min_span_mm": 40.55251460522413,
+   "wedge": [],
+   "both_cuts": [],
+   "slender": 0
+  },
+  "13 | 曲底与后跟.L": {
+   "components": 1,
+   "closed": 1,
+   "negative": [],
+   "cycles": [],
+   "min_span_mm": null,
+   "wedge": [],
+   "both_cuts": [],
+   "slender": 0
+  },
+  "13 | 曲底与后跟.R": {
+   "components": 1,
+   "closed": 1,
+   "negative": [],
+   "cycles": [],
+   "min_span_mm": null,
+   "wedge": [],
+   "both_cuts": [],
+   "slender": 0
+  },
+  "13 | 乐福鞋面.L": {
+   "components": 1,
+   "closed": 0,
+   "negative": [],
+   "cycles": [
+    72,
+    72
+   ],
+   "min_span_mm": 78.67800071835518,
+   "wedge": [],
+   "both_cuts": [],
+   "slender": 0
+  },
+  "13 | 乐福鞋面.R": {
+   "components": 1,
+   "closed": 0,
+   "negative": [],
+   "cycles": [
+    72,
+    72
+   ],
+   "min_span_mm": 78.67800071835518,
+   "wedge": [],
+   "both_cuts": [],
+   "slender": 0
+  },
+  "13 | 鞋头围缝.L": {
+   "components": 1,
+   "closed": 1,
+   "negative": [],
+   "cycles": [],
+   "min_span_mm": null,
+   "wedge": [],
+   "both_cuts": [],
+   "slender": 0
+  },
+  "13 | 鞋头围缝.R": {
+   "components": 1,
+   "closed": 1,
+   "negative": [],
+   "cycles": [],
+   "min_span_mm": null,
+   "wedge": [],
+   "both_cuts": [],
+   "slender": 0
+  },
+  "13 | 鞋舌.L": {
+   "components": 1,
+   "closed": 1,
+   "negative": [],
+   "cycles": [],
+   "min_span_mm": null,
+   "wedge": [],
+   "both_cuts": [],
+   "slender": 0
+  },
+  "13 | 鞋舌.R": {
+   "components": 1,
+   "closed": 1,
+   "negative": [],
+   "cycles": [],
+   "min_span_mm": null,
+   "wedge": [],
+   "both_cuts": [],
+   "slender": 0
+  },
+  "13 | 横皮带.L": {
+   "components": 1,
+   "closed": 1,
+   "negative": [],
+   "cycles": [],
+   "min_span_mm": null,
+   "wedge": [],
+   "both_cuts": [],
+   "slender": 0
+  },
+  "13 | 横皮带.R": {
+   "components": 1,
+   "closed": 1,
+   "negative": [],
+   "cycles": [],
+   "min_span_mm": null,
+   "wedge": [],
+   "both_cuts": [],
+   "slender": 0
+  },
+  "13 | 后提环.L": {
+   "components": 1,
+   "closed": 1,
+   "negative": [],
+   "cycles": [],
+   "min_span_mm": null,
+   "wedge": [],
+   "both_cuts": [],
+   "slender": 0
+  },
+  "13 | 后提环.R": {
+   "components": 1,
+   "closed": 1,
+   "negative": [],
+   "cycles": [],
+   "min_span_mm": null,
+   "wedge": [],
+   "both_cuts": [],
+   "slender": 0
+  },
+  "11 | 衬衫前襟": {
+   "components": 1,
+   "closed": 1,
+   "negative": [],
+   "cycles": [],
+   "min_span_mm": null,
+   "wedge": [],
+   "both_cuts": [],
+   "slender": 0
+  },
+  "11 | 衣领内侧": {
+   "components": 1,
+   "closed": 1,
+   "negative": [],
+   "cycles": [],
+   "min_span_mm": null,
+   "wedge": [],
+   "both_cuts": [],
+   "slender": 0
+  },
+  "05 | 原马尾 · 连续网格": {
+   "components": 1,
+   "closed": 0,
+   "negative": [],
+   "cycles": [
+    66
+   ],
+   "min_span_mm": 28.29262358136475,
+   "wedge": [],
+   "both_cuts": [],
+   "slender": 0
+  }
+ },
+ "total": {
+  "components": 80,
+  "closed": 52,
+  "negative": 0,
+  "cycles": 39,
+  "wedge": 0,
+  "both_cuts": 0,
+  "slender": 0
+ },
+ "provenance": {
+  "head": {
+   "ids": 21165,
+   "occurrences": 21288,
+   "Faces": 21754,
+   "edit_types": {
+    "2": 19353,
+    "0": 15214,
+    "1": 22,
+    "3": 563
+   }
+  },
+  "body": {
+   "ids": 16415,
+   "occurrences": 16421,
+   "Faces": 16792,
+   "edit_types": {
+    "2": 16045,
+    "1": 5,
+    "0": 11324,
+    "3": 554
+   }
+  }
+ },
+ "positions": 87615,
+ "repeated_locations": 88,
+ "bounds_m": [
+  [
+   -0.43311256170272827,
+   -0.16501392424106598,
+   0.0
+  ],
+  [
+   0.43311256170272827,
+   0.15992917120456696,
+   1.6537052392959595
+  ]
+ ],
+ "seam_points": {
+  "03 | 右额 · 月弧片 / 03 | 右额 · 收尖": 20,
+  "04 | 发壳 · 后枕与分缝 / 03 | 右额 · 外鬓侧翘": 8,
+  "03 | 中分 · 扫眉 / 03 | 右额 · 内鬓": 8,
+  "04 | 发壳 · 后枕与分缝 / 03 | 右额 · 月弧片 / 03 | 右额 · 内鬓": 9,
+  "03 | 左额 · 外翻与颊侧 / 03 | 中分 · 扫眉": 22,
+  "03 | 右额 · 月弧片 / 03 | 中分 · 扫眉": 2,
+  "04 | 发壳 · 后枕与分缝 / 03 | 右额 · 月弧片 / 03 | 中分 · 扫眉 / 03 | 右额 · 内鬓": 1,
+  "04 | 发壳 · 后枕与分缝 / 03 | 右额 · 月弧片": 4,
+  "03 | 右额 · 月弧片 / 03 | 左额 · 外翻与颊侧 / 03 | 中分 · 扫眉": 5,
+  "04 | 发壳 · 后枕与分缝 / 03 | 右额 · 月弧片 / 03 | 左额 · 外翻与颊侧 / 03 | 中分 · 扫眉": 1,
+  "04 | 发壳 · 后枕与分缝 / 03 | 左额 · 外翻与颊侧": 8
+ }
+}
