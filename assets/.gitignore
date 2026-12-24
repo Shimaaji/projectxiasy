@@ -1,17 +1,76 @@
-# Blender and Python build byproducts
-*.blend[0-9]*
+# 制作脚本与源码包，适用于 assets 下的所有层级
+脚本/
+scripts/
+script/
+*源码.zip
+/Model Poduction/charakuru-*.zip
+*.py
+*.pyw
+*.pyi
+*.ipynb
+*.js
+*.cjs
+*.mjs
+*.jsx
+*.jsxbin
+*.ts
+*.tsx
+*.cs
+*.csx
+*.lua
+*.mel
+*.ms
+*.mcr
+*.rb
+*.sh
+*.bash
+*.zsh
+*.bat
+*.cmd
+*.ps1
+*.psm1
+*.vbs
+
+# 独立数据文件。保留验收用的压缩测量包、CSV 和离线网页。
+*.json
+*.jsonl
+*.json5
+*.jsonc
+*.ndjson
+
+# 缓存、临时文件和自动备份
+缓存/
+cache/
+caches/
+.cache/
+*.cache
+*_cache/
 __pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+node_modules/
+Thumbs.db
+.DS_Store
 *.py[cod]
 *.nbc
 *.nbi
+*.npy
+*.npz
+*.pkl
+*.pickle
+*.tsbuildinfo
+*.log
+*.tmp
+*.temp
+*.bak
+*.blend[0-9]*
+blendcache_*/
+*.bphys
 
-# Production work files inside the art library
-**/制作记录/脚本/
-**/制作记录/缓存/
+# 各角色的中间产物
 **/制作记录/过程数据/
 **/制作记录/过程预览/
 **/制作记录/重建数据/
 **/制作记录/构建数据/
-**/制作记录/**/*.json
-**/制作记录/**/*.log
-**/制作记录/**/*源码.zip
