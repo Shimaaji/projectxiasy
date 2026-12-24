@@ -1,9 +1,0 @@
-D:\Gemini WorkSpace\project\New GAME\assets\Concept Art\Character\林雪歌\林雪歌_模型修复\制作记录\脚本\quad_stage.py:31: DeprecationWarning: `row_stack` alias is deprecated. Use `np.vstack` directly.
-  vf=np.row_stack([xy,xy[edges].mean(1),mid(xy[vs])])
-Info: Saved as "01_四边面_清理前.blend"
-QUADS 136 223763
-CONTACTS 241 [('h0-h30', 582), ('h0-h13', 450), ('b11-b12', 339), ('h0-h12', 303), ('h34-h42', 296), ('h0-h9', 288), ('h8-h25', 274), ('h4-h32', 264), ('b4-b45', 239), ('b5-b15', 234), ('h0-h61', 212), ('h0-b45', 209), ('h0-h60', 208), ('b16-b39', 208), ('b12-b22', 200), ('b10-b35', 198), ('b11-b22', 196), ('b32-b41', 194), ('h8-h39', 190), ('b33-b40', 188), ('b3-b12', 185), ('b1-b7', 184), ('b10-b23', 184), ('h28-b45', 180), ('b0-b6', 180), ('h34-h35', 174), ('h0-h56', 165), ('h0-h7', 164), ('h3-h12', 163), ('h40-b2', 160)]
-{'nv': 55032, 'triangles': 103667, 'tri_pairs': 43619, 'quads': 223763, 'nv_quad': 230074, 'uv': 49, 'self_intersections': 2635, 'degenerate': 91, 'boundary': 13278, 'nonmanifold_gt2': 678, 'duplicate_vertex': 24, 'duplicate_triangles': 0}
-Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
-
-Blender quit
