@@ -14,7 +14,7 @@ public class PlayerObj : MonoBehaviour
     {
         if (Input.GetKeyDown(KeyCode.N))
         {
-            GameObjectManager.Instance.RemovePlayer();
+            GameObjectManager.Instance.RemovePlayer(1);
         }
     }
 }

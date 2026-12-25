@@ -11,8 +11,8 @@ public abstract class SingletonMono<T> : MonoBehaviour where T : MonoBehaviour
             if (instance == null)
             {
                 GameObject go = new GameObject();
+                go.name = typeof(T).Name;
                 instance = go.AddComponent<T>();
-
                 DontDestroyOnLoad(go);
             }
             return instance;

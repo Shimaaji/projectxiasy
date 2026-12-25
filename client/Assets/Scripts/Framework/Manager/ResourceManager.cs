@@ -1,291 +1,284 @@
-using System;
-using System.Collections;
+ï»¿using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.Events;
 
-/// <summary>
-/// ×ÊÔ´ĞÅÏ¢»ùÀà Ö÷ÒªÓÃÓÚÀïÊ½Ìæ»»Ô­Ôò ¸¸ÀàÈİÆ÷×°×ÓÀà¶ÔÏó
-/// </summary>
-public abstract class ResInfoBase { }
-
-/// <summary>
-/// ×ÊÔ´ĞÅÏ¢¶ÔÏó Ö÷ÒªÓÃÓÚ´æ´¢×ÊÔ´ĞÅÏ¢ Òì²½¼ÓÔØÎ¯ÍĞĞÅÏ¢ Òì²½¼ÓÔØ Ğ­³ÌĞÅÏ¢
-/// </summary>
-/// <typeparam name="T">×ÊÔ´ÀàĞÍ</typeparam>
-public class ResInfo<T> : ResInfoBase
-{
-    //×ÊÔ´
-    public T asset;
-    //Ö÷ÒªÓÃÓÚÒì²½¼ÓÔØ½áÊøºó ´«µİ×ÊÔ´µ½Íâ²¿µÄÎ¯ÍĞ
-    public UnityAction<T> callBack;
-    //ÓÃÓÚ´æ´¢Òì²½¼ÓÔØÊ± ¿ªÆôµÄĞ­Í¬³ÌĞò
-    public Coroutine coroutine;
-    //ÊÇ·ñĞèÒªÒÆ³ı
-    public bool isDel;
+public abstract class ResInfoBase {
+    public int refCount;
 }
 
+public class ResInfo<T> : ResInfoBase
+{
+    public T asset;
+    public UnityAction<T> callback;
+    public Coroutine coroutine;
+    //å†³å®šå¼•ç”¨è®¡æ•°ä¸º0æ—¶ï¼Œæ˜¯å¦çœŸæ­£éœ€è¦ç§»é™¤
+    public bool isDelete;
 
-/// <summary>
-/// Resources ×ÊÔ´¼ÓÔØÄ£¿é¹ÜÀíÆ÷
-/// </summary>
+    public void AddRefCount()
+    {
+        refCount++;
+    }
+
+    public void SubRefCount()
+    {
+        refCount--;
+        if (refCount < 0)
+        {
+            Debug.LogError("å¼•ç”¨è®¡æ•°å°äº0ï¼Œæ£€æŸ¥ä½¿ç”¨å’Œå¸è½½æ˜¯å¦é…å¯¹æ‰§è¡Œ");
+        }
+    }
+}
+
 public class ResourceManager : Singleton<ResourceManager>
 {
-    //ÓÃÓÚ´æ´¢¼ÓÔØ¹ıµÄ×ÊÔ´»òÕß¼ÓÔØÖĞµÄ×ÊÔ´µÄÈİÆ÷
-    private Dictionary<string, ResInfoBase> resDic = new Dictionary<string, ResInfoBase>();
+    private Dictionary<string, ResInfoBase> resDic = new();
 
+    private string FormatResName<T>(string path)
+    {
+        return path + "_" + typeof(T).Name;
+    }
 
     /// <summary>
-    /// Í¬²½¼ÓÔØResourcesÏÂ×ÊÔ´µÄ·½·¨
+    /// åŒæ­¥åŠ è½½èµ„æº
     /// </summary>
     /// <typeparam name="T"></typeparam>
     /// <param name="path"></param>
     /// <returns></returns>
     public T Load<T>(string path) where T : UnityEngine.Object
     {
-        string resName = path + "_" + typeof(T).Name;
+        string resName = FormatResName<T>(path);
         ResInfo<T> info;
-        //×ÖµäÖĞ²»´æÔÚ×ÊÔ´Ê±
+
+        //ä¸å­˜åœ¨èµ„æº
         if (!resDic.ContainsKey(resName))
         {
-            //Ö±½ÓÍ¬²½¼ÓÔØ ²¢ÇÒ¼ÇÂ¼×ÊÔ´ĞÅÏ¢ µ½×ÖµäÖĞ ·½±ãÏÂ´ÎÖ±½ÓÈ¡³öÀ´ÓÃ
+            //ç›´æ¥åŠ è½½ï¼ŒåŠ è½½æˆåŠŸæ‰å­˜å…¥å­—å…¸ä¸­
             T res = Resources.Load<T>(path);
-            info = new ResInfo<T>();
+            if (res == null)
+            {
+                Debug.LogError($"èµ„æºåŠ è½½å¤±è´¥ï¼Œè·¯å¾„ï¼š{path}");
+                return null;
+            }
+
+            info = new();
             info.asset = res;
+            info.AddRefCount();
             resDic.Add(resName, info);
             return res;
         }
-        else
+        else//å­˜åœ¨èµ„æº
         {
-            //È¡³ö×ÖµäÖĞµÄ¼ÇÂ¼
+            //å…ˆåˆ¤æ–­æ˜¯å¦åŠ è½½å®Œæˆï¼ˆå¯èƒ½è¿˜å¤„åœ¨å¼‚æ­¥åŠ è½½ä¸­ï¼‰
             info = resDic[resName] as ResInfo<T>;
-            //´æÔÚÒì²½¼ÓÔØ »¹ÔÚ¼ÓÔØÖĞ
-            if(info.asset == null)
+            info.isDelete = false;
+            if (info.asset == null)
             {
-                //Í£Ö¹Òì²½¼ÓÔØ 
-                MonoManager.Instance.StopCoroutine(info.coroutine);
-                //Ö±½Ó²ÉÓÃÍ¬²½µÄ·½Ê½¼ÓÔØ³É¹¦
+                info.AddRefCount();
+                //æ²¡åŠ è½½å®Œæˆï¼Œåœæ­¢å…¶åç¨‹å¹¶åŒæ­¥åŠ è½½èµ„æºï¼Œæ›´æ–°çŠ¶æ€åå†æ‰§è¡Œå›è°ƒ
+                if (info.coroutine != null)
+                {
+                    MonoManager.Instance.StopCoroutine(info.coroutine);
+                }
+
                 T res = Resources.Load<T>(path);
-                //¼ÇÂ¼ 
-                info.asset = res;
-                //»¹Ó¦¸Ã°ÑÄÇĞ©µÈ´ı×ÅÒì²½¼ÓÔØ½áÊøµÄÎ¯ÍĞÈ¥Ö´ĞĞÁË
-                info.callBack?.Invoke(res);
-                //»Øµ÷½áÊø Òì²½¼ÓÔØÒ²Í£ÁË ËùÒÔÇå³ıÎŞÓÃµÄÒıÓÃ
-                info.callBack = null;
+                UnityAction<T> cb = info.callback;
+                info.callback = null;
                 info.coroutine = null;
-                // ²¢Ê¹ÓÃ
+
+                if (res == null)
+                {
+                    resDic.Remove(resName);
+                    Debug.LogError($"èµ„æºåŠ è½½å¤±è´¥ï¼Œè·¯å¾„ï¼š{path}");
+                }
+                else
+                {
+                    info.asset = res;
+                }
+
+                cb?.Invoke(res);
                 return res;
             }
-            else
+            else//åŠ è½½å®Œæˆï¼Œç›´æ¥è¿”å›èµ„æº
             {
-                //Èç¹ûÒÑ¾­¼ÓÔØ½áÊø Ö±½ÓÓÃ
                 return info.asset;
             }
         }
     }
 
     /// <summary>
-    /// Òì²½¼ÓÔØ×ÊÔ´µÄ·½·¨
+    /// å¼‚æ­¥åŠ è½½èµ„æº
     /// </summary>
-    /// <typeparam name="T">×ÊÔ´ÀàĞÍ</typeparam>
-    /// <param name="path">×ÊÔ´Â·¾¶£¨ResourcesÏÂµÄ£©</param>
-    /// <param name="callBack">¼ÓÔØ½áÊøºóµÄ»Øµ÷º¯Êı µ±Òì²½¼ÓÔØ×ÊÔ´½áÊøºó²Å»áµ÷ÓÃ</param>
-    public void LoadAsync<T>(string path, UnityAction<T> callBack) where T: UnityEngine.Object
+    /// <typeparam name="T"></typeparam>
+    /// <param name="path"></param>
+    /// <param name="callback"></param>
+    public void LoadAsync<T>(string path, UnityAction<T> callback = null) where T : UnityEngine.Object
     {
-        //×ÊÔ´µÄÎ¨Ò»ID£¬ÊÇÍ¨¹ı Â·¾¶Ãû_×ÊÔ´ÀàĞÍ Æ´½Ó¶ø³ÉµÄ
-        string resName = path + "_" + typeof(T).Name;
+        string resName = FormatResName<T>(path);
         ResInfo<T> info;
+        //å¦‚æœä¸å­˜åœ¨ï¼Œåˆ™åŠ å…¥å­—å…¸ï¼Œå¡«å……å›è°ƒä¿¡æ¯ï¼Œå¼€å¯åç¨‹å¼‚æ­¥åŠ è½½
         if (!resDic.ContainsKey(resName))
         {
-            //ÉùÃ÷Ò»¸ö ×ÊÔ´ĞÅÏ¢¶ÔÏó
-            info = new ResInfo<T>();
-            //½«×ÊÔ´¼ÇÂ¼Ìí¼Óµ½×ÖµäÖĞ£¨×ÊÔ´»¹Ã»ÓĞ¼ÓÔØ³É¹¦£©
+            info = new();
+            info.AddRefCount();
             resDic.Add(resName, info);
-            //¼ÇÂ¼´«ÈëµÄÎ¯ÍĞº¯Êı Ò»»á¶ù¼ÓÔØÍê³ÉÁË ÔÙÊ¹ÓÃ
-            info.callBack += callBack;
-            //¿ªÆôĞ­³ÌÈ¥½øĞĞ Òì²½¼ÓÔØ ²¢ÇÒ¼ÇÂ¼Ğ­Í¬³ÌĞò £¨ÓÃÓÚÖ®ºó¿ÉÄÜµÄ Í£Ö¹£©
+            info.callback += callback;
             info.coroutine = MonoManager.Instance.StartCoroutine(ReallyLoadAsync<T>(path));
         }
-        else
+        else//å­˜åœ¨ï¼Œä»å­—å…¸ä¸­å–å‡ºï¼Œå¹¶åˆ¤æ–­æ˜¯å¦åŠ è½½å®Œæˆ
         {
-            //´Ó×ÖµäÖĞÈ¡³ö×ÊÔ´ĞÅÏ¢
             info = resDic[resName] as ResInfo<T>;
-            //Èç¹û×ÊÔ´»¹Ã»ÓĞ¼ÓÔØÍê 
-            //ÒâÎ¶×Å »¹ÔÚ½øĞĞÒì²½¼ÓÔØ
+            info.AddRefCount();
+            info.isDelete = false;
+            //æœªåŠ è½½å®Œæˆï¼Œåˆ™æ·»åŠ å›è°ƒå‡½æ•°
             if (info.asset == null)
-                info.callBack += callBack;
-            else
-                callBack?.Invoke(info.asset);
+            {
+                info.callback += callback;
+            }
+            else//å·²ç»åŠ è½½å®Œæˆï¼Œç›´æ¥æ‰§è¡Œå›è°ƒå‡½æ•°
+            {
+                callback?.Invoke(info.asset);
+            }
         }
-
-        //ÒªÍ¨¹ıĞ­Í¬³ÌĞòÈ¥Òì²½¼ÓÔØ×ÊÔ´
-        //MonoMgr.Instance.StartCoroutine(ReallyLoadAsync<T>(path, callBack));
     }
 
     private IEnumerator ReallyLoadAsync<T>(string path) where T : UnityEngine.Object
     {
-        //Òì²½¼ÓÔØ×ÊÔ´
+        //å¼‚æ­¥åŠ è½½è¯·æ±‚
         ResourceRequest rq = Resources.LoadAsync<T>(path);
-        //µÈ´ı×ÊÔ´¼ÓÔØ½áÊøºó ²Å»á¼ÌĞøÖ´ĞĞyield returnºóÃæµÄ´úÂë
         yield return rq;
 
-        string resName = path + "_" + typeof(T).Name;
-        //×ÊÔ´¼ÓÔØ½áÊø ½«×ÊÔ´´«µ½Íâ²¿µÄÎ¯ÍĞº¯ÊıÈ¥½øĞĞÊ¹ÓÃ
+        //åŠ è½½å®Œæˆååœ¨å­—å…¸ä¸­è®°å½•å¹¶æ›´æ–°ä¿¡æ¯
+        string resName = FormatResName<T>(path);
         if (resDic.ContainsKey(resName))
         {
-            ResInfo<T> resInfo = resDic[resName] as ResInfo<T>;
-            //È¡³ö×ÊÔ´ĞÅÏ¢ ²¢ÇÒ¼ÇÂ¼¼ÓÔØÍê³ÉµÄ×ÊÔ´
-            resInfo.asset = rq.asset as T;
+            ResInfo<T> info = resDic[resName] as ResInfo<T>;
+            T asset = rq.asset as T;
+            info.coroutine = null;
 
-            //Èç¹û·¢ÏÖĞèÒªÉ¾³ı ÔÙÈ¥ÒÆ³ı×ÊÔ´
-            if (resInfo.isDel)
-                UnloadAsset<T>(path);
-            else
+            if (asset == null)
             {
-                //½«¼ÓÔØÍê³ÉµÄ×ÊÔ´´«µİ³öÈ¥
-                resInfo.callBack?.Invoke(resInfo.asset);
-                //¼ÓÔØÍê±Ïºó ÕâĞ©ÒıÓÃ¾Í¿ÉÒÔÇå¿Õ ±ÜÃâÒıÓÃµÄÕ¼ÓÃ ¿ÉÄÜ´øÀ´µÄÇ±ÔÚµÄÄÚ´æĞ¹Â©ÎÊÌâ
-                resInfo.callBack = null;
-                resInfo.coroutine = null;
-            }
-        }
-        
-    }
-
-    /// <summary>
-    /// Òì²½¼ÓÔØ×ÊÔ´µÄ·½·¨
-    /// </summary>
-    /// <param name="path">×ÊÔ´Â·¾¶£¨ResourcesÏÂµÄ£©</param>
-    /// <param name="callBack">¼ÓÔØ½áÊøºóµÄ»Øµ÷º¯Êı µ±Òì²½¼ÓÔØ×ÊÔ´½áÊøºó²Å»áµ÷ÓÃ</param>
-    [Obsolete("×¢Òâ£º½¨ÒéÊ¹ÓÃ·ºĞÍ¼ÓÔØ·½Ê½£¬Èç¹ûÊµÔÚÒªÓÃType¼ÓÔØ£¬Ò»¶¨²»ÄÜºÍ·ºĞÍ¼ÓÔØ»ìÓÃÈ¥¼ÓÔØÍ¬ÀàĞÍÍ¬Ãû×ÊÔ´")]
-    public void LoadAsync(string path, Type type, UnityAction<UnityEngine.Object> callBack) 
-    {
-        //×ÊÔ´µÄÎ¨Ò»ID£¬ÊÇÍ¨¹ı Â·¾¶Ãû_×ÊÔ´ÀàĞÍ Æ´½Ó¶ø³ÉµÄ
-        string resName = path + "_" + type.Name;
-        ResInfo<UnityEngine.Object> info;
-        if (!resDic.ContainsKey(resName))
-        {
-            //ÉùÃ÷Ò»¸ö ×ÊÔ´ĞÅÏ¢¶ÔÏó
-            info = new ResInfo<UnityEngine.Object>();
-            //½«×ÊÔ´¼ÇÂ¼Ìí¼Óµ½×ÖµäÖĞ£¨×ÊÔ´»¹Ã»ÓĞ¼ÓÔØ³É¹¦£©
-            resDic.Add(resName, info);
-            //¼ÇÂ¼´«ÈëµÄÎ¯ÍĞº¯Êı Ò»»á¶ù¼ÓÔØÍê³ÉÁË ÔÙÊ¹ÓÃ
-            info.callBack += callBack;
-            //¿ªÆôĞ­³ÌÈ¥½øĞĞ Òì²½¼ÓÔØ ²¢ÇÒ¼ÇÂ¼Ğ­Í¬³ÌĞò £¨ÓÃÓÚÖ®ºó¿ÉÄÜµÄ Í£Ö¹£©
-            info.coroutine = MonoManager.Instance.StartCoroutine(ReallyLoadAsync(path, type));
-        }
-        else
-        {
-            //´Ó×ÖµäÖĞÈ¡³ö×ÊÔ´ĞÅÏ¢
-            info = resDic[resName] as ResInfo<UnityEngine.Object>;
-            //Èç¹û×ÊÔ´»¹Ã»ÓĞ¼ÓÔØÍê 
-            //ÒâÎ¶×Å »¹ÔÚ½øĞĞÒì²½¼ÓÔØ
-            if (info.asset == null)
-                info.callBack += callBack;
-            else
-                callBack?.Invoke(info.asset);
-        }
-    }
-
-    private IEnumerator ReallyLoadAsync(string path, Type type)
-    {
-        //Òì²½¼ÓÔØ×ÊÔ´
-        ResourceRequest rq = Resources.LoadAsync(path, type);
-        //µÈ´ı×ÊÔ´¼ÓÔØ½áÊøºó ²Å»á¼ÌĞøÖ´ĞĞyield returnºóÃæµÄ´úÂë
-        yield return rq;
-
-        string resName = path + "_" + type.Name;
-        //×ÊÔ´¼ÓÔØ½áÊø ½«×ÊÔ´´«µ½Íâ²¿µÄÎ¯ÍĞº¯ÊıÈ¥½øĞĞÊ¹ÓÃ
-        if (resDic.ContainsKey(resName))
-        {
-            ResInfo<UnityEngine.Object> resInfo = resDic[resName] as ResInfo<UnityEngine.Object>;
-            //È¡³ö×ÊÔ´ĞÅÏ¢ ²¢ÇÒ¼ÇÂ¼¼ÓÔØÍê³ÉµÄ×ÊÔ´
-            resInfo.asset = rq.asset;
-            //Èç¹û·¢ÏÖĞèÒªÉ¾³ı ÔÙÈ¥ÒÆ³ı×ÊÔ´
-            if (resInfo.isDel)
-                UnloadAsset(path, type);
-            else
-            {
-                //½«¼ÓÔØÍê³ÉµÄ×ÊÔ´´«µİ³öÈ¥
-                resInfo.callBack?.Invoke(resInfo.asset);
-                //¼ÓÔØÍê±Ïºó ÕâĞ©ÒıÓÃ¾Í¿ÉÒÔÇå¿Õ ±ÜÃâÒıÓÃµÄÕ¼ÓÃ ¿ÉÄÜ´øÀ´µÄÇ±ÔÚµÄÄÚ´æĞ¹Â©ÎÊÌâ
-                resInfo.callBack = null;
-                resInfo.coroutine = null;
-            }
-        }
-    }
-
-    /// <summary>
-    /// Ö¸¶¨Ğ¶ÔØÒ»¸ö×ÊÔ´
-    /// </summary>
-    /// <param name="assetToUnload"></param>
-    public void UnloadAsset<T>(string path)
-    {
-        string resName = path + "_" + typeof(T).Name;
-        //ÅĞ¶ÏÊÇ·ñ´æÔÚ¶ÔÓ¦×ÊÔ´
-        if(resDic.ContainsKey(resName))
-        {
-            ResInfo<T> resInfo = resDic[resName] as ResInfo<T>;
-            //×ÊÔ´ÒÑ¾­¼ÓÔØ½áÊø 
-            if(resInfo.asset != null)
-            {
-                //´Ó×ÖµäÒÆ³ı
                 resDic.Remove(resName);
-                //Í¨¹ıapi Ğ¶ÔØ×ÊÔ´
-                Resources.UnloadAsset(resInfo.asset as UnityEngine.Object);
+                Debug.LogError($"èµ„æºå¼‚æ­¥åŠ è½½å¤±è´¥ï¼Œè·¯å¾„ï¼š{path}");
+                UnityAction<T> cb = info.callback;
+                info.callback = null;
+                if (info.refCount > 0)
+                {
+                    cb?.Invoke(null);
+                }
             }
-            else//×ÊÔ´ÕıÔÚÒì²½¼ÓÔØÖĞ
+            else
             {
-                //MonoMgr.Instance.StopCoroutine(resInfo.coroutine);
-                //resDic.Remove(resName);
-                //ÎªÁË±£ÏÕÆğ¼û Ò»¶¨ÒªÈÃ×ÊÔ´ÒÆ³ıÁË
-                //¸Ä±ä±íÊ¾ ´ıÉ¾³ı
-                resInfo.isDel = true;
-            }
-        }
-    }
-
-    public void UnloadAsset(string path, Type type)
-    {
-        string resName = path + "_" + type.Name;
-        //ÅĞ¶ÏÊÇ·ñ´æÔÚ¶ÔÓ¦×ÊÔ´
-        if (resDic.ContainsKey(resName))
-        {
-            ResInfo<UnityEngine.Object> resInfo = resDic[resName] as ResInfo<UnityEngine.Object>;
-            //×ÊÔ´ÒÑ¾­¼ÓÔØ½áÊø 
-            if (resInfo.asset != null)
-            {
-                //´Ó×ÖµäÒÆ³ı
-                resDic.Remove(resName);
-                //Í¨¹ıapi Ğ¶ÔØ×ÊÔ´
-                Resources.UnloadAsset(resInfo.asset);
-            }
-            else//×ÊÔ´ÕıÔÚÒì²½¼ÓÔØÖĞ
-            {
-                //MonoMgr.Instance.StopCoroutine(resInfo.coroutine);
-                //resDic.Remove(resName);
-                //ÎªÁË±£ÏÕÆğ¼û Ò»¶¨ÒªÈÃ×ÊÔ´ÒÆ³ıÁË
-                //¸Ä±ä±íÊ¾ ´ıÉ¾³ı
-                resInfo.isDel = true;
+                info.asset = asset;
+                if (info.refCount == 0)
+                {
+                    info.callback = null;
+                    UnLoadAsset<T>(path, info.isDelete, null, false);
+                }
+                else
+                {
+                    UnityAction<T> cb = info.callback;
+                    info.callback = null;
+                    cb?.Invoke(info.asset);
+                }
             }
         }
     }
 
     /// <summary>
-    /// Òì²½Ğ¶ÔØ¶ÔÓ¦Ã»ÓĞÊ¹ÓÃµÄResourcesÏà¹ØµÄ×ÊÔ´
+    /// å¸è½½èµ„æº
     /// </summary>
-    /// <param name="callBack">»Øµ÷º¯Êı</param>
-    public void UnloadUnusedAssets(UnityAction callBack)
+    /// <typeparam name="T"></typeparam>
+    /// <param name="path"></param>
+    public void UnLoadAsset<T>(string path, bool isDelete = false, UnityAction<T> callback = null, bool isSub = true)
     {
-        MonoManager.Instance.StartCoroutine(ReallyUnloadUnusedAssets(callBack));
+        string resName = FormatResName<T>(path);
+        //å¦‚æœå­—å…¸ä¸­è®°å½•åˆ°äº†å½“å‰èµ„æºï¼Œæœ‰ä¸¤ç§æƒ…å†µï¼Œä¸€æ˜¯å·²åŠ è½½å®Œæˆï¼ŒäºŒæ˜¯è¿˜åœ¨åŠ è½½ä¸­
+        if (resDic.ContainsKey(resName))
+        {
+            ResInfo<T> info = resDic[resName] as ResInfo<T>;
+            if (isSub)
+            {
+                info.SubRefCount();
+            }
+            //è®°å½•å¼•ç”¨è®¡æ•°ä¸º0æ—¶ï¼Œæ˜¯å¦é©¬ä¸Šç§»é™¤
+            info.isDelete = isDelete;
+            //èµ„æºå·²åŠ è½½å®Œæˆï¼Œåˆ™ç›´æ¥ä»å­—å…¸ä¸­ç§»é™¤å¹¶å¸è½½
+            if (info.asset != null && info.refCount == 0 && info.isDelete)
+            {
+                resDic.Remove(resName);
+                Resources.UnloadAsset(info.asset as UnityEngine.Object);
+            }
+            else if(info.asset == null)//èµ„æºæœªåŠ è½½å®Œæˆï¼Œç»™ä¸ªæ ‡è®°ä½ï¼Œå¾…èµ„æºåŠ è½½å®Œæˆåå†å¸è½½
+            {
+                if (callback != null)
+                {
+                    info.callback -= callback;
+                }
+            }
+        }
     }
 
-    private IEnumerator ReallyUnloadUnusedAssets(UnityAction callBack)
+    /// <summary>
+    /// å¼‚æ­¥å¸è½½æ‰€æœ‰æœªä½¿ç”¨çš„èµ„æº
+    /// </summary>
+    /// <param name="callback"></param>
+    public void UnLoadUnusedAssets(UnityAction callback = null)
     {
-        AsyncOperation ao = Resources.UnloadUnusedAssets();
-        yield return ao;
-        //Ğ¶ÔØÍê±Ïºó Í¨ÖªÍâ²¿
-        callBack();
+        MonoManager.Instance.StartCoroutine(ReallyUnLoadUnusedAssets(callback));
     }
 
+    private IEnumerator ReallyUnLoadUnusedAssets(UnityAction callback = null)
+    {
+        //çœŸæ­£ç§»é™¤ä¸ä½¿ç”¨çš„èµ„æºä¹‹å‰ï¼ŒæŠŠæ‰‹åŠ¨è®°å½•çš„é‚£äº›å¼•ç”¨è®¡æ•°ä¸º0ï¼Œä¸”æ²¡æœ‰è¢«ç§»é™¤è®°å½•çš„èµ„æº  ç§»é™¤æ‰
+        List<string> list = new();
+        foreach (string path in resDic.Keys)
+        {
+            if (resDic[path].refCount == 0)
+            {
+                list.Add(path);
+            }
+        }
+        foreach (string path in list)
+        {
+            resDic.Remove(path);
+        }
+
+        AsyncOperation operation = Resources.UnloadUnusedAssets();
+        yield return operation;
+        callback?.Invoke();
+    }
+
+    /// <summary>
+    /// è·å–å½“å‰æŸä¸ªèµ„æºçš„å¼•ç”¨è®¡æ•°
+    /// </summary>
+    /// <typeparam name="T"></typeparam>
+    /// <param name="path"></param>
+    /// <returns></returns>
+    public int GetRefCount<T>(string path)
+    {
+        string resName = FormatResName<T>(path);
+        if (resDic.ContainsKey(resName))
+        {
+            return (resDic[resName] as ResInfo<T>).refCount;
+        }
+        return 0;
+    }
+
+    /// <summary>
+    /// æ¸…ç©ºå­—å…¸
+    /// </summary>
+    /// <param name="callback"></param>
+    public void ClearDic(UnityAction callback)
+    {
+        MonoManager.Instance.StartCoroutine(ReallyClearDic(callback));
+    }
+
+    private IEnumerator ReallyClearDic(UnityAction callback)
+    {
+        resDic.Clear();
+        AsyncOperation operation = Resources.UnloadUnusedAssets();
+        yield return operation;
+        callback?.Invoke();
+    }
 }
