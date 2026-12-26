@@ -1,9 +1,13 @@
+# 本地制作记录、Charakuru 试作和工具包
+ModelArchive/
+*[Cc][Hh][Aa][Rr][Aa][Kk][Uu][Rr][Uu]*
+*.[Cc][Hh][Aa][Rr][Aa][Kk][Ii][Tt]
+
 # 制作脚本与源码包，适用于 assets 下的所有层级
 脚本/
 scripts/
 script/
 *源码.zip
-/Model Poduction/charakuru-*.zip
 *.py
 *.pyw
 *.pyi
